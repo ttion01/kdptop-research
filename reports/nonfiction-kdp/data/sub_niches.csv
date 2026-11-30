@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+nonfiction,,students,,4493,3565,23,18.98,1083,70
+nonfiction,,teachers,,3005,2191,26,19.0,690,70
+nonfiction,,diverse,,3700,2797,28,15.99,1017,68
+nonfiction,,,adult,114841,89624,39,13.39,38454,68
+nonfiction,,parents,,1990,1412,42,13.55,613,66
+nonfiction,,christians,,3095,2225,58,13.66,1078,66
+nonfiction,,women,,2419,1841,52,14.09,1050,65
+nonfiction,,seniors,,619,434,40,12.99,194,65
+nonfiction,,nurses,,403,310,16,13.99,100,63
+nonfiction,,men,,728,544,40,13.44,266,63

@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+kids_nonfiction,,parents,,1585,1115,19,11.99,746,71
+kids_nonfiction,,homeschool,,2284,1685,15,11.99,895,71
+kids_nonfiction,,,3-5,706,484,15,8.04,1544,68
+kids_nonfiction,,students,,4868,4028,16,11.79,1734,68
+kids_nonfiction,,,9-12,10333,8215,33,9.99,9778,65
+kids_nonfiction,,teachers,,2134,1646,18,11.97,884,65
+kids_nonfiction,,christians,,630,475,27,9.99,287,65
+kids_nonfiction,,,6-8,4040,3019,24,8.99,2064,65
+kids_nonfiction,,grandparents,,38,19,5,11.99,10,63
+kids_nonfiction,,boys,,719,586,41,10.9,553,62
