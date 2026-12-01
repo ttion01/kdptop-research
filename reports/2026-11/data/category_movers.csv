@@ -1,0 +1,21 @@
+direction,node_id,store,category_path,score_start,score_end,change,median_price,median_reviews
+up,9536063011,books,"Books > Mystery, Thriller & Suspense > Thrillers & Suspense > Crime > Heist",9,34,25,11.98,7406
+up,10387333011,books,Books > Science Fiction & Fantasy > Fantasy > Myths & Legends > Norse & Viking,17,38,21,13.06,1839
+up,10159332011,books,Books > Literature & Fiction > Genre Fiction > Gothic,15,34,19,11.21,3883
+up,10480,books,"Books > Mystery, Thriller & Suspense > Mystery > Women Sleuths",15,32,17,10.48,23076
+up,9536065011,books,"Books > Mystery, Thriller & Suspense > Thrillers & Suspense > Crime > Murder",14,30,16,8.48,55998
+up,10491,books,"Books > Mystery, Thriller & Suspense > Thrillers & Suspense > Psychological Thrillers",12,27,15,9.4,58968
+up,7538392011,books,"Books > Mystery, Thriller & Suspense > Thrillers & Suspense > Crime",14,29,15,8.84,126519
+up,17745824011,books,Books > Literature & Fiction > Historical Fiction > World War II,16,31,15,9.95,22777
+up,16926919011,books,Books > Science Fiction & Fantasy > Fantasy > Dragons & Mythical Creatures,19,34,15,26.4,6021
+up,10484,books,"Books > Mystery, Thriller & Suspense > Thrillers & Suspense",19,34,15,11.23,67554
+down,11314,books,Books > Biographies & Memoirs > True Crime,67,26,-41,12.09,4475
+down,11320,books,Books > Biographies & Memoirs > True Crime > Murder & Mayhem,51,24,-27,13.24,2451
+down,5571275011,books,Books > Politics & Social Sciences > Politics & Government > Public Affairs & Policy,58,33,-25,12.96,917
+down,206206485011,books,Books > Reference > Job Hunting & Careers > Career Advancement & Professional Development,50,26,-24,14.9,508
+down,17466,books,Books > Teens > Science Fiction & Fantasy,41,18,-23,13.0,11364
+down,17468,books,Books > Teens > Science Fiction & Fantasy > Fantasy,33,11,-22,9.98,11514
+down,157417011,kindle,Kindle eBooks > Politics & Social Sciences > Politics & Government,40,19,-21,2.99,1264
+down,11468695011,kindle,"Kindle eBooks > Comics, Manga & Graphic Novels > Superhero Graphic Novels",64,44,-20,4.99,98
+down,10163,books,Books > Literature & Fiction > Genre Fiction > Family Saga,34,16,-18,9.62,28272
+down,211758947011,books,"Books > Literature & Fiction > Genre Fiction > Death, Grief & Bereavement",37,19,-18,10.94,6823
