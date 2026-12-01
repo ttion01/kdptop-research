@@ -1,0 +1,7 @@
+book_type,books,on_best_sellers,median_price,median_reviews,est_daily_sales,score
+picture_book,77,67,8.51,162,22,38
+cookbook,24,22,3.99,11,17,52
+board_book,17,15,6.5,293,10,18
+chapter_book,16,14,6.99,34,3,41
+coloring,16,5,9.99,2,1,52
+fiction_novel,9,8,5.99,179,13,45
