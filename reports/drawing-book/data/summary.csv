@@ -1,0 +1,20 @@
+metric,value
+search_term,drawing book
+data_month,2026-10
+monthly_searches,41052
+monthly_purchases,1260
+purchase_rate_pct,3.1
+growth_mom_pct,0.11
+competing_products,89198
+titles_seen_30d,31522
+sample_books,200
+median_reviews,184
+under_50_reviews_pct,33.5
+median_monthly_units,27
+sell_100_plus_pct,16.0
+indie_share_pct,52.5
+published_last_year_pct,19.8
+median_price,9.99
+price_p25,8.23
+price_p75,12.99
+median_pages,109
