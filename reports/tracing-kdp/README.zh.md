@@ -1,171 +1,185 @@
-# 描红/写字练习 KDP 细分市场报告：规模、竞争和定价（2026 年 11 月）
+# 描红/写字练习 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）
 
 > 来源：KDPTop 研究报告，KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/tracing-kdp/
 
-English: [README.md](README.md) · 版本 1 (2026-11-23) · [方法说明](../../methodology.md)
+English: [README.md](README.md) · 版本 2 (2026-12-02) · [方法说明](../../methodology.md)
 
-**数据区间**: 2026年10月27日 至 2026年11月22日  
-**样本**: 亚马逊美国站榜单上这个细分的 950 本书
+**数据区间**: 2026年11月2日 至 2026年12月1日  
+**样本**: 亚马逊美国站榜单上这个细分的 962 本书
 
-亚马逊美国站描红/写字练习细分市场共有950本在售及新品书，估算日销量为1050本，细分评分70分，在2100个细分中排名第271。独立出版占比77.9%，评论数量较少的书较多。成人、解压和在家教育是值得关注的细分方向。
+亚马逊美国站描红与写字练习细分市场数据报告，统计范围为2026年11月2日至12月1日，涵盖畅销榜、新品榜、搜索量、评论门槛、定价及子细分机会。榜单收录962本书，估算日销量806本。
 
 | 榜单上的书 | 评论数中位数 | 细分评分排名 |
 |---|---|---|
-| **950** | **29** | **271/2100** |
+| **962** | **32** | **309/2125** |
 
 ## 核心结论
 
-1. 截至2026年11月22日，亚马逊美国站描红/写字练习细分共有950本书，其中畅销榜625本、新品榜374本。估算日销量为1050本，在2100个细分中排名第271，评分70分。
-2. 截至2026年11月22日，关键词 cursive handwriting workbook 搜索量为57056次，购买量为15525次；calligraphy practice book 搜索量为36453次，购买量为4254次。英文书写练习有明确的搜索和购买需求。
-3. 截至2026年11月22日，950本样本中有519本评论少于10条，70.2%的书评论少于50条。月销100本以上的书占6.0%，销量主要集中在少数产品中，新书仍有进入空间。
-4. 截至2026年11月22日，描红/写字练习细分的独立出版占比为77.9%，过去一年出版的新书占51.2%，KDP可行书籍占97.3%。从出版结构来看，独立作者仍有较多参与空间。
-5. 截至2026年11月22日，解压 / 焦虑方向评分71分，评论中位数12条；圣诞节描红/写字练习评分66分，评论中位数4条。这些细分方向的评论门槛低于整体市场29条的中位数。
+1. 2026年11月2日至12月1日，亚马逊美国站描红/写字练习细分市场共有962本在榜图书，估算日销量806本，在2125个细分市场中排名第309位，细分评分为68分。
+2. 截至2026年12月1日，cursive handwriting workbook 的亚马逊搜索量为57056次，handwriting workbook 为32971次。英文草写练习和综合书写练习都有明确的搜索需求。
+3. 截至2026年12月1日，样本中69.8%的书评论少于50条，评论中位数为5条。月销估算达到100本以上的书占5.2%，说明新书仍有进入榜单的空间，但能维持较高销量的产品数量有限。
+4. 2026年11月2日至12月1日，该细分市场独立出版占比为79.1%，中位价格为9.99美元，中位页数为107页，最常见开本为8.5x10.98。
+5. 截至2026年12月1日，解压/焦虑方向以68分并列最高评分。特殊需要方向有36本书，评论中位数8条；圣诞节方向有28本书，评论中位数5条。这两个方向的评论进入门槛相对较低。
 
 ## 市场有多大
 
-亚马逊美国站描红/写字练习细分共有950本书，其中纸书846本、Kindle电子书104本。畅销榜收录625本，新品榜收录374本。根据BSR估算，整个细分日销量约1050本，评分70分，在2100个细分中排名第271。样本覆盖2026年10月27日至11月22日，销量为排名模型估算值。
+2026年11月2日至12月1日，亚马逊美国站描红/写字练习细分市场共收录962本书，其中畅销榜618本、新品榜387本。按书店类型划分，纸书842本，Kindle电子书120本。榜单估算日销量为806本，市场已有一定销售规模。
 
-![畅销榜上的书（每天）](https://kdptop.com/research/img/tracing-kdp/20261123074950/history-zh.webp)
+该细分在全部2125个细分市场中排名第309位，评分68分。样本月销中位数仅为6本，月销估算达到100本以上的书占5.2%。销售额主要由少数表现较好的产品贡献，头部书的销量不能直接作为普通新书的销售预期。
+
+![畅销榜上的书（每天）](https://kdptop.com/research/img/tracing-kdp/20261202062926/history-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 榜单上的书 | 950 |
-| 其中在畅销榜 | 625 |
-| 其中在新品榜 | 374 |
-| 上榜类目数 | 416 |
-| 畅销榜上的书估算日销合计 | 1,050 |
-| 近 180 天出版且上畅销榜 | 94 |
-| 细分评分（0-100） | 70 |
-| 评分排名 | 271 / 2100 |
+| 榜单上的书 | 962 |
+| 其中在畅销榜 | 618 |
+| 其中在新品榜 | 387 |
+| 上榜类目数 | 405 |
+| 畅销榜上的书估算日销合计 | 806 |
+| 近 180 天出版且上畅销榜 | 82 |
+| 细分评分（0-100） | 68 |
+| 评分排名 | 309 / 2125 |
 
 ## 搜索需求
 
-搜索需求主要集中在英文书写和书法练习。cursive handwriting workbook 有57056次搜索和15525次购买，calligraphy practice book 有36453次搜索和4254次购买，cursive writing practice book 有3951次搜索和427次购买。alphabet tracing book 有3254次搜索、306次购买，对应产品数达到59385。不同关键词的竞争程度差异较大，选题时可以优先考虑搜索需求与产品数量相对匹配的方向。
+亚马逊搜索数据显示，cursive handwriting workbook 搜索量为57056次、购买量为15525次；calligraphy practice book 搜索量为36453次、购买量为4254次；handwriting workbook 搜索量为32971次、购买量为12294次；kids writing practice book 搜索量为6036次、购买量为225次。cursive handwriting workbook 的搜索量最高，综合书写练习相关关键词也有较高购买量。
+
+trace 有5848次搜索，但购买量只有31次。单纯围绕这个宽泛词开发产品，需求转化情况并不理想。由于数据没有提供搜索量统计的具体时间窗口，不能将这些数字直接理解为月搜索量。
 
 | 搜索词 | 月搜索量 | 月购买量 | 搜索结果数 | 平均价格 |
 |---|---|---|---|---|
 | cursive handwriting workbook | 57,056 | 15,525 | 2,787 | $5.99 |
 | calligraphy practice book | 36,453 | 4,254 | 1,836 | $9.99 |
+| handwriting workbook | 32,971 | 12,294 | 10,213 | - |
 | calligraphy set | 14,439 | 462 | 7,214 | - |
+| kids writing practice book | 6,036 | 225 | 11,069 | $24.99 |
+| trace | 5,848 | 31 | 53,086 | - |
 | tracing book | 5,671 | 563 | 14,142 | $9.99 |
 | handwriting | 5,422 | 1,333 | 28,720 | - |
 | cursive workbook | 4,760 | 253 | 3,071 | - |
-| cursive | 4,570 | 231 | 13,553 | - |
 | cursive writing practice book | 3,951 | 427 | 2,016 | $5.99 |
-| grooved writing books | 3,948 | 43 | 505 | $26.57 |
-| alphabet tracing book | 3,254 | 306 | 59,385 | $9.87 |
 
 ## 竞争和评论门槛
 
-950本样本的评论中位数为5条，细分统计的评论中位数为29条，两组数据的统计口径不同。评论少于10条的书有519本，10-50条有148本，50-100条有75本，100-500条有105本，500条及以上有103本。样本中70.2%的书评论少于50条，月销100本以上的书占6.0%，其中月销100-300本有37本、300-1000本有14本、1000本及以上有6本。独立出版占比约78.0%，过去一年出版的新书占51.2%。数据反映出市场有较多低评论产品，但较高销量仍集中在少数书籍中。
+榜单评论中位数为32条，样本评论中位数为5条。评论少于10条的书有539本，评论在10至50条之间的有144本。样本中69.8%的书评论少于50条。月销估算达到100本以上的书占5.2%，其中月销估算100至300本的有33本，300至1000本的有11本，1000本及以上的有5本。大部分产品销量有限，能够达到较高销量的产品数量不多。
 
-![评论数分布](https://kdptop.com/research/img/tracing-kdp/20261123074950/reviews-zh.webp)
+榜单独立出版占比为79.1%，样本独立出版占比为77.8%。样本中有50.2%的书在过去一年出版，说明市场一直有新书进入。97.3%的产品被评为适合KDP制作。新书供给持续增加，作者需要在练习内容、目标人群或使用场景上明确产品定位。
 
-![估算月销量分布](https://kdptop.com/research/img/tracing-kdp/20261123074950/units-zh.webp)
+![评论数分布](https://kdptop.com/research/img/tracing-kdp/20261202062926/reviews-zh.webp)
+
+![估算月销量分布](https://kdptop.com/research/img/tracing-kdp/20261202062926/units-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 评论数中位数 | 5 |
-| 少于 50 条评论的书 | 70.2% |
+| 少于 50 条评论的书 | 69.8% |
 | 估算月销中位数 | 6 |
-| 估算月销 100 本以上的书 | 6.0% |
-| 独立出版占比 | 78.0% |
-| 近 12 个月出版的书 | 51.2% |
+| 估算月销 100 本以上的书 | 5.2% |
+| 独立出版占比 | 77.8% |
+| 近 12 个月出版的书 | 50.2% |
 
 ## 定价、页数和开本
 
-样本价格中位数为$9.99，P25为$8.5，P75为$12.0。价格主要分布在$8-$10和$10-$13两个区间，分别有293本和298本；$5-$8有140本，$13-$20有110本。页数中位数为106页，最常见的开本是8.5x10.98，共601本，其次是8.5x8.5，共26本。$9.99附近的定价和约106页的篇幅可以作为产品参考，实际定价还需要结合内容量和练习形式确定。
+价格主要集中在8至13美元区间，其中8至10美元有310本，10至13美元有287本。中位价格为9.99美元，P25为8.02美元，P75为12.11美元。售价少于5美元的书有99本，20美元及以上的有19本。
 
-![价格分布](https://kdptop.com/research/img/tracing-kdp/20261123074950/prices-zh.webp)
+样本中位页数为107页，最常见开本为8.5x10.98，共646本；其次为8.5x8.5，共24本，5.98x9.02有10本。常规练习册可以将9.99美元附近作为定价参考，具体价格还需要结合页数和练习内容确定。
+
+![价格分布](https://kdptop.com/research/img/tracing-kdp/20261202062926/prices-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 价格中位数 | $9.99 |
-| 价格区间（P25-P75） | $8.50-$12 |
-| 页数中位数 | 106 |
-| 常见开本 1 | 8.5x10.98 in (601) |
-| 常见开本 2 | 8.5x8.5 in (26) |
-| 常见开本 3 | 5.98x9.02 in (7) |
+| 价格区间（P25-P75） | $8.02-$12.11 |
+| 页数中位数 | 107 |
+| 常见开本 1 | 8.5x10.98 in (646) |
+| 常见开本 2 | 8.5x8.5 in (24) |
+| 常见开本 3 | 5.98x9.02 in (10) |
 
 ## 卖得最好的书
 
-头部10本书的估算月销量从570本到4200本，价格从$3.99到$11.16，页数从22页到201页，评论数从562条到34636条。销量最高的 My First Book of Patterns Pencil Control: Patterns Practice book for kids (Pattern Writing) 有34636条评论、48页，估算月销4200本；The All-in-One Print Handwriting Workbook for Kids: 145 Fun Pages to Master Writing Skills in Just 15 Minutes a Day with Jokes, Science Facts, Real Prompts & More 有1735条评论、152页，估算月销2010本。头部产品在页数和定价上差异明显，仅凭练习页数无法解释销量差距，内容定位和产品形式也需要纳入判断。
+头部产品通常有明确的练习目标，书名也会直接说明练习对象或需要掌握的技能。My First Book of Patterns Pencil Control: Patterns Practice book for kids (Pattern Writing) 售价5.99美元、48页、评论34712条、月销估算3540本；The All-in-One Print Handwriting Workbook for Kids: 145 Fun Pages to Master Writing Skills in Just 15 Minutes a Day with Jokes, Science Facts, Real Prompts & More 售价11.14美元、152页、评论1752条、月销估算1590本。ABC Tracing Workbook: A-Z Alphabet Letter Tracing Activities for Capital and Small Letters | Alphabet Handwriting Practice Workbook | Learn to Write and Trace Book for Kindergarten and Kids Ages 3-5 售价3.99美元、86页、评论1714条、月销估算1380本。Cursive Handwriting Workbook for Adults: Learn Cursive Writing for Adults (Adult Cursive Handwriting Workbook) 售价5.99美元、110页、评论1794条、月销估算540本。
+
+头部产品的页数从32页到201页不等，价格从3.99美元到11.14美元不等。仅凭页数或售价，无法解释这些产品之间的销量差异。
 
 | 书名 | 作者 | 店铺 | 价格 | 评论 | 估算月销 | 页数 | 出版 | 独立出版 |
 |---|---|---|---|---|---|---|---|---|
-| [My First Book of Patterns Pencil Control: Patterns Practice book for kids (Pattern Writing](https://www.amazon.com/dp/9387779319) | Wonder House Books | 纸书 | $5.99 | 34,636 | 4,200 | 48 | 2018-04 |  |
-| [The All-in-One Print Handwriting Workbook for Kids: 145 Fun Pages to Master Writing Skills](https://www.amazon.com/dp/B0F6LDTQSR) | Khaula Mubasher | 纸书 | $11.16 | 1,735 | 2,010 | 152 | 2025-04 | 是 |
-| [ABC Tracing Workbook: A-Z Alphabet Letter Tracing Activities for Capital and Small Letters](https://www.amazon.com/dp/B0B8BRNGXS) | Lucas & Friends by RV AppStudios | 纸书 | $3.99 | 1,707 | 1,500 | 86 | 2022-08 | 是 |
-| [Carson Dellosa Grades 1-3 Beginning Traditional Cursive Handwriting Workbook, Writing Book](https://www.amazon.com/dp/1620570351) | Carson Dellosa Education | 纸书 | $3.99 | 5,302 | 1,380 | 32 | 2013-01 |  |
-| [Print Handwriting Practice for Kids 8-12: 250 Awesome Fun Facts about Science, Animals, an](https://www.amazon.com/dp/1632175983) | Little Bigfoot | 纸书 | $9.31 | 562 | 1,350 | 128 | 2025-07 |  |
-| [Trace Letters: Alphabet Handwriting Practice workbook for kids: Preschool writing Workbook](https://www.amazon.com/dp/1686456964) | Sujatha Lalgudi | 纸书 | $8.25 | 25,160 | 1,080 | 108 | 2019-08 | 是 |
-| [Handwriting Practice Paper for Kids: 100 Blank Pages of Kindergarten Writing Paper with Wi](https://www.amazon.com/dp/1914329198) | Williamson & Taylor | 纸书 | $6.99 | 737 | 780 | 101 | 2021-02 |  |
-| [Cursive Handwriting Workbook For Kids: Cursive for beginners workbook. Cursive letter trac](https://www.amazon.com/dp/1076038522) | Sujatha Lalgudi | 纸书 | $9.99 | 15,139 | 780 | 108 | 2019-06 | 是 |
-| [Tracing Letters and Numbers : 200 Practice Pages: Workbook for Preschool, Kindergarten, an](https://www.amazon.com/dp/1635785049) | Penman Ship | 纸书 | $9.36 | 7,280 | 660 | 201 | 2019-04 |  |
-| [Write & Erase ABC and 123: Wipe Clean Writing & Tracing Workbook Skills for Preschool Kids](https://www.amazon.com/dp/1646384245) | Rufus Downy | 纸书 | $7.99 | 1,056 | 570 | 22 | 2022-07 |  |
-| [Cursive Handwriting Workbook for Adults: Learn Cursive Writing for Adults (Adult Cursive H](https://www.amazon.com/dp/B087R9NHMS) | Scholdeners | 纸书 | $5.99 | 1,789 | 570 | 110 | 2020-04 | 是 |
-| [Cursive Workbook for Kids Ages 8-12: Handwriting Practice Book for Children - 3 in 1 Lette](https://www.amazon.com/dp/B0C91V8K7D) | Andrea Lopez | 纸书 | $9.99 | 731 | 510 | 112 | 2023-06 | 是 |
-| [Cursive Workbook for Kids Ages 8-12: Step-by-Step Mastery—Mastering Cursive with Enthusias](https://www.amazon.com/dp/B0D579RN72) | BrainWave Books | 纸书 | $11.17 | 1,129 | 480 | 164 | 2024-05 | 是 |
-| [Large ABC Letters, Number & Shape Tracing: Jumbo Tracing Book For Toddlers & Preschoolers ](https://www.amazon.com/dp/B0BK59PNS8) | Lucas & Friends by RV AppStudios | 纸书 | $3.99 | 1,647 | 450 | 108 | 2022-10 | 是 |
-| [Mindfulness: Line Tracing for Relaxation](https://www.amazon.com/dp/1967242291) | Vivi Tinta | 纸书 | $9.99 | 87 | 420 | 88 | 2026-06 |  |
+| [My First Book of Patterns Pencil Control: Patterns Practice book for kids (Pattern Writing](https://www.amazon.com/dp/9387779319) | Wonder House Books | 纸书 | $5.99 | 34,712 | 3,540 | 48 | 2018-04 |  |
+| [The All-in-One Print Handwriting Workbook for Kids: 145 Fun Pages to Master Writing Skills](https://www.amazon.com/dp/B0F6LDTQSR) | Khaula Mubasher | 纸书 | $11.14 | 1,752 | 1,590 | 152 | 2025-04 | 是 |
+| [ABC Tracing Workbook: A-Z Alphabet Letter Tracing Activities for Capital and Small Letters](https://www.amazon.com/dp/B0B8BRNGXS) | Lucas & Friends by RV AppStudios | 纸书 | $3.99 | 1,714 | 1,380 | 86 | 2022-08 | 是 |
+| [Carson Dellosa Grades 1-3 Beginning Traditional Cursive Handwriting Workbook, Writing Book](https://www.amazon.com/dp/1620570351) | Carson Dellosa Education | 纸书 | $3.99 | 5,309 | 1,230 | 32 | 2013-01 |  |
+| [Print Handwriting Practice for Kids 8-12: 250 Awesome Fun Facts about Science, Animals, an](https://www.amazon.com/dp/1632175983) | Little Bigfoot | 纸书 | $7.99 | 574 | 1,020 | 128 | 2025-07 |  |
+| [Handwriting Practice Paper for Kids: 100 Blank Pages of Kindergarten Writing Paper with Wi](https://www.amazon.com/dp/1914329198) | Williamson & Taylor | 纸书 | $6.99 | 745 | 690 | 101 | 2021-02 |  |
+| [Cursive Handwriting Workbook For Kids: Cursive for beginners workbook. Cursive letter trac](https://www.amazon.com/dp/1076038522) | Sujatha Lalgudi | 纸书 | $9.99 | 15,146 | 690 | 108 | 2019-06 | 是 |
+| [Cursive Handwriting Workbook for Adults: Learn Cursive Writing for Adults (Adult Cursive H](https://www.amazon.com/dp/B087R9NHMS) | Scholdeners | 纸书 | $5.99 | 1,794 | 540 | 110 | 2020-04 | 是 |
+| [Tracing Letters and Numbers : 200 Practice Pages: Workbook for Preschool, Kindergarten, an](https://www.amazon.com/dp/1635785049) | Penman Ship | 纸书 | $9.37 | 7,280 | 510 | 201 | 2019-04 |  |
+| [Cursive Workbook for Kids Ages 8-12: Handwriting Practice Book for Children - 3 in 1 Lette](https://www.amazon.com/dp/B0C91V8K7D) | Andrea Lopez | 纸书 | $9.99 | 735 | 510 | 112 | 2023-06 | 是 |
+| [Mindfulness: Line Tracing for Relaxation](https://www.amazon.com/dp/1967242291) | Vivi Tinta | 纸书 | $9.99 | 90 | 480 | 88 | 2026-06 |  |
+| [Cursive Workbook for Kids Ages 8-12: Step-by-Step Mastery—Mastering Cursive with Enthusias](https://www.amazon.com/dp/B0D579RN72) | BrainWave Books | 纸书 | $11.16 | 1,136 | 420 | 164 | 2024-05 | 是 |
+| [Large ABC Letters, Number & Shape Tracing: Jumbo Tracing Book For Toddlers & Preschoolers ](https://www.amazon.com/dp/B0BK59PNS8) | Lucas & Friends by RV AppStudios | 纸书 | $3.99 | 1,653 | 390 | 108 | 2022-10 | 是 |
+| [Cursive Handwriting Workbook for Kids: 3-in-1 Writing Practice Book to Master Letters, Wor](https://www.amazon.com/dp/1790852579) | Scholdeners | 纸书 | $10.99 | 6,140 | 390 | 110 | 2018-12 | 是 |
+| [My First Learn-to-Write Workbook (Wipe Clean Edition): Pen Control, Line Tracing, Letters,](https://www.amazon.com/dp/B0F642VQRJ) | Crystal Radke | 纸书 | $11.76 | 89,866 | 360 | 80 | 2025-12 |  |
 
 ## 可以细分的方向
 
-解压 / 焦虑方向有158本书，评分71分，评论中位数12条，价格中位数$10.99，是评分最高的细分方向。在家教育有307本书，评分67分，评论中位数28条；成人方向有338本书，评分66分，评论中位数19条。圣诞节描红/写字练习有38本书，评分66分，评论中位数4条；冬季描红/写字练习有26本书，评分63分，评论中位数2条。特殊需要方向有44本书，评分63分，评论中位数9条。解压 / 焦虑方向的评分较高，评论中位数也低于整体市场。季节性方向的评论积累较少，出版时需要结合季节需求安排上架时间。
+解压/焦虑方向有147本书，评分68分，评论中位数11条，价格中位数10.99美元，是评分最高的子细分之一。在家教育方向有314本书，评分67分，评论中位数31条。成人方向有342本书，评分66分，评论中位数14条。特殊需要方向有36本书，评分62分，评论中位数8条；圣诞节描红/写字练习有28本书，评分62分，评论中位数5条。老年人方向有17本书，评论中位数1条，评分60分。
+
+解压/焦虑和成人方向的评分较高，评论门槛也相对较低。特殊需要和圣诞节方向的评论中位数更低，但对应的样本规模也更小，判断市场潜力时需要考虑这一点。
 
 | 细分 | 榜单上的书 | 评论中位数 | 价格中位数 | 估算日销 | 评分 |
 |---|---|---|---|---|---|
-| 描红/写字练习（解压 / 焦虑） | 158 | 12 | $10.99 | 78 | 71 |
-| 描红/写字练习（在家教育） | 307 | 28 | $9.99 | 430 | 67 |
-| 描红/写字练习（成人） | 338 | 19 | $10.99 | 194 | 66 |
-| 圣诞节描红/写字练习 | 38 | 4 | $11.37 | 7 | 66 |
-| 描红/写字练习（13-17 岁 青少年） | 103 | 18 | $10.99 | 65 | 66 |
-| 描红/写字练习（9-12 岁） | 136 | 43 | $9.99 | 213 | 64 |
-| 描红/写字练习（家长） | 121 | 18 | $9.99 | 119 | 64 |
-| 描红/写字练习（学生） | 303 | 35 | $9.99 | 295 | 63 |
-| 冬季描红/写字练习 | 26 | 2 | $11.99 | 0 | 63 |
-| 描红/写字练习（特殊需要） | 44 | 9 | $10.99 | 16 | 63 |
+| 描红/写字练习（解压 / 焦虑） | 147 | 11 | $10.99 | 69 | 68 |
+| 描红/写字练习（在家教育） | 314 | 31 | $9.99 | 323 | 67 |
+| 描红/写字练习（成人） | 342 | 14 | $10.99 | 173 | 66 |
+| 描红/写字练习（9-12 岁） | 128 | 46 | $9.99 | 153 | 63 |
+| 描红/写字练习（学生） | 306 | 35 | $9.99 | 224 | 63 |
+| 描红/写字练习（家长） | 124 | 22 | $9.99 | 92 | 63 |
+| 描红/写字练习（特殊需要） | 36 | 8 | $10.99 | 11 | 62 |
+| 圣诞节描红/写字练习 | 28 | 5 | $10.99 | 7 | 62 |
+| 描红/写字练习（13-17 岁 青少年） | 106 | 17 | $10.20 | 45 | 61 |
+| 描红/写字练习（老年人） | 17 | 1 | $11.99 | 3 | 60 |
 
 ## 这些书在哪些类目上榜
 
-类目数据中，书法有53本书，机会分27；阅读与写作有45本书，机会分18；笔迹分析有42本书，机会分22。另外有4组类目名称缺失，分别有139本、136本、40本书，机会分分别为26、23、26。书法的机会分最高，但样本数量较少；阅读与写作收录45本，机会分18，当前样本显示的竞争机会相对有限。由于部分类目名称缺失，现有数据无法完整反映书籍在亚马逊各类目中的分布。
+类目数据中，书法有57本书，机会分26分，是已显示名称的类目中机会分最高的方向；阅读与写作有41本书，机会分20分。另有四个类目的名称字段为空，分别有147本、139本、43本和40本书，对应机会分25分、18分、18分和18分。
+
+由于这四个类目的名称缺失，现有数据无法确认它们具体对应哪些出版方向。书法的机会分相对较高，但缺少完整的类目信息，暂时无法据此对其他方向作全面比较。
 
 | 类目 | 店铺 | 细分里的书 | 机会分 |
 |---|---|---|---|
-| [Handwriting](https://kdptop.com/zh/kdp/categories/handwriting-11983/) | 纸书 | 139 | 26 |
-| [Handwriting](https://kdptop.com/zh/kdp/categories/handwriting-3186/) | 纸书 | 136 | 23 |
-| [书法](https://kdptop.com/zh/kdp/categories/calligraphy-520996/) | 纸书 | 53 | 27 |
-| [阅读与写作](https://kdptop.com/zh/kdp/categories/reading-writing-3182/) | 纸书 | 45 | 18 |
-| [笔迹分析](https://kdptop.com/zh/kdp/categories/handwriting-analysis-282913/) | 纸书 | 42 | 22 |
-| [Graphology](https://kdptop.com/zh/kdp/categories/graphology-12644/) | 纸书 | 40 | 26 |
+| [Handwriting](https://kdptop.com/zh/kdp/categories/handwriting-11983/) | 纸书 | 147 | 25 |
+| [Handwriting](https://kdptop.com/zh/kdp/categories/handwriting-3186/) | 纸书 | 139 | 18 |
+| [书法](https://kdptop.com/zh/kdp/categories/calligraphy-520996/) | 纸书 | 57 | 26 |
+| [Handwriting](https://kdptop.com/zh/kdp/categories/handwriting-158250011/) | Kindle 电子书 | 43 | 18 |
+| [阅读与写作](https://kdptop.com/zh/kdp/categories/reading-writing-3182/) | 纸书 | 41 | 20 |
+| [Alphabet](https://kdptop.com/zh/kdp/categories/alphabet-11972/) | 纸书 | 40 | 18 |
 
 ## 值不值得做
 
-这个细分适合能够制作清晰、可重复使用的练习内容，并针对具体读者群体设计产品的独立出版作者。整体评分70分，独立出版占比77.9%，过去一年新书占51.2%，评论中位数29条。市场持续有新书进入，同时也存在一定竞争。解压 / 焦虑和成人方向可以优先评估，前者评分71分，后者评分66分，评论中位数分别为12条和19条。
+描红/写字练习是一个搜索需求明确、独立出版占比较高的成熟细分市场。962本在榜书、806本估算日销量和68分的细分评分，反映出市场已有一定规模。独立出版占比达到79.1%，近一年出版的新书占50.2%，KDP作者仍在持续进入这个市场。适合围绕具体学习阶段或使用场景设计练习内容的出版人，可以重点研究成人草写、儿童字母描红、解压练字和在家教育方向。
 
-头部销量需要单独评估。样本中只有6.0%的书月销100本以上，头部产品的评论数和销量明显高于一般书籍。儿童字母描红、数字练习和花体字练习已经有成熟产品，通用练习册较难与现有书籍形成区分。圣诞节和冬季方向的评论门槛较低，但现有数据没有提供旺季月份和上架窗口，无法据此确定最佳出版时间。对于读者定位明确、能够提供具体练习内容的作者，这个细分有进一步研究的价值。若计划依靠低价通用练习册快速获得销量，则需要充分考虑竞争程度和销量集中现象。
+市场的主要风险在于普通产品销量有限。样本月销中位数为6本，月销估算达到100本以上的书仅占5.2%。头部产品拥有数百至数万条评论，新书很难仅凭宽泛关键词获得相同表现。开发产品时，应结合搜索词购买量判断需求，并留意不同方向的样本规模。当前数据没有显示明确的季节峰值或节日上架窗口，因此不能仅凭圣诞节子细分较低的评论中位数，就判断其全年销售潜力。
 
 ## 常见问题
 
-### 亚马逊描红/写字练习市场有多大？
+### 亚马逊描红和写字练习市场有多大？
 
-截至2026年11月22日，亚马逊美国站共有950本相关书籍，覆盖畅销榜625本和新品榜374本。BSR模型估算日销量为1050本，在2100个细分中排名第271，评分70分。
+2026年11月2日至12月1日，亚马逊美国站有962本相关书在榜，估算日销量806本，在2125个细分市场中排名第309位。细分评分为68分，市场有一定需求，同时在售竞争产品也较多。
 
-### 出版一本描红练习册需要多少评论才能竞争？
+### 出版一本写字练习册应该定价多少？
 
-样本评论中位数为5条，519本书的评论少于10条，70.2%的书评论少于50条。细分统计的评论中位数为29条。部分产品在评论数量较少时也能进入榜单，但头部书籍通常积累了更多评论。
+样本中位价格为9.99美元，P25为8.02美元，P75为12.11美元。8至10美元区间有310本书，10至13美元区间有287本。样本中位页数为107页，最常见开本为8.5x10.98。
 
-### 描红/写字练习册定价多少比较合适？
+### 新出版的写字练习册容易获得销量吗？
 
-样本价格中位数为$9.99，P25为$8.5，P75为$12.0。$8-$10区间有293本，$10-$13区间有298本。106页是样本页数中位数，8.5x10.98是最常见开本。
+样本中有69.8%的书评论少于50条，过去一年出版的书占50.2%，独立出版占比为77.8%。但月销估算达到100本以上的书仅占5.2%，样本月销中位数为6本。新书有机会进入市场，但进入榜单并不意味着能够获得稳定销量。
 
-### 描红/写字练习有哪些值得进入的细分方向？
+### 哪些写字练习子细分更值得研究？
 
-解压 / 焦虑方向评分71分，有158本书，评论中位数12条；成人方向评分66分，有338本书，评论中位数19条。在家教育方向评分67分，有307本书，评论中位数28条。圣诞节方向有38本书，评分66分，评论中位数仅4条。季节性选题需要结合需求周期，提前安排出版和上架。
+解压/焦虑方向评分68分，有147本书，评论中位数11条；成人方向评分66分，有342本书，评论中位数14条。特殊需要方向评分62分、评论中位数8条，圣诞节方向评分62分、评论中位数5条。这两个方向的评论门槛较低，但样本分别只有36本和28本，市场判断需要结合样本规模。
 
 ## 方法与局限
 
-细分里的书是 2026-11-22 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 950 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 950 本计算；销量是根据销售排名估算的。
+细分里的书是 2026-12-01 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 962 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 978 本计算；销量是根据销售排名估算的。
 
 榜单数据来自 KDPTop 每天对亚马逊美国站全部图书和 Kindle 类目畅销榜、新品榜的抓取；书籍信息来自榜单卡片、书籍页面和 销售排名历史；搜索量是估算值。成人内容类目不在统计里。
 
@@ -175,6 +189,7 @@ English: [README.md](README.md) · 版本 1 (2026-11-23) · [方法说明](../..
 
 ## 版本记录
 
+- v2 · 2026-12-02 · 数据更新到 2026-12-01
 - v1 · 2026-11-23 · 首次发布
 
 ## 数据下载
@@ -188,11 +203,11 @@ English: [README.md](README.md) · 版本 1 (2026-11-23) · [方法说明](../..
 ## 引用本报告
 
 ```
-KDPTop Research (2026). 描红/写字练习 KDP 细分市场报告：规模、竞争和定价（2026 年 11 月）. 版本 1, 2026-11-23. https://kdptop.com/research/zh/niches/tracing-kdp/
+KDPTop Research (2026). 描红/写字练习 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）. 版本 2, 2026-12-02. https://kdptop.com/research/zh/niches/tracing-kdp/
 ```
 
 正文和数据以 CC BY 4.0 许可发布，引用请注明「来源：KDPTop（kdptop.com）」并附链接。
 
 ---
 
-> 来源：描红/写字练习 KDP 细分市场报告：规模、竞争和定价（2026 年 11 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/tracing-kdp/
+> 来源：描红/写字练习 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/tracing-kdp/

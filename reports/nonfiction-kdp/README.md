@@ -1,175 +1,175 @@
-# Nonfiction on Amazon KDP: Market Size, Competition and Prices (November 2026)
+# Nonfiction on Amazon KDP: Market Size, Competition and Prices (December 2026)
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/nonfiction-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-11-30) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-02) · [Methodology](../../methodology.md)
 
-**Data window**: Oct 31, 2026 to Nov 29, 2026  
-**Sample**: 115,538 books in this niche on Amazon.com lists
+**Data window**: Nov 2, 2026 to Dec 1, 2026  
+**Sample**: 115,620 books in this niche on Amazon.com lists
 
-Amazon Nonfiction contains 115,538 books and generates an estimated 38,705 daily sales. It has a niche score of 68, ranking 400 out of 2,134 niches.
+Amazon Nonfiction contains 115,620 books and generates an estimated 38,647 daily sales. Its niche score is 67, with moderate competition from existing reviews.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **115,538** | **39** | **400/2134** |
+| **115,620** | **40** | **368/2125** |
 
 ## Key findings
 
-1. Amazon Nonfiction had 115,538 books across Best Sellers and New Releases lists from October 31 to November 29, 2026. Estimated daily sales were 38,705, and the niche score was 68.
-2. Search demand varies widely across Amazon Nonfiction keywords. omega 3 6 9 recorded 59,123 searches, compared with 10,450 for caste during the measured period.
-3. The sampled Amazon Nonfiction books have a median of 11 reviews, and 66.1% have fewer than 50 reviews. Only 1.0% sell at least 100 copies per month.
-4. Independently published books make up 20.2% of the Amazon Nonfiction sample. A further 37.1% were published within the last year.
-5. Nonfiction for students and Nonfiction for teachers both score 70. Their median review counts are 23 and 26 respectively, compared with 39 across the broader Nonfiction niche.
+1. Amazon Nonfiction Best Sellers and New Releases included 115,620 books between November 2 and December 1, 2026, with estimated daily sales of 38,647.
+2. Amazon Nonfiction ranked 368 out of 2,125 niches in November 2026, earning a niche score of 67 out of 100.
+3. The sampled Amazon Nonfiction books had a median of 11 reviews. A total of 65.8% had fewer than 50 reviews, while 0.9% sold 100 or more copies monthly.
+4. Amazon Nonfiction had a median price of $13.36 and a median length of 272 pages. Independently published books accounted for 28.5% of listed titles.
+5. Nonfiction for students and Nonfiction for teachers both scored 70, with median review counts of 23 and 26 respectively. They were the highest-scoring narrower sub-niches in the supplied data.
 
 ## How big is the niche
 
-Amazon Nonfiction covers 115,538 books across current Best Sellers and New Releases lists. The sample includes 65,393 print books and 50,145 Kindle eBooks, with estimated daily sales of 38,705 across the tracked titles. Its niche score is 68, placing it at rank 400 out of 2,134 niches and in the upper portion of the measured market by score.
+Amazon Nonfiction covered 115,620 books across its Best Sellers and New Releases lists between November 2 and December 1, 2026. The dataset contained 90,123 Best Sellers entries and 31,885 New Releases entries, including 65,466 Print books and 50,154 Kindle eBooks. Estimated daily sales reached 38,647 units, indicating substantial buyer activity across the category.
 
-The market spans 8,259 categories and themes, including history, politics, culture, philosophy, technology, economics, business and military history. With this many books covering different subjects, publishers need to assess individual audiences and topics rather than rely on the overall Nonfiction figures when evaluating a potential market.
+The niche scored 67, ranking 368 out of 2,125 niches. Strong demand and a relatively accessible review barrier supported the score. A lower indie share and moderate scores for breakout titles and new-release inflow pulled it down.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/nonfiction-kdp/20261130073248/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/nonfiction-kdp/20261202062238/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 115,538 |
-| of which on Best Sellers | 90,227 |
-| of which on New Releases | 31,784 |
-| Categories they rank in | 8,259 |
-| Est. daily sales of the Best Sellers books | 38,705 |
-| Published in the last 180 days and on Best Sellers | 8,958 |
-| Niche score (0-100) | 68 |
-| Score rank | 400 of 2134 |
+| Books on lists | 115,620 |
+| of which on Best Sellers | 90,123 |
+| of which on New Releases | 31,885 |
+| Categories they rank in | 8,245 |
+| Est. daily sales of the Best Sellers books | 38,647 |
+| Published in the last 180 days and on Best Sellers | 8,733 |
+| Niche score (0-100) | 67 |
+| Score rank | 368 of 2125 |
 
 ## Search demand
 
-Amazon search data shows substantial demand for individual nonfiction-related terms. omega 3 6 9 leads with 59,123 searches, followed by communion wafers at 36,380. Other recorded terms include batman comics at 23,888, caste at 10,450 and cosmos carl sagan at 9,102. Product competition differs considerably between keywords. communion wafers had 220 products against 36,380 searches, while omega 3 6 9 had 26,897 products against 59,123 searches. The overall niche has no single main search term, so publishers need to assess demand and competing products at the keyword level before selecting a subject.
+Amazon search data shows interest in a range of nonfiction subjects. The keyword waterloo generated 91,289 searches and 12,488 purchases, while history recorded 34,921 searches and 2,479 purchases. Other recorded terms included revolution at 38,694 searches, trump at 26,121, and unsolved mysteries at 17,189. These figures point to demand for individual subjects. Since the data does not identify a main search term, they should not be combined into a single estimate of nonfiction search volume.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
-| omega 3 6 9 | 59,123 | 3,695 | 26,897 | $19.16 |
+| waterloo | 91,289 | 12,488 | 458 | - |
+| revolution | 38,694 | 46 | 200,038 | - |
 | communion wafers | 36,380 | 6,577 | 220 | - |
+| history | 34,921 | 2,479 | 314,879 | - |
+| trump | 26,121 | 485 | 21,817 | - |
 | batman comics | 23,888 | 1,338 | 16,392 | $8.99 |
-| pardon my book | 10,674 | 45 | 323 | - |
-| caste | 10,450 | 1,852 | 256 | - |
-| everywhere millionaire | 10,403 | 122 | 35 | - |
-| cosmos carl sagan | 9,102 | 354 | 125 | - |
-| salt a world history | 4,344 | 739 | 189 | $9.99 |
-| popular fiction books | 3,063 | 28 | 109,847 | $2.99 |
-| history's greatest mysteries | 2,432 | 23 | 1,283 | - |
+| hitler | 23,114 | 2,757 | 13,175 | - |
+| del real | 21,279 | 3,098 | 8,658 | - |
+| philosophy books | 17,352 | 829 | 129,027 | $0.83 |
+| unsolved mysteries | 17,189 | 1,585 | 4,816 | $9.40 |
 
 ## Competition and the review barrier
 
-The sampled Amazon Nonfiction books have a median of 11 reviews. The distribution includes 55,763 books with fewer than 10 reviews, 19,970 with 10-50, 8,997 with 50-100, 17,699 with 100-500 and 12,177 with 500 or more. In total, 66.1% have fewer than 50 reviews, showing that most sampled titles have relatively modest review histories. Sales figures are more restrictive: only 1.0% sell at least 100 copies monthly, and the median estimated monthly sales figure is 5 units.
+The sampled books had a median of 11 reviews. Of these, 56,051 had fewer than 10 reviews, 20,476 had 10-50 reviews, 9,253 had 50-100 reviews, 18,120 had 100-500 reviews, and 12,484 had 500+ reviews. Overall, 65.8% had fewer than 50 reviews, so much of the category has relatively modest review histories. Sales remain harder to achieve: only 0.9% of books sold 100+ copies monthly.
 
-Independently published books account for 20.2% of the sample, and 37.1% were published in the last year. Monthly sales are distributed across five bands: 94,812 books sell fewer than 30 units, 4,479 sell 30-100, 800 sell 100-300, 163 sell 300-1,000 and 34 sell 1,000 or more. These figures suggest that gaining a listing is more attainable than building consistent sales volume. Publishers should distinguish between the number of books with relatively few reviews and the much smaller group achieving substantial monthly sales.
+Independently published books made up 20.1% of the sample, compared with an indie share of 28.5% in the niche statistics. Books published in the last year accounted for 36.4% of the sample. The 8,733 newcomers and 6,388 breakouts show that new titles continue to enter the category and some gain traction. Established publishers and books with large review counts still hold a prominent position.
 
-![How many reviews the books have](https://kdptop.com/research/img/nonfiction-kdp/20261130073248/reviews-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/nonfiction-kdp/20261202062238/reviews-en.webp)
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/nonfiction-kdp/20261130073248/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/nonfiction-kdp/20261202062238/units-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median reviews | 11 |
-| Books with under 50 reviews | 66.1% |
+| Books with under 50 reviews | 65.8% |
 | Median est. monthly sales | 5 |
-| Books selling 100+ a month (est.) | 1.0% |
-| Independently published | 20.2% |
-| Published in the last 12 months | 37.1% |
+| Books selling 100+ a month (est.) | 0.9% |
+| Independently published | 20.1% |
+| Published in the last 12 months | 36.4% |
 
 ## Price, page count and trim size
 
-The median price in the niche is $13.32. The 25th percentile is $7.99, while the 75th percentile is $21.14. Sampled books have a median length of 272 pages. The most frequently recorded trim size is 5.98x9.02, used by 13,997 books, followed by 5.51x8.5 with 2,540 and 6.14x9.21 with 1,500. Prices cover a wide range: 26,676 books are priced at $13-$20, and 30,486 cost $20 or more. The distribution accommodates different nonfiction formats and levels of content.
+The niche statistics put the median price at $13.36, with P25 at $7.99 and P75 at $21.01. In the sampled books, the median price was $13.95 and the median length was 272 pages. The most frequently recorded trim size was 5.98x9.02, with 13,994 books. The next most common sizes were 5.51x8.5 with 2,600 and 6.14x9.21 with 1,503. The largest price bands were $13-$20 and $20+, containing 27,312 and 30,982 books respectively.
 
-![Price distribution](https://kdptop.com/research/img/nonfiction-kdp/20261130073248/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/nonfiction-kdp/20261202062238/prices-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median price | $13.32 |
-| Price range (P25-P75) | $7.99-$21.14 |
+| Median price | $13.36 |
+| Price range (P25-P75) | $7.99-$21.01 |
 | Median page count | 272 |
-| Common trim size 1 | 5.98x9.02 in (13,997) |
-| Common trim size 2 | 5.51x8.5 in (2,540) |
-| Common trim size 3 | 6.14x9.21 in (1,500) |
+| Common trim size 1 | 5.98x9.02 in (13,994) |
+| Common trim size 2 | 5.51x8.5 in (2,600) |
+| Common trim size 3 | 6.14x9.21 in (1,503) |
 
 ## Best-selling books in the niche
 
-The leading books cover different subjects and vary considerably in length and price. The Back Bedroom: A True Story of Exorcism and Murder ranks first, with estimated monthly sales of 8,310 at $1.99 and a length of 134 pages. The Psychology of Money: Timeless lessons on wealth, greed, and happiness follows with estimated monthly sales of 7,320 at $10.99 and 256 pages. Recent releases also feature among the leading titles. Blockers: Rebels in the Deep State has estimated monthly sales of 4,830, while Uniting the States: Six Crucial Moments That Forged the American Miracle – Six Founders Who Shaped America's Revolutionary Democracy has estimated monthly sales of 2,460. The titles demonstrate demand across a range of subjects, but the available figures do not establish one preferred format or price point.
+The leading books cover a wide range of subjects and prices. The Back Bedroom: A True Story of Exorcism and Murder recorded 8,310 monthly units at $1.99, while The Psychology of Money: Timeless lessons on wealth, greed, and happiness recorded 7,320 at $10.99. Blockers: Rebels in the Deep State sold 4,830 monthly units at $26.39, and The Book. The Ultimate Guide to Rebuilding a Civilization recorded 4,440 at $119.0. Several leading titles had recent publication dates, including The Back Bedroom: A True Story of Exorcism and Murder, Blockers: Rebels in the Deep State, and Uniting the States: Six Crucial Moments That Forged the American Miracle – Six Founders Who Shaped America's Revolutionary Democracy. All 10 listed top books were non-indie, meaning traditionally published titles held every leading sales position in this sample.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [The Back Bedroom: A True Story of Exorcism and Murder](https://www.amazon.com/dp/B0GY3RKVRZ) | Gregg Olsen | Kindle eBooks | $1.99 | 10,020 | 8,310 | 134 | 2026-10 |  |
-| [The Psychology of Money: Timeless lessons on wealth, greed, and happiness](https://www.amazon.com/dp/0857197681) | Morgan Housel | Print books | $10.99 | 75,651 | 7,320 | 256 | 2020-09 |  |
-| [Blockers: Rebels in the Deep State](https://www.amazon.com/dp/1324131659) | Michael Lewis | Print books | $19.49 | 1,384 | 4,830 | 256 | 2026-10 |  |
-| [The Book. The Ultimate Guide to Rebuilding a Civilization](https://www.amazon.com/dp/B0CJCKGRW1) | HUNGRY MINDS | Print books | $119 | 3,143 | 4,440 | 400 | 2022-01 |  |
-| [50 States, 5,000 Ideas: Where to Go, When to Go, What to See, What to Do](https://www.amazon.com/dp/1426216904) | National Geographic | Print books | $16.37 | 19,086 | 3,390 | 288 | 2017-02 |  |
-| [If You Tell: A True Story of Murder, Family Secrets, and the Unbreakable Bond of Sisterhoo](https://www.amazon.com/dp/B07Q5TL9SQ) | Gregg Olsen | Kindle eBooks | $4.99 | 187,904 | 2,880 | 431 | 2019-12 |  |
-| [INFLUENCING THE MASSES: The Psychological Techniques a Handful of People Use to Steer Bill](https://www.amazon.com/dp/B0HFX3QK6K) | Klaus Brenner | Print books | $19.98 | 212 | 2,850 | 206 | 2026-08 |  |
-| [Uniting the States: Six Crucial Moments That Forged the American Miracle – Six Founders Wh](https://www.amazon.com/dp/006349003X) | Brian Kilmeade | Print books | $17.58 | 339 | 2,460 | 304 | 2026-10 |  |
-| [Lost in Space: 5,000 Facts for Navigating the Universe](https://www.amazon.com/dp/1426224389) | Neil deGrasse Tyson | Print books | $42.10 | 390 | 2,190 | 400 | 2026-09 |  |
-| [Vibe: The Secrets of Strong Connections in a Lonely World](https://www.amazon.com/dp/B0GPHPNZ14) | Adam Grant | Print books | $22.40 | 209 | 2,040 | 336 | 2026-10 |  |
-| [Blockers: Rebels in the Deep State](https://www.amazon.com/dp/B0H1DQWZXB) | Michael Lewis | Kindle eBooks | $18.52 | 1,384 | 1,950 | 248 | 2026-10 |  |
-| [The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Ment](https://www.amazon.com/dp/0593655036) | Jonathan Haidt | Print books | $15.49 | 14,035 | 1,770 | 400 | 2024-03 |  |
-| [The American Way of Killing: The Invention of an Epidemic](https://www.amazon.com/dp/0316603783) | Malcolm Gladwell | Print books | $22.10 | 1,407 | 1,710 | 304 | 2026-09 |  |
-| [Salt: A World History](https://www.amazon.com/dp/0142001619) | Mark Kurlansky | Print books | $10.81 | 4,708 | 1,680 | 497 | 2003-01 |  |
-| [Signs: The Secret Language of the Universe](https://www.amazon.com/dp/0399591613) | Laura Lynne Jackson | Print books | $15.39 | 14,359 | 1,590 | 321 | 2020-06 |  |
+| [The Back Bedroom: A True Story of Exorcism and Murder](https://www.amazon.com/dp/B0GY3RKVRZ) | Gregg Olsen | Kindle eBooks | $1.99 | 10,107 | 8,310 | 134 | 2026-10 |  |
+| [The Psychology of Money: Timeless lessons on wealth, greed, and happiness](https://www.amazon.com/dp/0857197681) | Morgan Housel | Print books | $10.99 | 75,672 | 7,320 | 256 | 2020-09 |  |
+| [Blockers: Rebels in the Deep State](https://www.amazon.com/dp/1324131659) | Michael Lewis | Print books | $26.39 | 1,426 | 4,830 | 256 | 2026-10 |  |
+| [The Book. The Ultimate Guide to Rebuilding a Civilization](https://www.amazon.com/dp/B0CJCKGRW1) | HUNGRY MINDS | Print books | $119 | 3,147 | 4,440 | 400 | 2022-01 |  |
+| [50 States, 5,000 Ideas: Where to Go, When to Go, What to See, What to Do](https://www.amazon.com/dp/1426216904) | National Geographic | Print books | $25.95 | 19,088 | 3,390 | 288 | 2017-02 |  |
+| [If You Tell: A True Story of Murder, Family Secrets, and the Unbreakable Bond of Sisterhoo](https://www.amazon.com/dp/B07Q5TL9SQ) | Gregg Olsen | Kindle eBooks | $4.99 | 187,949 | 2,880 | 431 | 2019-12 |  |
+| [INFLUENCING THE MASSES: The Psychological Techniques a Handful of People Use to Steer Bill](https://www.amazon.com/dp/B0HFX3QK6K) | Klaus Brenner | Print books | $19.98 | 232 | 2,850 | 206 | 2026-08 |  |
+| [Uniting the States: Six Crucial Moments That Forged the American Miracle – Six Founders Wh](https://www.amazon.com/dp/006349003X) | Brian Kilmeade | Print books | $17.58 | 347 | 2,460 | 304 | 2026-10 |  |
+| [Lost in Space: 5,000 Facts for Navigating the Universe](https://www.amazon.com/dp/1426224389) | Neil deGrasse Tyson | Print books | $20 | 401 | 2,190 | 400 | 2026-09 |  |
+| [Vibe: The Secrets of Strong Connections in a Lonely World](https://www.amazon.com/dp/B0GPHPNZ14) | Adam Grant | Print books | $22.40 | 219 | 2,040 | 336 | 2026-10 |  |
+| [Blockers: Rebels in the Deep State](https://www.amazon.com/dp/B0H1DQWZXB) | Michael Lewis | Kindle eBooks | $18.52 | 1,426 | 1,950 | 248 | 2026-10 |  |
+| [The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Ment](https://www.amazon.com/dp/0593655036) | Jonathan Haidt | Print books | $14.70 | 14,045 | 1,770 | 400 | 2024-03 |  |
+| [The American Way of Killing: The Invention of an Epidemic](https://www.amazon.com/dp/0316603783) | Malcolm Gladwell | Print books | $22.10 | 1,446 | 1,710 | 304 | 2026-09 |  |
+| [The Gales of November: The Untold Story of the Edmund Fitzgerald](https://www.amazon.com/dp/1324147431) | John U. Bacon | Print books | $20.49 | 3,300 | 1,680 | 464 | 2026-10 |  |
+| [Salt: A World History](https://www.amazon.com/dp/0142001619) | Mark Kurlansky | Print books | $10.81 | 4,715 | 1,680 | 497 | 2003-01 |  |
 
 ## Sub-niches
 
-Nonfiction for students and Nonfiction for teachers have the highest listed sub-niche scores, at 70 each. Nonfiction for students contains 4,493 books, with a median of 23 reviews and a median price of $18.98. Nonfiction for teachers has 3,005 books, a median of 26 reviews and a median price of $19.00. Nonfiction with diverse characters also has a relatively high score of 68, with 3,700 books and a median of 28 reviews. All three segments have lower median review counts than the broader Nonfiction market, which has a median of 39. These figures make them worth examining as more narrowly defined audiences.
+Nonfiction for students and Nonfiction for teachers both scored 70. They contained 4,507 and 3,036 books, with median review counts of 23 and 26 respectively. Nonfiction with diverse characters scored 68 across 3,691 books and had a median of 27 reviews. Nonfiction for grandparents had the lowest review barrier, with a median of 8 reviews across 109 books, but scored 63. The student and teacher segments have the strongest combination of niche score and review counts. The grandparents segment is smaller, with fewer established reviews.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Nonfiction for students | 4,493 | 23 | $18.98 | 1,083 | 70 |
-| Nonfiction for teachers | 3,005 | 26 | $19 | 690 | 70 |
-| Nonfiction with diverse characters | 3,700 | 28 | $15.99 | 1,017 | 68 |
-| Nonfiction, adults | 114,841 | 39 | $13.39 | 38,454 | 68 |
-| Nonfiction for parents | 1,990 | 42 | $13.55 | 613 | 66 |
-| Nonfiction Christian | 3,095 | 58 | $13.66 | 1,078 | 66 |
-| Nonfiction for women | 2,419 | 52 | $14.09 | 1,050 | 65 |
-| Nonfiction for seniors | 619 | 40 | $12.99 | 194 | 65 |
-| Nonfiction for nurses | 403 | 16 | $13.99 | 100 | 63 |
-| Nonfiction for men | 728 | 40 | $13.44 | 266 | 63 |
+| Nonfiction for students | 4,507 | 23 | $18.99 | 1,098 | 70 |
+| Nonfiction for teachers | 3,036 | 26 | $19.25 | 699 | 70 |
+| Nonfiction with diverse characters | 3,691 | 27 | $15.99 | 934 | 68 |
+| Nonfiction, adults | 114,923 | 40 | $13.42 | 38,398 | 68 |
+| Nonfiction Christian | 3,059 | 59 | $13.49 | 1,050 | 66 |
+| Nonfiction for parents | 2,001 | 40 | $13.11 | 603 | 65 |
+| Nonfiction for seniors | 633 | 35 | $12.99 | 175 | 65 |
+| Nonfiction for women | 2,425 | 53 | $14.34 | 1,033 | 65 |
+| Nonfiction for men | 729 | 39 | $13.16 | 280 | 64 |
+| Nonfiction for grandparents | 109 | 8 | $13.99 | 21 | 63 |
 
 ## Where these books rank
 
-Comparative Politics leads the recorded category opportunities, with 181 books and an opportunity score of 29, the highest in the supplied category table. Political Economy has 191 books and a score of 24. Economic Conditions appears twice, with 187 books and a score of 23 in one entry and 184 books and a score of 22 in another. Economic History has 180 books and a score of 20, followed by History & Theory with 180 books and a score of 19. These scores provide a basis for comparing category-level opportunities within the tracked market. The supplied data does not include individual sales volumes for these categories.
+The supplied category data lists Political Economy with 188 books and an opportunity score of 25, and Comparative Politics with 183 books and an opportunity score of 29. Economic Conditions appears twice, with 185 books and a score of 24 in one entry, and 182 books and a score of 23 in the other. Economic History also appears twice, with 181 books and a score of 26, and 179 books and a score of 24. Comparative Politics has the highest opportunity score among the supplied entries, although the scores across all listed categories remain relatively modest.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Political Economy](https://kdptop.com/kdp/categories/political-economy-5571263011/) | Print books | 191 | 24 |
-| [Economic Conditions](https://kdptop.com/kdp/categories/economic-conditions-154855011/) | Kindle eBooks | 187 | 23 |
-| [Economic Conditions](https://kdptop.com/kdp/categories/economic-conditions-2587/) | Print books | 184 | 22 |
-| [Comparative Politics](https://kdptop.com/kdp/categories/comparative-politics-5571274011/) | Print books | 181 | 29 |
-| [Economic History](https://kdptop.com/kdp/categories/economic-history-2589/) | Print books | 180 | 20 |
-| [History & Theory](https://kdptop.com/kdp/categories/history-theory-157471011/) | Kindle eBooks | 180 | 19 |
+| [Political Economy](https://kdptop.com/kdp/categories/political-economy-5571263011/) | Print books | 188 | 25 |
+| [Economic Conditions](https://kdptop.com/kdp/categories/economic-conditions-2587/) | Print books | 185 | 24 |
+| [Comparative Politics](https://kdptop.com/kdp/categories/comparative-politics-5571274011/) | Print books | 183 | 29 |
+| [Economic Conditions](https://kdptop.com/kdp/categories/economic-conditions-154855011/) | Kindle eBooks | 182 | 23 |
+| [Economic History](https://kdptop.com/kdp/categories/economic-history-154856011/) | Kindle eBooks | 181 | 26 |
+| [Economic History](https://kdptop.com/kdp/categories/economic-history-2589/) | Print books | 179 | 24 |
 
 ## Should you publish in this niche?
 
-Amazon Nonfiction offers a range of potential subjects for publishers who can identify a defined audience. The niche has a score of 68 and estimated daily sales of 38,705, while 37.1% of sampled books were published in the last year. Nonfiction for students and Nonfiction for teachers provide more focused segments to investigate, each with a score of 70 and a median review count below the broader niche's 39.
+Amazon Nonfiction is a large market, with estimated daily sales of 38,647 and a niche score of 67. Its broad scope limits the usefulness of these overall figures when assessing the prospects of an individual book. The narrower audience data offers a better starting point, particularly for Nonfiction for students and Nonfiction for teachers. Both scored 70 and had median review counts below the broad niche's 40-book median in the niche statistics. Publishers with subject expertise and a defined readership have clearer entry points than those treating nonfiction as a single market.
 
-Sales concentration remains the main constraint. The median sampled book has estimated monthly sales of 5 units, and only 1.0% reach 100 monthly units. Independently published books account for 20.2% of the sample, making them a minority of the tracked listings. Publishers should examine product competition for individual keywords, the review histories of competing titles and the difference between appearing on a list and maintaining sales. Overall niche figures provide market context, but they cannot predict how an individual subject will perform.
+The main challenge is the difference between the category's overall sales volume and the small share of books reaching 100+ copies monthly. Only 0.9% of the sample achieved that level. Independently published books represented 20.1% of the sample, and none of the 10 listed top books were indie. Publishers also need to account for the wide price distribution and established titles with substantial review histories. The data covers a 30-day period, so it does not establish long-term sales patterns or seasonal publishing windows.
 
 ## Common questions
 
-### How many nonfiction books are on Amazon?
+### How big is the Amazon Nonfiction book market?
 
-Amazon Nonfiction contains 115,538 books across current Best Sellers and New Releases lists for October 31 to November 29, 2026. The total includes 65,393 print books and 50,145 Kindle eBooks.
+The Amazon Nonfiction dataset contained 115,620 books between November 2 and December 1, 2026. Estimated daily sales reached 38,647 units. The niche scored 67 and ranked 368 out of 2,125 niches.
 
-### How many nonfiction books sell 100 copies a month on Amazon?
+### How competitive is the Amazon Nonfiction category for self-publishers?
 
-The sample includes 800 books with estimated monthly sales of 100-300 units, 163 with 300-1,000 units and 34 with 1,000 or more units. Overall, 1.0% of sampled nonfiction books sell at least 100 copies per month, based on estimated sales.
+The sampled books had a median of 11 reviews, and 65.8% had fewer than 50 reviews. However, only 0.9% sold 100+ copies monthly. Independently published books accounted for 20.1% of the sample.
 
-### What is the average price of a nonfiction book on Amazon?
+### What is the typical price and length of an Amazon Nonfiction book?
 
-The median price of an Amazon Nonfiction book is $13.32. The 25th percentile is $7.99, and the 75th percentile is $21.14. The median book has 272 pages, and the most common recorded trim size is 5.98x9.02.
+The niche statistics show a median price of $13.36, with P25 at $7.99 and P75 at $21.01. The sampled books had a median length of 272 pages. The most common trim size was 5.98x9.02.
 
-### What nonfiction sub-niches have the lowest competition on Amazon?
+### Which nonfiction sub-niches offer the best opportunities for independent publishers?
 
-Nonfiction for students scores 70, with a median of 23 reviews across 4,493 books. Nonfiction for teachers also scores 70, with a median of 26 reviews across 3,005 books. Nonfiction with diverse characters scores 68 and has a median of 28 reviews across 3,700 books.
+Nonfiction for students and Nonfiction for teachers both scored 70, with 4,507 and 3,036 books respectively. Their median review counts were 23 and 26. Nonfiction for grandparents had a lower median of 8 reviews across 109 books, but its score was 63.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-11-29 whose AI classification falls in this niche: 115,538 books. The review, sales and price distributions use the 114,606 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-01 whose AI classification falls in this niche: 115,620 books. The review, sales and price distributions use the 116,384 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -179,6 +179,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v2 · 2026-12-02 · Data refreshed to 2026-12-01
 - v1 · 2026-11-30 · First published
 
 ## Download the data
@@ -192,11 +193,11 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Nonfiction on Amazon KDP: Market Size, Competition and Prices (November 2026). Version 1, 2026-11-30. https://kdptop.com/research/niches/nonfiction-kdp/
+KDPTop Research (2026). Nonfiction on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 2, 2026-12-02. https://kdptop.com/research/niches/nonfiction-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
 
 ---
 
-> Source: Nonfiction on Amazon KDP: Market Size, Competition and Prices (November 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/nonfiction-kdp/
+> Source: Nonfiction on Amazon KDP: Market Size, Competition and Prices (December 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/nonfiction-kdp/

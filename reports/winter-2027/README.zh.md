@@ -2,140 +2,138 @@
 
 > 来源：KDPTop 研究报告，KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/seasonal/winter-2027/
 
-English: [README.md](README.md) · 版本 1 (2026-12-01) · [方法说明](../../methodology.md)
+English: [README.md](README.md) · 版本 2 (2026-12-02) · [方法说明](../../methodology.md)
 
-**数据区间**: 2026年11月1日 至 2026年11月30日  
-**样本**: 亚马逊美国站榜单上的 3,125 本冬季书
+**数据区间**: 2026年11月2日 至 2026年12月1日  
+**样本**: 亚马逊美国站榜单上的 3,158 本冬季书
 
-2026年11月亚马逊美国站冬季图书数据：3125本书进入相关榜单，日均估算销量7674本。报告涵盖畅销品类、读者年龄、新书表现、搜索需求和旺季时间，为KDP作者判断选题方向和上架节奏提供数据参考。
+截至2026年12月1日，亚马逊美国站冬季图书榜单共有3158本书，估算日销量为7742本。绘本、小说和成人涂色书占据主要份额，新书与经典旧书同时参与竞争。搜索需求主要集中在冬季涂色书和经典小说。
 
 | 榜单上的冬季书 | 畅销榜上的书估算日销 | 近 120 天出版的占比 |
 |---|---|---|
-| **3,125** | **7,674** | **57.4%** |
+| **3,158** | **7,742** | **58.3%** |
 
 ## 核心结论
 
-1. 截至2026年11月30日，亚马逊美国站冬季图书相关榜单共收录3125本书，其中1659本进入畅销榜，日均估算销量为7674本。
-2. 2026年11月，冬季绘本和小说分别有626本和637本，日均估算销量分别为1756本和1764本。两类图书在榜单数量和销量上都处于前列。
-3. 截至2026年11月30日，冬季榜单中有1767本图书在近120天内出版，占有出版日期记录的图书57.4%；出版超过2年的老书仍有944本，新书和长期在售作品都占有一定份额。
-4. 2026年11月，成人冬季图书有1423本，在各年龄段中数量最多；3-5岁学前图书有590本，6-8岁图书有531本，儿童细分市场也有一定的榜单规模。
-5. 2026年11月，winter coloring book搜索量为3373、增长73%，cozy winter coloring book搜索量为2126、增长246%。成人冬季涂色书相关搜索需求增长明显。
+1. 截至2026年12月1日，亚马逊美国站冬季图书榜单收录3158本书，其中1677本进入畅销榜，估算日销量为7742本。
+2. 2026年11月2日至12月1日，亚马逊美国站冬季图书榜单收录书籍从1100本增加到3158本，估算日销量从2003本增长至7742本。
+3. 截至2026年12月1日，绘本有656本、小说有646本、成人涂色书有426本。成人年龄段有1428本，是书籍数量最多的年龄组。
+4. 截至2026年12月1日，按出版日期统计，近120天出版的冬季图书有1858本，占58.3%；出版超过2年的书有964本。
+5. 2026年12月1日的冬季图书搜索数据中，winter coloring book 有3373次搜索、307次购买，搜索增长73%；cozy winter coloring book 有2126次搜索，增长246%。
 
 ## 市场有多大
 
-2026年11月1日至30日，亚马逊美国站冬季图书相关榜单共收录3125本书，覆盖2125个类目。其中1659本进入畅销榜，1789本进入新品榜。榜单包含2274本纸书和851本Kindle电子书，日均估算销量为7674本，价格中位数为9.99美元，评论数中位数为35条。
+截至2026年12月1日，亚马逊美国站冬季图书榜单收录3158本书，其中1677本进入畅销榜，涉及2144个类目。榜单估算日销量为7742本，有销售记录的书有2889本，中位数月销量为10本。榜单覆盖范围较广，但多数书的实际销售规模有限。
 
-11月1日，榜单收录921本书，其中594本进入畅销榜，日均估算销量为1824本。到11月30日，榜单规模增至3125本，进入畅销榜的有1659本，日均估算销量达到7674本。整个观察区间内，榜单收录数量和估算日销量均有明显增长。11月已经进入冬季图书需求集中的阶段，作者需要提前安排选题、制作和上架，等到12月再启动项目会错过部分销售窗口。
+2026年11月2日至12月1日，榜单书籍数量从1100本增加到3158本，进入畅销榜的书从715本增加到1677本，估算日销量从2003本升至7742本。11月冬季图书需求持续扩大，截至12月1日，市场已进入旺季前段的竞争阶段。
 
-![畅销榜上的冬季书（每天）](https://kdptop.com/research/img/winter-2027/20261201071117/history-zh.webp)
+![畅销榜上的冬季书（每天）](https://kdptop.com/research/img/winter-2027/20261202060523/history-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 榜单上的节日书 | 3,125 |
-| 其中在畅销榜 | 1,659 |
-| 其中在新品榜 | 1,789 |
-| 上榜类目数 | 2,125 |
-| 畅销榜上的书估算日销合计 | 7,674 |
+| 榜单上的节日书 | 3,158 |
+| 其中在畅销榜 | 1,677 |
+| 其中在新品榜 | 1,805 |
+| 上榜类目数 | 2,144 |
+| 畅销榜上的书估算日销合计 | 7,742 |
 | 价格中位数 | $9.99 |
-| 评论数中位数 | 35 |
-| 独立出版占比 | 55.4% |
-| 纸书 | 2,274 |
-| Kindle 电子书 | 851 |
+| 评论数中位数 | 38 |
+| 独立出版占比 | 55.5% |
+| 纸书 | 2,276 |
+| Kindle 电子书 | 882 |
 
 ## 哪些产品类型在卖
 
-小说和绘本是冬季图书榜单中规模最大的两类产品。小说有637本，日均估算销量1764本，价格中位数4.99美元、评论数中位数200条；绘本有626本，日均估算销量1756本，价格中位数9.99美元、评论数中位数38条。成人涂色书有439本，日均估算销量319本；涂色书有245本，日均估算销量357本。纸板书只有75本，日均估算销量却达到567本，评论数中位数为149条，低龄读物也有稳定的榜单销售表现。
+绘本和小说是榜单中数量最多的两类，分别有656本和646本，估算日销量分别为1769本和1809本。成人涂色书有426本，估算日销量为322本，中位数评论数只有8条；普通涂色书有247本，估算日销量为363本，中位数评论数为3条。纸板书只有75本，估算日销量却达到569本，中位数评论数为124条，单书销售表现较强。小说的中位数评论数为213条，已有较明显的竞争积累。
 
-从读者年龄看，成人图书有1423本，数量领先其他年龄段。3-5岁 学前有590本，6-8岁有531本，9-12岁有250本，13-17岁 青少年有181本，0-2岁 婴幼儿有150本。成人市场可以重点考察小说和涂色书，儿童市场则可关注绘本、纸板书和活动书。年龄段图书数量反映的是榜单竞争规模，不能直接作为单本销量的依据。
+年龄段方面，成人书有1428本，3-5岁学前读物有612本，6-8岁读物有536本，9-12岁有252本，13-17岁青少年读物有178本，0-2岁婴幼儿读物有152本。成人市场的书籍数量最多，细分也最丰富；儿童市场主要集中在学前和低年级读物。纸板书的估算销量和评论积累表现较好，但婴幼儿年龄段的市场评分为30，明显低于其他主要年龄段。
 
-![冬季书按产品类型](https://kdptop.com/research/img/winter-2027/20261201071117/types-zh.webp)
+![冬季书按产品类型](https://kdptop.com/research/img/winter-2027/20261202060523/types-zh.webp)
 
 | 产品类型 | 书数 | 畅销榜 | 价格中位数 | 评论中位数 | 估算日销 | 细分评分 |
 |---|---|---|---|---|---|---|
-| 小说 | 637 | 387 | $4.99 | 200 | 1,764 | 65 |
-| 绘本 | 626 | 365 | $9.99 | 38 | 1,756 | 71 |
-| 成人涂色书 | 439 | 174 | $9.99 | 6 | 319 | 82 |
-| 涂色书 | 245 | 56 | $9.99 | 3 | 357 | 81 |
-| 综合活动书 | 161 | 47 | $9.99 | 6 | 89 | 74 |
-| 食谱 | 131 | 80 | $12.99 | 19 | 116 | 72 |
-| 桥梁书 | 96 | 59 | $7.49 | 70 | 184 | 55 |
-| 找字书 | 84 | 40 | $9.99 | 11 | 119 | 73 |
-| 纸板书 | 75 | 56 | $7.99 | 149 | 567 | 18 |
-| 中阶小说 | 72 | 67 | $8.99 | 322 | 143 | 43 |
-| 诗歌 | 67 | 45 | $9.99 | 68 | 103 | 57 |
-| 漫画/图像小说 | 62 | 39 | $9.99 | 56 | 75 | 52 |
+| 绘本 | 656 | 365 | $9.99 | 40 | 1,769 | 68 |
+| 小说 | 646 | 401 | $4.99 | 213 | 1,809 | 62 |
+| 成人涂色书 | 426 | 177 | $9.99 | 8 | 322 | 79 |
+| 涂色书 | 247 | 61 | $9.99 | 3 | 363 | 79 |
+| 综合活动书 | 161 | 51 | $9.99 | 6 | 94 | 71 |
+| 食谱 | 131 | 79 | $12.99 | 19 | 114 | 69 |
+| 桥梁书 | 102 | 60 | $7.37 | 70 | 184 | 52 |
+| 找字书 | 79 | 34 | $10.99 | 13 | 118 | 71 |
+| 纸板书 | 75 | 57 | $7.99 | 124 | 569 | 18 |
+| 中阶小说 | 74 | 69 | $8.96 | 257 | 144 | 41 |
+| 诗歌 | 66 | 44 | $9.99 | 69 | 103 | 54 |
+| 漫画/图像小说 | 64 | 41 | $9.89 | 54 | 76 | 48 |
 
 ### 按年龄段
 
 | 年龄段 | 书数 | 畅销榜 | 价格中位数 | 评论中位数 | 估算日销 | 细分评分 |
 |---|---|---|---|---|---|---|
-| 成人 | 1,423 | 760 | $9.99 | 36 | 2,365 | 81 |
-| 3-5 岁 学前 | 590 | 291 | $9.99 | 40 | 1,938 | 73 |
-| 6-8 岁 | 531 | 264 | $9.99 | 22 | 1,603 | 74 |
-| 9-12 岁 | 250 | 156 | $9.99 | 51 | 656 | 68 |
-| 13-17 岁 青少年 | 181 | 91 | $9.99 | 11 | 108 | 74 |
-| 0-2 岁 婴幼儿 | 150 | 97 | $8.61 | 83 | 1,004 | 31 |
+| 成人 | 1,428 | 775 | $9.99 | 40 | 2,416 | 78 |
+| 3-5 岁 学前 | 612 | 291 | $9.99 | 42 | 1,954 | 71 |
+| 6-8 岁 | 536 | 265 | $9.99 | 28 | 1,603 | 70 |
+| 9-12 岁 | 252 | 159 | $9.99 | 52 | 656 | 65 |
+| 13-17 岁 青少年 | 178 | 91 | $9.99 | 9 | 108 | 71 |
+| 0-2 岁 婴幼儿 | 152 | 96 | $8.25 | 76 | 1,006 | 30 |
 
 ## 老书还是新书
 
-有出版日期记录的3078本冬季图书中，1767本在近120天内出版，125本出版于4-12个月前，242本出版于1-2年前，944本出版于2年以上。近120天出版的图书占57.4%，出版超过1年的图书占38.5%。榜单中既有大量近期出版的作品，也有持续销售多年的老书。
+按出版日期统计，近120天出版的冬季图书有1858本，占58.3%；4-12个月前出版的有120本，1-2年前出版的有243本，2年以上的有964本。出版超过一年的书占37.9%，冬季榜单中既有大量新书，也有持续销售的老书。出版日期统计包含3185本有日期记录的书，与榜单总数3158本的统计口径不同。
 
-新书在榜单中占比较高，但老书仍有944本。对KDP作者来说，新书需要尽早积累排名和评论，同时也要考虑节日结束后是否还有持续销售的空间。观察区间内有323本突围新书，说明部分新作品成功进入畅销榜，但这并不意味着所有新书都能取得类似表现。选题时可以结合冬季需求，同时考虑内容在其他季节是否仍有吸引力，以减少对短期节日需求的依赖。
+近120天出版的书占据榜单较大份额，老书也保有竞争力。新书进入榜单时，需要面对已有评论积累和历史销售记录的作品。涂色书等中位数评论数较低的细分，评论积累门槛相对较低，但选题仍需结合实际销量和搜索购买表现判断。
 
-![榜单上的冬季书是什么时候出版的](https://kdptop.com/research/img/winter-2027/20261201071117/age-zh.webp)
+![榜单上的冬季书是什么时候出版的](https://kdptop.com/research/img/winter-2027/20261202060523/age-zh.webp)
 
 | 出版时间 | 书数 | 占比 |
 |---|---|---|
-| 近 120 天出版 | 1,767 | 57.4% |
-| 4-12 个月前 | 125 | 4.1% |
-| 1-2 年前 | 242 | 7.9% |
-| 2 年以上 | 944 | 30.7% |
-| 近 120 天新书占估算销量前 100 的比例 |  | 21.0% |
+| 近 120 天出版 | 1,858 | 58.3% |
+| 4-12 个月前 | 120 | 3.8% |
+| 1-2 年前 | 243 | 7.6% |
+| 2 年以上 | 964 | 30.3% |
+| 近 120 天新书占估算销量前 100 的比例 |  | 20.0% |
 
 ## 卖得最好的书
 
-畅销书榜首是Little Golden Books Advent Calendar: Countdown to Christmas: With 24 Winter Holiday Books，出版于2026年9月22日，月销量估算为7920本，评论数为133条。第二名Winter Garden出版于2010年，月销量估算为6600本，评论数达到127885条。Cozy Christmas: Coloring Book for Adults and Kids (Cozy Spaces Coloring)月销量估算为5580本，出版于2024年；The Snow Thief (The Leaf Thief)月销量估算为5250本。
+畅销书榜首是2026年9月22日出版的Little Golden Books Advent Calendar: Countdown to Christmas: With 24 Winter Holiday Books，估算月销量为7920本，评论数为136条。Winter Garden有不同版本进入榜单，分别估算月销量6600本和1830本，出版时间为2010年和2011年，评论数均超过127000条。Cozy Christmas: Coloring Book for Adults and Kids (Cozy Spaces Coloring)出版于2024年，估算月销量为5580本；The Snow Thief (The Leaf Thief)出版于2024年，估算月销量为5250本。新书中，Solace in Winter: A Novel估算月销量为1535本，Cozy Season: Coloring Book for Adults and Kids (Cozy Spaces Coloring)估算月销量为1350本。
 
-新书案例中，Cozy Countdown: An Advent Coloring Book Bundle于2026年9月1日出版，月销量估算为2850本；Solace in Winter: A Novel于2026年11月10日出版，月销量估算为1528本。这些案例显示，较新的节日主题产品可以较快进入畅销序列，长期在售作品则可以依靠已有评论积累维持销量。需要说明的是，榜单畅销书均为非独立出版作品。KDP作者可以参考它们的题材、产品形式和发布时间，但不宜直接将这些销量作为独立出版项目的预期值。
+榜单头部既有评论积累深厚的老作品，也有节日前推出的新书。新书可以从冬季和节日题材切入，但需要考虑经典作品已经形成的评论和销量优势。
 
 | 书名 | 作者 | 店铺 | 价格 | 评论 | 估算月销 | 出版 | 独立出版 |
 |---|---|---|---|---|---|---|---|
-| [Little Golden Books Advent Calendar: Countdown to Christmas: With 24 Winter Holiday Books](https://www.amazon.com/dp/B0GJ9V42V9) | Various | 纸书 | $22.18 | 133 | 7,920 | 2026-09 |  |
-| [Winter Garden](https://www.amazon.com/dp/B003672JHG) | Kristin Hannah | 纸书 | $12.99 | 127,885 | 6,600 | 2010-01 |  |
-| [Cozy Christmas: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0DJ27336M) | Coco Wyo | 纸书 | $5.35 | 2,137 | 5,580 | 2024-12 |  |
-| [The Snow Thief (The Leaf Thief)](https://www.amazon.com/dp/1464226784) | Alice Hemming | 纸书 | $8.44 | 1,180 | 5,250 | 2024-09 |  |
-| [Cruel Winter with You (Under the Mistletoe collection)](https://www.amazon.com/dp/B0D9KNVB11) | Ali Hazelwood | 纸书 | $1.99 | 67,469 | 3,900 | 2024-11 |  |
-| [Cozy Countdown: An Advent Coloring Book Bundle](https://www.amazon.com/dp/B0GZ2ZPDBQ) | Coco Wyo | 纸书 | $29.99 | 178 | 2,850 | 2026-09 |  |
-| [Winter Street (Winter Street Series Book 1)](https://www.amazon.com/dp/B00I828BD0) | Elin Hilderbrand | Kindle 电子书 | $3.99 | 26,676 | 2,820 | 2014-10 |  |
+| [Little Golden Books Advent Calendar: Countdown to Christmas: With 24 Winter Holiday Books](https://www.amazon.com/dp/B0GJ9V42V9) | Various | 纸书 | $22.18 | 136 | 7,920 | 2026-09 |  |
+| [Winter Garden](https://www.amazon.com/dp/B003672JHG) | Kristin Hannah | 纸书 | $12.99 | 127,913 | 6,600 | 2010-01 |  |
+| [Cozy Christmas: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0DJ27336M) | Coco Wyo | 纸书 | $5.35 | 2,143 | 5,580 | 2024-12 |  |
+| [The Snow Thief (The Leaf Thief)](https://www.amazon.com/dp/1464226784) | Alice Hemming | 纸书 | $8.44 | 1,181 | 5,250 | 2024-09 |  |
+| [Cruel Winter with You (Under the Mistletoe collection)](https://www.amazon.com/dp/B0D9KNVB11) | Ali Hazelwood | 纸书 | $1.99 | 67,553 | 3,900 | 2024-11 |  |
+| [Winter Street (Winter Street Series Book 1)](https://www.amazon.com/dp/B00I828BD0) | Elin Hilderbrand | Kindle 电子书 | $3.99 | 26,715 | 2,820 | 2014-10 |  |
 | [I Spy Christmas: A Book of Picture Riddles](https://www.amazon.com/dp/1338332589) | Jean Marzollo | 纸书 | $9.98 | 3,221 | 2,760 | 2019-09 |  |
-| [Paint by Sticker Kids (Official): Christmas: Create 10 Pictures One Sticker at a Time! Inc](https://www.amazon.com/dp/152350675X) | Workman Publishing | 纸书 | $3.44 | 7,695 | 2,310 | 2019-10 |  |
-| [Paint by Sticker Kids (Official): Holly Jolly Christmas: Create 10 Pictures One Sticker at](https://www.amazon.com/dp/1523518561) | Workman Publishing | 纸书 | $6.18 | 1,018 | 1,860 | 2022-10 |  |
-| [Winter Garden](https://www.amazon.com/dp/0312663153) | Kristin Hannah | 纸书 | $8.10 | 127,870 | 1,830 | 2011-01 |  |
-| [The Mitten](https://www.amazon.com/dp/0399231099) | Jan Brett | 纸书 | $9.99 | 8,231 | 1,560 | 1996-10 |  |
-| [Solace in Winter: A Novel](https://www.amazon.com/dp/B0GS8GYR4W) | Mary Lawson | Kindle 电子书 | $14.99 | 1,347 | 1,528 | 2026-11 |  |
-| [Winter Stroll (Winter Street Book 2)](https://www.amazon.com/dp/B00T3E77IC) | Elin Hilderbrand | 纸书 | $10.99 | 16,331 | 1,380 | 2015-10 |  |
-| [Cozy Season: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0GJBW5XX4) | Coco Wyo | 纸书 | $9.99 | 130 | 1,350 | 2026-09 |  |
+| [Paint by Sticker Kids (Official): Christmas: Create 10 Pictures One Sticker at a Time! Inc](https://www.amazon.com/dp/152350675X) | Workman Publishing | 纸书 | $3.44 | 7,696 | 2,310 | 2019-10 |  |
+| [Paint by Sticker Kids (Official): Holly Jolly Christmas: Create 10 Pictures One Sticker at](https://www.amazon.com/dp/1523518561) | Workman Publishing | 纸书 | $6.18 | 1,019 | 1,860 | 2022-10 |  |
+| [Winter Garden](https://www.amazon.com/dp/0312663153) | Kristin Hannah | 纸书 | $8.10 | 127,908 | 1,830 | 2011-01 |  |
+| [The Mitten](https://www.amazon.com/dp/0399231099) | Jan Brett | 纸书 | $6.49 | 8,231 | 1,560 | 1996-10 |  |
+| [Solace in Winter: A Novel](https://www.amazon.com/dp/B0GS8GYR4W) | Mary Lawson | Kindle 电子书 | $14.99 | 1,446 | 1,535 | 2026-11 |  |
+| [Winter Stroll (Winter Street Book 2)](https://www.amazon.com/dp/B00T3E77IC) | Elin Hilderbrand | 纸书 | $8.99 | 16,351 | 1,380 | 2015-10 |  |
+| [Cozy Season: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0GJBW5XX4) | Coco Wyo | 纸书 | $9.99 | 132 | 1,350 | 2026-09 |  |
+| [Frosty the Snowman (Frosty the Snowman): A Classic Christmas Book for Kids (Little Golden ](https://www.amazon.com/dp/0307960382) | Diane Muldrow | 纸书 | $4.99 | 4,599 | 1,260 | 2001-09 |  |
 
 ### 今年的新书
 
 | 书名 | 作者 | 店铺 | 价格 | 评论 | 估算月销 | 出版 | 独立出版 |
 |---|---|---|---|---|---|---|---|
-| [Little Golden Books Advent Calendar: Countdown to Christmas: With 24 Winter Holiday Books](https://www.amazon.com/dp/B0GJ9V42V9) | Various | 纸书 | $22.18 | 133 | 7,920 | 2026-09 |  |
-| [Cozy Countdown: An Advent Coloring Book Bundle](https://www.amazon.com/dp/B0GZ2ZPDBQ) | Coco Wyo | 纸书 | $29.99 | 178 | 2,850 | 2026-09 |  |
-| [Solace in Winter: A Novel](https://www.amazon.com/dp/B0GS8GYR4W) | Mary Lawson | Kindle 电子书 | $14.99 | 1,347 | 1,528 | 2026-11 |  |
-| [Cozy Season: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0GJBW5XX4) | Coco Wyo | 纸书 | $9.99 | 130 | 1,350 | 2026-09 |  |
-| [Dr. Seuss's How the Grinch Stole Christmas...According to Max! (Classic Seuss)](https://www.amazon.com/dp/B0GJJ3VTBJ) | Alastair Heim | 纸书 | $17.97 | 49 | 780 | 2026-09 |  |
+| [Little Golden Books Advent Calendar: Countdown to Christmas: With 24 Winter Holiday Books](https://www.amazon.com/dp/B0GJ9V42V9) | Various | 纸书 | $22.18 | 136 | 7,920 | 2026-09 |  |
+| [Solace in Winter: A Novel](https://www.amazon.com/dp/B0GS8GYR4W) | Mary Lawson | Kindle 电子书 | $14.99 | 1,446 | 1,535 | 2026-11 |  |
+| [Cozy Season: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0GJBW5XX4) | Coco Wyo | 纸书 | $9.99 | 132 | 1,350 | 2026-09 |  |
+| [The Old-Time Appalachian Cookbook: 150 Mountain Recipes from the Holler — Cast-Iron Classi](https://www.amazon.com/dp/B0HPGLF46M) | DELLA RUTH TACKETT | Kindle 电子书 | $0 | - | 840 | 2026-11 | 是 |
+| [Dr. Seuss's How the Grinch Stole Christmas...According to Max! (Classic Seuss)](https://www.amazon.com/dp/B0GJJ3VTBJ) | Alastair Heim | 纸书 | $17.97 | 52 | 780 | 2026-09 |  |
 | [EMP: The First Winter: An EMP Post Apocalypse Prepper Survival Thriller](https://www.amazon.com/dp/B0HNTX9PDQ) | William Stone | Kindle 电子书 | $0.99 | 42 | 720 | 2026-10 | 是 |
-| [Solace in Winter: A Novel](https://www.amazon.com/dp/1039059899) | Mary Lawson | 纸书 | $27 | 1,347 | 707 | 2026-11 |  |
-| [A Winter Thaw (Coral Sands Book 4)](https://www.amazon.com/dp/B0HDWY4QP6) | Fiona Baker | 纸书 | $4.99 | 912 | 690 | 2026-09 | 是 |
-| [New 2026 Christmas Adult Coloring Book: 50 Simple Christmas-Themed Large Print Coloring Pa](https://www.amazon.com/dp/B0HGYGSF3V) | Ellery  J. Wallaker | 纸书 | $7.99 | 70 | 600 | 2026-08 | 是 |
-| [The Winter Hollow Murder – Advent Calendar Murder Mystery: A 24-Day Interactive Christmas ](https://www.amazon.com/dp/B0HRJ85RZG) | Nora Everwood | 纸书 | $23.66 | 235 | 597 | 2026-11 | 是 |
+| [Solace in Winter: A Novel](https://www.amazon.com/dp/1039059899) | Mary Lawson | 纸书 | $27 | 1,446 | 710 | 2026-11 |  |
+| [A Winter Thaw (Coral Sands Book 4)](https://www.amazon.com/dp/B0HDWY4QP6) | Fiona Baker | 纸书 | $4.99 | 921 | 690 | 2026-09 | 是 |
+| [New 2026 Christmas Adult Coloring Book: 50 Simple Christmas-Themed Large Print Coloring Pa](https://www.amazon.com/dp/B0HGYGSF3V) | Ellery  J. Wallaker | 纸书 | $7.99 | 71 | 600 | 2026-08 | 是 |
+| [The Winter Hollow Murder – Advent Calendar Murder Mystery: A 24-Day Interactive Christmas ](https://www.amazon.com/dp/B0HRJ85RZG) | Nora Everwood | 纸书 | $23.66 | 239 | 574 | 2026-11 | 是 |
 
 ## 顾客搜什么
 
-winter garden kristin hannah book以23716次搜索位居搜索词首位，对应488次购买；the winter souls book series有3730次搜索和42次购买。品类词中，winter coloring book有3373次搜索、307次购买，搜索增长73%；cozy winter coloring book有2126次搜索、22次购买，增长246%；winter coloring book for adults有1455次搜索、193次购买，增长152%。
-
-成人冬季涂色书相关搜索量整体呈增长趋势，其中cozy winter coloring book的增幅最高。不过，该词的购买量为22次，需要结合搜索量和购买数据判断实际需求。儿童类关键词方面，winter board books有1023次搜索和156次购买，winter books for kids有1314次搜索和44次购买。作者选择关键词时，可以结合具体产品形式和目标读者，优先研究与书籍内容匹配的搜索词，避免只依赖winter books这类覆盖范围较广的词。
+搜索词数据显示，winter garden kristin hannah book 有23716次搜索和488次购买，是搜索量最高的词，具体书名与作者组合带来的需求较为突出。winter coloring book 有3373次搜索、307次购买，增长73%；winter coloring book for adults 有1455次搜索、193次购买，增长152%；cozy winter coloring book 有2126次搜索、22次购买，增长246%。涂色类搜索需求增长较快，但关键词之间的购买量差异明显。选择细分表达时，应同时考虑搜索量和购买量，不能仅凭增长率判断市场需求。
 
 | 搜索词 | 月搜索量 | 月购买量 | 环比 |
 |---|---|---|---|
@@ -157,31 +155,31 @@ winter garden kristin hannah book以23716次搜索位居搜索词首位，对应
 
 ## 什么时候上架
 
-冬季图书的旺季月份是1月，建议上架窗口为10月至11月。截至2026年11月30日，距离1月旺季还有2个月，目前已进入建议上架窗口的后段。11月榜单收录数量从月初的921本增加到月底的3125本，日均估算销量从1824本增长到7674本，榜单数据反映出冬季需求正在进入旺季阶段。
+冬季图书的旺季月份为1月，建议上架窗口为10月至11月。截至2026年12月1日，距离1月旺季还有1个月，常规上架窗口已经过去。不过，冬季需求仍在扩大。11月2日至12月1日，榜单估算日销量从2003本升至7742本，12月初仍有市场需求。
 
-现在仍有机会承接部分冬季需求，制作周期较短的涂色书、活动书和电子书相对容易赶上当前窗口，但需要留出排版、封面、关键词设置和页面审核的时间。纸质书还需考虑印刷和配送周期。绘本和复杂插画项目制作时间较长，可以将1月旺季作为销售目标，并提前规划下一轮10月至11月的上架安排。节日主题作品可以适当增加冬季通用场景和使用内容，减少圣诞节结束后需求回落对销量的影响。
+当前可以优先评估制作周期较短、能够及时交付的冬季主题书，例如涂色书、活动书和针对明确年龄段的读物。选题时还应检查同类书的评论数、价格和搜索购买数据。制作周期较长的项目可以提前为下一轮旺季做准备，在10月至11月的建议窗口上架，为1月需求高峰前的排名和评论积累留出时间。现有数据无法判断12月之后各细分市场的具体销量走势，因此不能直接将11月的增长幅度延伸到整个冬季。
 
 ## 常见问题
 
-### 冬季图书什么时候上架最合适？
+### 冬季主题书什么时候出版最合适？
 
-建议在旺季月份前2-4个月上架。冬季图书的建议上架窗口是10月至11月，旺季月份为1月。截至2026年11月30日，距离旺季还有2个月。如果制作周期较短，现在仍可以考虑上架涂色书、活动书等产品。
+建议在10月至11月上架，冬季图书的旺季月份为1月。截至2026年12月1日，距离旺季还有1个月，常规上架窗口已经偏晚。制作周期较短的项目仍可评估节日季剩余需求。
 
-### 2026年冬季KDP什么类型的书更值得做？
+### 亚马逊美国站冬季图书哪个类型销量最高？
 
-11月榜单中，小说有637本，日均估算销量1764本；绘本有626本，日均估算销量1756本。成人涂色书有439本，winter coloring book搜索量为3373，增长73%，cozy winter coloring book增长246%。这些数据可以作为研究相关细分需求的参考。
+截至2026年12月1日，小说的估算日销量为1809本，绘本为1769本，成人涂色书为322本。纸板书虽然只有75本，估算日销量却达到569本，说明部分小体量细分也有较强的销售表现。
 
-### 冬季图书市场还有新书机会吗？
+### 冬季涂色书现在还有市场需求吗？
 
-有出版日期记录的3078本书中，近120天出版的有1767本，占57.4%。报告区间内还有323本突围新书，说明新作品仍有进入畅销榜的机会。同时，榜单中还有944本出版超过2年的老书，说明长期在售作品也占有一定份额。
+有。winter coloring book 有3373次搜索、307次购买，搜索增长73%；cozy winter coloring book 有2126次搜索，增长246%。不过，后者购买量只有22次，选题时需要同时参考搜索量和购买量。
 
-### 冬季图书的畅销书通常能卖多少？
+### 冬季新书能和老书竞争吗？
 
-2026年11月，畅销书榜首Little Golden Books Advent Calendar: Countdown to Christmas: With 24 Winter Holiday Books月销量估算为7920本；Winter Garden月销量估算为6600本。整个冬季图书榜单的日均估算销量为7674本。单本销量会因排名和产品类型而有明显差异。
+可以进入榜单，但需要面对成熟作品积累的评论。截至2026年12月1日，近120天出版的冬季图书有1858本，占58.3%；出版超过2年的书仍有964本。畅销榜中的新书Little Golden Books Advent Calendar: Countdown to Christmas: With 24 Winter Holiday Books，估算月销量达到7920本，说明新书也有机会进入榜单头部。
 
 ## 方法与局限
 
-冬季书指 KDPTop 的 AI 分类判断为冬季主题的书。统计的是 2026-11-30 前 3 天出现在亚马逊美国站畅销榜或新品榜上的书。出版时间按出版日期到 2026-11-30 的天数分组；估算月销量根据销售排名估算。
+冬季书指 KDPTop 的 AI 分类判断为冬季主题的书。统计的是 2026-12-01 前 3 天出现在亚马逊美国站畅销榜或新品榜上的书。出版时间按出版日期到 2026-12-01 的天数分组；估算月销量根据销售排名估算。
 
 榜单数据来自 KDPTop 每天对亚马逊美国站全部图书和 Kindle 类目畅销榜、新品榜的抓取；书籍信息来自榜单卡片、书籍页面和 销售排名历史；搜索量是估算值。成人内容类目不在统计里。
 
@@ -191,6 +189,7 @@ winter garden kristin hannah book以23716次搜索位居搜索词首位，对应
 
 ## 版本记录
 
+- v2 · 2026-12-02 · 数据更新到 2026-12-01
 - v1 · 2026-12-01 · 首次发布
 
 ## 数据下载
@@ -206,7 +205,7 @@ winter garden kristin hannah book以23716次搜索位居搜索词首位，对应
 ## 引用本报告
 
 ```
-KDPTop Research (2026). 2027 冬季季 KDP 报告：卖什么书、什么时候上架. 版本 1, 2026-12-01. https://kdptop.com/research/zh/seasonal/winter-2027/
+KDPTop Research (2026). 2027 冬季季 KDP 报告：卖什么书、什么时候上架. 版本 2, 2026-12-02. https://kdptop.com/research/zh/seasonal/winter-2027/
 ```
 
 正文和数据以 CC BY 4.0 许可发布，引用请注明「来源：KDPTop（kdptop.com）」并附链接。

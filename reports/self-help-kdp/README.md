@@ -1,169 +1,175 @@
-# Self-help on Amazon KDP: Market Size, Competition and Prices (November 2026)
+# Self-help on Amazon KDP: Market Size, Competition and Prices (December 2026)
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/self-help-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-11-30) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-02) · [Methodology](../../methodology.md)
 
-**Data window**: Oct 31, 2026 to Nov 29, 2026  
-**Sample**: 40,958 books in this niche on Amazon.com lists
+**Data window**: Nov 2, 2026 to Dec 1, 2026  
+**Sample**: 41,272 books in this niche on Amazon.com lists
 
-The Amazon KDP Self-help market contains 40,958 books, with estimated daily sales of 24,924 and a niche score of 67 out of 100.
+Amazon KDP Self-help market analysis: 41,272 books, estimated 24,587 daily sales, a 67/100 niche score and 43.8% indie share.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **40,958** | **65** | **439/2134** |
+| **41,272** | **64** | **387/2125** |
 
 ## Key findings
 
-1. The Amazon KDP Self-help niche contained 40,958 books across the Best Sellers and New Releases lists from October 31 to November 29, 2026. Estimated daily sales reached 24,924.
-2. Self-help scored 67 out of 100, placing it 439 out of 2,134 niches during October 31 to November 29, 2026.
-3. The sampled Amazon self-help books had a median of 22 reviews. As of November 29, 2026, 59.0% had fewer than 50 reviews.
-4. Amazon search data for October 31 to November 29, 2026, recorded 19,592 searches for ikigai book and 5,064 searches for anxious attachment workbook.
-5. Self-help for parents scored 69 across 4,711 books, with a median of 55 reviews. Self-help, ages 13-17 scored 68 across 2,313 books, with a median of 41 reviews.
+1. Amazon.com Self-help lists contained 41,272 books between November 2 and December 1, 2026. Estimated daily sales reached 24,587, and the niche scored 67, ranking 387 out of 2,125 niches.
+2. The median review count across sampled Amazon Self-help listings was 23. Some 58.7% of books had fewer than 50 reviews, and 45.5% had been published within the last year.
+3. Amazon search data recorded 24,122 searches for boundaries and 19,592 for ikigai book. These terms generated 5,140 and 4,439 purchases respectively.
+4. Only 2.6% of sampled Amazon Self-help books sold 100+ monthly units. Independently published books made up 34.7% of the sample, while indie titles accounted for 43.8% of the niche's main list count.
+5. Self-help for parents scored 69 with 55 median reviews. Self-help, ages 13-17 scored 68 with 41 median reviews, giving publishers two narrower markets worth investigating.
 
 ## How big is the niche
 
-The Amazon Self-help niche contains 40,958 books across the current Best Sellers and New Releases lists. This includes 29,039 Best Sellers and 14,464 New Releases, covering 21,332 Print books and 19,626 Kindle eBooks. Estimated daily sales total 24,924 units across the niche, showing established demand across both formats.
+Amazon Self-help lists contained 41,272 books between November 2 and December 1, 2026. This included 29,151 Best Sellers entries and 14,655 New Releases entries. Print books accounted for 21,462 listings, compared with 19,810 Kindle eBooks. Estimated daily sales reached 24,587 units across the niche, showing consistent demand across formats and subtopics.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/self-help-kdp/20261130073455/history-en.webp)
+The niche scored 67 out of 100 and ranked 387 out of 2,125 niches. Its 99.8% KDP feasibility score indicates that nearly all sampled products meet the format requirements. The overall score reflects substantial demand, balanced against considerable competition.
+
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/self-help-kdp/20261202061956/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 40,958 |
-| of which on Best Sellers | 29,039 |
-| of which on New Releases | 14,464 |
-| Categories they rank in | 5,079 |
-| Est. daily sales of the Best Sellers books | 24,924 |
-| Published in the last 180 days and on Best Sellers | 3,517 |
+| Books on lists | 41,272 |
+| of which on Best Sellers | 29,151 |
+| of which on New Releases | 14,655 |
+| Categories they rank in | 5,113 |
+| Est. daily sales of the Best Sellers books | 24,587 |
+| Published in the last 180 days and on Best Sellers | 3,481 |
 | Niche score (0-100) | 67 |
-| Score rank | 439 of 2134 |
+| Score rank | 387 of 2125 |
 
 ## Search demand
 
-Amazon search data points to measurable demand across several self-help topics. ikigai book recorded 19,592 searches and 4,439 purchases, while mindset carol dweck recorded 16,259 searches and 869 purchases. anxious attachment workbook had 5,064 searches and 432 purchases across 601 products. By comparison, somatic therapy workbook recorded 5,667 searches and 36 purchases across 1,185 products. Search volume alone does not show how well a keyword converts. The differences between search and purchase counts make keyword-level validation necessary before choosing a topic.
+Amazon search data shows demand across several distinct self-help topics. boundaries recorded 24,122 searches and 5,140 purchases, while ikigai book generated 19,592 searches and 4,439 purchases. stoicism received 17,148 searches and 2,543 purchases. let them theory recorded 17,176 searches but only 197 purchases. This gap shows why search volume alone is an unreliable measure of buying interest. Publishers should consider purchase figures alongside keyword demand when choosing a topic.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
+| boundaries | 24,122 | 5,140 | 56,068 | - |
+| fuente de poder | 22,655 | 93 | 749 | $89.99 |
 | ikigai book | 19,592 | 4,439 | 265 | - |
+| let them theory | 17,176 | 197 | 107 | - |
+| stoicism | 17,148 | 2,543 | 3,555 | - |
+| insomnia | 16,378 | 430 | 60,977 | - |
 | mindset carol dweck | 16,259 | 869 | 117 | - |
 | self help books for women | 14,267 | 519 | 93,290 | $9.99 |
+| laws of human nature | 13,942 | 886 | 91 | - |
 | parenting books | 9,254 | 241 | 70,298 | $9.99 |
-| supercommunicators | 9,073 | 46 | 58 | - |
-| mindset | 8,343 | 1,391 | 88,157 | - |
-| top books | 5,876 | 1,083 | 116,822 | - |
-| people skills book | 5,718 | 38 | 31,298 | - |
-| somatic therapy workbook | 5,667 | 36 | 1,185 | - |
-| anxious attachment workbook | 5,064 | 432 | 601 | - |
 
 ## Competition and the review barrier
 
-The sampled books had a median of 22 reviews. Of these, 17,053 had fewer than 10 reviews, 7,012 had 10-50 reviews, 3,186 had 50-100 reviews, 6,464 had 100-500 reviews and 7,048 had 500+ reviews. Overall, 59.0% had fewer than 50 reviews, so newer publishers will find many competitors with relatively limited review histories. Sales are more concentrated: only 2.7% of sampled books sell 100+ units monthly, while 30,843 sell fewer than 30 monthly units. Entry at the review level appears accessible, but consistent sales are harder to achieve.
+The median review count across sampled listings was 23. A total of 17,286 books had fewer than 10 reviews, 7,066 had 10-50 reviews, 3,259 had 50-100 reviews, 6,657 had 100-500 reviews and 7,206 had 500+ reviews. Overall, 58.7% had fewer than 50 reviews, suggesting that many listings face a relatively low review barrier. Sales figures tell a more difficult story: only 2.6% of sampled books sold 100+ monthly units. A low review count alone offers little indication of likely sales.
 
-![How many reviews the books have](https://kdptop.com/research/img/self-help-kdp/20261130073455/reviews-en.webp)
+Independently published books made up 34.7% of the sample, and 45.5% had been published within the last year. The main niche statistics report an indie share of 43.8%. These figures come from separate data populations, so publishers should keep the sampled-list estimate distinct from the broader niche figure. The number of recent releases also points to regular competition from newly published titles.
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/self-help-kdp/20261130073455/units-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/self-help-kdp/20261202061956/reviews-en.webp)
+
+![Estimated monthly sales per book](https://kdptop.com/research/img/self-help-kdp/20261202061956/units-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median reviews | 22 |
-| Books with under 50 reviews | 59.0% |
+| Median reviews | 23 |
+| Books with under 50 reviews | 58.7% |
 | Median est. monthly sales | 7 |
-| Books selling 100+ a month (est.) | 2.7% |
-| Independently published | 34.9% |
-| Published in the last 12 months | 46.1% |
+| Books selling 100+ a month (est.) | 2.6% |
+| Independently published | 34.7% |
+| Published in the last 12 months | 45.5% |
 
 ## Price, page count and trim size
 
-The niche has a median price of $9.99, with P25 at $5.99 and P75 at $14.99. Prices range from under $5 to $20+, and $13-$20 is the largest price band, containing 10,209 books. The median page count is 208. The most common recorded trim size is 5.98x9.02, used by 5,603 books. The next most common sizes are 5.51x8.5 with 1,471 books and 5.0x7.99 with 582.
+The median price across the niche was $9.99. The 25th percentile was $5.99, and the 75th percentile was $14.99. The sampled price distribution included 8,772 books under $5, 10,570 priced between $13 and $20, and 3,742 at $20+. The median page count was 208. The most frequently recorded trim size was 5.98x9.02, used by 5,577 books, followed by 5.51x8.5 with 1,473 and 5.0x7.99 with 569. Longer or more specialized books may support pricing above the median, although the existing distribution shows considerable competition below $15.
 
-![Price distribution](https://kdptop.com/research/img/self-help-kdp/20261130073455/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/self-help-kdp/20261202061956/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $9.99 |
 | Price range (P25-P75) | $5.99-$14.99 |
 | Median page count | 208 |
-| Common trim size 1 | 5.98x9.02 in (5,603) |
-| Common trim size 2 | 5.51x8.5 in (1,471) |
-| Common trim size 3 | 5.0x7.99 in (582) |
+| Common trim size 1 | 5.98x9.02 in (5,577) |
+| Common trim size 2 | 5.51x8.5 in (1,473) |
+| Common trim size 3 | 5.0x7.99 in (569) |
 
 ## Best-selling books in the niche
 
-The leading books address personal change, health and relationships, with sales varying considerably by title, format and positioning. The Standing Appointment leads with 44,190 estimated monthly units at $4.99 and 202 pages, despite having 33 reviews. The Let Them Theory: A Life-Changing Tool That Millions of People Can't Stop Talking About records 15,330 estimated monthly units and 50,144 reviews. Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones records 6,330 estimated monthly units and 150,629 reviews. The top ten include established titles alongside recent releases. Prices range from $4.99 to $24.99, and page counts range from 128 to 688.
+The leading titles cover habit formation, psychology, relationships, health and personal development. The Standing Appointment ranked first, with estimated monthly sales of 44,190, a price of 4.99, 39 reviews and 202 pages. Protocols: An Operating Manual for the Human Body recorded 7,230 estimated monthly units at 21.0, with 976 reviews and 688 pages. Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones recorded 6,330 estimated monthly units. The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma recorded 5,340. The sales figures show that newer titles with relatively few reviews can perform alongside established books with extensive review histories. No single price or page-count profile dominates the top ten.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [The Standing Appointment](https://www.amazon.com/dp/B0HDHD213H) | Aslam Goolam Hoosen | Kindle eBooks | $4.99 | 33 | 44,190 | 202 | 2026-08 | Yes |
-| [The Let Them Theory: A Life-Changing Tool That Millions of People Can't Stop Talking About](https://www.amazon.com/dp/1401971369) | Mel Robbins | Print books | $17.05 | 50,144 | 15,330 | 336 | 2024-12 |  |
-| [Protocols: An Operating Manual for the Human Body](https://www.amazon.com/dp/1668032147) | Andrew D. Huberman Ph.D. | Print books | $21 | 964 | 7,230 | 688 | 2026-09 |  |
-| [Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones](https://www.amazon.com/dp/0735211299) | James Clear | Print books | $17.29 | 150,629 | 6,330 | 320 | 2018-10 |  |
-| [The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma](https://www.amazon.com/dp/0143127748) | Bessel van der Kolk M.D. | Print books | $14.62 | 85,742 | 5,340 | 464 | 2015-09 |  |
-| [Making Peace with What I Can’t Control: Find Relief from the Exhaustion of Overthinking, T](https://www.amazon.com/dp/1400230721) | Lysa TerKeurst | Print books | $19.98 | 313 | 4,770 | 256 | 2026-09 |  |
-| [The Four Agreements: A Practical Guide to Personal Freedom](https://www.amazon.com/dp/1878424319) | Don Miguel Ruiz | Print books | $7.05 | 122,293 | 4,500 | 160 | 1997-11 |  |
-| [Enough: Your Health, Your Weight, and What It's Like To Be Free](https://www.amazon.com/dp/B0G159BSGQ) | Oprah Winfrey | Kindle eBooks | $14.99 | 1,196 | 4,120 | 288 | 2026-01 |  |
-| [Essential Life Skills Playbook For Teen Boys: How To Build Unstoppable Confidence, Manage ](https://www.amazon.com/dp/B0GF6X9RLS) | Michael Hartwell | Print books | $24.99 | 341 | 4,050 | 128 | 2026-01 | Yes |
-| [Unreasonable Hospitality: The Remarkable Power of Giving People More Than They Expect (The](https://www.amazon.com/dp/0593418573) | Will Guidara | Print books | $14.20 | 7,395 | 3,450 | 288 | 2022-10 |  |
-| [The 48 Laws of Power](https://www.amazon.com/dp/0140280197) | Robert Greene | Print books | $14.48 | 90,835 | 3,180 | 452 | 2000-09 |  |
-| [The Life-Changing Art of Self-Brain Surgery: Connecting Neuroscience and Faith to Radicall](https://www.amazon.com/dp/B0FD7PR4K7) | W. Lee Warren, MD | Print books | $24.78 | 703 | 3,090 | 336 | 2026-02 |  |
-| [The Artist's Way: 30th Anniversary Edition](https://www.amazon.com/dp/0143129252) | Julia Cameron | Print books | $20 | 14,609 | 2,940 | 272 | 2016-10 |  |
-| [Adult Children of Emotionally Immature Parents: How to Heal from Distant, Rejecting, or Se](https://www.amazon.com/dp/1626251703) | Lindsay C. Gibson | Print books | $9.99 | 28,702 | 2,520 | 216 | 2015-06 |  |
-| [The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life (Ma](https://www.amazon.com/dp/B019MMUA8S) | Mark Manson | Print books | $13.99 | 162,736 | 2,370 | 212 | 2016-09 |  |
+| [The Standing Appointment](https://www.amazon.com/dp/B0HDHD213H) | Aslam Goolam Hoosen | Kindle eBooks | $4.99 | 39 | 44,190 | 202 | 2026-08 | Yes |
+| [Protocols: An Operating Manual for the Human Body](https://www.amazon.com/dp/1668032147) | Andrew D. Huberman Ph.D. | Print books | $21 | 976 | 7,230 | 688 | 2026-09 |  |
+| [Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones](https://www.amazon.com/dp/0735211299) | James Clear | Print books | $18.22 | 150,652 | 6,330 | 320 | 2018-10 |  |
+| [The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma](https://www.amazon.com/dp/0143127748) | Bessel van der Kolk M.D. | Print books | $14.62 | 85,758 | 5,340 | 464 | 2015-09 |  |
+| [Making Peace with What I Can’t Control: Find Relief from the Exhaustion of Overthinking, T](https://www.amazon.com/dp/1400230721) | Lysa TerKeurst | Print books | $19.98 | 314 | 4,770 | 256 | 2026-09 |  |
+| [The Four Agreements: A Practical Guide to Personal Freedom](https://www.amazon.com/dp/1878424319) | Don Miguel Ruiz | Print books | $7.05 | 122,299 | 4,500 | 160 | 1997-11 |  |
+| [Essential Life Skills Playbook For Teen Boys: How To Build Unstoppable Confidence, Manage ](https://www.amazon.com/dp/B0GF6X9RLS) | Michael Hartwell | Print books | $24.99 | 348 | 4,050 | 128 | 2026-01 | Yes |
+| [Enough: Your Health, Your Weight, and What It's Like To Be Free](https://www.amazon.com/dp/B0G159BSGQ) | Oprah Winfrey | Kindle eBooks | $14.99 | 1,200 | 3,611 | 288 | 2026-01 |  |
+| [Unreasonable Hospitality: The Remarkable Power of Giving People More Than They Expect (The](https://www.amazon.com/dp/0593418573) | Will Guidara | Print books | $14.20 | 7,403 | 3,450 | 288 | 2022-10 |  |
+| [The 48 Laws of Power](https://www.amazon.com/dp/0140280197) | Robert Greene | Print books | $13 | 90,853 | 3,180 | 452 | 2000-09 |  |
+| [The Life-Changing Art of Self-Brain Surgery: Connecting Neuroscience and Faith to Radicall](https://www.amazon.com/dp/B0FD7PR4K7) | W. Lee Warren, MD | Print books | $24.78 | 708 | 3,090 | 336 | 2026-02 |  |
+| [The Artist's Way: 30th Anniversary Edition](https://www.amazon.com/dp/0143129252) | Julia Cameron | Print books | $13.68 | 14,609 | 2,940 | 272 | 2016-10 |  |
+| [Adult Children of Emotionally Immature Parents: How to Heal from Distant, Rejecting, or Se](https://www.amazon.com/dp/1626251703) | Lindsay C. Gibson | Print books | $10.21 | 28,712 | 2,520 | 216 | 2015-06 |  |
+| [The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life (Ma](https://www.amazon.com/dp/B019MMUA8S) | Mark Manson | Print books | $13.99 | 162,750 | 2,370 | 212 | 2016-09 |  |
+| [Think and Grow Rich: The Landmark Bestseller Now Revised and Updated for the 21st Century ](https://www.amazon.com/dp/1585424331) | Napoleon Hill | Print books | $8.24 | 30,871 | 2,310 | 320 | 2005-08 |  |
 
 ## Sub-niches
 
-Self-help for parents leads the listed sub-niches with a score of 69, across 4,711 books, a median of 55 reviews and a median price of $11.09. Self-help, ages 13-17 scores 68 across 2,313 books, with a median of 41 reviews. Self-help for boys scores 67 across 314 books, with a median of 44 reviews, while Self-help for women scores 67 across 3,525 books, with a median of 57 reviews. These segments have relatively strong scores and review medians below the overall niche's 65 in the main niche statistics. Their smaller audiences still make precise positioning important.
+Self-help for parents had the highest score at 69, with 4,720 books, 55 median reviews and a median price of 11.16. Self-help, ages 13-17 scored 68, with 2,339 books and 41 median reviews. Self-help for boys also scored 68, with 320 books and 44 median reviews. Self-help for women scored 67, with 3,589 books and 56 median reviews. Self-help for seniors scored 66, with 1,100 books and 49 median reviews. These audiences offer narrower markets with scores close to or above the main niche. Their review medians are below the overall sample's 64-book niche median, although the underlying sample populations differ.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Self-help for parents | 4,711 | 55 | $11.09 | 2,101 | 69 |
-| Self-help, ages 13-17 | 2,313 | 41 | $10.99 | 1,150 | 68 |
-| Self-help for boys | 314 | 44 | $10.99 | 234 | 67 |
-| Self-help for women | 3,525 | 57 | $10.99 | 1,749 | 67 |
-| Self-help Christian | 1,836 | 101 | $11.99 | 1,300 | 67 |
-| Self-help, adults | 37,784 | 69 | $9.99 | 23,284 | 66 |
-| Self-help for seniors | 1,097 | 56 | $9.99 | 572 | 66 |
-| Self-help for students | 2,096 | 48 | $10.99 | 1,069 | 65 |
-| Self-help for kids with special needs | 1,343 | 45 | $9.99 | 533 | 65 |
-| Self-help for men | 1,443 | 40 | $9.99 | 572 | 65 |
+| Self-help for parents | 4,720 | 55 | $11.16 | 2,035 | 69 |
+| Self-help, ages 13-17 | 2,339 | 41 | $10.99 | 1,150 | 68 |
+| Self-help for boys | 320 | 44 | $11.86 | 238 | 68 |
+| Self-help for women | 3,589 | 56 | $10.99 | 1,718 | 67 |
+| Self-help, adults | 38,064 | 68 | $9.99 | 22,954 | 66 |
+| Self-help Christian | 1,780 | 99 | $11.48 | 1,249 | 66 |
+| Self-help for seniors | 1,100 | 49 | $9.99 | 514 | 66 |
+| Self-help for students | 2,107 | 49 | $10.99 | 1,043 | 65 |
+| Self-help for kids with special needs | 1,360 | 44 | $9.99 | 522 | 65 |
+| Self-help for stress relief | 4,263 | 80 | $9.99 | 2,403 | 65 |
 
 ## Where these books rank
 
-The listed categories have opportunity scores ranging from 16 to 26. Anger Management leads with a score of 26 across 173 books, followed by Neuro-Linguistic Programming at 24 across 178 books. Interpersonal Relations and Codependency each score 23, with 170 and 166 books respectively. Mate Seeking scores 21 across 179 books, while Mood Disorders scores 16 across 172 books. The figures point to narrower opportunities within the wider self-help market, with Anger Management recording the highest opportunity score in this group.
+Several established self-help categories recorded relatively low opportunity scores. Hypnosis had 172 books and an opportunity score of 37, the highest among the listed categories. Anger Management had 173 books and scored 29, while Neuro-Linguistic Programming had 177 books and scored 25. Interpersonal Relations had 172 books and scored 23, Mate Seeking had 179 books and scored 21, and Mood Disorders had 171 books and scored 17. Hypnosis and Anger Management have the strongest relative scores in this group. Competition remains a factor across all six categories.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
 | [Mate Seeking](https://kdptop.com/kdp/categories/mate-seeking-156561011/) | Kindle eBooks | 179 | 21 |
-| [Neuro-Linguistic Programming](https://kdptop.com/kdp/categories/neuro-linguistic-programming-11309356011/) | Print books | 178 | 24 |
-| [Anger Management](https://kdptop.com/kdp/categories/anger-management-202437593011/) | Kindle eBooks | 173 | 26 |
-| [Mood Disorders](https://kdptop.com/kdp/categories/mood-disorders-156495011/) | Kindle eBooks | 172 | 16 |
-| [Interpersonal Relations](https://kdptop.com/kdp/categories/interpersonal-relations-156558011/) | Kindle eBooks | 170 | 23 |
-| [Codependency](https://kdptop.com/kdp/categories/codependency-282909/) | Print books | 166 | 23 |
+| [Neuro-Linguistic Programming](https://kdptop.com/kdp/categories/neuro-linguistic-programming-11309356011/) | Print books | 177 | 25 |
+| [Anger Management](https://kdptop.com/kdp/categories/anger-management-202437593011/) | Kindle eBooks | 173 | 29 |
+| [Hypnosis](https://kdptop.com/kdp/categories/hypnosis-282912/) | Print books | 172 | 37 |
+| [Interpersonal Relations](https://kdptop.com/kdp/categories/interpersonal-relations-156558011/) | Kindle eBooks | 172 | 23 |
+| [Mood Disorders](https://kdptop.com/kdp/categories/mood-disorders-156495011/) | Kindle eBooks | 171 | 17 |
 
 ## Should you publish in this niche?
 
-Self-help has a niche score of 67 and estimated daily sales of 24,924, making it a substantial market for independent publishers who can define a specific subject and audience. The 43.4% indie share shows that independently published books already have a meaningful presence. The 99.8% KDP feasibility rate indicates that nearly all books in the measured niche can be produced through KDP. Among the narrower segments, Self-help for parents scores 69, Self-help, ages 13-17 scores 68 and Self-help for boys scores 67.
+Self-help offers a viable market for publishers targeting a defined audience or addressing a specific problem. The niche's score of 67, estimated daily sales of 24,587 and 43.8% indie share point to substantial market activity and an established independent-publishing presence. Self-help for parents, Self-help, ages 13-17 and Self-help for boys provide more focused entry points. Their respective scores are 69, 68 and 68, with median review counts of 55, 41 and 44.
+
+Competition remains the main constraint. Sampled listings had a median of 23 reviews, 45.5% were published within the last year, and only 2.6% sold 100+ monthly units. Publishers should not assume that high search volume or a low review count will translate into sales. The figures for let them theory illustrate the difference between keyword interest and actual purchases. A focused subject, credible content and pricing in line with comparable books provide a more defensible starting point than a broad general self-help title.
 
 ## Common questions
 
-### How big is the Amazon KDP self-help market?
+### How big is the Amazon KDP self-help book market?
 
-The Self-help niche contains 40,958 books across the Best Sellers and New Releases lists, with estimated daily sales of 24,924 units. It scores 67 out of 100 and ranks 439 out of 2,134 niches.
+The Amazon Self-help niche contained 41,272 books across Best Sellers and New Releases lists between November 2 and December 1, 2026. Estimated daily sales reached 24,587 units. The niche scored 67 out of 100 and ranked 387 out of 2,125 niches.
 
-### How competitive is the self-help book market on Amazon?
+### How competitive is the self-help book niche on Amazon?
 
-The sampled books have a median of 22 reviews, and 59.0% have fewer than 50 reviews. Sales are more concentrated: only 2.7% sell 100+ units monthly, suggesting that a relatively small share of books accounts for much of the market's sales.
+The sampled listings had a median of 23 reviews, and 58.7% had fewer than 50 reviews. However, only 2.6% sold 100+ monthly units, and 45.5% had been published within the last year.
 
-### What is the average price of a self-help book on Amazon?
+### What are the best self-help sub-niches for independent publishers?
 
-The median price is $9.99, with P25 at $5.99 and P75 at $14.99. The median book has 208 pages, and 5.98x9.02 is the most common recorded trim size.
+Self-help for parents scored 69, with 55 median reviews and 4,720 books. Self-help, ages 13-17 scored 68, with 41 median reviews and 2,339 books. Self-help for boys also scored 68, with 44 median reviews and 320 books.
 
-### Which self-help sub-niches have the best KDP opportunities?
+### How much should a self-help book cost on Amazon KDP?
 
-Self-help for parents scores 69 across 4,711 books, with a median of 55 reviews. Self-help, ages 13-17 scores 68 across 2,313 books, with a median of 41 reviews. Self-help for boys scores 67 across 314 books, with a median of 44 reviews.
+The niche median price was $9.99, with a 25th percentile of $5.99 and a 75th percentile of $14.99. The median page count was 208. The most common trim size was 5.98x9.02, appearing in 5,577 books.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-11-29 whose AI classification falls in this niche: 40,958 books. The review, sales and price distributions use the 40,763 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-01 whose AI classification falls in this niche: 41,272 books. The review, sales and price distributions use the 41,474 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -173,6 +179,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v2 · 2026-12-02 · Data refreshed to 2026-12-01
 - v1 · 2026-11-30 · First published
 
 ## Download the data
@@ -186,11 +193,11 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Self-help on Amazon KDP: Market Size, Competition and Prices (November 2026). Version 1, 2026-11-30. https://kdptop.com/research/niches/self-help-kdp/
+KDPTop Research (2026). Self-help on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 2, 2026-12-02. https://kdptop.com/research/niches/self-help-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
 
 ---
 
-> Source: Self-help on Amazon KDP: Market Size, Competition and Prices (November 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/self-help-kdp/
+> Source: Self-help on Amazon KDP: Market Size, Competition and Prices (December 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/self-help-kdp/

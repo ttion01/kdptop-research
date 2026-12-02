@@ -1,175 +1,169 @@
-# Tracing on Amazon KDP: Market Size, Competition and Prices (November 2026)
+# Tracing on Amazon KDP: Market Size, Competition and Prices (December 2026)
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/tracing-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-11-23) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-02) · [Methodology](../../methodology.md)
 
-**Data window**: Oct 27, 2026 to Nov 22, 2026  
-**Sample**: 950 books in this niche on Amazon.com lists
+**Data window**: Nov 2, 2026 to Dec 1, 2026  
+**Sample**: 962 books in this niche on Amazon.com lists
 
-The Amazon KDP Tracing niche contains 950 books, with estimated daily sales of 1050 and a niche score of 70. Search demand is strongest for cursive handwriting workbooks.
+Tracing ranks 309th among 2,125 KDP niches, with 806 estimated daily sales, 79.1% indie participation and strong search demand for handwriting products.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **950** | **29** | **271/2100** |
+| **962** | **32** | **309/2125** |
 
 ## Key findings
 
-1. The Amazon KDP Tracing niche contained 950 books across the Best Sellers and New Releases lists as of November 22, 2026. Estimated daily sales were 1050, and the niche score was 70.
-2. The search term cursive handwriting workbook recorded 57056 searches and 15525 purchases during the measured period, making it the strongest term in the Tracing keyword data.
-3. The Tracing niche had a median of 29 reviews. However, 70.2% of sampled books had fewer than 50 reviews, and 6.0% sold 100 or more copies monthly as of November 22, 2026.
-4. Independently published books made up 77.9% of the Amazon KDP Tracing niche. A further 51.2% of sampled books had been published within the last year.
-5. Tracing for stress relief scored 71 across 158 books, with a median of 12 reviews. Christmas tracing scored 66 across 38 books, with a median of 4 reviews.
+1. The Amazon.com Tracing niche contained 962 books across the Best Sellers and New Releases lists from November 2 to December 1, 2026. The niche recorded 806 estimated daily sales and a score of 68.
+2. Search demand for tracing-related products is concentrated in specific handwriting applications. Cursive handwriting workbook led the measured terms with 57,056 searches and 15,525 purchases.
+3. The Tracing niche has a median of 32 reviews, and 69.8% of sampled books have fewer than 50 reviews. This gives publishers with limited review histories a reasonable opening to compete.
+4. Independently published books make up 79.1% of the Tracing niche. In addition, 50.2% of sampled books were published within the last year, reflecting continued entry by independent publishers.
+5. Tracing for stress relief scores 68 and has 11 median reviews. Tracing for adults scores 66 with 14 median reviews. Both are worth considering for publishers looking for narrower markets with lower review barriers.
 
 ## How big is the niche
 
-The Tracing niche contains 950 books across Amazon Best Sellers and New Releases, comprising 625 Best Sellers entries and 374 New Releases entries. Print books account for 846 listings, compared with 104 Kindle eBooks. Estimated daily sales stand at 1050 units, with demand spread across handwriting, cursive, alphabet, lettering and calligraphy products.
+The Tracing niche contained 962 books across Amazon Best Sellers and New Releases lists from November 2 to December 1, 2026. The dataset recorded 618 Best Sellers entries and 387 New Releases entries. Of these books, 842 were print editions and 120 were Kindle eBooks. Estimated daily sales across the niche reached 806 units.
 
-The niche score is 70, placing it at 271 out of 2100 niches. Its demand component scores 0.916, while its review-barrier component scores 0.896. Both contribute strongly to the overall result. These figures point to an established market where publishers may find opportunities by developing books for specific uses and audiences.
-
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/tracing-kdp/20261123074950/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/tracing-kdp/20261202062926/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 950 |
-| of which on Best Sellers | 625 |
-| of which on New Releases | 374 |
-| Categories they rank in | 416 |
-| Est. daily sales of the Best Sellers books | 1,050 |
-| Published in the last 180 days and on Best Sellers | 94 |
-| Niche score (0-100) | 70 |
-| Score rank | 271 of 2100 |
+| Books on lists | 962 |
+| of which on Best Sellers | 618 |
+| of which on New Releases | 387 |
+| Categories they rank in | 405 |
+| Est. daily sales of the Best Sellers books | 806 |
+| Published in the last 180 days and on Best Sellers | 82 |
+| Niche score (0-100) | 68 |
+| Score rank | 309 of 2125 |
 
 ## Search demand
 
-Cursive handwriting workbook leads the Amazon search data with 57056 searches and 15525 purchases. Calligraphy practice book recorded 36453 searches and 4254 purchases. By comparison, tracing book had 5671 searches and 563 purchases, while alphabet tracing book recorded 3254 searches and 306 purchases. The figures show stronger demand for specific handwriting and cursive terms than for the broader tracing book keyword. Publishers can use this difference to guide their keyword targeting.
+Amazon search data points to substantial demand for handwriting and cursive products. Cursive handwriting workbook led the measured terms with 57,056 searches and 15,525 purchases. Calligraphy practice book followed with 36,453 searches and 4,254 purchases, while handwriting workbook recorded 32,971 searches and 12,294 purchases. The broader term trace generated 5,848 searches but only 31 purchases. These figures give publishers a stronger basis for developing specific handwriting products than for relying on generic tracing terminology.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
 | cursive handwriting workbook | 57,056 | 15,525 | 2,787 | $5.99 |
 | calligraphy practice book | 36,453 | 4,254 | 1,836 | $9.99 |
+| handwriting workbook | 32,971 | 12,294 | 10,213 | - |
 | calligraphy set | 14,439 | 462 | 7,214 | - |
+| kids writing practice book | 6,036 | 225 | 11,069 | $24.99 |
+| trace | 5,848 | 31 | 53,086 | - |
 | tracing book | 5,671 | 563 | 14,142 | $9.99 |
 | handwriting | 5,422 | 1,333 | 28,720 | - |
 | cursive workbook | 4,760 | 253 | 3,071 | - |
-| cursive | 4,570 | 231 | 13,553 | - |
 | cursive writing practice book | 3,951 | 427 | 2,016 | $5.99 |
-| grooved writing books | 3,948 | 43 | 505 | $26.57 |
-| alphabet tracing book | 3,254 | 306 | 59,385 | $9.87 |
 
 ## Competition and the review barrier
 
-Review counts show that much of the market consists of books with relatively few reviews. Among 950 sampled books, 519 had fewer than 10 reviews, 148 had 10-50, 75 had 50-100, 105 had 100-500 and 103 had 500 or more. The sample median is 5 reviews, and 70.2% of books have fewer than 50 reviews. This leaves room for new publishers to compete for visibility, although established titles still benefit from their accumulated reviews.
+The sampled books had a median of 5 reviews, compared with 32 in the overall niche statistics. Among 978 sampled books, 539 had fewer than 10 reviews, and 69.8% had fewer than 50. The remaining review distribution included 144 books with 10-50 reviews, 77 with 50-100, 111 with 100-500 and 107 with 500 or more. This concentration of low-review titles creates an accessible entry point for new publishers. Established books still account for substantial sales, so low review counts alone do not guarantee a competitive position.
 
-An estimated 6.0% of sampled books sell 100 or more copies monthly. Independently published titles account for 78.0% of the sample, close to the niche-level figure of 77.9%. New releases also make up a substantial share of the market: 51.2% of sampled books were published within the last year. The data also identifies 94 newcomers and 49 breakout books. These figures point to regular market entry, although most individual titles sell fewer than 30 copies monthly.
+![How many reviews the books have](https://kdptop.com/research/img/tracing-kdp/20261202062926/reviews-en.webp)
 
-![How many reviews the books have](https://kdptop.com/research/img/tracing-kdp/20261123074950/reviews-en.webp)
-
-![Estimated monthly sales per book](https://kdptop.com/research/img/tracing-kdp/20261123074950/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/tracing-kdp/20261202062926/units-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median reviews | 5 |
-| Books with under 50 reviews | 70.2% |
+| Books with under 50 reviews | 69.8% |
 | Median est. monthly sales | 6 |
-| Books selling 100+ a month (est.) | 6.0% |
-| Independently published | 78.0% |
-| Published in the last 12 months | 51.2% |
+| Books selling 100+ a month (est.) | 5.2% |
+| Independently published | 77.8% |
+| Published in the last 12 months | 50.2% |
 
 ## Price, page count and trim size
 
-The median book price is $9.99. The 25th percentile is $8.50, and the 75th percentile is $12.00. The two largest price bands are $8-$10, with 293 books, and $10-$13, with 298 books. The median book has 106 pages. At 8.5x10.98, the dominant trim size is used by 601 books. The next most common sizes are 8.5x8.5, with 26 books, and 5.98x9.02, with 7 books. Most of the market therefore sits within a moderate price range and favors larger practice-book formats.
+The niche median price was $9.99, with P25 at $8.02 and P75 at $12.11. The most common price bands were $8-$10, containing 310 books, and $10-$13, containing 287 books. Median book length was 107 pages. The dominant trim size was 8.5x10.98, used by 646 books, followed by 8.5x8.5 with 24 books and 5.98x9.02 with 10 books. These figures support a conventional workbook format, with pricing around the niche median as a reasonable starting point.
 
-![Price distribution](https://kdptop.com/research/img/tracing-kdp/20261123074950/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/tracing-kdp/20261202062926/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $9.99 |
-| Price range (P25-P75) | $8.50-$12 |
-| Median page count | 106 |
-| Common trim size 1 | 8.5x10.98 in (601) |
-| Common trim size 2 | 8.5x8.5 in (26) |
-| Common trim size 3 | 5.98x9.02 in (7) |
+| Price range (P25-P75) | $8.02-$12.11 |
+| Median page count | 107 |
+| Common trim size 1 | 8.5x10.98 in (646) |
+| Common trim size 2 | 8.5x8.5 in (24) |
+| Common trim size 3 | 5.98x9.02 in (10) |
 
 ## Best-selling books in the niche
 
-The leading titles focus mainly on handwriting practice, alphabet tracing and structured exercises for children. My First Book of Patterns Pencil Control: Patterns Practice book for kids (Pattern Writing) leads the group with estimated monthly sales of 4200, 48 pages and 34636 reviews at $5.99. The All-in-One Print Handwriting Workbook for Kids has estimated monthly sales of 2010, 152 pages and 1735 reviews at $11.16. ABC Tracing Workbook records estimated monthly sales of 1500, 86 pages and 1707 reviews at $3.99. Several leading books combine tracing with practical writing exercises. The strongest-selling titles focus on familiar skills such as letter formation, cursive and handwriting development.
+The leading titles focus on handwriting practice, cursive instruction, alphabet tracing and writing skills for children. My First Book of Patterns Pencil Control: Patterns Practice book for kids (Pattern Writing) ranked first, with 3,540 estimated monthly units at $5.99 and 48 pages. The All-in-One Print Handwriting Workbook for Kids: 145 Fun Pages to Master Writing Skills in Just 15 Minutes a Day with Jokes, Science Facts, Real Prompts & More recorded 1,590 estimated monthly units at $11.14 and 152 pages. Other leading titles include ABC Tracing Workbook: A-Z Alphabet Letter Tracing Activities for Capital and Small Letters | Alphabet Handwriting Practice Workbook | Learn to Write and Trace Book for Kindergarten and Kids Ages 3-5, with 1,380 estimated monthly units, and Cursive Handwriting Workbook for Adults: Learn Cursive Writing for Adults (Adult Cursive Handwriting Workbook), with 540 estimated monthly units. These titles target specific skills and age groups. Prices in the listed examples range from $3.99 to $11.14.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [My First Book of Patterns Pencil Control: Patterns Practice book for kids (Pattern Writing](https://www.amazon.com/dp/9387779319) | Wonder House Books | Print books | $5.99 | 34,636 | 4,200 | 48 | 2018-04 |  |
-| [The All-in-One Print Handwriting Workbook for Kids: 145 Fun Pages to Master Writing Skills](https://www.amazon.com/dp/B0F6LDTQSR) | Khaula Mubasher | Print books | $11.16 | 1,735 | 2,010 | 152 | 2025-04 | Yes |
-| [ABC Tracing Workbook: A-Z Alphabet Letter Tracing Activities for Capital and Small Letters](https://www.amazon.com/dp/B0B8BRNGXS) | Lucas & Friends by RV AppStudios | Print books | $3.99 | 1,707 | 1,500 | 86 | 2022-08 | Yes |
-| [Carson Dellosa Grades 1-3 Beginning Traditional Cursive Handwriting Workbook, Writing Book](https://www.amazon.com/dp/1620570351) | Carson Dellosa Education | Print books | $3.99 | 5,302 | 1,380 | 32 | 2013-01 |  |
-| [Print Handwriting Practice for Kids 8-12: 250 Awesome Fun Facts about Science, Animals, an](https://www.amazon.com/dp/1632175983) | Little Bigfoot | Print books | $9.31 | 562 | 1,350 | 128 | 2025-07 |  |
-| [Trace Letters: Alphabet Handwriting Practice workbook for kids: Preschool writing Workbook](https://www.amazon.com/dp/1686456964) | Sujatha Lalgudi | Print books | $8.25 | 25,160 | 1,080 | 108 | 2019-08 | Yes |
-| [Handwriting Practice Paper for Kids: 100 Blank Pages of Kindergarten Writing Paper with Wi](https://www.amazon.com/dp/1914329198) | Williamson & Taylor | Print books | $6.99 | 737 | 780 | 101 | 2021-02 |  |
-| [Cursive Handwriting Workbook For Kids: Cursive for beginners workbook. Cursive letter trac](https://www.amazon.com/dp/1076038522) | Sujatha Lalgudi | Print books | $9.99 | 15,139 | 780 | 108 | 2019-06 | Yes |
-| [Tracing Letters and Numbers : 200 Practice Pages: Workbook for Preschool, Kindergarten, an](https://www.amazon.com/dp/1635785049) | Penman Ship | Print books | $9.36 | 7,280 | 660 | 201 | 2019-04 |  |
-| [Write & Erase ABC and 123: Wipe Clean Writing & Tracing Workbook Skills for Preschool Kids](https://www.amazon.com/dp/1646384245) | Rufus Downy | Print books | $7.99 | 1,056 | 570 | 22 | 2022-07 |  |
-| [Cursive Handwriting Workbook for Adults: Learn Cursive Writing for Adults (Adult Cursive H](https://www.amazon.com/dp/B087R9NHMS) | Scholdeners | Print books | $5.99 | 1,789 | 570 | 110 | 2020-04 | Yes |
-| [Cursive Workbook for Kids Ages 8-12: Handwriting Practice Book for Children - 3 in 1 Lette](https://www.amazon.com/dp/B0C91V8K7D) | Andrea Lopez | Print books | $9.99 | 731 | 510 | 112 | 2023-06 | Yes |
-| [Cursive Workbook for Kids Ages 8-12: Step-by-Step Mastery—Mastering Cursive with Enthusias](https://www.amazon.com/dp/B0D579RN72) | BrainWave Books | Print books | $11.17 | 1,129 | 480 | 164 | 2024-05 | Yes |
-| [Large ABC Letters, Number & Shape Tracing: Jumbo Tracing Book For Toddlers & Preschoolers ](https://www.amazon.com/dp/B0BK59PNS8) | Lucas & Friends by RV AppStudios | Print books | $3.99 | 1,647 | 450 | 108 | 2022-10 | Yes |
-| [Mindfulness: Line Tracing for Relaxation](https://www.amazon.com/dp/1967242291) | Vivi Tinta | Print books | $9.99 | 87 | 420 | 88 | 2026-06 |  |
+| [My First Book of Patterns Pencil Control: Patterns Practice book for kids (Pattern Writing](https://www.amazon.com/dp/9387779319) | Wonder House Books | Print books | $5.99 | 34,712 | 3,540 | 48 | 2018-04 |  |
+| [The All-in-One Print Handwriting Workbook for Kids: 145 Fun Pages to Master Writing Skills](https://www.amazon.com/dp/B0F6LDTQSR) | Khaula Mubasher | Print books | $11.14 | 1,752 | 1,590 | 152 | 2025-04 | Yes |
+| [ABC Tracing Workbook: A-Z Alphabet Letter Tracing Activities for Capital and Small Letters](https://www.amazon.com/dp/B0B8BRNGXS) | Lucas & Friends by RV AppStudios | Print books | $3.99 | 1,714 | 1,380 | 86 | 2022-08 | Yes |
+| [Carson Dellosa Grades 1-3 Beginning Traditional Cursive Handwriting Workbook, Writing Book](https://www.amazon.com/dp/1620570351) | Carson Dellosa Education | Print books | $3.99 | 5,309 | 1,230 | 32 | 2013-01 |  |
+| [Print Handwriting Practice for Kids 8-12: 250 Awesome Fun Facts about Science, Animals, an](https://www.amazon.com/dp/1632175983) | Little Bigfoot | Print books | $7.99 | 574 | 1,020 | 128 | 2025-07 |  |
+| [Handwriting Practice Paper for Kids: 100 Blank Pages of Kindergarten Writing Paper with Wi](https://www.amazon.com/dp/1914329198) | Williamson & Taylor | Print books | $6.99 | 745 | 690 | 101 | 2021-02 |  |
+| [Cursive Handwriting Workbook For Kids: Cursive for beginners workbook. Cursive letter trac](https://www.amazon.com/dp/1076038522) | Sujatha Lalgudi | Print books | $9.99 | 15,146 | 690 | 108 | 2019-06 | Yes |
+| [Cursive Handwriting Workbook for Adults: Learn Cursive Writing for Adults (Adult Cursive H](https://www.amazon.com/dp/B087R9NHMS) | Scholdeners | Print books | $5.99 | 1,794 | 540 | 110 | 2020-04 | Yes |
+| [Tracing Letters and Numbers : 200 Practice Pages: Workbook for Preschool, Kindergarten, an](https://www.amazon.com/dp/1635785049) | Penman Ship | Print books | $9.37 | 7,280 | 510 | 201 | 2019-04 |  |
+| [Cursive Workbook for Kids Ages 8-12: Handwriting Practice Book for Children - 3 in 1 Lette](https://www.amazon.com/dp/B0C91V8K7D) | Andrea Lopez | Print books | $9.99 | 735 | 510 | 112 | 2023-06 | Yes |
+| [Mindfulness: Line Tracing for Relaxation](https://www.amazon.com/dp/1967242291) | Vivi Tinta | Print books | $9.99 | 90 | 480 | 88 | 2026-06 |  |
+| [Cursive Workbook for Kids Ages 8-12: Step-by-Step Mastery—Mastering Cursive with Enthusias](https://www.amazon.com/dp/B0D579RN72) | BrainWave Books | Print books | $11.16 | 1,136 | 420 | 164 | 2024-05 | Yes |
+| [Large ABC Letters, Number & Shape Tracing: Jumbo Tracing Book For Toddlers & Preschoolers ](https://www.amazon.com/dp/B0BK59PNS8) | Lucas & Friends by RV AppStudios | Print books | $3.99 | 1,653 | 390 | 108 | 2022-10 | Yes |
+| [Cursive Handwriting Workbook for Kids: 3-in-1 Writing Practice Book to Master Letters, Wor](https://www.amazon.com/dp/1790852579) | Scholdeners | Print books | $10.99 | 6,140 | 390 | 110 | 2018-12 | Yes |
+| [My First Learn-to-Write Workbook (Wipe Clean Edition): Pen Control, Line Tracing, Letters,](https://www.amazon.com/dp/B0F642VQRJ) | Crystal Radke | Print books | $11.76 | 89,866 | 360 | 80 | 2025-12 |  |
 
 ## Sub-niches
 
-Tracing for stress relief has the highest listed opportunity score at 71. It contains 158 books, with a median of 12 reviews and a median price of $10.99. Tracing for homeschoolers scores 67 across 307 books and has a median of 28 reviews. Tracing, adults scores 66 across 338 books, with a median of 19 reviews. Christmas tracing also scores 66, but its catalog contains just 38 books and has a median of 4 reviews. Tracing for kids with special needs scores 63 across 44 books, with a median of 9 reviews. Christmas tracing and Tracing for kids with special needs have the lowest median review counts among these options. Stress relief combines the highest opportunity score with a relatively low review count.
+Tracing for stress relief has the highest listed sub-niche score at 68. It contains 147 books, with 11 median reviews and a $10.99 median price. Tracing for adults scores 66 across 342 books, with 14 median reviews and a $10.99 median price. Tracing for kids with special needs scores 62, with 36 books and 8 median reviews. Christmas tracing also scores 62, with 28 books and 5 median reviews. Tracing for seniors has 17 books, a score of 60 and just 1 median review. These segments have relatively low review barriers and identifiable audiences, though the smaller samples make their results less conclusive.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Tracing for stress relief | 158 | 12 | $10.99 | 78 | 71 |
-| Tracing for homeschoolers | 307 | 28 | $9.99 | 430 | 67 |
-| Tracing, adults | 338 | 19 | $10.99 | 194 | 66 |
-| Christmas tracing | 38 | 4 | $11.37 | 7 | 66 |
-| Tracing, ages 13-17 | 103 | 18 | $10.99 | 65 | 66 |
-| Tracing, ages 9-12 | 136 | 43 | $9.99 | 213 | 64 |
-| Tracing for parents | 121 | 18 | $9.99 | 119 | 64 |
-| Tracing for students | 303 | 35 | $9.99 | 295 | 63 |
-| Winter tracing | 26 | 2 | $11.99 | 0 | 63 |
-| Tracing for kids with special needs | 44 | 9 | $10.99 | 16 | 63 |
+| Tracing for stress relief | 147 | 11 | $10.99 | 69 | 68 |
+| Tracing for homeschoolers | 314 | 31 | $9.99 | 323 | 67 |
+| Tracing, adults | 342 | 14 | $10.99 | 173 | 66 |
+| Tracing, ages 9-12 | 128 | 46 | $9.99 | 153 | 63 |
+| Tracing for students | 306 | 35 | $9.99 | 224 | 63 |
+| Tracing for parents | 124 | 22 | $9.99 | 92 | 63 |
+| Tracing for kids with special needs | 36 | 8 | $10.99 | 11 | 62 |
+| Christmas tracing | 28 | 5 | $10.99 | 7 | 62 |
+| Tracing, ages 13-17 | 106 | 17 | $10.20 | 45 | 61 |
+| Tracing for seniors | 17 | 1 | $11.99 | 3 | 60 |
 
 ## Where these books rank
 
-The books appear across 416 categories. Handwriting accounts for 139 books with an opportunity score of 26 in one listing, and 136 books with a score of 23 in another. Calligraphy has 53 books and an opportunity score of 27, the highest category score in the supplied data. Graphology has 40 books and a score of 26, while Handwriting Analysis has 42 books and a score of 22. Reading & Writing has 45 books and a score of 18. Calligraphy and Graphology have the highest category opportunity scores in the data, though their smaller catalogs indicate more limited markets.
+The listed category opportunities include Calligraphy, with 57 books and an opportunity score of 26, and Handwriting, with 147 books and a score of 25. A second Handwriting entry contains 139 books and has a score of 18, while a third contains 43 books and also scores 18. Reading & Writing has 41 books and a score of 20. Alphabet contains 40 books and scores 18. Calligraphy has the highest opportunity score among the listed categories, while the Handwriting entries represent the largest category-level audiences.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Handwriting](https://kdptop.com/kdp/categories/handwriting-11983/) | Print books | 139 | 26 |
-| [Handwriting](https://kdptop.com/kdp/categories/handwriting-3186/) | Print books | 136 | 23 |
-| [Calligraphy](https://kdptop.com/kdp/categories/calligraphy-520996/) | Print books | 53 | 27 |
-| [Reading & Writing](https://kdptop.com/kdp/categories/reading-writing-3182/) | Print books | 45 | 18 |
-| [Handwriting Analysis](https://kdptop.com/kdp/categories/handwriting-analysis-282913/) | Print books | 42 | 22 |
-| [Graphology](https://kdptop.com/kdp/categories/graphology-12644/) | Print books | 40 | 26 |
+| [Handwriting](https://kdptop.com/kdp/categories/handwriting-11983/) | Print books | 147 | 25 |
+| [Handwriting](https://kdptop.com/kdp/categories/handwriting-3186/) | Print books | 139 | 18 |
+| [Calligraphy](https://kdptop.com/kdp/categories/calligraphy-520996/) | Print books | 57 | 26 |
+| [Handwriting](https://kdptop.com/kdp/categories/handwriting-158250011/) | Kindle eBooks | 43 | 18 |
+| [Reading & Writing](https://kdptop.com/kdp/categories/reading-writing-3182/) | Print books | 41 | 20 |
+| [Alphabet](https://kdptop.com/kdp/categories/alphabet-11972/) | Print books | 40 | 18 |
 
 ## Should you publish in this niche?
 
-The Tracing niche has a score of 70, estimated daily sales of 1050 and an indie share of 77.9%. Search demand is strongest for cursive handwriting workbook and calligraphy practice book. Review counts are relatively low across much of the market, which gives new publishers some scope to compete for visibility. Several sub-niches are worth examining, including adults, stress relief, homeschoolers and specialist educational audiences. Tracing for stress relief scores 71, while Christmas tracing has a median of just 4 reviews.
-
-The main challenge is the existing catalog of 950 books competing for broad tracing-related searches. Only 6.0% of sampled titles sell 100 or more copies monthly, and established children's handwriting books account for several of the highest estimated monthly sales figures. Publishers should also consider the market's established price range and dominant 8.5x10.98 trim size when planning a new title. The data supports developing a clearly differentiated practice-book concept, but it offers no guarantee that a new book will match the sales of established leaders.
+Tracing offers independent publishers a viable market, with a score of 68, 806 estimated daily sales and an indie share of 79.1%. Its rank of 309 among 2,125 niches places it in a competitive part of the KDP market with established commercial activity. The 97.3% KDP feasibility figure indicates that most products in the measured niche can be produced using standard KDP formats. Publishers developing a focused handwriting, cursive or adult practice book can draw on demonstrated search demand and relatively accessible review thresholds.
 
 ## Common questions
 
-### How big is the Amazon KDP tracing book market?
+### How many tracing books are on Amazon KDP?
 
-The Tracing niche contains 950 books across Best Sellers and New Releases, with estimated daily sales of 1050. Its niche score is 70, ranking 271 out of 2100 niches.
+The Tracing niche contained 962 books from November 2 to December 1, 2026, including 842 print books and 120 Kindle eBooks. The lists recorded 618 Best Sellers entries and 387 New Releases entries.
 
-### What keywords do people search for when buying tracing books?
+### How much do tracing books sell on Amazon?
 
-Cursive handwriting workbook leads the supplied search data with 57056 searches and 15525 purchases. Calligraphy practice book follows with 36453 searches and 4254 purchases. Tracing book recorded 5671 searches and 563 purchases.
+The niche recorded 806 estimated daily sales. Among sampled titles, 33 books had estimated monthly sales of 100-300 units, 11 had 300-1,000 units and 5 had 1,000 or more units.
 
-### How much should I charge for a tracing workbook on Amazon KDP?
+### What is the best price for a tracing workbook on Amazon?
 
-The median price is $9.99, with a 25th percentile of $8.50 and a 75th percentile of $12.00. The largest price bands are $8-$10, with 293 books, and $10-$13, with 298 books.
+The median price was $9.99, with P25 at $8.02 and P75 at $12.11. The largest price bands were $8-$10, containing 310 books, and $10-$13, containing 287 books.
 
-### Which tracing book sub-niches have the lowest competition?
+### Which tracing book sub-niches have the least competition?
 
-Christmas tracing has 38 books and a median of 4 reviews. Tracing for kids with special needs has 44 books and a median of 9 reviews. Tracing for stress relief has the highest sub-niche score at 71, with 158 books and a median of 12 reviews.
+Tracing for seniors had the lowest median review count at 1 across 17 books, with a niche score of 60. Christmas tracing had 5 median reviews across 28 books and a score of 62, while Tracing for kids with special needs had 8 median reviews across 36 books and a score of 62.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-11-22 whose AI classification falls in this niche: 950 books. The review, sales and price distributions use the 950 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-01 whose AI classification falls in this niche: 962 books. The review, sales and price distributions use the 978 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -179,6 +173,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v2 · 2026-12-02 · Data refreshed to 2026-12-01
 - v1 · 2026-11-23 · First published
 
 ## Download the data
@@ -192,11 +187,11 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Tracing on Amazon KDP: Market Size, Competition and Prices (November 2026). Version 1, 2026-11-23. https://kdptop.com/research/niches/tracing-kdp/
+KDPTop Research (2026). Tracing on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 2, 2026-12-02. https://kdptop.com/research/niches/tracing-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
 
 ---
 
-> Source: Tracing on Amazon KDP: Market Size, Competition and Prices (November 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/tracing-kdp/
+> Source: Tracing on Amazon KDP: Market Size, Competition and Prices (December 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/tracing-kdp/
