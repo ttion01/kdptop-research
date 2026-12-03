@@ -1,0 +1,15 @@
+measure,value,books_counted
+median_title_words,3.0,200
+with_subtitle_pct,100.0,200
+median_subtitle_words,8.0,200
+states_a_count_pct,0.0,200
+title_says_relaxing_pct,13.5,200
+model_title_pattern_topic_pct,44.0,175
+model_title_pattern_series_pct,36.0,175
+model_title_pattern_story_pct,15.4,175
+model_listing_promise_relaxing_pct,8.6,175
+model_listing_promise_funny_pct,8.6,175
+model_listing_promise_illustrated_pct,6.3,175
+model_used_for_gift_pct,12.0,175
+model_likely_buyer_self_pct,90.9,175
+model_likely_buyer_parent_pct,6.9,175
