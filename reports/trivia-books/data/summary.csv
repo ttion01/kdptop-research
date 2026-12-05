@@ -1,0 +1,20 @@
+metric,value
+search_term,trivia books
+data_month,2026-10
+monthly_searches,3512
+monthly_purchases,145
+purchase_rate_pct,4.1
+growth_mom_pct,41.56
+competing_products,27043
+titles_seen_30d,13598
+sample_books,200
+median_reviews,106
+under_50_reviews_pct,36.0
+median_monthly_units,54
+sell_100_plus_pct,22.5
+indie_share_pct,43.0
+published_last_year_pct,41.0
+median_price,12.99
+price_p25,9.99
+price_p75,14.99
+median_pages,140
