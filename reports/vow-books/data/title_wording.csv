@@ -1,0 +1,10 @@
+measure,value,books_counted
+median_title_words,4.0,200
+with_subtitle_pct,100.0,200
+median_subtitle_words,10.0,200
+states_a_count_pct,0.0,200
+model_title_pattern_topic_pct,40.0,195
+model_title_pattern_story_pct,27.7,195
+model_title_pattern_series_pct,22.1,195
+model_title_pattern_question_pct,9.2,195
+model_likely_buyer_self_pct,99.5,195
