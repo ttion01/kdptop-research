@@ -1,0 +1,10 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+dot_to_dot,,,6-8,45,32,72,9.99,59,56
+dot_to_dot,,homeschool,,12,8,50,9.99,10,52
+dot_to_dot,christmas,,,14,3,3,9.99,3,51
+dot_to_dot,winter,,,10,2,52,10.49,1,50
+dot_to_dot,,,3-5,19,12,165,9.94,21,48
+dot_to_dot,,,adult,28,23,70,9.99,18,46
+dot_to_dot,,stress_relief,,26,23,76,9.99,16,45
+dot_to_dot,,seniors,,15,13,66,9.99,6,43
+dot_to_dot,,,9-12,10,9,180,9.99,14,40

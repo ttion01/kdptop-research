@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+ya_novel,,,6-8,78,31,123,7.55,129,57
+ya_novel,,,13-17,16002,12523,180,8.99,37181,55
+ya_novel,,lgbtq,,1253,1039,82,9.39,398,55
+ya_novel,,christians,,760,616,61,10.99,274,55
+ya_novel,,grandparents,,10,5,32,13.47,4,52
+ya_novel,,students,,423,311,82,8.99,234,52
+ya_novel,,,adult,44,31,442,11.99,165,51
+ya_novel,,diverse,,938,838,117,9.99,406,49
+ya_novel,,girls,,1248,1091,184,9.66,1110,49
+ya_novel,,women,,18,16,54,9.99,17,46

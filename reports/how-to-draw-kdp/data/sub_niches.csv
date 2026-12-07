@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+drawing_howto,,,6-8,327,235,52,9.99,3592,66
+drawing_howto,,students,,218,168,64,12.58,489,64
+drawing_howto,christmas,,,40,22,42,10.49,173,64
+drawing_howto,,,13-17,164,140,44,10.99,656,63
+drawing_howto,,girls,,107,92,25,10.9,228,62
+drawing_howto,winter,,,20,7,42,11.49,9,61
+drawing_howto,,boys,,63,53,54,9.99,329,60
+drawing_howto,,,adult,850,668,111,11.99,693,59
+drawing_howto,,,9-12,430,355,62,9.99,1194,59
+drawing_howto,,homeschool,,46,24,109,10.99,47,55

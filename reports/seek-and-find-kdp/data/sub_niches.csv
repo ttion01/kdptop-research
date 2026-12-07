@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+hidden_pictures,winter,,,45,21,7,11.99,428,73
+hidden_pictures,,seniors,,56,29,14,12.99,30,70
+hidden_pictures,,stress_relief,,59,35,18,11.99,43,68
+hidden_pictures,,,adult,127,85,28,11.99,156,66
+hidden_pictures,,dementia,,22,10,20,13.99,8,66
+hidden_pictures,christmas,,,95,48,16,11.95,630,65
+hidden_pictures,,parents,,54,31,25,12.43,179,62
+hidden_pictures,,,6-8,228,144,67,9.99,1496,59
+hidden_pictures,,teachers,,29,11,11,7.43,76,56
+hidden_pictures,,,9-12,46,37,85,11.46,3382,56

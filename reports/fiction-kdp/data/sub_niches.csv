@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+fiction_novel,,seniors,,330,185,28,9.99,1553,74
+fiction_novel,,men,,550,313,41,4.99,1059,73
+fiction_novel,,lgbtq,,5412,3261,86,4.99,13526,72
+fiction_novel,,dads,,526,368,100,3.99,2167,71
+fiction_novel,,diverse,,1416,871,110,9.99,2656,69
+fiction_novel,,moms,,319,174,82,5.99,1041,69
+fiction_novel,,,0-2,194,105,157,3.99,1470,69
+fiction_novel,,couples,,2584,1644,140,4.99,11140,68
+fiction_novel,thanksgiving,,,114,47,36,3.99,512,68
+fiction_novel,christmas,,,4023,2385,94,4.99,47026,67
