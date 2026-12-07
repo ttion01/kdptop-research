@@ -126,6 +126,7 @@ Data reports on the Amazon KDP book market: monthly market reports, niche and se
 
 | Week | English | 中文 |
 |---|---|---|
+| 2026-W50 | [Amazon KDP Week 50: 20,261 New Best Sellers](weekly/2026-W50.md) |  |
 | 2026-W49 | [Amazon KDP Week 49: 20,275 New Best Sellers](weekly/2026-W49.md) | [2026年第49周KDP市场周报：19,242本新书冲进畅销榜](weekly/2026-W49.zh.md) |
 | 2026-W48 | [Amazon KDP Breakouts in 2026-W48: 20,773 New Books](weekly/2026-W48.md) | [2026-W48 KDP 周报：23506 本新书冲进畅销榜](weekly/2026-W48.zh.md) |
 | 2026-W47 | [Amazon KDP Week 47: 24,353 New Best Sellers Break Through](weekly/2026-W47.md) | [2026-W47 KDP市场周报：21253本新书冲进畅销榜](weekly/2026-W47.zh.md) |
