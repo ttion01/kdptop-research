@@ -1,0 +1,20 @@
+metric,value
+search_term,search and find books
+data_month,
+monthly_searches,5283
+monthly_purchases,187
+purchase_rate_pct,3.5
+growth_mom_pct,
+competing_products,19352
+titles_seen_30d,13612
+sample_books,200
+median_reviews,116
+under_50_reviews_pct,36.5
+median_monthly_units,87
+sell_100_plus_pct,45.0
+indie_share_pct,30.5
+published_last_year_pct,32.5
+median_price,11.63
+price_p25,7.99
+price_p75,13.99
+median_pages,82
