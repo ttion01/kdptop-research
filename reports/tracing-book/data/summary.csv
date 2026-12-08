@@ -1,0 +1,20 @@
+metric,value
+search_term,tracing book
+data_month,2026-10
+monthly_searches,5671
+monthly_purchases,563
+purchase_rate_pct,9.9
+growth_mom_pct,1.05
+competing_products,14142
+titles_seen_30d,19242
+sample_books,200
+median_reviews,18
+under_50_reviews_pct,64.0
+median_monthly_units,18
+sell_100_plus_pct,10.0
+indie_share_pct,78.5
+published_last_year_pct,55.5
+median_price,9.99
+price_p25,9.68
+price_p75,12.31
+median_pages,84
