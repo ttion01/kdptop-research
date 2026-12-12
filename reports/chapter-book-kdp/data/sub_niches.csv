@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+chapter_book,,parents,,60,23,28,11.99,40,65
+chapter_book,christmas,,,351,167,28,7.99,554,62
+chapter_book,,grandparents,,65,39,16,9.99,41,59
+chapter_book,,students,,254,181,44,9.99,821,59
+chapter_book,,christians,,617,448,66,9.99,454,58
+chapter_book,,,9-12,3856,2705,80,7.99,5196,57
+chapter_book,,,6-8,3264,2301,113,6.5,5978,54
+chapter_book,,girls,,1020,838,97,6.99,1121,50
+chapter_book,,special_needs,,98,75,22,9.99,68,50
+chapter_book,winter,,,112,73,90,6.99,182,49

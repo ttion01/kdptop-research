@@ -1,0 +1,7 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+maze,,,6-8,53,35,49,9.99,93,56
+maze,christmas,,,11,6,12,9.99,5,55
+maze,,,3-5,12,7,60,9.99,6,50
+maze,,,9-12,24,16,45,9.99,28,45
+maze,,,adult,16,13,44,9.99,12,44
+maze,,homeschool,,10,8,20,9.99,5,44
