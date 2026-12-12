@@ -1,166 +1,181 @@
-# 冬季成人涂色书 KDP 细分市场报告：规模、竞争和定价（2026 年 11 月）
+# 冬季成人涂色书 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）
 
 > 来源：KDPTop 研究报告，KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/winter-adult-coloring-kdp/
 
-English: [README.md](README.md) · 版本 2 (2026-11-09) · [方法说明](../../methodology.md)
+English: [README.md](README.md) · 版本 3 (2026-12-12) · [方法说明](../../methodology.md)
 
-**数据区间**: 2026年10月27日 至 2026年11月8日  
-**样本**: 亚马逊美国站榜单上这个细分的 240 本书
+**数据区间**: 2026年11月12日 至 2026年12月11日  
+**样本**: 亚马逊美国站榜单上这个细分的 430 本书
 
-冬季成人涂色书在亚马逊美国站共有240本在售及新品榜图书，细分评分76分，在1612个细分中排名第8。日均估算销量223本，独立出版占比85.3%，评论门槛较低，需求旺季在1月。
+冬季成人涂色书在亚马逊美国站共有430本在售及新品榜图书，细分评分79分，在2217个细分市场中排名第7。估算日销量324本，独立出版占比87.7%。榜单图书评论数较少，进入市场的评论门槛不高。1月是需求旺季。
 
 | 榜单上的书 | 评论数中位数 | 细分评分排名 |
 |---|---|---|
-| **240** | **10** | **8/1612** |
+| **430** | **5** | **7/2217** |
 
 ## 核心结论
 
-1. 截至2026年11月8日，冬季成人涂色书在亚马逊美国站当前畅销榜和新品榜共有240本书，日均估算销量223本，在1612个细分中排名第8，细分评分76分。
-2. 截至2026年11月8日，冬季成人涂色书样本的评论数中位数为1条，评论少于50条的书占86.1%，独立出版占比86.5%，过去一年出版的新书占71.7%。
-3. 截至2026年11月8日，冬季成人涂色书中月销100本以上的书分布在两个销量区间：100–300本有7本，300–1,000本有1本。部分低评论数量的书已经进入较高销量区间。
-4. 冬季成人涂色书的价格中位数为$9.99，P25为$8.79，P75为$9.99，页数中位数为104页。主流开本为8.5x10.98和8.5x8.5。
-5. 冬季成人涂色书的旺季在1月，建议上架时间为10月至11月。当前数据日期为2026年11月8日，距离旺季还有2个月，已经完成制作的作者可以尽快安排上架。
+1. 截至2026年12月11日，冬季成人涂色书在亚马逊美国站共有430本榜单图书，估算日销量324本，在2217个细分市场中排名第7，细分评分79分。
+2. 截至2026年12月11日，关键词 cozy winter coloring book 月搜索量为5281次，是给定搜索词中搜索量最高的词；winter adult coloring book 搜索量为1277次。
+3. 截至2026年12月11日，榜单图书评论数中位数为5条，336本图书少于10条评论，89.3%的样本少于50条评论，整体评论门槛较低。
+4. 截至2026年12月11日，冬季成人涂色书独立出版占比为87.7%，过去一年出版的图书占78.8%，月销100本以上的图书占5.4%。
+5. 截至2026年12月11日，冬季成人涂色书价格中位数为$9.99，页数中位数为100页。1月是需求旺季，建议在10月至11月上架。
 
 ## 市场有多大
 
-亚马逊美国站冬季成人涂色书细分共有240本书，其中当前畅销榜144本、新品榜146本，榜单统计涉及142个类目。日均估算销量为223本，需求涉及 winter、christmas、cozy、holiday、animals、snow、santa 和 relaxation 等主题。细分评分76分，在1612个细分中排名第8，市场评分处于较高水平。
+2026年11月12日至12月11日，亚马逊美国站冬季成人涂色书细分共有430本榜单图书，其中纸书426本、Kindle电子书4本。估算日销量324本，细分评分79分，在2217个细分市场中排名第7。市场有一定销售规模，但销量分布较集中，细分总销量不能直接作为单本新书的销售预期。
 
-样本中有237本纸质书、3本 Kindle 电子书，纸质书占绝大多数。有销量记录的232本书，月销量中位数为9本。这个细分有一定整体需求，但销量主要集中在少数图书上，头部作品的表现不能直接作为普通新书的销量预期。
+样本月销中位数为7本，大多数图书的实际销售规模有限。出版人需要结合具体主题与搜索词判断需求，细分排名本身不足以说明单本图书的销售潜力。
 
-![畅销榜上的书（每天）](https://kdptop.com/research/img/winter-adult-coloring-kdp/20261109042834/history-zh.webp)
+![畅销榜上的书（每天）](https://kdptop.com/research/img/winter-adult-coloring-kdp/20261212093432/history-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 榜单上的书 | 240 |
-| 其中在畅销榜 | 144 |
-| 其中在新品榜 | 146 |
-| 上榜类目数 | 142 |
-| 畅销榜上的书估算日销合计 | 223 |
-| 近 180 天出版且上畅销榜 | 51 |
-| 细分评分（0-100） | 76 |
-| 评分排名 | 8 / 1612 |
+| 榜单上的书 | 430 |
+| 其中在畅销榜 | 171 |
+| 其中在新品榜 | 319 |
+| 上榜类目数 | 226 |
+| 畅销榜上的书估算日销合计 | 324 |
+| 近 180 天出版且上畅销榜 | 76 |
+| 细分评分（0-100） | 79 |
+| 评分排名 | 7 / 2217 |
 
 ## 搜索需求和时机
 
-主要搜索词为 winter adult coloring book，但搜索词数据列表为空，没有可引用的亚马逊月搜索量或搜索趋势数字，目前无法确认具体搜索规模。季节数据显示，需求旺季在1月，建议在10月至11月上架，提前2个月进入市场。2026年11月8日已经进入建议上架窗口，准备进入这一市场的作者需要核对制作进度，确保有时间在旺季前完成上架并积累排名和评论。
+给定搜索词中，cozy winter coloring book 月搜索量为5281次、购买量43次；winter adult coloring book 搜索量1277次、购买量14次；coloring book winter 搜索量740次、购买量8次。主搜索词为 winter adult coloring book。
+
+1月是数据中显示的旺季，建议在10月至11月上架，为需求高峰前的排名积累和评论增长留出时间。当前数据截至2026年12月11日，已经进入旺季前段。若安排下一轮完整上架周期，需要提前规划制作和出版进度。
+
+| 搜索词 | 月搜索量 | 月购买量 | 搜索结果数 | 平均价格 |
+|---|---|---|---|---|
+| cozy winter coloring book | 5,281 | 43 | 5,312 | $9.99 |
+| winter adult coloring book | 1,277 | 14 | 6,403 | $9.99 |
+| coloring book winter | 740 | 8 | 11,092 | $9.99 |
+| adult coloring book winter | 263 | 2 | 6,853 | $7.99 |
+| winter cozy coloring book | 140 | 1 | 32,325 | $9.99 |
 
 ## 竞争和评论门槛
 
-样本包含237本纸书和3本 Kindle 电子书。评论数中位数为1条，评论少于10条的有170本，10–50条的有34本，50–100条的有9本，100–500条的有16本，500条及以上的有8本。评论少于50条的书占86.1%，整体评论门槛较低。月销少于30本的有191本，30–100本的有33本，100–300本的有7本，300–1,000本的有1本，1,000本及以上的没有书。
+榜单图书的评论数整体较低。430本样本中，336本少于10条评论，48本有10至50条评论，12本有50至100条评论，25本有100至500条评论，9本有500条及以上评论。样本中89.3%的图书少于50条评论，评论数中位数为1条；细分统计的评论数中位数为5条。这两个中位数采用不同统计口径，判断竞争情况时需要区分。
 
-独立出版占比为86.5%，过去一年出版的新书占71.7%。目前的供给主要来自自出版作者，榜单也在持续接收新书。不过，月销100本以上的书只有8本，低评论数量并不能直接转化为销量。新书需要在主题、画面风格和关键词定位上与现有作品拉开区别。
+样本中月销100本以上的图书占5.4%。独立出版占比为87.4%，细分统计为87.7%；过去一年出版的图书占78.8%，说明近期有较多新书进入市场。当前竞争的主要难点是获得持续销量，市场并未被少数老牌出版商完全占据。
 
-![评论数分布](https://kdptop.com/research/img/winter-adult-coloring-kdp/20261109042834/reviews-zh.webp)
+![评论数分布](https://kdptop.com/research/img/winter-adult-coloring-kdp/20261212093432/reviews-zh.webp)
 
-![估算月销量分布](https://kdptop.com/research/img/winter-adult-coloring-kdp/20261109042834/units-zh.webp)
+![估算月销量分布](https://kdptop.com/research/img/winter-adult-coloring-kdp/20261212093432/units-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 评论数中位数 | 1 |
-| 少于 50 条评论的书 | 86.1% |
-| 估算月销中位数 | 9 |
-| 估算月销 100 本以上的书 | 3.4% |
-| 独立出版占比 | 86.5% |
-| 近 12 个月出版的书 | 71.7% |
+| 少于 50 条评论的书 | 89.3% |
+| 估算月销中位数 | 7 |
+| 估算月销 100 本以上的书 | 5.4% |
+| 独立出版占比 | 87.4% |
+| 近 12 个月出版的书 | 78.8% |
 
 ## 定价、页数和开本
 
-价格主要集中在$8–$10区间，共124本；$5–$8区间有51本，$10–$13区间有43本。价格中位数为$9.99，P25为$8.79，P75为$9.99。样本页数中位数为104页。最常见的开本是8.5x10.98，共89本，其次是8.5x8.5，共74本。定价可以参考$9.99，同时核算实际页数和印刷成本。单纯降低价格会压缩利润，未必能带来竞争优势。
+样本价格主要集中在$8-$10区间，共236本；$10-$13区间有95本，$5-$8区间有54本。价格中位数为$9.99，P25为$9.99，P75为$10.99。页数中位数为100页。
 
-![价格分布](https://kdptop.com/research/img/winter-adult-coloring-kdp/20261109042834/prices-zh.webp)
+8.5x10.98是最常见的开本，有246本采用；8.5x8.5有134本。现有数据可以将$9.99作为定价参考，但这一价位的图书较多，内容和主题需要体现出明确差异。
+
+![价格分布](https://kdptop.com/research/img/winter-adult-coloring-kdp/20261212093432/prices-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 价格中位数 | $9.99 |
-| 价格区间（P25-P75） | $8.79-$9.99 |
-| 页数中位数 | 104 |
-| 常见开本 1 | 8.5x10.98 in (89) |
-| 常见开本 2 | 8.5x8.5 in (74) |
-| 常见开本 3 | 8.27x10.98 in (2) |
+| 价格区间（P25-P75） | $9.99-$10.99 |
+| 页数中位数 | 100 |
+| 常见开本 1 | 8.5x10.98 in (246) |
+| 常见开本 2 | 8.5x8.5 in (134) |
+| 常见开本 3 | 8.27x8.27 in (5) |
 
 ## 卖得最好的书
 
-头部图书的月销估算值呈现出明显差距。榜单前十中，New 2026 Christmas Adult Coloring Book: 50 Simple Christmas-Themed Large Print Coloring Pages for Adults and Seniors | Cozy Winter Holiday Designs for Relaxation 月销估算510本，评论33条，定价$7.99，102页；Cozy Winter: Cute & Comfy Coloring Book 月销估算255本，评论316条，定价$7.99，119页。Little Advent: Kawaii Christmas Coloring Book: Cute Winter Coloring Pages with Fox, Bunny, Hedgehos, Otter, Bear, Cat, Dog and More (Sweet & Kitsch) 只有2条评论，月销估算123本，67页，出版日期为2026-10-31。
+头部图书的估算月销量在246本到1560本之间，售价主要集中在$7.99和$9.99。Cozy Season: Coloring Book for Adults and Kids (Cozy Spaces Coloring) 估算月销1560本，评论146条，96页，售价$9.99；Large Print Christmas Coloring Book for Adults: Over 50 Simple, Easy, and Fun Christmas Holiday Coloring Pages for Adults and Seniors with Large Designs for Stress Relief and Relaxation 估算月销510本，评论474条，105页，售价$9.99；New 2026 Christmas Adult Coloring Book: 50 Simple Christmas-Themed Large Print Coloring Pages for Adults and Seniors | Cozy Winter Holiday Designs for Relaxation 估算月销360本，评论96条，102页，售价$7.99。
 
-榜单中多本书的页数集中在102至106页之间，价格在$5.75至$9.99之间。题材主要包括 Christmas、Cozy、Winter、Large Print 和动物角色。Little Advent 的数据表明，评论只有2条的新书也能取得一定销量。不过，这些销量均为根据销售排名估算，并非实际销售记录。
+头部图书页数从80页到214页不等，内容主要围绕 Christmas、Cozy、Winter、Large Print 和简单涂色设计展开。榜单中既有独立出版畅销书，也有非独立出版畅销书，现有数据无法将头部销量归因于某一种出版方式。
 
 | 书名 | 作者 | 店铺 | 价格 | 评论 | 估算月销 | 页数 | 出版 | 独立出版 |
 |---|---|---|---|---|---|---|---|---|
-| [New 2026 Christmas Adult Coloring Book: 50 Simple Christmas-Themed Large Print Coloring Pa](https://www.amazon.com/dp/B0HGYGSF3V) | Ellery  J. Wallaker | 纸书 | $7.99 | 33 | 510 | 102 | 2026-08 | 是 |
-| [Cozy Winter: Cute & Comfy Coloring Book](https://www.amazon.com/dp/1964113172) | Amelia Green | 纸书 | $7.99 | 316 | 255 | 119 | 2024-12 |  |
-| [Cozy Christmas Coloring Book: Filled With Charming Holiday Scenes, Cozy Winter Moments And](https://www.amazon.com/dp/B0H4YBD9KZ) | Audrey Jemma | 纸书 | $5.75 | 31 | 192 | 106 | 2026-06 | 是 |
-| [Johanna's Christmas: A Festive Coloring Book for Adults](https://www.amazon.com/dp/0143129309) | Johanna Basford | 纸书 | $10.48 | 5,794 | 138 | 80 | 2016-10 |  |
-| [Little Advent: Kawaii Christmas Coloring Book: Cute Winter Coloring Pages with Fox, Bunny,](https://www.amazon.com/dp/B0HP2BV4W6) | Miss Kitsch | 纸书 | $9.99 | 2 | 123 | 67 | 2026-10 | 是 |
-| [Christmas Adult Coloring Book: Featuring 50 Simple Winter and Christmas-Themed Designs for](https://www.amazon.com/dp/B0HJ9CMLNW) | Sumana Press | 纸书 | $5.75 | 13 | 114 | 106 | 2026-09 | 是 |
-| [The Bloomfolk Winter Wonders: Cozy Christmas and Hygge Winter Coloring Book for Adults and](https://www.amazon.com/dp/B0HMP9GNJH) | Oda Agda Publishing | 纸书 | $9.99 | 2 | 105 | - | - | 是 |
-| [Winter Color By Number Coloring Book: Large Print Winter Christmas Season Coloring For Adu](https://www.amazon.com/dp/B0DGT4L7NQ) | Ivy Rivers | 纸书 | $9.99 | 207 | 102 | 63 | 2024-09 | 是 |
-| [Calming Christmas Coloring Book for Adults: Large Print Pages for Adults & Seniors \| Beaut](https://www.amazon.com/dp/1998241017) | Relax and Color | 纸书 | $19.60 | 315 | 93 | 105 | 2023-10 |  |
-| [Monochrome Christmas Coloring Book: 50 Cozy & Festive Christmas Designs with Snowy Village](https://www.amazon.com/dp/B0HJHSSWVX) | Book2bees house | 纸书 | $5.99 | 10 | 78 | 105 | 2026-09 | 是 |
-| [Christmas Bold and Easy Coloring Book: Simple, Cute and Cozy Large Print Designs for Adult](https://www.amazon.com/dp/1997873060) | BJB Publishing | 纸书 | $5.99 | 59 | 63 | 108 | 2025-10 |  |
-| [Cozy Girl Winter Coloring Book: Bold and Easy Hygge Inspired Designs for Adults & Teens. S](https://www.amazon.com/dp/B0DQGWWWR5) | Jeanett Veronica | 纸书 | $9.99 | 160 | 63 | 102 | 2024-12 | 是 |
-| [Cozy Girl Holidays: Christmas Inspired Coloring Book for Adults & Teens, With Easy Hygge I](https://www.amazon.com/dp/B0H7JPGQPD) | Jeanett Veronica | 纸书 | $9.99 | 4 | 60 | 84 | 2026-07 | 是 |
-| [Christmas 100 Page Color by Number Coloring Book: Large Print Christmas Color by Number Ad](https://www.amazon.com/dp/B0H5DLY9KT) | Orvexa Lab | 纸书 | $6.92 | 3 | 57 | 113 | 2026-06 | 是 |
-| [Mythographic Color and Discover: Christmas Tales: An Artist’s Coloring Book of Yuletide Cl](https://www.amazon.com/dp/1250444497) | Weronika Kolinska | 纸书 | $15.98 | 8 | 51 | 96 | 2026-10 |  |
+| [Cozy Season: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0GJBW5XX4) | Coco Wyo | 纸书 | $9.99 | 146 | 1,560 | 96 | 2026-09 |  |
+| [Large Print Christmas Coloring Book for Adults: Over 50 Simple, Easy, and Fun Christmas Ho](https://www.amazon.com/dp/B0DM1MPVXP) | Janelle Meadows | 纸书 | $9.99 | 474 | 510 | 105 | 2024-11 | 是 |
+| [Cozy Winter: Cute & Comfy Coloring Book](https://www.amazon.com/dp/1964113172) | Amelia Green | 纸书 | $7.99 | 372 | 510 | 119 | 2024-12 |  |
+| [New 2026 Christmas Adult Coloring Book: 50 Simple Christmas-Themed Large Print Coloring Pa](https://www.amazon.com/dp/B0HGYGSF3V) | Ellery  J. Wallaker | 纸书 | $7.99 | 96 | 360 | 102 | 2026-08 | 是 |
+| [Advent Calendar Vol. 2 Christmas Coloring Book: 25 Bold and Easy Holiday Designs for Relax](https://www.amazon.com/dp/B0FQP7BHWQ) | Jeanett Veronica | 纸书 | $9.99 | 111 | 330 | 90 | 2025-09 | 是 |
+| [Cozy Girl Winter Coloring Book: Bold and Easy Hygge Inspired Designs for Adults & Teens. S](https://www.amazon.com/dp/B0DQGWWWR5) | Jeanett Veronica | 纸书 | $9.99 | 168 | 300 | 102 | 2024-12 | 是 |
+| [Cozy Christmas Coloring Book: Filled With Charming Holiday Scenes, Cozy Winter Moments And](https://www.amazon.com/dp/B0H4YBD9KZ) | Audrey Jemma | 纸书 | $7.99 | 95 | 294 | 106 | 2026-06 | 是 |
+| [Christmas Adult Coloring Book: Featuring 50 Simple Winter and Christmas-Themed Designs for](https://www.amazon.com/dp/B0HJ9CMLNW) | Sumana Press | 纸书 | $7.88 | 49 | 288 | 106 | 2026-09 | 是 |
+| [101 Monochrome Color by Number Christmas Mysteries: One Color Coding Pixel Grid Puzzle Boo](https://www.amazon.com/dp/B0HJNP2RLF) | Alan Parker | 纸书 | $9.99 | 17 | 279 | 214 | 2026-09 | 是 |
+| [Johanna's Christmas: A Festive Coloring Book for Adults](https://www.amazon.com/dp/0143129309) | Johanna Basford | 纸书 | $15 | 5,806 | 246 | 80 | 2016-10 |  |
+| [Advent Calendar Vol. 3 Christmas Coloring Book: 25 Bold and Easy Holiday Designs for Relax](https://www.amazon.com/dp/B0HJ91DXPJ) | Jeanett Veronica | 纸书 | $9.99 | 16 | 234 | 80 | 2026-09 | 是 |
+| [Cozy Moments to Calm Your Heart: Devotional Adult Coloring Book (77 Daily Devotions and Co](https://www.amazon.com/dp/B0CZSG5R55) | DaySpring | 纸书 | $11.49 | 203 | 201 | 160 | 2024-10 |  |
+| [Color by Number Advent Calendar Mysteries: A Christmas Coloring Book for Adults, 24 Days t](https://www.amazon.com/dp/B0HN291STR) | Pixelcolorist Books | 纸书 | $12.99 | 55 | 192 | 117 | 2026-10 |  |
+| [Christmas Adult Coloring Book Calming & Relaxing: 50+ Stunning Pages to Color for Adults, ](https://www.amazon.com/dp/B0HMSKGDH3) | Lenora Black | 纸书 | $12.99 | 49 | 171 | 114 | 2026-10 | 是 |
+| [Christmas Bold and Easy Coloring Book: Simple, Cute and Cozy Large Print Designs for Adult](https://www.amazon.com/dp/1997873060) | BJB Publishing | 纸书 | $7.99 | 66 | 168 | 108 | 2025-10 |  |
 
 ## 可以细分的方向
 
-各细分方向的数据有所不同。冬季成人涂色书（解压 / 焦虑）评分75分，包含212本书，评论数中位数10条，价格中位数$9.99；冬季成人涂色书（成人）评分74分，包含159本书，评论数中位数12条。冬季成人涂色书（13–17 岁 青少年）评分72分，包含78本书，评论数中位数6条，评分较高，评论门槛也较低。冬季成人涂色书（女性）有42本，评分67分，评论数中位数6条。冬季成人涂色书（女孩）有15本，评分60分，评论数中位数6条。
+冬季成人涂色书（解压 / 焦虑）有386本图书，评论数中位数5条，评分79分；冬季成人涂色书（成人）有329本，评论数中位数5条，评分78分。这两个方向评分较高，但现有图书数量也较多。
 
-从评分和评论数看，青少年方向可以优先研究；解压和焦虑方向已有212本书，现有书目基础更大。选择方向时还需要考虑具体题材和内容设计能否与现有作品区分。
+冬季成人涂色书（女性）有105本，评论数中位数3条，评分72分；冬季成人涂色书（女孩）有28本，评论数中位数2条，评分64分。女性和女孩方向的评论门槛更低，其中女性方向评分更高。冬季成人涂色书（男性）只有11本，评分56分，样本规模有限，相关判断需要谨慎。
 
 | 细分 | 榜单上的书 | 评论中位数 | 价格中位数 | 估算日销 | 评分 |
 |---|---|---|---|---|---|
-| 冬季成人涂色书（解压 / 焦虑） | 212 | 10 | $9.99 | 174 | 75 |
-| 冬季成人涂色书（成人） | 159 | 12 | $9.99 | 156 | 74 |
-| 冬季成人涂色书（13-17 岁 青少年） | 78 | 6 | $9.99 | 65 | 72 |
-| 冬季成人涂色书（女性） | 42 | 6 | $9.99 | 31 | 67 |
-| 冬季成人涂色书（老年人） | 30 | 16 | $7.88 | 70 | 66 |
-| 冬季成人涂色书（女孩） | 15 | 6 | $9.99 | 12 | 60 |
+| 冬季成人涂色书（解压 / 焦虑） | 386 | 5 | $9.99 | 320 | 79 |
+| 冬季成人涂色书（成人） | 329 | 5 | $9.99 | 268 | 78 |
+| 冬季成人涂色书（女性） | 105 | 3 | $9.99 | 54 | 72 |
+| 冬季成人涂色书（13-17 岁 青少年） | 93 | 7 | $9.99 | 55 | 72 |
+| 冬季成人涂色书（老年人） | 58 | 9 | $9.99 | 71 | 70 |
+| 冬季成人涂色书（女孩） | 28 | 2 | $9.99 | 10 | 64 |
+| 冬季成人涂色书（男性） | 11 | 7 | $9.99 | 0 | 56 |
 
 ## 这些书在哪些类目上榜
 
-图书主要分布在宗教与励志、成人涂色书、花卉与风景、艺术和动物等类目。宗教与励志有43本，机会分36；成人涂色书有23本，机会分24；未显示类目名称的记录有22本，机会分41；花卉与风景有17本，机会分30；艺术有17本，机会分32；动物有16本，机会分31。
+榜单图书分布在226个类目中。宗教与励志有60本，机会分32；季节主题有43本，机会分39；花卉与风景有24本，机会分28；马赛克艺术有24本，机会分36；油画有21本，机会分32；城市与建筑有20本，机会分31。
 
-未显示名称的类目机会分最高，但由于缺少具体类目名称，不能直接用这个结果确定上架分类。成人涂色书的书目相对集中，机会分为24。出版人还可以研究花卉与风景、动物等相邻类目的分类空间。
+季节主题的机会分最高，马赛克艺术排在其后。宗教与励志的图书数量最多，但机会分只有32，图书数量多并不代表更容易进入。出版人可以优先考察季节主题和马赛克艺术，再结合具体搜索词验证需求。
 
 | 类目 | 店铺 | 细分里的书 | 机会分 |
 |---|---|---|---|
-| [宗教与励志](https://kdptop.com/zh/kdp/categories/religious-inspirational-14279732011/) | 纸书 | 43 | 36 |
-| [成人涂色书](https://kdptop.com/zh/kdp/categories/coloring-books-for-grown-ups-11357541011/) | 纸书 | 23 | 24 |
-| [Seasonal](https://kdptop.com/zh/kdp/categories/seasonal-5175/) | 纸书 | 22 | 41 |
-| [花卉与风景](https://kdptop.com/zh/kdp/categories/flowers-landscapes-14279719011/) | 纸书 | 17 | 30 |
-| [艺术](https://kdptop.com/zh/kdp/categories/art-8298104011/) | 纸书 | 17 | 32 |
-| [动物](https://kdptop.com/zh/kdp/categories/animals-14279703011/) | 纸书 | 16 | 31 |
+| [宗教与励志](https://kdptop.com/zh/kdp/categories/religious-inspirational-14279732011/) | 纸书 | 60 | 32 |
+| [季节主题](https://kdptop.com/zh/kdp/categories/seasonal-5175/) | 纸书 | 43 | 39 |
+| [花卉与风景](https://kdptop.com/zh/kdp/categories/flowers-landscapes-14279719011/) | 纸书 | 24 | 28 |
+| [马赛克艺术](https://kdptop.com/zh/kdp/categories/mosaic-1869/) | 纸书 | 24 | 36 |
+| [油画](https://kdptop.com/zh/kdp/categories/painting-8298111011/) | 纸书 | 21 | 32 |
+| [城市与建筑](https://kdptop.com/zh/kdp/categories/cities-architecture-14279705011/) | 纸书 | 20 | 31 |
 
 ## 值不值得做
 
-冬季成人涂色书的细分评分为76分，在1612个细分中排名第8，日均估算销量223本，独立出版占比85.3%。评论数中位数较低，新书占比达到71.7%，自出版作者仍有进入市场的空间。这个细分适合能够较快完成纸质涂色书制作、熟悉节日视觉主题，并能针对成人、青少年或解压需求设计内容的出版人。青少年方向评分72分、评论数中位数6条，可以作为进一步研究的具体切入点。
+冬季成人涂色书的细分评分为79分，在2217个细分市场中排名第7，独立出版占比87.7%，评论数中位数5条，过去一年出版的图书占78.8%。目前仍有独立出版作者进入市场的空间，适合能够制作原创插画、围绕明确人群或使用场景设计内容，并提前安排节日出版周期的作者。
 
-主要风险在于销量分布不均。样本中月销少于30本的有191本，月销100–300本的有7本，300–1,000本的有1本。搜索量数据缺失，无法确认关键词的实际搜索规模。市场以纸书为主，价格中位数$9.99，页数中位数104页，定价时需要核算印刷成本。
+女性方向有105本图书、评论中位数3条、评分72分，可以作为比泛冬季主题更具体的切入方向。解压 / 焦虑方向评分79分，但已有386本图书，直接竞争更充分。
 
-旺季在1月，建议上架时间为10月至11月。对于2026年11月才开始制作的项目，需要评估能否在旺季前完成制作和上架，并留出积累排名的时间。如果制作周期较长，赶上本轮旺季会有一定压力。
+销售分布不均是这个细分市场的主要风险。样本月销中位数只有7本，月销100本以上的图书占5.4%。细分估算日销量324本，并不意味着新书能够获得相应销量。价格中位数为$9.99，主流产品集中在相近价位，现有数据不足以支持单纯增加页数或更换封面就能提高销量的判断。
+
+1月是旺季，建议在10月至11月上架。如果错过当前周期，应根据下一轮旺季倒排制作和出版时间。这个市场适合有原创内容生产能力、能够接受单本销量不确定性，并愿意提前规划季节性产品的KDP作者。对于只打算低成本批量上架、希望快速获得稳定销量的出版方式，现有数据并不支持这样的预期。
 
 ## 常见问题
 
-### 冬季成人涂色书在亚马逊上有多大市场？
+### 冬季成人涂色书在亚马逊美国站有多大市场？
 
-截至2026年11月8日，亚马逊美国站榜单共有240本相关图书，日均估算销量223本。在1612个细分中排名第8，细分评分为76分。
+截至2026年12月11日，榜单共有430本图书，估算日销量324本，在2217个细分市场中排名第7，细分评分79分。样本月销中位数为7本，细分总销量不能直接作为单本图书的销售预期。
 
-### 冬季成人涂色书需要多少评论才能竞争？
+### 冬季成人涂色书有哪些值得使用的亚马逊搜索关键词？
 
-样本评论数中位数为1条，评论少于50条的书占86.1%。榜单中有一本书只有33条评论，月销估算达到510本，说明较低的评论数量并不妨碍部分新书取得较高销量。
+cozy winter coloring book 月搜索量为5281次，winter adult coloring book 为1277次，coloring book winter 为740次。主搜索词是 winter adult coloring book。cozy winter coloring book 的搜索量更高，也值得作为重点研究的关键词。
 
-### 冬季成人涂色书定价多少比较合适？
+### 冬季成人涂色书需要多少评论才能参与竞争？
 
-样本价格中位数为$9.99，P25为$8.79，P75为$9.99。$8–$10区间有124本书，是样本中最集中的价格区间。页数中位数为104页，定价时还需要考虑印刷成本。
+榜单评论数中位数为5条，336本图书少于10条评论，89.3%的样本少于50条评论。进入榜单的评论门槛相对较低，但月销100本以上的图书仅占5.4%，获得曝光并维持稳定销量仍有难度。
 
-### 冬季成人涂色书什么时候上架最好？
+### 冬季成人涂色书什么时候上架，定价多少合适？
 
-旺季在1月，建议上架窗口为10月至11月，提前2个月安排制作和上架。对于2026年1月的旺季，对应的上架窗口已经过去；准备下一轮旺季的作者应提前安排制作和上架。
+1月是旺季，建议在10月至11月上架。价格中位数为$9.99，P25为$9.99，P75为$10.99，页数中位数为100页。初始定价可以参考$9.99。
 
 ## 方法与局限
 
-细分里的书是 2026-11-08 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 240 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 237 本计算；销量是根据销售排名估算的。
+细分里的书是 2026-12-11 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 430 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 430 本计算；销量是根据销售排名估算的。
 
 榜单数据来自 KDPTop 每天对亚马逊美国站全部图书和 Kindle 类目畅销榜、新品榜的抓取；书籍信息来自榜单卡片、书籍页面和 销售排名历史；搜索量是估算值。成人内容类目不在统计里。
 
@@ -170,6 +185,7 @@ English: [README.md](README.md) · 版本 2 (2026-11-09) · [方法说明](../..
 
 ## 版本记录
 
+- v3 · 2026-12-12 · 数据更新到 2026-12-11
 - v2 · 2026-11-09 · 数据更新到 2026-11-08
 - v1 · 2026-11-09 · 首次发布
 
@@ -184,11 +200,11 @@ English: [README.md](README.md) · 版本 2 (2026-11-09) · [方法说明](../..
 ## 引用本报告
 
 ```
-KDPTop Research (2026). 冬季成人涂色书 KDP 细分市场报告：规模、竞争和定价（2026 年 11 月）. 版本 2, 2026-11-09. https://kdptop.com/research/zh/niches/winter-adult-coloring-kdp/
+KDPTop Research (2026). 冬季成人涂色书 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）. 版本 3, 2026-12-12. https://kdptop.com/research/zh/niches/winter-adult-coloring-kdp/
 ```
 
 正文和数据以 CC BY 4.0 许可发布，引用请注明「来源：KDPTop（kdptop.com）」并附链接。
 
 ---
 
-> 来源：冬季成人涂色书 KDP 细分市场报告：规模、竞争和定价（2026 年 11 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/winter-adult-coloring-kdp/
+> 来源：冬季成人涂色书 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/winter-adult-coloring-kdp/

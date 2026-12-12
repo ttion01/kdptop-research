@@ -1,173 +1,163 @@
-# 圣诞节数独/逻辑谜题 KDP 细分市场报告：规模、竞争和定价（2026 年 11 月）
+# 圣诞节数独/逻辑谜题 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）
 
 > 来源：KDPTop 研究报告，KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/christmas-sudoku-logic-kdp/
 
-English: [README.md](README.md) · 版本 1 (2026-11-09) · [方法说明](../../methodology.md)
+English: [README.md](README.md) · 版本 2 (2026-12-12) · [方法说明](../../methodology.md)
 
-**数据区间**: 2026年10月27日 至 2026年11月8日  
-**样本**: 亚马逊美国站榜单上这个细分的 132 本书
+**数据区间**: 2026年11月12日 至 2026年12月11日  
+**样本**: 亚马逊美国站榜单上这个细分的 200 本书
 
-圣诞节数独与逻辑谜题在亚马逊美国站共有132本在售及新品榜图书，细分评分78分，在1605个细分市场中排名第3。估算日销量274本，独立出版占比76.6%。样本评论数量普遍较少，新作者有进入榜单的空间，适合具备节日选题和谜题设计能力的KDP作者评估。
+亚马逊美国站圣诞节数独与逻辑谜题细分共有200本在榜书，细分评分79分，在2217个细分中排名第15。日均估算销量458本，独立出版占比82.5%，需求集中在12月。
 
 | 榜单上的书 | 评论数中位数 | 细分评分排名 |
 |---|---|---|
-| **132** | **14** | **3/1605** |
+| **200** | **13** | **15/2217** |
 
 ## 核心结论
 
-1. 截至2026年11月8日，亚马逊美国站圣诞节数独/逻辑谜题榜单共有132本书，估算日销量274本，细分评分78分，在1605个细分市场中排名第3。
-2. 截至2026年11月8日，样本中评论少于50条的图书占92.4%，其中评论少于10条的有81本，评论中位数为5条。新作者进入榜单仍有一定空间。
-3. 截至2026年11月8日，样本中月销量达到100本以上的图书占4.5%，独立出版图书占76.6%，过去一年出版的新书占93.5%。
-4. 截至2026年11月8日，图书价格中位数为$12.99，P25为$9.99，P75为$14.99，页数中位数为120页。市场价格主要集中在$13–$20区间。
-5. 圣诞节数独/逻辑谜题的需求旺季为2026年12月，数据给出的上架窗口为9月至10月。主搜索词是christmas sudoku，但目前没有可用的搜索量数据。
+1. 截至2026年12月11日，亚马逊美国站圣诞节数独/逻辑谜题细分共有200本在榜书，日均估算销量458本，细分评分79分，在2217个细分中排名第15。
+2. 截至2026年12月11日，亚马逊搜索词 christmas sudoku 的月搜索量为140，购买量为16，搜索结果产品数为1391，12月是该细分的旺季。
+3. 截至2026年12月11日，200本样本中有90.0%的书评论少于50条，其中130本评论少于10条。月销100本以上的书占8.5%，整体评论门槛较低。
+4. 截至2026年12月11日，圣诞节数独/逻辑谜题细分的独立出版占比为82.5%，91.0%的样本在过去一年内出版，新书持续进入市场。
+5. 截至2026年12月11日，该细分价格中位数为12.99美元，页数中位数为124页。成人方向评分78分，解压/焦虑方向评分71分，均高于其他年龄细分。
 
 ## 市场有多大
 
-亚马逊美国站当前榜单共有132本圣诞节数独/逻辑谜题相关图书，其中纸质书119本，Kindle电子书13本。细分估算日销量为274本，评分78分，在1605个细分市场中排名第3，整体规模和排名均处于较高水平。
+截至2026年12月11日，圣诞节数独/逻辑谜题细分共有200本在榜书，包括纸书171本、Kindle电子书29本，覆盖125个类目。当前日均估算销量为458本，在2217个细分中排名第15，评分79分。从销量和排名看，这个节日细分已有一定市场规模和实际需求。
 
-榜单涵盖畅销榜和新品榜，统计期间为2026年10月10日至11月8日。销量数据取自2026年10月27日至11月8日的13天观察窗口，依据BSR估算，不代表亚马逊公布的实际销量。
+榜单样本的月销量中位数为11本，145本月销少于30本，头部产品与普通在榜书的销量差距较大。评估市场时，需要结合具体题材和单本销量判断销售空间，细分总销量不能直接作为新书的销量预期。
 
-![畅销榜上的书（每天）](https://kdptop.com/research/img/christmas-sudoku-logic-kdp/20261109073544/history-zh.webp)
+![畅销榜上的书（每天）](https://kdptop.com/research/img/christmas-sudoku-logic-kdp/20261212093242/history-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 榜单上的书 | 132 |
-| 其中在畅销榜 | 62 |
-| 其中在新品榜 | 119 |
-| 上榜类目数 | 100 |
-| 畅销榜上的书估算日销合计 | 274 |
-| 近 180 天出版且上畅销榜 | 50 |
-| 细分评分（0-100） | 78 |
-| 评分排名 | 3 / 1605 |
+| 榜单上的书 | 200 |
+| 其中在畅销榜 | 75 |
+| 其中在新品榜 | 178 |
+| 上榜类目数 | 125 |
+| 畅销榜上的书估算日销合计 | 458 |
+| 近 180 天出版且上畅销榜 | 56 |
+| 细分评分（0-100） | 79 |
+| 评分排名 | 15 / 2217 |
 
 ## 搜索需求和时机
 
-主搜索词是christmas sudoku。目前数据包没有提供亚马逊搜索量或搜索趋势，无法确认每月的实际搜索人数。需求旺季集中在12月，数据给出的上架窗口为9月至10月，距离旺季还有1个月的记录。
+亚马逊搜索词 christmas sudoku 的搜索量为140，购买量为16，搜索结果产品数为1391。需求集中在12月，建议将9月至10月作为上架窗口，让新书在圣诞购买需求集中出现前积累排名和评论。若到12月才上架，当季可用于获取销量的时间会比较有限。
 
-节日类图书通常需要提前2至4个月上架，为排名和评论积累留出时间。出版人应在旺季到来前完成出版准备。如果现在才开始制作新书，2026年的建议上架窗口已经过去，需要考虑下一轮圣诞旺季。
+| 搜索词 | 月搜索量 | 月购买量 | 搜索结果数 | 平均价格 |
+|---|---|---|---|---|
+| christmas sudoku | 140 | 16 | 1,391 | - |
 
 ## 竞争和评论门槛
 
-这个细分的评论中位数为5条。其中，评论少于10条的图书有81本，10–50条的有41本，50–100条的有5本，100–500条的有4本，500条及以上的有1本。评论少于50条的图书占样本的92.4%，说明进入榜单不需要先积累大量评论。不过，评论数量少并不代表容易获得销量。
+200本样本的评论数中位数为3条，其中130本少于10条，180本少于50条，90.0%的书评论少于50条。进入市场所需的评论基础相对较低，但销量仍集中在少数产品：145本月销少于30本，只有8.5%的书月销超过100本。其中9本在100-300本区间、6本在300-1,000本区间、2本达到1,000本及以上。
 
-销量方面，样本中月销量少于30本的有105本，30–100本的有21本，100–300本的有4本，300–1,000本的有2本，1,000本及以上的没有。月销量达到100本以上的图书占4.5%。独立出版占比为76.6%，过去一年出版的新书占93.5%，说明市场中有大量新书参与竞争，独立作者也占据了较大比例。头部图书与普通榜单图书的销量差距明显。
+独立出版占比为82.3%，91.0%的样本在过去一年内出版。细分统计口径下，独立出版占比为82.5%。KDP作者已经大量进入这个市场，近期也有持续的新书流入。竞争主要体现在题材设计、内容质量和产品定位上，单纯寻找尚无人进入的细分方向并不现实。
 
-![评论数分布](https://kdptop.com/research/img/christmas-sudoku-logic-kdp/20261109073544/reviews-zh.webp)
+![评论数分布](https://kdptop.com/research/img/christmas-sudoku-logic-kdp/20261212093242/reviews-zh.webp)
 
-![估算月销量分布](https://kdptop.com/research/img/christmas-sudoku-logic-kdp/20261109073544/units-zh.webp)
+![估算月销量分布](https://kdptop.com/research/img/christmas-sudoku-logic-kdp/20261212093242/units-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 评论数中位数 | 5 |
-| 少于 50 条评论的书 | 92.4% |
-| 估算月销中位数 | 9 |
-| 估算月销 100 本以上的书 | 4.5% |
-| 独立出版占比 | 76.6% |
-| 近 12 个月出版的书 | 93.5% |
+| 评论数中位数 | 3 |
+| 少于 50 条评论的书 | 90.0% |
+| 估算月销中位数 | 11 |
+| 估算月销 100 本以上的书 | 8.5% |
+| 独立出版占比 | 82.3% |
+| 近 12 个月出版的书 | 91.0% |
 
 ## 定价、页数和开本
 
-样本价格中位数为$12.99，P25为$9.99，P75为$14.99。具体来看，$13–$20区间有60本，$10–$13区间有23本，$8–$10区间有21本，少于$5的有17本，$5–$8区间有8本，$20及以上的有2本。
+194本有价格数据的样本中，价格中位数为13.24美元；细分统计的价格中位数为12.99美元，P25为9.99美元，P75为14.99美元。13-20美元区间的书最多，有87本；其次是10-13美元区间的33本和8-10美元区间的29本。页数中位数为124页，常见开本为5.98x9.02英寸（84本）和8.5x10.98英寸（51本），另有10本采用7.01x10.0英寸。定价可以参考13美元左右的中位水平，具体价格还需结合页数和谜题设计确定。
 
-页数中位数为120页，常见开本为5.98x9.02（39本）和8.5x10.98（35本）。定价可以先参考$9.99至$14.99区间，再根据谜题数量、难度和实际页数确定最终价格。
-
-![价格分布](https://kdptop.com/research/img/christmas-sudoku-logic-kdp/20261109073544/prices-zh.webp)
+![价格分布](https://kdptop.com/research/img/christmas-sudoku-logic-kdp/20261212093242/prices-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 价格中位数 | $12.99 |
 | 价格区间（P25-P75） | $9.99-$14.99 |
-| 页数中位数 | 120 |
-| 常见开本 1 | 5.98x9.02 in (39) |
-| 常见开本 2 | 8.5x10.98 in (35) |
-| 常见开本 3 | 7.01x10.0 in (5) |
+| 页数中位数 | 124 |
+| 常见开本 1 | 5.98x9.02 in (84) |
+| 常见开本 2 | 8.5x10.98 in (51) |
+| 常见开本 3 | 7.01x10.0 in (10) |
 
 ## 卖得最好的书
 
-头部图书主要采用圣诞主题谋杀谜题、Advent Calendar和Escape Room形式。Merry Murdle有453条评论，估算月销量540本，256页，售价$9.08；A Murder For Christmas: An advent calendar of logic puzzles for adults and teens: 24 days, 48 murder mystery brain teasers and 49 suspects有42条评论，估算月销量450本，售价$15.97；Escape Room Advent Calendar: A 24-Day Puzzle Adventure with Riddles, Clues & Mysteries for the Whole Family (The Christmas Countdown Books)有123条评论，估算月销量291本，售价$19.99。
-
-头部样本中还有One Clue A Day Advent Calendar: A Murder Mystery Puzzle Book for Adults with One Culprit to Find by Elimination，售价$14.99，估算月销量174本。这些数据表明，圣诞倒计时和连续解谜形式已经在头部产品中得到验证，带有故事情节的逻辑题也有市场表现。
-
-传统数独产品同样进入了榜单。Stocking Stuffers for Adults: Christmas Sudoku: A Fun & Relaxing Holiday Puzzle Book for Men and Women售价$9.99，估算月销量84本。与头部产品相比，这类产品的销量较低，但仍有一定市场表现。
+头部10本书的月销量估算在186本到4440本之间，价格从4.99美元到24.95美元，页数从86页到368页，评论数从1条到509条。头部题材主要包括圣诞谋杀谜案、24天降临节谜题、逃脱室和逻辑推理。例如，A Murder For Christmas 设置了24天、48道谋杀谜题和49名嫌疑人，估算月销4440本；Merry Murdle 有256页、509条评论，估算月销2700本。头部产品常采用圣诞倒计时或连续解谜的结构，但销量差距明显，题材本身不足以判断一本书的销售表现。
 
 | 书名 | 作者 | 店铺 | 价格 | 评论 | 估算月销 | 页数 | 出版 | 独立出版 |
 |---|---|---|---|---|---|---|---|---|
-| [Merry Murdle](https://www.amazon.com/dp/1250409241) | G. T Karber | 纸书 | $9.08 | 453 | 540 | 256 | 2025-10 |  |
-| [A Murder For Christmas: An advent calendar of logic puzzles for adults and teens: 24 days,](https://www.amazon.com/dp/B0HJCL4TS1) | SANRIG | 纸书 | $15.97 | 42 | 450 | 160 | 2026-09 |  |
-| [Escape Room Advent Calendar: A 24-Day Puzzle Adventure with Riddles, Clues & Mysteries for](https://www.amazon.com/dp/1966449127) | Liesa Wald | 纸书 | $19.99 | 123 | 291 | 120 | 2026-07 |  |
-| [One Clue A Day Advent Calendar: A Murder Mystery Puzzle Book for Adults with One Culprit t](https://www.amazon.com/dp/248727736X) | SOLV | 纸书 | $14.99 | 69 | 174 | 128 | 2026-09 |  |
-| [Escape Room Advent Calendar for Adults: Trapped on the Night Express. Solve 24 Puzzles to ](https://www.amazon.com/dp/3912848009) | Niklas Falkner | 纸书 | $16.99 | 44 | 153 | 115 | 2026-09 |  |
-| [Escape Room Advent Calendar for Adults - The Christmas Chalet Murder Mystery: 24 Days of C](https://www.amazon.com/dp/B0HB11RH2M) | Mr. Arcanum | 纸书 | $14.99 | 45 | 114 | 74 | 2026-07 | 是 |
-| [Stocking Stuffers for Adults: Christmas Sudoku: A Fun & Relaxing Holiday Puzzle Book for M](https://www.amazon.com/dp/B0HLL155L8) | Emily L. Bellamy | 纸书 | $9.99 | 5 | 84 | 80 | 2026-09 | 是 |
-| [The Lottery Killer Volume 4: An Immersive Christmas Heist Logic Puzzle \| Crack 9,600 Passw](https://www.amazon.com/dp/B0HN5C7PZV) | A. S. Remington | 纸书 | $15.99 | 4 | 81 | 263 | 2026-10 | 是 |
-| [Eliminate: A Festive Mystery Puzzle Book Volume 4](https://www.amazon.com/dp/B0HKLKXLGD) | Kimberley Kreates | 纸书 | $14.99 | - | 77 | 241 | 2026-11 | 是 |
-| [Escape Room Advent Calendar: Snowbound at Hollowbrook Manor: A 24-Day Christmas Mystery wi](https://www.amazon.com/dp/B0HL986944) | Noelle Hartley | 纸书 | $24.99 | 20 | 69 | 99 | 2026-09 | 是 |
-| [Cluedle: The Case of Rudolph's Revenge (Book 4): Crack the Case by Solving 80 Christmas My](https://www.amazon.com/dp/1523531681) | Hartigan Browne | 纸书 | $9.50 | 109 | 66 | 368 | 2025-09 |  |
-| [Murder at Blackwood Manor A 24-Day Mystery Advent Calendar 2026 Book for Adults: An Intera](https://www.amazon.com/dp/B0HG11CXPR) | Shuper Publishing | 纸书 | $16.99 | 1 | 57 | 100 | 2026-08 | 是 |
-| [Escape Room Advent Calendar for Adults: Murder at the Observatory: Find the Killer: 24 Day](https://www.amazon.com/dp/3982945216) | Tobias Müller-Edelmann | 纸书 | $17.95 | 2 | 57 | 98 | 2026-09 |  |
-| [The Murder Mystery Advent Calendar - A Very Killer Christmas Countdown: 24 Crimes for the ](https://www.amazon.com/dp/B0HMFHCVT3) | E.J. Winterbourne | 纸书 | $15.97 | 27 | 54 | 110 | 2026-10 | 是 |
-| [The Escape Room Advent Calendar: 24 Days of Christmas Mysteries, Codes and Logic Puzzles t](https://www.amazon.com/dp/B0HLWX9D52) | Northpine Press | 纸书 | $17.99 | 39 | 48 | 117 | 2026-10 | 是 |
+| [A Murder For Christmas: An advent calendar of logic puzzles for adults and teens: 24 days,](https://www.amazon.com/dp/B0HJCL4TS1) | SANRIG | 纸书 | $15.97 | 217 | 4,440 | 160 | 2026-09 |  |
+| [Merry Murdle](https://www.amazon.com/dp/1250409241) | G. T Karber | 纸书 | $9.08 | 509 | 2,700 | 256 | 2025-10 |  |
+| [Every Name Except One: The Christmas Eve Murder Case 003 (Murder Mystery Puzzle Book 3)](https://www.amazon.com/dp/B0HV29VHM2) | Pamela Vale | Kindle 电子书 | $4.99 | 1 | 780 | 333 | 2026-12 |  |
+| [Escape Room Advent Calendar: A 24-Day Mystery with Puzzles, Riddles & Clues to Bring the F](https://www.amazon.com/dp/B0HPGXZY1J) | Nora Everwood | 纸书 | $24.95 | 403 | 564 | 120 | 2026-10 | 是 |
+| [The Winter Hollow Murder – Advent Calendar Murder Mystery: A 24-Day Interactive Christmas ](https://www.amazon.com/dp/B0HRJ85RZG) | Nora Everwood | 纸书 | $24.90 | 280 | 495 | 120 | 2026-11 | 是 |
+| [NAVIDAD, SANGRIENTA NAVIDAD: Calendario de Adviento de Enigmas de Lógica para Adultos y Jó](https://www.amazon.com/dp/B0HMLJTZYL) | Daniel Vergel | 纸书 | $15.95 | 85 | 360 | 250 | 2026-10 | 是 |
+| [Murder on the Winterline Express – The Murder Mystery Advent Calendar: An Interactive Chri](https://www.amazon.com/dp/B0HMFXH19M) | Rosamund Kestle | 纸书 | $21.87 | 159 | 330 | 86 | 2026-10 | 是 |
+| [Escape Room Advent Calendar for Adults: Trapped on the Night Express. Solve 24 Puzzles to ](https://www.amazon.com/dp/3912848009) | Niklas Falkner | 纸书 | $16.99 | 100 | 330 | 115 | 2026-09 |  |
+| [One Clue A Day Advent Calendar: A Murder Mystery Puzzle Book for Adults with One Culprit t](https://www.amazon.com/dp/248727736X) | SOLV | 纸书 | $14.99 | 137 | 294 | 128 | 2026-09 |  |
+| [Cluedle: The Case of Rudolph's Revenge (Book 4): Crack the Case by Solving 80 Christmas My](https://www.amazon.com/dp/1523531681) | Hartigan Browne | 纸书 | $12.99 | 113 | 186 | 368 | 2025-09 |  |
+| [Santa's Naughty List Heist – An Escape Room Advent Calendar: Sneak Past the Elves, Outwit ](https://www.amazon.com/dp/B0HNH41589) | Rosamund Kestle | 纸书 | $21.97 | 83 | 183 | 80 | 2026-10 | 是 |
+| [Murder Mystery Advent Calendar for Adults - A Christmas Worth Killing For: A 24-Day Christ](https://www.amazon.com/dp/B0HN1C5XNH) | E. M. Ashcombe | 纸书 | $18.97 | 25 | 180 | 166 | 2026-10 | 是 |
+| [The Escape Room Advent Calendar: 24 Days of Christmas Mysteries, Codes and Logic Puzzles t](https://www.amazon.com/dp/B0HLWX9D52) | Northpine Press | 纸书 | $21.99 | 51 | 174 | 117 | 2026-10 | 是 |
+| [Murder Mystery Advent Calendar - Murder on the Yuletide Express: Catch the Killer Before C](https://www.amazon.com/dp/B0HMJWB37D) | Edna J. Winthrope | 纸书 | $18.97 | 30 | 156 | 121 | 2026-10 | 是 |
+| [Escape Room Advent Calendar - Murder on the Midnight Meridian: A Murder Mystery Puzzle Boo](https://www.amazon.com/dp/B0HP7JRTLV) | Dorothy Lockhart | 纸书 | $16.99 | 43 | 141 | 101 | 2026-10 | 是 |
 
 ## 可以细分的方向
 
-成人方向有84本书，评分74分，评论中位数12条，价格中位数$12.99，是样本量最大的细分方向。13–17岁青少年方向有20本书，评分71分，评论中位数22条，价格中位数$14.95。解压/焦虑方向有14本书，评分64分，评论中位数4条，价格中位数$12.99；9–12岁方向有21本书，评分60分，评论中位数10条；老年人方向有10本书，评分56分，评论中位数3条。
-
-成人方向的综合评分最高，样本规模也最大。解压/焦虑和老年人方向的评论中位数较低，但评分和样本规模相对有限，评估时需要结合这些数据判断竞争情况。
+成人方向有136本书，评分78分，评论中位数13条，价格中位数12.99美元，是当前评分最高的细分。解压/焦虑方向有47本书，评分71分，评论中位数10条，评分和评论门槛也有一定吸引力。9-12岁方向有28本书，评分63分，评论中位数7条，评论门槛最低；13-17岁方向有26本书，评分65分，评论中位数12条。6-8岁方向评分61分，老年人方向评分60分。成人方向可以优先评估，9-12岁方向的评论门槛更低，但评分相对较弱。
 
 | 细分 | 榜单上的书 | 评论中位数 | 价格中位数 | 估算日销 | 评分 |
 |---|---|---|---|---|---|
-| 圣诞节数独/逻辑谜题（成人） | 84 | 12 | $12.99 | 116 | 74 |
-| 圣诞节数独/逻辑谜题（13-17 岁 青少年） | 20 | 22 | $14.95 | 142 | 71 |
-| 圣诞节数独/逻辑谜题（解压 / 焦虑） | 14 | 4 | $12.99 | 21 | 64 |
-| 圣诞节数独/逻辑谜题（9-12 岁） | 21 | 10 | $9.99 | 7 | 60 |
-| 圣诞节数独/逻辑谜题（老年人） | 10 | 3 | $12.99 | 2 | 56 |
+| 圣诞节数独/逻辑谜题（成人） | 136 | 13 | $12.99 | 397 | 78 |
+| 圣诞节数独/逻辑谜题（解压 / 焦虑） | 47 | 10 | $12.95 | 92 | 71 |
+| 圣诞节数独/逻辑谜题（13-17 岁 青少年） | 26 | 12 | $13.97 | 18 | 65 |
+| 圣诞节数独/逻辑谜题（9-12 岁） | 28 | 7 | $13.74 | 7 | 63 |
+| 圣诞节数独/逻辑谜题（6-8 岁） | 10 | 19 | $13.49 | 37 | 61 |
+| 圣诞节数独/逻辑谜题（老年人） | 19 | 10 | $9.99 | 12 | 60 |
+| 圣诞节数独/逻辑谜题（学生） | 13 | 12 | $13.99 | 0 | 55 |
 
 ## 这些书在哪些类目上榜
 
-当前类目数据中，有21本书归入派对游戏，机会分为39分，是已显示名称的类目中机会分最高的一项。其他类目记录分别有29本、17本、17本、15本和15本书，机会分依次为37分、37分、30分、37分和35分，但这些记录没有提供类目名称，无法确认对应的具体分类。
-
-派对游戏方向值得进一步关注。不过，机会分39仍需结合具体类目规则和图书内容判断，不能单凭类目分数决定上架位置。
+在榜书分布于125个类目。逻辑谜题与脑筋急转弯有25本，机会分28；派对游戏有23本，机会分47；隐语填字游戏有22本，机会分34；益智谜题分别有21本和20本，机会分35和38；数独有18本，机会分38。派对游戏的机会分47，是所列类目中最高的。逻辑谜题与脑筋急转弯的书籍数量最多，但机会分只有28。可以评估将谜题设计成适合多人参与的圣诞活动产品，同时确认内容与对应类目的读者预期一致。
 
 | 类目 | 店铺 | 细分里的书 | 机会分 |
 |---|---|---|---|
-| [Logic & Brain Teasers](https://kdptop.com/zh/kdp/categories/logic-brain-teasers-4436/) | 纸书 | 29 | 37 |
-| [派对游戏](https://kdptop.com/zh/kdp/categories/party-games-119235586011/) | 纸书 | 21 | 39 |
-| [Math Games](https://kdptop.com/zh/kdp/categories/math-games-775830/) | 纸书 | 17 | 37 |
-| [Puzzles](https://kdptop.com/zh/kdp/categories/puzzles-4439/) | 纸书 | 17 | 30 |
-| [Puzzles](https://kdptop.com/zh/kdp/categories/puzzles-10367815011/) | 纸书 | 15 | 37 |
-| [Sudoku](https://kdptop.com/zh/kdp/categories/sudoku-15756641/) | 纸书 | 15 | 35 |
+| [逻辑谜题与脑筋急转弯](https://kdptop.com/zh/kdp/categories/logic-brain-teasers-4436/) | 纸书 | 25 | 28 |
+| [派对游戏](https://kdptop.com/zh/kdp/categories/party-games-119235586011/) | 纸书 | 23 | 47 |
+| [隐语填字游戏](https://kdptop.com/zh/kdp/categories/cryptic-4418/) | 纸书 | 22 | 34 |
+| [益智谜题](https://kdptop.com/zh/kdp/categories/puzzles-156404011/) | Kindle 电子书 | 21 | 35 |
+| [益智谜题](https://kdptop.com/zh/kdp/categories/puzzles-10367815011/) | 纸书 | 20 | 38 |
+| [数独](https://kdptop.com/zh/kdp/categories/sudoku-15756641/) | 纸书 | 18 | 38 |
 
 ## 值不值得做
 
-圣诞节数独与逻辑谜题适合具备谜题设计能力、能够制作节日主题纸质书的独立出版人评估。当前细分评分78分，在1605个细分市场中排名第3，榜单共有132本书，估算日销量274本。独立出版占比76.6%，过去一年出版的新书占93.5%。评论中位数较低，新书有机会进入榜单，但月销量达到100本以上的图书只有4.5%，不能据此预期稳定销量。
+这个细分适合有谜题编写能力、能够制作完整节日主题产品的KDP作者评估。评分79分，在2217个细分中排名第15，日均估算销量458本，说明市场已有实际需求。82.5%的独立出版占比和91.0%的近一年新书占比，也表明独立作者有进入市场的空间。成人逻辑谜题是评分最高的方向，解压/焦虑方向也有数据支持。
 
-成人方向有84本书，评分74分，是目前样本中综合表现较好的子市场。谋杀谜题、圣诞倒计时和逃脱室形式已经出现在头部产品中。如果直接沿用现有标题或玩法，容易与已有图书形成同质化竞争，需要在谜题设计或内容组织上做出区分。
-
-解压/焦虑方向和老年人方向的评论中位数分别为4条和3条，评分分别为64分和56分。这两个方向的评论门槛较低，但样本规模和评分也相对有限，不能仅凭评论数量判断市场机会。
-
-目前缺少搜索量数据，无法确认christmas sudoku的实际搜索需求。2026年的建议上架窗口为9月至10月，截至当前日期2026年11月9日，这一窗口已经过去。若现在开始制作新书，应将出版计划安排到下一轮圣诞旺季，预留足够时间积累排名和评论。
+主要风险是销售需求集中在12月。若错过9月至10月的上架窗口，当季销售时间会受到限制。评论数较少也不代表容易获得销量：样本月销量中位数只有11本，月销100本以上的书占8.5%。如果缺少原创谜题、明确的目标读者和节日使用场景，仅采用圣诞封面搭配常规数独内容，很难与现有产品形成清晰区别。这个细分更适合提前规划、能够持续更新谜题内容的出版人。希望全年保持稳定销量的作者，需要谨慎考虑季节性带来的销售波动。
 
 ## 常见问题
 
-### 圣诞节数独和逻辑谜题在亚马逊上有多大市场？
+### 圣诞节数独书在亚马逊有市场吗？
 
-截至2026年11月8日，榜单共有132本相关图书，估算日销量274本，在1605个细分市场中排名第3。细分评分为78分，市场规模和综合机会评分均处于较高水平。
+截至2026年12月11日，该细分有200本在榜书，日均估算销量458本，在2217个细分中排名第15，市场已有实际需求。不过，样本月销量中位数只有11本，销量主要集中在少数头部产品。
 
-### 新出版的圣诞节数独书需要多少评论才能竞争？
+### 圣诞节数独书应该什么时候出版？
 
-样本评论中位数为5条，评论少于10条的图书有81本，评论少于50条的图书占92.4%。评论数量较少的图书也能进入榜单，但月销量达到100本以上的图书仅占4.5%，评论少并不意味着销量有保障。
+旺季在12月，建议将9月至10月作为上架窗口。提前上架可以给新书留出积累排名和评论的时间，减少错过圣诞购买季的风险。
 
-### 圣诞节数独书应该定价多少，做多少页？
+### 圣诞节逻辑谜题书定价多少合适？
 
-样本价格中位数为$12.99，P25为$9.99，P75为$14.99。其中，$13–$20价格段有60本书。页数中位数为120页，常见开本包括5.98x9.02和8.5x10.98。
+细分价格中位数为12.99美元，样本价格中位数为13.24美元，P25为9.99美元，P75为14.99美元。13-20美元是样本数量最多的价格区间，共有87本书。
 
-### 圣诞节数独书什么时候出版最合适？
+### 圣诞节数独书的竞争激烈吗？新书有机会吗？
 
-数据中的旺季月份是12月，建议上架窗口为9月至10月，提前为旺季积累排名和评论。截至2026年11月9日，2026年的建议上架窗口已经过去，更适合规划下一轮圣诞出版周期。
+200本样本中有90.0%的书评论少于50条，独立出版占比为82.3%，过去一年出版的新书占91.0%。评论门槛相对较低，但月销超过100本的书只有8.5%。新书仍需在题材和内容质量上形成差异。
 
 ## 方法与局限
 
-细分里的书是 2026-11-08 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 132 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 132 本计算；销量是根据销售排名估算的。
+细分里的书是 2026-12-11 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 200 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 200 本计算；销量是根据销售排名估算的。
 
 榜单数据来自 KDPTop 每天对亚马逊美国站全部图书和 Kindle 类目畅销榜、新品榜的抓取；书籍信息来自榜单卡片、书籍页面和 销售排名历史；搜索量是估算值。成人内容类目不在统计里。
 
@@ -177,6 +167,7 @@ English: [README.md](README.md) · 版本 1 (2026-11-09) · [方法说明](../..
 
 ## 版本记录
 
+- v2 · 2026-12-12 · 数据更新到 2026-12-11
 - v1 · 2026-11-09 · 首次发布
 
 ## 数据下载
@@ -190,11 +181,11 @@ English: [README.md](README.md) · 版本 1 (2026-11-09) · [方法说明](../..
 ## 引用本报告
 
 ```
-KDPTop Research (2026). 圣诞节数独/逻辑谜题 KDP 细分市场报告：规模、竞争和定价（2026 年 11 月）. 版本 1, 2026-11-09. https://kdptop.com/research/zh/niches/christmas-sudoku-logic-kdp/
+KDPTop Research (2026). 圣诞节数独/逻辑谜题 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）. 版本 2, 2026-12-12. https://kdptop.com/research/zh/niches/christmas-sudoku-logic-kdp/
 ```
 
 正文和数据以 CC BY 4.0 许可发布，引用请注明「来源：KDPTop（kdptop.com）」并附链接。
 
 ---
 
-> 来源：圣诞节数独/逻辑谜题 KDP 细分市场报告：规模、竞争和定价（2026 年 11 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/christmas-sudoku-logic-kdp/
+> 来源：圣诞节数独/逻辑谜题 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/christmas-sudoku-logic-kdp/
