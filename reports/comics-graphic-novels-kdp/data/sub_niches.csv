@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+comic_graphic,,,adult,7788,5538,41,9.99,4652,59
+comic_graphic,,lgbtq,,1252,1020,60,9.99,680,59
+comic_graphic,,couples,,103,74,35,9.99,40,58
+comic_graphic,,christians,,457,348,34,9.99,355,58
+comic_graphic,,homeschool,,21,14,32,11.98,11,54
+comic_graphic,,students,,626,506,54,10.99,340,53
+comic_graphic,,diverse,,680,597,44,10.99,281,52
+comic_graphic,,dog_lovers,,70,40,72,10.58,57,51
+comic_graphic,,parents,,100,78,88,9.99,86,50
+comic_graphic,winter,,,68,51,44,9.99,88,50

@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+early_reader,,homeschool,,325,235,25,9.79,348,62
+early_reader,,students,,1785,1397,16,5.99,635,61
+early_reader,,,adult,779,619,10,5.99,135,59
+early_reader,,special_needs,,72,46,16,9.99,20,58
+early_reader,,teachers,,389,293,40,9.59,535,58
+early_reader,,parents,,232,167,67,9.77,750,56
+early_reader,,,13-17,436,362,16,5.99,87,51
+early_reader,,,9-12,246,193,20,7.99,68,50
+early_reader,christmas,,,104,76,73,4.99,311,46
+early_reader,,,6-8,1786,1438,122,5.32,2314,46
