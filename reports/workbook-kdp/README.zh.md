@@ -1,187 +1,185 @@
-# 练习册 KDP 细分市场报告：规模、竞争和定价（2026 年 11 月）
+# 练习册 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）
 
 > 来源：KDPTop 研究报告，KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/workbook-kdp/
 
-English: [README.md](README.md) · 版本 2 (2026-11-17) · [方法说明](../../methodology.md)
+English: [README.md](README.md) · 版本 3 (2026-12-13) · [方法说明](../../methodology.md)
 
-**数据区间**: 2026年10月27日 至 2026年11月16日  
-**样本**: 亚马逊美国站榜单上这个细分的 7,085 本书
+**数据区间**: 2026年11月13日 至 2026年12月12日  
+**样本**: 亚马逊美国站榜单上这个细分的 8,116 本书
 
-亚马逊美国站练习册细分市场覆盖 7,085 本在售及新品榜图书，估算日销量为 5,506 本，细分评分 71 分，在 1,715 个细分市场中排名第 69。报告涵盖搜索需求、评论门槛、价格分布、独立出版占比及热门子市场。
+2026年11月13日至12月12日，亚马逊美国站练习册细分市场收录8116本书，估算日销量3800本，细分评分75分，在2217个细分市场中排名第81位。搜索需求主要集中在学前教育、小学年级数学和阅读练习。
 
 | 榜单上的书 | 评论数中位数 | 细分评分排名 |
 |---|---|---|
-| **7,085** | **44** | **69/1715** |
+| **8,116** | **36** | **81/2217** |
 
 ## 核心结论
 
-1. 截至 2026 年 11 月 16 日，亚马逊美国站练习册细分市场共有 7,085 本榜单图书，估算日销量为 5,506 本，细分评分为 71 分，在 1,715 个细分市场中排名第 69。
-2. 截至 2026 年 11 月 16 日，练习册相关搜索词中，kindergarten workbooks 月搜索量为 79,793，1st grade workbooks 为 29,931，4th grade math workbooks 为 28,018。搜索需求主要集中在具体年级和学科。
-3. 截至 2026 年 11 月 16 日，练习册样本中，64.6% 的图书评论数少于 50 条，42.2% 的图书在过去一年出版，独立出版占比为 56.1%。
-4. 截至 2026 年 11 月 16 日，练习册样本价格中位数为 $12.99，P25 为 $9.30，P75 为 $16.99，页数中位数为 128 页。$13-$20 是图书数量最多的价格区间。
-5. 截至 2026 年 11 月 16 日，练习册（在家教育）细分评分为 72 分，在所列子市场中最高。练习册（老年人）评论中位数为 13 条，练习册（3-5 岁 学前）为 22 条，部分细分方向的评论门槛相对较低。
+1. 2026年11月13日至12月12日，亚马逊美国站练习册细分市场共有8116本在榜图书，估算日销量3800本，细分评分75分，在2217个细分市场中排名第81位。
+2. 亚马逊美国站搜索数据显示，preschool workbook 月搜索量为62615，kindergarten workbooks 为62208，2nd grade workbook 为20493。搜索需求主要集中在学前教育和小学年级学习。
+3. 截至2026年12月12日，样本图书评论数中位数为4，70.7%的书少于50条评论，51.7%的书在过去一年出版，但月销超过100本的书仅占2.6%。
+4. 2026年11月13日至12月12日，练习册价格中位数为$12.99，P25为$9.95，P75为$17.93，页数中位数为125页，62.8%的榜单图书属于独立出版。
+5. 2026年12月12日，在家教育练习册评分76分，评论数中位数31；青少年练习册评分74分，评论数中位数22；老年人练习册评论数中位数14。这些数据表明，部分细分方向的评论积累门槛相对较低。
 
 ## 市场有多大
 
-统计期内，亚马逊美国站练习册细分市场覆盖 7,085 本图书，其中畅销榜 5,639 本、新品榜 1,995 本。纸质书有 5,404 本，Kindle 电子书有 1,681 本。根据销售排名估算，整个细分市场日销量为 5,506 本，细分评分为 71 分，在 1,715 个细分市场中排名第 69。
+2026年11月13日至12月12日，亚马逊美国站练习册细分市场共有8116本书，其中纸书6264本、Kindle电子书1852本。当前畅销榜有5473本，新品榜有3154本，覆盖3061个类目。按销售排名估算，日销量约3800本，细分评分75分，在2217个细分市场中排名第81位。
 
-市场规模较大，已经形成成熟的竞争格局，产品涉及数学、阅读、词汇、语法和语言学习等方向。榜单覆盖 2,961 个类目，竞争分散在大量具体分类中。评估出版机会时，需要进一步明确学科、年级或目标用户，宽泛的练习册选题难以反映具体竞争情况。
+市场在售图书数量较多，畅销榜和新品榜都有较大规模的竞争者。出版人需要明确目标读者和具体学习内容，再评估对应细分方向的竞争程度。仅凭练习册这个大词，难以判断某个具体产品的进入难度。
 
-![畅销榜上的书（每天）](https://kdptop.com/research/img/workbook-kdp/20261117143113/history-zh.webp)
+![畅销榜上的书（每天）](https://kdptop.com/research/img/workbook-kdp/20261213151332/history-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 榜单上的书 | 7,085 |
-| 其中在畅销榜 | 5,639 |
-| 其中在新品榜 | 1,995 |
-| 上榜类目数 | 2,961 |
-| 畅销榜上的书估算日销合计 | 5,506 |
-| 近 180 天出版且上畅销榜 | 762 |
-| 细分评分（0-100） | 71 |
-| 评分排名 | 69 / 1715 |
+| 榜单上的书 | 8,116 |
+| 其中在畅销榜 | 5,473 |
+| 其中在新品榜 | 3,154 |
+| 上榜类目数 | 3,061 |
+| 畅销榜上的书估算日销合计 | 3,800 |
+| 近 180 天出版且上畅销榜 | 894 |
+| 细分评分（0-100） | 75 |
+| 评分排名 | 81 / 2217 |
 
 ## 搜索需求
 
-搜索数据反映出较明确的年级类练习册需求。kindergarten workbooks 月搜索量为 79,793，购买量为 19,573；speech therapy materials 搜索量为 29,986，购买量为 1,784；1st grade workbooks 搜索量为 29,931，购买量为 7,037；4th grade math workbooks 搜索量为 28,018，购买量为 8,842。5th grade math workbooks 搜索量为 24,261，购买量为 5,306。
+亚马逊搜索数据显示，preschool workbook 月搜索量62615，kindergarten workbooks 为62208，dbt workbook 为30257，phonics 为25846，2nd grade workbook 为20493。年级数学相关关键词也有稳定搜索量，例如3rd grade math workbook 为18333，2nd grade math workbook 为18192，multiplication workbook 为18112。
 
-不同搜索词对应的产品数量差异也比较明显。例如，medical terminology book 对应 21,550 个产品。现有搜索数据能够支持年级和学科细分存在需求的判断，但不能直接代表整个练习册市场的总搜索量。
+从搜索量看，学前教育和小学数学是主要需求方向。不过，搜索量与购买量之间存在明显差异。以phonics为例，月搜索量为25846，购买量为354，因此不能直接用搜索量推算实际销量。
 
 | 搜索词 | 月搜索量 | 月购买量 | 搜索结果数 | 平均价格 |
 |---|---|---|---|---|
-| kindergarten workbooks | 79,793 | 19,573 | 8,946 | $9.56 |
-| speech therapy materials | 29,986 | 1,784 | 2,852 | $16.99 |
-| 1st grade workbooks | 29,931 | 7,037 | 6,295 | $6.33 |
-| 4th grade math workbooks | 28,018 | 8,842 | 2,747 | $9.74 |
-| 5th grade math workbooks | 24,261 | 5,306 | 2,387 | $11.30 |
+| preschool workbook | 62,615 | 2,197 | 10,880 | - |
+| kindergarten workbooks | 62,208 | 12,771 | 10,850 | $11.17 |
+| dbt workbook | 30,257 | 5,440 | 1,250 | - |
+| phonics | 25,846 | 354 | 17,637 | - |
 | 2nd grade workbook | 20,493 | 2,104 | 4,210 | - |
-| 3rd grade workbooks | 19,521 | 6,342 | 3,736 | $9.37 |
-| 6th grade math workbook | 18,799 | 4,476 | 1,626 | $9.86 |
-| 5th grade workbooks | 13,792 | 3,356 | 4,128 | $11.30 |
-| medical terminology book | 12,653 | 1,816 | 21,550 | $17.99 |
+| 3rd grade math workbook | 18,333 | 1,657 | 2,380 | $10 |
+| 1st grade workbooks | 18,238 | 3,768 | 5,529 | $8.28 |
+| 2nd grade math workbook | 18,192 | 3,324 | 1,986 | $8.65 |
+| multiplication workbook | 18,112 | 1,916 | 1,814 | - |
+| 4th grade math workbooks | 16,512 | 4,701 | 2,217 | $9.74 |
 
 ## 竞争和评论门槛
 
-整体细分统计的评论中位数为 44 条。榜单中，评论少于 10 条的图书有 3,371 本，10-50 条有 1,207 本，50-100 条有 578 本，100-500 条有 1,097 本，500 条及以上有 832 本。样本统计显示，评论少于 50 条的图书占 64.6%，说明不少上榜产品的评论积累仍然有限。需要区分两组统计口径：样本评论中位数为 13 条，低于整体细分统计的 44 条。
+截至2026年12月12日，样本包含7989本书，评论数中位数为4。其中，少于10条评论的书有4467本，10至50条有1182本，50至100条有507本，100至500条有1057本，500条及以上有776本。评论数少于50条的图书占70.7%，说明多数样本尚未积累大量评论。不过，评论数量较少并不意味着更容易获得销量。
 
-月销 100 本以上的图书分布在三个区间：100-300 本有 232 本，300-1,000 本有 58 本，1,000 本及以上有 15 本。样本中独立出版占比为 56.1%，过去一年出版的图书占 42.2%。独立出版已经占据较大份额，但畅销榜头部仍有成熟品牌和长期评论积累带来的优势。
+样本中月销超过100本的书占2.6%，其中月销100至300本的有149本，300至1000本的有51本，1000本及以上的有4本。独立出版占比为59.3%，过去一年出版的书占51.7%；市场统计口径下的独立出版占比为62.8%，KDP可行图书占99.2%。新书持续进入市场，但达到较高月销量的图书仍然不多。
 
-![评论数分布](https://kdptop.com/research/img/workbook-kdp/20261117143113/reviews-zh.webp)
+![评论数分布](https://kdptop.com/research/img/workbook-kdp/20261213151332/reviews-zh.webp)
 
-![估算月销量分布](https://kdptop.com/research/img/workbook-kdp/20261117143113/units-zh.webp)
+![估算月销量分布](https://kdptop.com/research/img/workbook-kdp/20261213151332/units-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 评论数中位数 | 13 |
-| 少于 50 条评论的书 | 64.6% |
-| 估算月销中位数 | 7 |
-| 估算月销 100 本以上的书 | 4.3% |
-| 独立出版占比 | 56.1% |
-| 近 12 个月出版的书 | 42.2% |
+| 评论数中位数 | 4 |
+| 少于 50 条评论的书 | 70.7% |
+| 估算月销中位数 | 6 |
+| 估算月销 100 本以上的书 | 2.6% |
+| 独立出版占比 | 59.3% |
+| 近 12 个月出版的书 | 51.7% |
 
 ## 定价、页数和开本
 
-练习册样本价格中位数为 $12.99，P25 为 $9.30，P75 为 $16.99。具体来看，少于 $5 的有 909 本，$5-$8 有 589 本，$8-$10 有 1,171 本，$10-$13 有 1,156 本，$13-$20 有 2,084 本，$20 及以上有 1,116 本。其中，$13-$20 是图书数量最多的价格区间。
+练习册价格中位数为$12.99，P25为$9.95，P75为$17.93。价格在$13-$20区间的图书有2451本，$10-$13区间有1327本，$20及以上有1380本，少于$5的有950本。页数中位数为125页。常见开本以8.5x10.98为主，共3609本；5.98x9.02有380本，7.99x10.0有232本。
 
-页数中位数为 128 页。常见开本包括 8.5x10.98（2,215 本）、5.98x9.02（266 本）和 7.99x10.0（193 本）。定价可以 $12.99 的价格中位数作为参考，再结合内容量和练习形式判断具体价格空间。
+$13-$20是样本中图书数量最多的价格区间，可以作为定价参考。具体定价还需要结合页数、练习内容和目标读者判断，不能仅依据市场价格中位数确定。
 
-![价格分布](https://kdptop.com/research/img/workbook-kdp/20261117143113/prices-zh.webp)
+![价格分布](https://kdptop.com/research/img/workbook-kdp/20261213151332/prices-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 价格中位数 | $12.99 |
-| 价格区间（P25-P75） | $9.30-$16.99 |
-| 页数中位数 | 128 |
-| 常见开本 1 | 8.5x10.98 in (2,215) |
-| 常见开本 2 | 5.98x9.02 in (266) |
-| 常见开本 3 | 7.99x10.0 in (193) |
+| 价格区间（P25-P75） | $9.95-$17.93 |
+| 页数中位数 | 125 |
+| 常见开本 1 | 8.5x10.98 in (3,609) |
+| 常见开本 2 | 5.98x9.02 in (380) |
+| 常见开本 3 | 7.99x10.0 in (232) |
 
 ## 卖得最好的书
 
-畅销榜头部产品主要集中在儿童教育、年级练习和重复训练等方向。The IXL Ultimate 3rd Grade Math Workbook 售价 $9.37，224 页，估算月销量 2,400 本，评论数 3,534 条；Preschool Big Fun Workbook 售价 $6.99，256 页，估算月销量 2,130 本，评论数 8,416 条；200 Must Know Sight Words Activity Workbook 售价 $9.81，112 页，估算月销量 1,650 本，评论数 16,081 条。Humble Math - 100 Days of Timed Tests: Multiplication 售价 $7.50，108 页，估算月销量 1,590 本，评论数 12,334 条。
+头部10本书的估算月销量从690本到2010本，评论数从1453条到73732条，价格从$3.99到$19.99，页数从80页到420页。其中，Preschool Big Fun Workbook估算月销2010本，售价$6.99、256页、8451条评论；Play Smart Wipe-Clean Workbook: Ages 2-4估算月销1740本，售价$11.99、80页、2250条评论；The IXL Ultimate 3rd Grade Math Workbook估算月销1320本，售价$8.9、224页、3571条评论。
 
-头部产品还包括 The Dialectical Behavior Therapy Skills Workbook，售价 $23.85，296 页，估算月销量 1,440 本。畅销产品覆盖不同年龄段和使用场景。对出版人来说，具体的教学内容和目标用户定位更能体现产品差异，单纯增加页数不足以说明产品价值。
+头部图书的标题通常会直接标明学习主题、年龄或年级，方便读者判断内容是否符合需求。价格和页数差异较大，没有统一的产品规格。10本头部书中有1本标记为独立出版。
 
 | 书名 | 作者 | 店铺 | 价格 | 评论 | 估算月销 | 页数 | 出版 | 独立出版 |
 |---|---|---|---|---|---|---|---|---|
-| [The IXL Ultimate 3rd Grade Math Workbook, Activity Book for Kids Ages 8-9 Covering Additio](https://www.amazon.com/dp/1947569503) | IXL Learning | 纸书 | $9.37 | 3,534 | 2,400 | 224 | 2019-12 |  |
-| [Teach Your Child to Read in 100 Easy Lessons: Revised and Updated Second Edition](https://www.amazon.com/dp/0671631985) | Siegfried Engelmann | 纸书 | $14.75 | 17,402 | 2,130 | 420 | 1986-06 |  |
-| [Preschool Big Fun Workbook: Preschool Learning Workbook with Over 250 Practice Games and P](https://www.amazon.com/dp/1629797626) | Highlights Learning | 纸书 | $6.99 | 8,416 | 2,130 | 256 | 2017-04 |  |
-| [200 Must Know Sight Words Activity Workbook: Learn, Trace & Practice The 200 Most Common H](https://www.amazon.com/dp/B0892HRS76) | Smart Kids Notebooks | 纸书 | $9.81 | 16,081 | 1,650 | 112 | 2020-05 | 是 |
-| [Humble Math - 100 Days of Timed Tests: Multiplication: Grades 3-5, Math Drills, Digits 0-1](https://www.amazon.com/dp/1635783011) | Humble Math | 纸书 | $7.50 | 12,334 | 1,590 | 108 | 2019-02 |  |
-| [School Zone Big Preschool Workbook: 320 Spiral-Bound Pages, Pre-K, Colors, Shapes, Numbers](https://www.amazon.com/dp/1681473992) | School Zone | 纸书 | $15.64 | 73,724 | 1,530 | 320 | 2020-12 |  |
-| [The Dialectical Behavior Therapy Skills Workbook: Practical DBT Exercises for Learning Min](https://www.amazon.com/dp/1684034582) | Matthew McKay PhD | 纸书 | $23.85 | 10,862 | 1,440 | 296 | 2019-10 |  |
-| [The IXL Ultimate 2nd Grade Math Workbook, Activity Book for Kids Ages 7-8 Covering Additio](https://www.amazon.com/dp/194756949X) | IXL Learning | 纸书 | $15 | 2,623 | 1,350 | 224 | 2019-12 |  |
-| [The IXL Ultimate 4th Grade Math Workbook, Activity Book for Kids Ages 9-10 Covering Additi](https://www.amazon.com/dp/1947569511) | IXL Learning | 纸书 | $12.53 | 3,058 | 1,290 | 224 | 2019-12 |  |
-| [Kindergarten Big Fun Workbook: Prep Workbook with Kindergarten Learning Activities Featuri](https://www.amazon.com/dp/1629797634) | Highlights Learning | 纸书 | $6.99 | 7,251 | 1,140 | 256 | 2017-04 |  |
-| [Spectrum 4th Grade Math Workbooks, Mathematics Activity Book for Kids Ages 9-10, Geometry,](https://www.amazon.com/dp/1483871479) | Spectrum | 纸书 | $9.74 | 5,740 | 1,110 | 192 | 2024-05 |  |
-| [Kindergarten Big Workbook Ages 5 -6: 220+ Activities, Writing, Phonics, Reading & Language](https://www.amazon.com/dp/1680526928) | Gold Stars | 纸书 | $11.95 | 2,069 | 1,080 | 320 | 2019-10 |  |
-| [The IXL Ultimate 1st Grade Math Workbook, Activity Book for Kids Ages 6-7 Covering Additio](https://www.amazon.com/dp/1947569481) | IXL Learning | 纸书 | $14.74 | 2,183 | 1,080 | 224 | 2019-12 |  |
-| [The IXL Ultimate 5th Grade Math Workbook, Activity Book for Kids Ages 10-11 Covering Multi](https://www.amazon.com/dp/1947569457) | IXL Learning | 纸书 | $11.30 | 3,143 | 1,050 | 224 | 2019-12 |  |
-| [Essential Elements for Strings Violin Book 1 with EEi Online Resources \| Violin Method Boo](https://www.amazon.com/dp/0634038176) | Robert Gillespie | 纸书 | $12.99 | 11,028 | 1,020 | 48 | 2002-06 |  |
+| [Preschool Big Fun Workbook: Preschool Learning Workbook with Over 250 Practice Games and P](https://www.amazon.com/dp/1629797626) | Highlights Learning | 纸书 | $6.99 | 8,451 | 2,010 | 256 | 2017-04 |  |
+| [Play Smart Wipe-Clean Workbook: Ages 2-4: Tracing, Letters, Numbers, Shapes](https://www.amazon.com/dp/4056212325) | Gakken early childhood experts | 纸书 | $11.99 | 2,250 | 1,740 | 80 | 2022-11 |  |
+| [The IXL Ultimate 3rd Grade Math Workbook, Activity Book for Kids Ages 8-9 Covering Additio](https://www.amazon.com/dp/1947569503) | IXL Learning | 纸书 | $8.90 | 3,571 | 1,320 | 224 | 2019-12 |  |
+| [Teach Your Child to Read in 100 Easy Lessons: Revised and Updated Second Edition](https://www.amazon.com/dp/0671631985) | Siegfried Engelmann | 纸书 | $16.89 | 17,434 | 1,080 | 420 | 1986-06 |  |
+| [The IXL Ultimate 2nd Grade Math Workbook, Activity Book for Kids Ages 7-8 Covering Additio](https://www.amazon.com/dp/194756949X) | IXL Learning | 纸书 | $8.65 | 2,655 | 960 | 224 | 2019-12 |  |
+| [200 Must Know Sight Words Activity Workbook: Learn, Trace & Practice The 200 Most Common H](https://www.amazon.com/dp/B0892HRS76) | Smart Kids Notebooks | 纸书 | $9.99 | 16,092 | 930 | 112 | 2020-05 | 是 |
+| [School Zone Big Preschool Workbook: 320 Spiral-Bound Pages, Pre-K, Colors, Shapes, Numbers](https://www.amazon.com/dp/1681473992) | School Zone | 纸书 | $17.99 | 73,732 | 900 | 320 | 2020-12 |  |
+| [Adult Piano Adventures: All in One Course - Book 1 \| Faber Beginner Method Piano Book for ](https://www.amazon.com/dp/1616773022) | Nancy Faber | 纸书 | $19.99 | 5,622 | 780 | 184 | 2002-01 |  |
+| [The IXL Ultimate 4th Grade Math Workbook, Activity Book for Kids Ages 9-10 Covering Additi](https://www.amazon.com/dp/1947569511) | IXL Learning | 纸书 | $11.90 | 3,079 | 750 | 224 | 2019-12 |  |
+| [Kindergarten Math Activity Book: Addition, Subtraction, Learn to Count, Number Tracing, Mo](https://www.amazon.com/dp/1960790129) | Lucas & Friends by RV AppStudios | 纸书 | $3.99 | 1,453 | 690 | 108 | 2023-05 |  |
+| [The IXL Ultimate 1st Grade Math Workbook, Activity Book for Kids Ages 6-7 Covering Additio](https://www.amazon.com/dp/1947569481) | IXL Learning | 纸书 | $12.14 | 2,207 | 660 | 224 | 2019-12 |  |
+| [The IXL Ultimate 5th Grade Math Workbook, Activity Book for Kids Ages 10-11 Covering Multi](https://www.amazon.com/dp/1947569457) | IXL Learning | 纸书 | $10.74 | 3,179 | 630 | 224 | 2019-12 |  |
+| [Brain Quest Workbook: 1st Grade Revised Edition](https://www.amazon.com/dp/1523517352) | Workman Publishing | 纸书 | $6.75 | 11,611 | 600 | 320 | 2023-05 |  |
+| [The Dialectical Behavior Therapy Skills Workbook: Practical DBT Exercises for Learning Min](https://www.amazon.com/dp/1684034582) | Matthew McKay PhD | 纸书 | $20.76 | 10,879 | 600 | 296 | 2019-10 |  |
+| [Brain Quest Workbook: Kindergarten Revised Edition](https://www.amazon.com/dp/1523517344) | Workman Publishing | 纸书 | $6.68 | 10,401 | 600 | 320 | 2023-05 |  |
 
 ## 可以细分的方向
 
-练习册（在家教育）有 2,719 本，评分为 72 分，是所列子市场中评分最高的方向，评论中位数为 41 条。练习册（学生）有 3,810 本，评分为 71 分，评论中位数为 36 条；练习册（13-17 岁 青少年）有 1,190 本，评分为 71 分，评论中位数为 23 条。练习册（特殊需要）有 512 本，评分为 68 分，评论中位数为 30 条。
+在家教育练习册评分76分，榜单有3478本，评论数中位数31，价格中位数$12.99，是评分最高的细分方向。学生练习册评分75分，评论数中位数35；青少年练习册评分74分，评论数中位数22；特殊需要练习册评分73分，评论数中位数26。老年人练习册只有100本，评分70分，评论数中位数14；基督徒练习册有233本，评分72分，评论数中位数23。
 
-练习册（3-5 岁 学前）有 679 本，评分为 65 分，评论中位数为 22 条；练习册（老年人）只有 84 本，评分为 66 分，评论中位数为 13 条。结合评分和评论门槛，在家教育、学生和青少年方向可以优先研究。学前和老年人方向的评论门槛较低，但评分也相对较低，不能仅凭评论数量判断市场机会。
+青少年、特殊需要和老年人方向的评论数中位数相对较低，评论积累的竞争压力可能较小。不过，这些方向的样本规模也较小，评论数量不足以单独证明市场需求或销量表现。
 
 | 细分 | 榜单上的书 | 评论中位数 | 价格中位数 | 估算日销 | 评分 |
 |---|---|---|---|---|---|
-| 练习册（在家教育） | 2,719 | 41 | $12.99 | 2,171 | 72 |
-| 练习册（学生） | 3,810 | 36 | $12.99 | 2,141 | 71 |
-| 练习册（13-17 岁 青少年） | 1,190 | 23 | $14.66 | 503 | 71 |
-| 练习册（9-12 岁） | 1,728 | 50 | $12.99 | 1,385 | 69 |
-| 练习册（成人） | 2,082 | 52 | $13.99 | 1,202 | 68 |
-| 练习册（老师） | 2,288 | 49 | $12.99 | 1,894 | 68 |
-| 练习册（特殊需要） | 512 | 30 | $14.02 | 301 | 68 |
-| 练习册（老年人） | 84 | 13 | $12.99 | 29 | 66 |
-| 练习册（家长） | 805 | 43 | $11.99 | 650 | 66 |
-| 练习册（3-5 岁 学前） | 679 | 22 | $9.99 | 743 | 65 |
+| 练习册（在家教育） | 3,478 | 31 | $12.99 | 1,781 | 76 |
+| 练习册（学生） | 4,938 | 35 | $13.46 | 1,888 | 75 |
+| 练习册（成人） | 2,565 | 40 | $14.99 | 864 | 74 |
+| 练习册（13-17 岁 青少年） | 1,375 | 22 | $14.99 | 374 | 74 |
+| 练习册（家长） | 1,531 | 27 | $12.99 | 742 | 73 |
+| 练习册（老师） | 3,208 | 37 | $13.61 | 1,496 | 73 |
+| 练习册（特殊需要） | 615 | 26 | $14.99 | 206 | 73 |
+| 练习册（基督徒） | 233 | 23 | $14.99 | 89 | 72 |
+| 开学季练习册 | 1,911 | 38 | $13.99 | 955 | 70 |
+| 练习册（老年人） | 100 | 14 | $14 | 28 | 70 |
 
 ## 这些书在哪些类目上榜
 
-类目数据覆盖 2,961 个分类，但现有类目明细中有多个类目名称为空，无法确认这些分类对应的具体主题。已显示的类目中，数学有 116 本图书，机会分为 23；其他已提供的记录分别有 137、127、126、119 和 115 本图书，机会分为 22、23、27、27 和 29 分。
+练习册在数学相关类目中分布较为集中。分数类有149本，机会分23；算术类有143本，机会分20，另一个算术类目有140本，机会分22；代数有130本，机会分27；共同核心课程标准有124本，机会分21；数学类有118本，机会分28。
 
-当前可识别的最高机会分为 29，最低为 22。由于多数类目名称缺失，无法将最高机会分对应到某个具体学科。数学的机会分为 23，也不能代表整个数学练习册市场的统一评分。
+在列出的类目中，数学类和代数类的机会分最高，分别为28和27。分数类图书数量最多，但机会分为23。出版人可以从数学和代数类目中进一步筛选具体学习主题，避免直接进入竞争范围较大的宽泛类目。
 
 | 类目 | 店铺 | 细分里的书 | 机会分 |
 |---|---|---|---|
-| [Arithmetic](https://kdptop.com/zh/kdp/categories/arithmetic-3256/) | 纸书 | 137 | 22 |
-| [Fractions](https://kdptop.com/zh/kdp/categories/fractions-3258/) | 纸书 | 127 | 23 |
-| [Algebra](https://kdptop.com/zh/kdp/categories/algebra-3255/) | 纸书 | 126 | 27 |
-| [Arithmetic](https://kdptop.com/zh/kdp/categories/arithmetic-13967/) | 纸书 | 119 | 27 |
-| [数学](https://kdptop.com/zh/kdp/categories/mathematics-1099204/) | 纸书 | 116 | 23 |
-| [Algebra](https://kdptop.com/zh/kdp/categories/algebra-10367723011/) | 纸书 | 115 | 29 |
+| [分数](https://kdptop.com/zh/kdp/categories/fractions-3258/) | 纸书 | 149 | 23 |
+| [算术](https://kdptop.com/zh/kdp/categories/arithmetic-3256/) | 纸书 | 143 | 20 |
+| [算术](https://kdptop.com/zh/kdp/categories/arithmetic-13967/) | 纸书 | 140 | 22 |
+| [代数](https://kdptop.com/zh/kdp/categories/algebra-3255/) | 纸书 | 130 | 27 |
+| [共同核心课程标准](https://kdptop.com/zh/kdp/categories/common-core-8975350011/) | 纸书 | 124 | 21 |
+| [数学](https://kdptop.com/zh/kdp/categories/mathematics-1099204/) | 纸书 | 118 | 28 |
 
 ## 值不值得做
 
-练习册市场有明确的搜索需求，榜单规模较大，独立出版参与度也较高。细分评分为 71 分，在 1,715 个细分市场中排名第 69，说明该市场具备一定的出版吸引力。不过，7,085 本榜单图书也反映出宽泛选题已经有较充分的竞争。能够围绕明确教学目标、年级内容或专业练习体系开发产品的出版人，可以进一步研究这个市场。在家教育评分为 72 分，学生和青少年方向均为 71 分，适合作为优先考察的切入点。
+练习册市场规模较大，已经形成成熟的细分竞争格局。8116本在榜图书、估算日销量3800本和75分的细分评分，反映出整体需求规模。62.8%的独立出版占比和99.2%的KDP可行比例，也说明练习册适合通过独立出版进入市场。过去一年出版的图书占51.7%，但月销超过100本的样本仅占2.6%，说明新书数量增加并未普遍转化为较高销量。
 
-头部产品的品牌积累、评论数量和内容定位值得重点关注。榜单中既有 IXL、School Zone 等成熟品牌，也有独立出版作品 200 Must Know Sight Words Activity Workbook。样本中有 42.2% 的图书在过去一年出版，说明新书仍在持续进入市场，但月销 100 本以上的图书数量有限。缺少明确的教学内容差异或目标用户定位时，仅靠低价和增加页数较难形成竞争优势。
-
-现有数据没有提供旺季月份和上架窗口，因此无法据此判断季节性需求，也无法提出具体的季节性出版时间建议。
+有明确教学主题，并能围绕特定年龄或年级设计练习内容的出版人，更适合考察这一市场。在家教育、青少年和特殊需要等方向值得进一步研究，可以结合数学、代数类目的机会分筛选具体主题。头部书中多数并非独立出版，品牌积累和既有评论数量仍然构成竞争优势。对于缺少明确定位的通用练习册，仅凭当前市场数据，很难找到充分的进入依据。当前数据没有节日峰值月份和建议上架月份，因此无法据此确定季节性上架窗口。
 
 ## 常见问题
 
 ### 亚马逊练习册市场有多大？
 
-截至 2026 年 11 月 16 日，亚马逊美国站练习册细分市场共有 7,085 本榜单图书，估算日销量为 5,506 本。细分评分为 71 分，在 1,715 个细分市场中排名第 69。
+截至2026年12月12日，亚马逊美国站练习册细分市场共有8116本在榜图书，估算日销量3800本，细分评分75分，在2217个细分市场中排名第81位。
 
-### 练习册在亚马逊上有哪些搜索量较高的关键词？
+### 练习册哪些关键词的搜索量最高？
 
-kindergarten workbooks 月搜索量为 79,793，1st grade workbooks 为 29,931，4th grade math workbooks 为 28,018，5th grade math workbooks 为 24,261。从搜索数据看，学前和小学年级练习册有明确的搜索需求。
+亚马逊搜索数据显示，preschool workbook 月搜索量62615，kindergarten workbooks 为62208，dbt workbook 为30257。这些关键词对应的购买量分别为2197、12771和5440。
 
-### 练习册新书需要多少评论才能参与竞争？
+### 独立出版作者做练习册有机会吗？
 
-整体细分统计的评论中位数为 44 条，样本评论中位数为 13 条，评论少于 50 条的样本占 64.6%。分子市场看，练习册（老年人）的评论中位数为 13 条，练习册（3-5 岁 学前）为 22 条，练习册（13-17 岁 青少年）为 23 条。
+截至2026年12月12日，练习册榜单独立出版占比为62.8%，样本口径为59.3%，过去一年出版的书占51.7%。但月销超过100本的书仅占2.6%，说明新书出版后要获得持续销量仍有较大难度。
 
-### 亚马逊练习册定价多少比较合适？
+### 练习册定价多少比较合适？
 
-练习册样本价格中位数为 $12.99，P25 为 $9.30，P75 为 $16.99。$13-$20 是图书数量最多的价格区间，共有 2,084 本。页数中位数为 128 页，可以结合内容量和练习形式制定定价。
+2026年11月13日至12月12日，练习册价格中位数为$12.99，P25为$9.95，P75为$17.93，页数中位数为125页。$13-$20价格区间有2451本书，是样本中数量最多的价格区间。
 
 ## 方法与局限
 
-细分里的书是 2026-11-16 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 7,085 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 7,085 本计算；销量是根据销售排名估算的。
+细分里的书是 2026-12-12 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 8,116 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 7,989 本计算；销量是根据销售排名估算的。
 
 榜单数据来自 KDPTop 每天对亚马逊美国站全部图书和 Kindle 类目畅销榜、新品榜的抓取；书籍信息来自榜单卡片、书籍页面和 销售排名历史；搜索量是估算值。成人内容类目不在统计里。
 
@@ -191,6 +189,7 @@ kindergarten workbooks 月搜索量为 79,793，1st grade workbooks 为 29,931�
 
 ## 版本记录
 
+- v3 · 2026-12-13 · 数据更新到 2026-12-12
 - v2 · 2026-11-17 · 文字修订
 - v1 · 2026-11-17 · 首次发布
 
@@ -205,11 +204,11 @@ kindergarten workbooks 月搜索量为 79,793，1st grade workbooks 为 29,931�
 ## 引用本报告
 
 ```
-KDPTop Research (2026). 练习册 KDP 细分市场报告：规模、竞争和定价（2026 年 11 月）. 版本 2, 2026-11-17. https://kdptop.com/research/zh/niches/workbook-kdp/
+KDPTop Research (2026). 练习册 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）. 版本 3, 2026-12-13. https://kdptop.com/research/zh/niches/workbook-kdp/
 ```
 
 正文和数据以 CC BY 4.0 许可发布，引用请注明「来源：KDPTop（kdptop.com）」并附链接。
 
 ---
 
-> 来源：练习册 KDP 细分市场报告：规模、竞争和定价（2026 年 11 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/workbook-kdp/
+> 来源：练习册 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/workbook-kdp/

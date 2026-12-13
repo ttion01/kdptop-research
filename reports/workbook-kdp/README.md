@@ -1,175 +1,169 @@
-# Workbook on Amazon KDP: Market Size, Competition and Prices (November 2026)
+# Workbook on Amazon KDP: Market Size, Competition and Prices (December 2026)
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/workbook-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 2 (2026-11-17) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 3 (2026-12-13) · [Methodology](../../methodology.md)
 
-**Data window**: Oct 27, 2026 to Nov 16, 2026  
-**Sample**: 7,085 books in this niche on Amazon.com lists
+**Data window**: Nov 13, 2026 to Dec 12, 2026  
+**Sample**: 8,116 books in this niche on Amazon.com lists
 
-The Amazon KDP Workbook niche contains 7,085 books, with estimated daily sales of 5,506 units and a niche score of 71 out of 100.
+The Amazon KDP Workbook niche scored 75/100, with 8,116 books, estimated daily sales of 3,800 units and a 62.8% indie share.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **7,085** | **44** | **69/1715** |
+| **8,116** | **36** | **81/2217** |
 
 ## Key findings
 
-1. As of November 16, 2026, the Amazon KDP Workbook niche included 7,085 books across the Best Sellers and New Releases lists, with estimated daily sales of 5,506 units.
-2. Amazon search data recorded 79,793 searches for kindergarten workbooks and 28,018 searches for 4th grade math workbooks during the measured period.
-3. The sampled Workbook books had a median of 13 reviews, and 64.6% had fewer than 50 reviews. This points to a relatively accessible review barrier across much of the catalog.
-4. Only 4.3% of sampled Workbook books sold 100 or more copies monthly. Independently published titles accounted for 56.1% of the sample, and 42.2% were published in the last year.
-5. Workbook for homeschoolers scored 72 with 41 median reviews, while Workbook, ages 13-17 scored 71 with 23 median reviews. Both segments merit further examination as narrower markets.
+1. The Amazon KDP Workbook niche scored 75 out of 100 for November 13 to December 12, 2026, placing 81st among 2,217 niches. The market includes 8,116 books across the Best Sellers and New Releases lists.
+2. Amazon Workbook books recorded estimated daily sales of 3,800 units during November 13 to December 12, 2026. Median monthly sales in the sample were 6 units, and 2.6% of books sold 100+ copies per month.
+3. The Amazon Workbook niche has a relatively accessible review threshold. Some 70.7% of sampled books have fewer than 50 reviews, and 4,467 books in the review distribution have fewer than 10 reviews.
+4. Independent publishers account for 62.8% of books in the Amazon Workbook niche. In addition, 51.7% of sampled books were published in the last year, showing continued entry by new titles and strong indie participation.
+5. Amazon search demand for Workbook-related terms is highest for preschool workbook, with 62,615 searches, and kindergarten workbooks, with 62,208. Kindergarten workbooks also leads the listed terms in purchases, with 12,771.
 
 ## How big is the niche
 
-The Workbook niche contains 7,085 books across Amazon Best Sellers and New Releases lists. This includes 5,404 print books and 1,681 Kindle eBooks. Estimated daily sales total 5,506 units, showing established purchasing activity across educational and practical workbook formats.
+The Workbook niche contains 8,116 books across Amazon Best Sellers and New Releases lists, including 5,473 Best Sellers and 3,154 New Releases. These lists cover 3,061 categories. Estimated daily sales reach 3,800 units, reflecting substantial demand across the broader product market.
 
-The niche scores 71 out of 100 and ranks 69 of 1,715 niches. Its 99.3% KDP feasibility rate indicates that almost all books in the sample are compatible with KDP production. The size of the catalog still creates considerable competition for new titles.
-
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/workbook-kdp/20261117143113/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/workbook-kdp/20261213151332/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 7,085 |
-| of which on Best Sellers | 5,639 |
-| of which on New Releases | 1,995 |
-| Categories they rank in | 2,961 |
-| Est. daily sales of the Best Sellers books | 5,506 |
-| Published in the last 180 days and on Best Sellers | 762 |
-| Niche score (0-100) | 71 |
-| Score rank | 69 of 1715 |
+| Books on lists | 8,116 |
+| of which on Best Sellers | 5,473 |
+| of which on New Releases | 3,154 |
+| Categories they rank in | 3,061 |
+| Est. daily sales of the Best Sellers books | 3,800 |
+| Published in the last 180 days and on Best Sellers | 894 |
+| Niche score (0-100) | 75 |
+| Score rank | 81 of 2217 |
 
 ## Search demand
 
-Educational workbooks account for substantial Amazon search activity. The keyword kindergarten workbooks recorded 79,793 searches and 19,573 purchases. The keyword 1st grade workbooks recorded 29,931 searches and 7,037 purchases, while 4th grade math workbooks generated 28,018 searches and 8,842 purchases. These figures show established demand for grade-specific educational materials, particularly kindergarten and mathematics workbooks.
+Search volume is highest for preschool workbook at 62,615 searches, followed by kindergarten workbooks at 62,208. Kindergarten workbooks generated 12,771 purchases. The term dbt workbook recorded 30,257 searches and 5,440 purchases. More specific school-grade terms also attract buyers: 2nd grade math workbook received 18,192 searches and 3,324 purchases. Publishers should assess purchase activity alongside search volume, since the two measures vary considerably across terms.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
-| kindergarten workbooks | 79,793 | 19,573 | 8,946 | $9.56 |
-| speech therapy materials | 29,986 | 1,784 | 2,852 | $16.99 |
-| 1st grade workbooks | 29,931 | 7,037 | 6,295 | $6.33 |
-| 4th grade math workbooks | 28,018 | 8,842 | 2,747 | $9.74 |
-| 5th grade math workbooks | 24,261 | 5,306 | 2,387 | $11.30 |
+| preschool workbook | 62,615 | 2,197 | 10,880 | - |
+| kindergarten workbooks | 62,208 | 12,771 | 10,850 | $11.17 |
+| dbt workbook | 30,257 | 5,440 | 1,250 | - |
+| phonics | 25,846 | 354 | 17,637 | - |
 | 2nd grade workbook | 20,493 | 2,104 | 4,210 | - |
-| 3rd grade workbooks | 19,521 | 6,342 | 3,736 | $9.37 |
-| 6th grade math workbook | 18,799 | 4,476 | 1,626 | $9.86 |
-| 5th grade workbooks | 13,792 | 3,356 | 4,128 | $11.30 |
-| medical terminology book | 12,653 | 1,816 | 21,550 | $17.99 |
+| 3rd grade math workbook | 18,333 | 1,657 | 2,380 | $10 |
+| 1st grade workbooks | 18,238 | 3,768 | 5,529 | $8.28 |
+| 2nd grade math workbook | 18,192 | 3,324 | 1,986 | $8.65 |
+| multiplication workbook | 18,112 | 1,916 | 1,814 | - |
+| 4th grade math workbooks | 16,512 | 4,701 | 2,217 | $9.74 |
 
 ## Competition and the review barrier
 
-The sampled books have a median of 13 reviews. Of these, 3,371 books have fewer than 10 reviews, 1,207 have 10-50 reviews, 578 have 50-100 reviews, 1,097 have 100-500 reviews and 832 have 500 or more reviews. In total, 64.6% have fewer than 50 reviews, so much of the catalog has a relatively low review barrier. Established titles, however, can hold a considerable advantage through accumulated reviews.
+The sample has a median review count of 4, and 70.7% of sampled books have fewer than 50 reviews. The review distribution includes 4,467 books with fewer than 10 reviews, 1,182 with 10-50, 507 with 50-100, 1,057 with 100-500 and 776 with 500+. Many titles therefore compete with relatively limited review histories. Established books can still hold much stronger positions, as the top-selling titles show.
 
-Only 4.3% of sampled books sell 100 or more copies monthly. The monthly sales distribution includes 232 books in the 100-300 band, 58 in the 300-1,000 band and 15 in the 1,000+ band. Independently published books make up 56.1% of the sample, and 42.2% were published in the last year. Independent publishers have an established presence, and new titles continue to enter the market. Relatively few books, however, reach the higher monthly sales bands.
+![How many reviews the books have](https://kdptop.com/research/img/workbook-kdp/20261213151332/reviews-en.webp)
 
-![How many reviews the books have](https://kdptop.com/research/img/workbook-kdp/20261117143113/reviews-en.webp)
-
-![Estimated monthly sales per book](https://kdptop.com/research/img/workbook-kdp/20261117143113/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/workbook-kdp/20261213151332/units-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median reviews | 13 |
-| Books with under 50 reviews | 64.6% |
-| Median est. monthly sales | 7 |
-| Books selling 100+ a month (est.) | 4.3% |
-| Independently published | 56.1% |
-| Published in the last 12 months | 42.2% |
+| Median reviews | 4 |
+| Books with under 50 reviews | 70.7% |
+| Median est. monthly sales | 6 |
+| Books selling 100+ a month (est.) | 2.6% |
+| Independently published | 59.3% |
+| Published in the last 12 months | 51.7% |
 
 ## Price, page count and trim size
 
-The median Workbook price is $12.99. The 25th percentile is $9.3, and the 75th percentile is $16.99. The median book has 128 pages. The most common listed trim size is 8.5x10.98, used by 2,215 books. The next most common sizes are 5.98x9.02, with 266 books, and 7.99x10.0, with 193 books. The $13-$20 price band contains 2,084 books, making it an established range alongside the $8-$10 and $10-$13 bands.
+The median price is $12.99, while the 25th percentile is $9.95 and the 75th percentile is $17.93. The median book has 125 pages. At 3,609 books, 8.5x10.98 is the most common trim size. The next most common sizes are 5.98x9.02, with 380 books, and 7.99x10.0, with 232 books. The largest price band is $13-$20, which contains 2,451 books.
 
-![Price distribution](https://kdptop.com/research/img/workbook-kdp/20261117143113/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/workbook-kdp/20261213151332/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $12.99 |
-| Price range (P25-P75) | $9.30-$16.99 |
-| Median page count | 128 |
-| Common trim size 1 | 8.5x10.98 in (2,215) |
-| Common trim size 2 | 5.98x9.02 in (266) |
-| Common trim size 3 | 7.99x10.0 in (193) |
+| Price range (P25-P75) | $9.95-$17.93 |
+| Median page count | 125 |
+| Common trim size 1 | 8.5x10.98 in (3,609) |
+| Common trim size 2 | 5.98x9.02 in (380) |
+| Common trim size 3 | 7.99x10.0 in (232) |
 
 ## Best-selling books in the niche
 
-The leading books focus on structured educational practice, with mathematics, reading, preschool learning and specific skill development appearing frequently. IXL Ultimate 3rd Grade Math Workbook records 2,400 estimated monthly units at $9.37, with 224 pages and 3,534 reviews. Teach Your Child to Read in 100 Easy Lessons: Revised and Updated Second Edition records 2,130 estimated monthly units at $14.75, with 420 pages and 17,402 reviews. The 200 Must Know Sight Words Activity Workbook is the only independently published title among the top four. It records 1,650 estimated monthly units at $9.81, with 112 pages and 16,081 reviews. These leading examples pair a specific learning objective with a substantial amount of practice content.
+The leading books focus on familiar educational subjects and give buyers a clear idea of the learning outcomes and intended age or grade range. Preschool Big Fun Workbook: Preschool Learning Workbook with Over 250 Practice Games and Puzzles for PreK Math, Writing, Shapes and More Activities leads the group with 2,010 estimated monthly units at $6.99 and 256 pages. The IXL Ultimate 3rd Grade Math Workbook records an estimated 1,320 monthly units at $8.9 and has 224 pages. 200 Must Know Sight Words Activity Workbook sells an estimated 930 monthly units at $9.99 and has 112 pages. Across the top 10, subjects include preschool learning, grade-specific mathematics, reading instruction, sight words and piano learning. Estimated monthly sales range from 690 to 2,010 units.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [The IXL Ultimate 3rd Grade Math Workbook, Activity Book for Kids Ages 8-9 Covering Additio](https://www.amazon.com/dp/1947569503) | IXL Learning | Print books | $9.37 | 3,534 | 2,400 | 224 | 2019-12 |  |
-| [Teach Your Child to Read in 100 Easy Lessons: Revised and Updated Second Edition](https://www.amazon.com/dp/0671631985) | Siegfried Engelmann | Print books | $14.75 | 17,402 | 2,130 | 420 | 1986-06 |  |
-| [Preschool Big Fun Workbook: Preschool Learning Workbook with Over 250 Practice Games and P](https://www.amazon.com/dp/1629797626) | Highlights Learning | Print books | $6.99 | 8,416 | 2,130 | 256 | 2017-04 |  |
-| [200 Must Know Sight Words Activity Workbook: Learn, Trace & Practice The 200 Most Common H](https://www.amazon.com/dp/B0892HRS76) | Smart Kids Notebooks | Print books | $9.81 | 16,081 | 1,650 | 112 | 2020-05 | Yes |
-| [Humble Math - 100 Days of Timed Tests: Multiplication: Grades 3-5, Math Drills, Digits 0-1](https://www.amazon.com/dp/1635783011) | Humble Math | Print books | $7.50 | 12,334 | 1,590 | 108 | 2019-02 |  |
-| [School Zone Big Preschool Workbook: 320 Spiral-Bound Pages, Pre-K, Colors, Shapes, Numbers](https://www.amazon.com/dp/1681473992) | School Zone | Print books | $15.64 | 73,724 | 1,530 | 320 | 2020-12 |  |
-| [The Dialectical Behavior Therapy Skills Workbook: Practical DBT Exercises for Learning Min](https://www.amazon.com/dp/1684034582) | Matthew McKay PhD | Print books | $23.85 | 10,862 | 1,440 | 296 | 2019-10 |  |
-| [The IXL Ultimate 2nd Grade Math Workbook, Activity Book for Kids Ages 7-8 Covering Additio](https://www.amazon.com/dp/194756949X) | IXL Learning | Print books | $15 | 2,623 | 1,350 | 224 | 2019-12 |  |
-| [The IXL Ultimate 4th Grade Math Workbook, Activity Book for Kids Ages 9-10 Covering Additi](https://www.amazon.com/dp/1947569511) | IXL Learning | Print books | $12.53 | 3,058 | 1,290 | 224 | 2019-12 |  |
-| [Kindergarten Big Fun Workbook: Prep Workbook with Kindergarten Learning Activities Featuri](https://www.amazon.com/dp/1629797634) | Highlights Learning | Print books | $6.99 | 7,251 | 1,140 | 256 | 2017-04 |  |
-| [Spectrum 4th Grade Math Workbooks, Mathematics Activity Book for Kids Ages 9-10, Geometry,](https://www.amazon.com/dp/1483871479) | Spectrum | Print books | $9.74 | 5,740 | 1,110 | 192 | 2024-05 |  |
-| [Kindergarten Big Workbook Ages 5 -6: 220+ Activities, Writing, Phonics, Reading & Language](https://www.amazon.com/dp/1680526928) | Gold Stars | Print books | $11.95 | 2,069 | 1,080 | 320 | 2019-10 |  |
-| [The IXL Ultimate 1st Grade Math Workbook, Activity Book for Kids Ages 6-7 Covering Additio](https://www.amazon.com/dp/1947569481) | IXL Learning | Print books | $14.74 | 2,183 | 1,080 | 224 | 2019-12 |  |
-| [The IXL Ultimate 5th Grade Math Workbook, Activity Book for Kids Ages 10-11 Covering Multi](https://www.amazon.com/dp/1947569457) | IXL Learning | Print books | $11.30 | 3,143 | 1,050 | 224 | 2019-12 |  |
-| [Essential Elements for Strings Violin Book 1 with EEi Online Resources \| Violin Method Boo](https://www.amazon.com/dp/0634038176) | Robert Gillespie | Print books | $12.99 | 11,028 | 1,020 | 48 | 2002-06 |  |
+| [Preschool Big Fun Workbook: Preschool Learning Workbook with Over 250 Practice Games and P](https://www.amazon.com/dp/1629797626) | Highlights Learning | Print books | $6.99 | 8,451 | 2,010 | 256 | 2017-04 |  |
+| [Play Smart Wipe-Clean Workbook: Ages 2-4: Tracing, Letters, Numbers, Shapes](https://www.amazon.com/dp/4056212325) | Gakken early childhood experts | Print books | $11.99 | 2,250 | 1,740 | 80 | 2022-11 |  |
+| [The IXL Ultimate 3rd Grade Math Workbook, Activity Book for Kids Ages 8-9 Covering Additio](https://www.amazon.com/dp/1947569503) | IXL Learning | Print books | $8.90 | 3,571 | 1,320 | 224 | 2019-12 |  |
+| [Teach Your Child to Read in 100 Easy Lessons: Revised and Updated Second Edition](https://www.amazon.com/dp/0671631985) | Siegfried Engelmann | Print books | $16.89 | 17,434 | 1,080 | 420 | 1986-06 |  |
+| [The IXL Ultimate 2nd Grade Math Workbook, Activity Book for Kids Ages 7-8 Covering Additio](https://www.amazon.com/dp/194756949X) | IXL Learning | Print books | $8.65 | 2,655 | 960 | 224 | 2019-12 |  |
+| [200 Must Know Sight Words Activity Workbook: Learn, Trace & Practice The 200 Most Common H](https://www.amazon.com/dp/B0892HRS76) | Smart Kids Notebooks | Print books | $9.99 | 16,092 | 930 | 112 | 2020-05 | Yes |
+| [School Zone Big Preschool Workbook: 320 Spiral-Bound Pages, Pre-K, Colors, Shapes, Numbers](https://www.amazon.com/dp/1681473992) | School Zone | Print books | $17.99 | 73,732 | 900 | 320 | 2020-12 |  |
+| [Adult Piano Adventures: All in One Course - Book 1 \| Faber Beginner Method Piano Book for ](https://www.amazon.com/dp/1616773022) | Nancy Faber | Print books | $19.99 | 5,622 | 780 | 184 | 2002-01 |  |
+| [The IXL Ultimate 4th Grade Math Workbook, Activity Book for Kids Ages 9-10 Covering Additi](https://www.amazon.com/dp/1947569511) | IXL Learning | Print books | $11.90 | 3,079 | 750 | 224 | 2019-12 |  |
+| [Kindergarten Math Activity Book: Addition, Subtraction, Learn to Count, Number Tracing, Mo](https://www.amazon.com/dp/1960790129) | Lucas & Friends by RV AppStudios | Print books | $3.99 | 1,453 | 690 | 108 | 2023-05 |  |
+| [The IXL Ultimate 1st Grade Math Workbook, Activity Book for Kids Ages 6-7 Covering Additio](https://www.amazon.com/dp/1947569481) | IXL Learning | Print books | $12.14 | 2,207 | 660 | 224 | 2019-12 |  |
+| [The IXL Ultimate 5th Grade Math Workbook, Activity Book for Kids Ages 10-11 Covering Multi](https://www.amazon.com/dp/1947569457) | IXL Learning | Print books | $10.74 | 3,179 | 630 | 224 | 2019-12 |  |
+| [Brain Quest Workbook: 1st Grade Revised Edition](https://www.amazon.com/dp/1523517352) | Workman Publishing | Print books | $6.75 | 11,611 | 600 | 320 | 2023-05 |  |
+| [The Dialectical Behavior Therapy Skills Workbook: Practical DBT Exercises for Learning Min](https://www.amazon.com/dp/1684034582) | Matthew McKay PhD | Print books | $20.76 | 10,879 | 600 | 296 | 2019-10 |  |
+| [Brain Quest Workbook: Kindergarten Revised Edition](https://www.amazon.com/dp/1523517344) | Workman Publishing | Print books | $6.68 | 10,401 | 600 | 320 | 2023-05 |  |
 
 ## Sub-niches
 
-Workbook for homeschoolers has the highest sub-niche score at 72, with 2,719 books and 41 median reviews. Workbook for students scores 71, with 3,810 books and 36 median reviews. Workbook, ages 13-17 also scores 71, with 1,190 books and 23 median reviews. Among these higher-scoring options, the teenage segment has the lowest median review count, which may make it a more accessible entry point. Workbook for kids with special needs scores 68, with 512 books and 30 median reviews. This is another narrower segment with a relatively low review barrier.
+Workbook for homeschoolers has the highest listed score at 76, with 3,478 books and 31 median reviews. Workbook for students scores 75, with 4,938 books and 35 median reviews. Workbook, ages 13-17 scores 74, with 1,375 books and 22 median reviews. Workbook for kids with special needs scores 73, with 615 books and 26 median reviews. Workbook for seniors has the lowest median review count among the listed segments, at 14 across 100 books, and scores 70. These segments have lower review barriers than the broad niche, although catalog size remains an important factor when assessing competition.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Workbook for homeschoolers | 2,719 | 41 | $12.99 | 2,171 | 72 |
-| Workbook for students | 3,810 | 36 | $12.99 | 2,141 | 71 |
-| Workbook, ages 13-17 | 1,190 | 23 | $14.66 | 503 | 71 |
-| Workbook, ages 9-12 | 1,728 | 50 | $12.99 | 1,385 | 69 |
-| Workbook, adults | 2,082 | 52 | $13.99 | 1,202 | 68 |
-| Workbook for teachers | 2,288 | 49 | $12.99 | 1,894 | 68 |
-| Workbook for kids with special needs | 512 | 30 | $14.02 | 301 | 68 |
-| Workbook for seniors | 84 | 13 | $12.99 | 29 | 66 |
-| Workbook for parents | 805 | 43 | $11.99 | 650 | 66 |
-| Workbook, ages 3-5 | 679 | 22 | $9.99 | 743 | 65 |
+| Workbook for homeschoolers | 3,478 | 31 | $12.99 | 1,781 | 76 |
+| Workbook for students | 4,938 | 35 | $13.46 | 1,888 | 75 |
+| Workbook, adults | 2,565 | 40 | $14.99 | 864 | 74 |
+| Workbook, ages 13-17 | 1,375 | 22 | $14.99 | 374 | 74 |
+| Workbook for parents | 1,531 | 27 | $12.99 | 742 | 73 |
+| Workbook for teachers | 3,208 | 37 | $13.61 | 1,496 | 73 |
+| Workbook for kids with special needs | 615 | 26 | $14.99 | 206 | 73 |
+| Workbook Christian | 233 | 23 | $14.99 | 89 | 72 |
+| Back to School workbook | 1,911 | 38 | $13.99 | 955 | 70 |
+| Workbook for seniors | 100 | 14 | $14 | 28 | 70 |
 
 ## Where these books rank
 
-The listed category opportunities are concentrated in mathematics. Arithmetic appears in one entry with 137 books and an opportunity score of 22, and another with 119 books and a score of 27. Fractions has 127 books and a score of 23, while Mathematics has 116 books and a score of 23. Algebra appears in two entries: one with 126 books and a score of 27, and another with 115 books and a score of 29. The measured opportunity scores remain limited across these established mathematics categories. The Algebra entry with a score of 29 has the highest opportunity score in the supplied category data.
+The listed Amazon categories include Mathematics, with 118 books and an opportunity score of 28; Algebra, with 130 books and a score of 27; Fractions, with 149 books and a score of 23; Arithmetic, with 149 books across two entries scoring 20 and 22; and Common Core, with 124 books and a score of 21. Mathematics and Algebra have the highest opportunity scores among the supplied category entries. The two Arithmetic entries represent separate data records because their book counts and scores differ.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Arithmetic](https://kdptop.com/kdp/categories/arithmetic-3256/) | Print books | 137 | 22 |
-| [Fractions](https://kdptop.com/kdp/categories/fractions-3258/) | Print books | 127 | 23 |
-| [Algebra](https://kdptop.com/kdp/categories/algebra-3255/) | Print books | 126 | 27 |
-| [Arithmetic](https://kdptop.com/kdp/categories/arithmetic-13967/) | Print books | 119 | 27 |
-| [Mathematics](https://kdptop.com/kdp/categories/mathematics-1099204/) | Print books | 116 | 23 |
-| [Algebra](https://kdptop.com/kdp/categories/algebra-10367723011/) | Print books | 115 | 29 |
+| [Fractions](https://kdptop.com/kdp/categories/fractions-3258/) | Print books | 149 | 23 |
+| [Arithmetic](https://kdptop.com/kdp/categories/arithmetic-3256/) | Print books | 143 | 20 |
+| [Arithmetic](https://kdptop.com/kdp/categories/arithmetic-13967/) | Print books | 140 | 22 |
+| [Algebra](https://kdptop.com/kdp/categories/algebra-3255/) | Print books | 130 | 27 |
+| [Common Core](https://kdptop.com/kdp/categories/common-core-8975350011/) | Print books | 124 | 21 |
+| [Mathematics](https://kdptop.com/kdp/categories/mathematics-1099204/) | Print books | 118 | 28 |
 
 ## Should you publish in this niche?
 
-Workbook is a substantial KDP market, scoring 71 with estimated daily sales of 5,506 units. It is a reasonable market for publishers who can focus on a defined educational subject, grade level or audience. Homeschoolers, students and teenagers offer identifiable audiences for targeted practice materials. Independently published books account for 56.1% of the sample, confirming that independent publishers already hold a significant share of the catalog.
-
-Sales are concentrated among a relatively small group of titles. Only 4.3% of sampled books sell 100 or more copies monthly, and leading books have accumulated thousands of reviews. Publishers entering the niche should approach broad workbook concepts cautiously and assess narrower subjects with lower median review counts. The search figures confirm demand for educational workbooks, but the supplied data does not establish a seasonal publishing window or identify a single main search term.
+The Workbook niche offers a viable market for publishers who can address a specific learning need with useful, well-structured interior content. Its score of 75, estimated daily sales of 3,800 units and 62.8% indie share point to opportunities for independent publishers. Workbook for homeschoolers, Workbook for students and Workbook, ages 13-17 are the strongest entry points in the supplied sub-niche data. Workbook for seniors has the lowest median review count, although its catalog contains only 100 books.
 
 ## Common questions
 
 ### How many workbook books are on Amazon KDP?
 
-As of November 16, 2026, the Workbook niche contains 7,085 books across Amazon Best Sellers and New Releases lists. The sample includes 5,404 print books and 1,681 Kindle eBooks.
+The Workbook niche contains 8,116 books across Amazon Best Sellers and New Releases lists for November 13 to December 12, 2026. This includes 5,473 Best Sellers and 3,154 New Releases.
 
-### How much can a workbook sell on Amazon KDP?
+### How much do workbook books sell on Amazon?
 
-Estimated niche-wide daily sales are 5,506 units. Within the sampled catalog, 4.3% of books sell 100 or more copies monthly, and 15 books fall into the 1,000+ monthly sales band.
+The Workbook niche records estimated daily sales of 3,800 units across the tracked market. Within the sample, median monthly sales are 6 units, and 2.6% of books sell 100+ copies per month.
 
-### How much should I charge for an Amazon KDP workbook?
+### What is the best price for an Amazon KDP workbook?
 
-The median Workbook price is $12.99, with a 25th percentile of $9.3 and a 75th percentile of $16.99. The median book has 128 pages, and 8.5x10.98 is the most common listed trim size.
+The median Workbook price is $12.99, with a 25th percentile of $9.95 and a 75th percentile of $17.93. The median book has 125 pages. The most common trim size is 8.5x10.98, used by 3,609 books.
 
-### Which workbook sub-niches have the best KDP opportunities?
+### Which workbook sub-niches have the least competition?
 
-Workbook for homeschoolers scores 72 with 41 median reviews. Workbook, ages 13-17 scores 71 with 23 median reviews, and Workbook for students scores 71 with 36 median reviews.
+Workbook for seniors has the lowest median review count among the listed sub-niches, at 14 reviews across 100 books, and scores 70. Workbook, ages 13-17 has 22 median reviews across 1,375 books and scores 74. Workbook for kids with special needs has 26 median reviews across 615 books and scores 73.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-11-16 whose AI classification falls in this niche: 7,085 books. The review, sales and price distributions use the 7,085 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-12 whose AI classification falls in this niche: 8,116 books. The review, sales and price distributions use the 7,989 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -179,6 +173,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v3 · 2026-12-13 · Data refreshed to 2026-12-12
 - v2 · 2026-11-17 · Text revised
 - v1 · 2026-11-17 · First published
 
@@ -193,11 +188,11 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Workbook on Amazon KDP: Market Size, Competition and Prices (November 2026). Version 2, 2026-11-17. https://kdptop.com/research/niches/workbook-kdp/
+KDPTop Research (2026). Workbook on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 3, 2026-12-13. https://kdptop.com/research/niches/workbook-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
 
 ---
 
-> Source: Workbook on Amazon KDP: Market Size, Competition and Prices (November 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/workbook-kdp/
+> Source: Workbook on Amazon KDP: Market Size, Competition and Prices (December 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/workbook-kdp/
