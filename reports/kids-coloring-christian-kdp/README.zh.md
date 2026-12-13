@@ -1,162 +1,171 @@
-# 涂色书（基督徒） KDP 细分市场报告：规模、竞争和定价（2026 年 11 月）
+# 涂色书（基督徒） KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）
 
 > 来源：KDPTop 研究报告，KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/kids-coloring-christian-kdp/
 
-English: [README.md](README.md) · 版本 1 (2026-11-16) · [方法说明](../../methodology.md)
+English: [README.md](README.md) · 版本 2 (2026-12-13) · [方法说明](../../methodology.md)
 
-**数据区间**: 2026年10月27日 至 2026年11月15日  
-**样本**: 亚马逊美国站榜单上这个细分的 359 本书
+**数据区间**: 2026年11月13日 至 2026年12月12日  
+**样本**: 亚马逊美国站榜单上这个细分的 461 本书
 
-亚马逊美国站基督徒涂色书细分共有359本在榜图书，细分评分78分，在1716个细分市场中排名第7。搜索需求主要集中在 Bible 和 Christian 主题，评论数量整体较低，独立出版占比达到86.4%。儿童年龄段的细分数据表现较好，值得优先研究。
+亚马逊美国站基督徒涂色书细分共有 461 本上榜，估算日销 197 本，细分评分 79 分，在 2217 个细分市场中排名第 7。搜索需求较明确，评论门槛较低，独立出版占比较高，新书仍有进入空间。
 
 | 榜单上的书 | 评论数中位数 | 细分评分排名 |
 |---|---|---|
-| **359** | **3** | **7/1716** |
+| **461** | **2** | **7/2217** |
 
 ## 核心结论
 
-1. 截至2026年11月15日，亚马逊美国站基督徒涂色书细分共有359本在榜图书，估算日销量127本，细分评分78分，在1716个细分市场中排名第7。
-2. 截至2026年11月15日，亚马逊美国站关键词 christian coloring book 月搜索量为6216次，对应959次购买；adult coloring book christian 月搜索量为840次。
-3. 截至数据日期，基督徒涂色书样本中有322本评论少于10条，94.2%的书评论少于50条。估算月销超过100本的书占1.4%。
-4. 截至2026年11月15日，基督徒涂色书独立出版占比为86.4%，过去一年出版的新书占比为84.4%，近一年有大量新品进入榜单。
-5. 截至2026年11月15日，基督徒涂色书价格中位数为$9.99，页数中位数为66页；6-8岁细分评分75分，评论中位数仅2条。
+1. 截至 2026 年 12 月 12 日，亚马逊美国站基督徒涂色书细分共有 461 本上榜，估算日销 197 本，细分评分 79 分，在 2217 个细分市场中排名第 7。
+2. 截至 2026 年 12 月 12 日，亚马逊搜索词 christian coloring book 月搜索量为 8300 次，对应 904 次购买；adult coloring book christian 搜索量为 1292 次，对应 161 次购买。
+3. 截至 2026 年 12 月 12 日，基督徒涂色书样本中 94.2% 的书评论少于 50 条，月销超过 100 本的书占 1.7%。进入市场的评论门槛较低，但能稳定达到较高销量的产品不多。
+4. 截至 2026 年 12 月 12 日，基督徒涂色书的独立出版占比为 87.7%，过去一年出版的新书占样本的 86.0%，KDP 可行性达到 99.3%。
+5. 截至 2026 年 12 月 12 日，6-8 岁基督徒涂色书评分为 76 分，3-5 岁学前方向为 75 分，分别有 239 本和 146 本上榜，中位评论数均为 2 条。
 
 ## 市场有多大
 
-亚马逊美国站当前榜单收录359本基督徒涂色书，其中纸书356本、Kindle电子书3本，覆盖157个类目。根据销售排名估算，日销量为127本，细分评分78分，在1716个细分市场中排名第7。样本月销量中位数为6本，说明销量主要集中在少数表现较好的作品上。细分总销量不能直接作为单本图书的销售预期。
+2026 年 11 月 13 日至 12 月 12 日，亚马逊美国站基督徒涂色书细分共有 461 本上榜，其中纸书 456 本、Kindle 电子书 5 本。当前畅销榜有 115 本，新品榜有 378 本，涉及 195 个类目。按销售排名估算，日销约 197 本，细分评分 79 分，在 2217 个细分市场中排名第 7。
 
-![畅销榜上的书（每天）](https://kdptop.com/research/img/kids-coloring-christian-kdp/20261116073500/history-zh.webp)
+市场已有一定规模，儿童向书籍覆盖了多个细分方向。榜单上现有产品数量较多，出版人需要结合具体选题判断竞争情况，不能直接用整体排名推断某个选题的销售空间。
+
+![畅销榜上的书（每天）](https://kdptop.com/research/img/kids-coloring-christian-kdp/20261213143113/history-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 榜单上的书 | 359 |
-| 其中在畅销榜 | 118 |
-| 其中在新品榜 | 274 |
-| 上榜类目数 | 157 |
-| 畅销榜上的书估算日销合计 | 127 |
-| 近 180 天出版且上畅销榜 | 34 |
-| 细分评分（0-100） | 78 |
-| 评分排名 | 7 / 1716 |
+| 榜单上的书 | 461 |
+| 其中在畅销榜 | 115 |
+| 其中在新品榜 | 378 |
+| 上榜类目数 | 195 |
+| 畅销榜上的书估算日销合计 | 197 |
+| 近 180 天出版且上畅销榜 | 41 |
+| 细分评分（0-100） | 79 |
+| 评分排名 | 7 / 2217 |
 
 ## 搜索需求
 
-关键词 christian coloring book 月搜索量为6216次，对应959次购买，搜索结果产品数为10135个，平均价格$6.97。adult coloring book christian 月搜索量为840次，对应136次购买；cozy christian coloring book 有652次搜索，但只有7次购买。成人细分存在一定搜索需求，但不同关键词的购买转化表现差异较大。选词时需要结合实际购买数据，不能只看搜索量。
+亚马逊搜索词 christian coloring book 月搜索量为 8300 次、购买量为 904 次，相关产品数为 11959，平均价格 $6.97。adult coloring book christian 搜索量为 1292 次、购买量为 161 次；christian coloring book for kids 搜索量为 539 次、购买量为 71 次。christian christmas coloring book 有 956 次搜索，但购买量只有 9 次。主搜索词 coloring book christian 的搜索量为 515 次，购买量为 3 次。儿童和成人方向都有明确的搜索记录。圣诞相关词虽然有一定搜索量，实际购买量却明显偏低，搜索热度尚未转化为相应的购买表现。
 
 | 搜索词 | 月搜索量 | 月购买量 | 搜索结果数 | 平均价格 |
 |---|---|---|---|---|
-| christian coloring book | 6,216 | 959 | 10,135 | $6.97 |
-| adult coloring book christian | 840 | 136 | 3,528 | $6.97 |
-| cozy christian coloring book | 652 | 7 | 921 | $9.99 |
-| adult coloring book for women christian | 140 | 1 | 2,024 | $6.97 |
-| coloring book christian | 140 | 2 | 60,682 | $6.97 |
+| christian coloring book | 8,300 | 904 | 11,959 | $6.97 |
+| adult coloring book christian | 1,292 | 161 | 5,149 | $7.48 |
+| christian christmas coloring book | 956 | 9 | 2,907 | $5.99 |
+| christian coloring book for kids | 539 | 71 | 6,611 | $9.99 |
+| coloring book christian | 515 | 3 | 12,204 | $10.39 |
+| adult christian coloring book | 474 | 48 | 4,946 | $9.99 |
+| christian adult coloring book | 406 | 71 | 4,618 | $11.17 |
+| cozy christian coloring book | 140 | 2 | 795 | $9.99 |
+| adult coloring book for women christian | 140 | 1 | 2,185 | $9.99 |
 
 ## 竞争和评论门槛
 
-榜单样本中，322本书评论少于10条，17本在10-50条之间，8本在50-100条之间，6本在100-500条之间，7本达到500条及以上。评论中位数为3条，94.2%的样本评论少于50条，说明榜单中低评论作品占比较高。估算月销100本以上的书占1.4%，其中100-300本有4本，300-1000本有1本，1000本及以上为0本。
-独立出版占比为86.4%，过去一年出版的新书占样本的84.4%。KDP可行性为99.2%，这一产品形式与独立出版模式较为匹配。从销量分布看，进入榜单的评论门槛相对较低，难点在于获得持续销量。
+样本包含 434 本书，其中 416 本有销量数据。评论数少于 10 条的有 389 本，10-50 条的有 20 本，50-100 条的有 10 本，100-500 条的有 6 本，500 条及以上的有 9 本。样本中位评论数为 0，低于 50 条评论的书占 94.2%。月销 100 本以上的书占 1.7%，其中月销 100-300 本的有 5 本，300-1000 本的有 1 本，1000 本及以上的有 1 本。
 
-![评论数分布](https://kdptop.com/research/img/kids-coloring-christian-kdp/20261116073500/reviews-zh.webp)
+独立出版占比为 87.7%，样本口径下为 86.5%；过去一年出版的新书占 86.0%。新品进入市场的速度较快，评论数量普遍较少，但月销超过 100 本的产品占比只有 1.7%。新书进入榜单的难度较低，形成持续销量仍有较大挑战。
 
-![估算月销量分布](https://kdptop.com/research/img/kids-coloring-christian-kdp/20261116073500/units-zh.webp)
+![评论数分布](https://kdptop.com/research/img/kids-coloring-christian-kdp/20261213143113/reviews-zh.webp)
+
+![估算月销量分布](https://kdptop.com/research/img/kids-coloring-christian-kdp/20261213143113/units-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 评论数中位数 | 0 |
 | 少于 50 条评论的书 | 94.2% |
-| 估算月销中位数 | 6 |
-| 估算月销 100 本以上的书 | 1.4% |
-| 独立出版占比 | 88.1% |
-| 近 12 个月出版的书 | 84.4% |
+| 估算月销中位数 | 4 |
+| 估算月销 100 本以上的书 | 1.7% |
+| 独立出版占比 | 86.5% |
+| 近 12 个月出版的书 | 86.0% |
 
 ## 定价、页数和开本
 
-价格中位数为$9.99，P25为$8.99，P75为$10.62。样本中有193本定价在$8-$10，77本在$10-$13，56本在$5-$8，24本在$13-$20，低于$5的有10本。页数中位数为66页，最常见开本为8.5x10.98，共169本；8.5x8.5有29本。当前定价主要集中在$8-$13，制定价格时需要结合页数和内容量核算印制成本。
+价格主要集中在 $8-$10。在 434 本有价格记录的样本中，有 249 本处于这个区间。中位价格为 $9.99，P25 为 $9.77，P75 为 $9.99；低于 $5 的有 8 本，$5-$8 的有 71 本，$10-$13 的有 75 本。中位页数为 68 页。最常见的开本是 8.5x10.98，共 353 本，其次是 8.5x8.5，共 54 本。定价可以 $9.99 的市场中位数作为参考，但不同搜索词对应的价格水平有所差异，例如 christian coloring book 的平均价格为 $6.97。
 
-![价格分布](https://kdptop.com/research/img/kids-coloring-christian-kdp/20261116073500/prices-zh.webp)
+![价格分布](https://kdptop.com/research/img/kids-coloring-christian-kdp/20261213143113/prices-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 价格中位数 | $9.99 |
-| 价格区间（P25-P75） | $8.99-$10.62 |
-| 页数中位数 | 66 |
-| 常见开本 1 | 8.5x10.98 in (169) |
-| 常见开本 2 | 8.5x8.5 in (29) |
-| 常见开本 3 | 7.99x10.0 in (5) |
+| 价格区间（P25-P75） | $9.77-$9.99 |
+| 页数中位数 | 68 |
+| 常见开本 1 | 8.5x10.98 in (353) |
+| 常见开本 2 | 8.5x8.5 in (54) |
+| 常见开本 3 | 5.98x9.02 in (6) |
 
 ## 卖得最好的书
 
-头部10本书中，My Favorite Bible Verses Coloring for Girls, Ages 8-12 定价$7.48，共104页、258条评论，估算月销750本，位居销量首位。Bible Coloring Book With Stickers (Little Sunbeams) - 128 Perforated Pull Out Pages and 50+ Stickers 有128页、85条评论，估算月销261本。The Gigantic Coloring Book of Bible Stories 有384页和2425条评论，估算月销141本。Storytime with Jesus Coloring Book 只有16页、158条评论，估算月销147本。头部作品页数从16页到1472页不等，定价从$2.99到$16.51，现有数据没有显示统一的页数或价格门槛。头部10本书的独立出版标记均为否。
+头部产品主要围绕 Bible verses、Bible stories 和儿童读者展开。《My Favorite Bible Verses Coloring for Girls, Ages 8-12》售价 $7.48，104 页，月销 1500 本，294 条评论；《Bible Verse Coloring Book for Girls》售价 $7.82，74 页，月销 450 本，5814 条评论。《Bible Coloring Book With Stickers (Little Sunbeams) - 128 Perforated Pull Out Pages and 50+ Stickers》售价 $6.51，128 页，月销 243 本，92 条评论。三本书的销量、评论数和页数差异明显，现有数据不足以支持统一的页数标准或评论门槛。
 
 | 书名 | 作者 | 店铺 | 价格 | 评论 | 估算月销 | 页数 | 出版 | 独立出版 |
 |---|---|---|---|---|---|---|---|---|
-| [My Favorite Bible Verses Coloring for Girls, Ages 8-12](https://www.amazon.com/dp/0638002281) | Christian Art Publishers | 纸书 | $7.48 | 258 | 750 | 104 | 2024-09 |  |
-| [Bible Coloring Book With Stickers (Little Sunbeams) - 128 Perforated Pull Out Pages and 50](https://www.amazon.com/dp/B0DV9CLWHY) | Cottage Door Press | 纸书 | $6.51 | 85 | 261 | 128 | 2025-12 |  |
-| [Storytime with Jesus Coloring Book](https://www.amazon.com/dp/1684345162) | Warner Press | 纸书 | $2.99 | 158 | 147 | 16 | 2024-01 |  |
-| [The Gigantic Coloring Book of Bible Stories](https://www.amazon.com/dp/1414394985) | Tyndale | 纸书 | $5.49 | 2,425 | 141 | 384 | 2014-03 |  |
-| [NIV, Beautiful Word Coloring Bible for Girls, Leathersoft over Board, Teal: Hundreds of Ve](https://www.amazon.com/dp/0310763541) | Zondervan | 纸书 | $16.51 | 999 | 108 | 1,472 | 2017-10 |  |
-| [The Bible Stories Christian Coloring Book for Kids: Read and Color Your Way Through the Bi](https://www.amazon.com/dp/1952842921) | Modern Kid Press | 纸书 | $9.99 | 599 | 83 | 91 | 2022-11 |  |
-| [The Jesus Storybook Bible Coloring Book for Kids: Every Story Whispers His Name (The Story](https://www.amazon.com/dp/0310769302) | Sally Lloyd-Jones | 纸书 | $7.35 | 1,066 | 81 | 64 | 2020-02 |  |
-| [Inspirational Coloring Book for Girls: Hours of Faith-Filled Fun](https://www.amazon.com/dp/1432115669) | Amylee Weeks | 纸书 | $6.40 | 713 | 78 | 52 | 2015-12 |  |
-| [Bible Heroes Coloring Book](https://www.amazon.com/dp/1684341639) | Warner Press | 纸书 | $2.99 | 96 | 72 | 16 | 2024-01 |  |
-| [The Biggest Story Bible Coloring Book](https://www.amazon.com/dp/1433587556) | Crossway Publishers | 纸书 | $9.31 | 175 | 72 | 108 | 2023-06 |  |
-| [Bible Coloring Dot Markers Activity Book: Easy ABC Christian Alphabet Words for Toddler an](https://www.amazon.com/dp/B0BX914RGC) | Busy Kid Press | 纸书 | $9.99 | 191 | 54 | 106 | 2023-03 | 是 |
-| [The Action Bible Color and Learn (Action Bible Series)](https://www.amazon.com/dp/0830788050) | Sergio Cariello | 纸书 | $4.49 | 91 | 48 | 112 | 2025-02 |  |
-| [God's Amazing Love: My First Bible Stories & Scripture Coloring Book](https://www.amazon.com/dp/B0HPYQXQPZ) | Jason Taylor | 纸书 | $6.35 | 1 | 45 | 128 | 2026-10 |  |
-| [My First Catholic Mass Book for Children Ages 3-7 Helping Kids Understand Prayer and Be In](https://www.amazon.com/dp/B0C9S544HT) | Mia Trustfield | 纸书 | $9.99 | 72 | 42 | 36 | 2023-06 | 是 |
-| [The Beginner's Bible Coloring Book](https://www.amazon.com/dp/0310759552) | The Beginner's Bible | 纸书 | $8.31 | 1,940 | 39 | 64 | 2017-03 |  |
+| [My Favorite Bible Verses Coloring for Girls, Ages 8-12](https://www.amazon.com/dp/0638002281) | Christian Art Publishers | 纸书 | $7.48 | 294 | 1,500 | 104 | 2024-09 |  |
+| [Bible Verse Coloring Book for Girls](https://www.amazon.com/dp/1700813552) | Inspired To Grace | 纸书 | $7.82 | 5,814 | 450 | 74 | 2020-05 |  |
+| [Bible Coloring Book With Stickers (Little Sunbeams) - 128 Perforated Pull Out Pages and 50](https://www.amazon.com/dp/B0DV9CLWHY) | Cottage Door Press | 纸书 | $6.51 | 92 | 243 | 128 | 2025-12 |  |
+| [NIV, Beautiful Word Coloring Bible for Girls, Leathersoft over Board, Teal: Hundreds of Ve](https://www.amazon.com/dp/0310763541) | Zondervan | 纸书 | $32.67 | 1,003 | 174 | 1,472 | 2017-10 |  |
+| [A Coloring & Activity Book for Girls: God Made Me Special!: 30 Pages of Bible Verses and C](https://www.amazon.com/dp/B08XXVMXXK) | Tiny Expressions LLC | 纸书 | $9.99 | 764 | 129 | 71 | 2021-02 | 是 |
+| [Storytime with Jesus Coloring Book](https://www.amazon.com/dp/1684345162) | Warner Press | 纸书 | $2.99 | 165 | 126 | 16 | 2024-01 |  |
+| [The Gigantic Coloring Book of Bible Stories](https://www.amazon.com/dp/1414394985) | Tyndale | 纸书 | $5.49 | 2,428 | 114 | 384 | 2014-03 |  |
+| [Percy Jackson and the Olympians: Create Your Fate: A Coloring Book](https://www.amazon.com/dp/1368115799) | Disney Book Group | 纸书 | $9.77 | 41 | 99 | 128 | 2025-11 |  |
+| [Inspirational Coloring Book for Girls: Hours of Faith-Filled Fun](https://www.amazon.com/dp/1432115669) | Amylee Weeks | 纸书 | $7.48 | 720 | 96 | 52 | 2015-12 |  |
+| [The Bible Stories Christian Coloring Book for Kids: Read and Color Your Way Through the Bi](https://www.amazon.com/dp/1952842921) | Modern Kid Press | 纸书 | $9.99 | 600 | 87 | 91 | 2022-11 |  |
+| [The Action Bible Color and Learn (Action Bible Series)](https://www.amazon.com/dp/0830788050) | Sergio Cariello | 纸书 | $7.45 | 95 | 82 | 112 | 2025-02 |  |
+| [The Biggest Story Bible Coloring Book](https://www.amazon.com/dp/1433587556) | Crossway Publishers | 纸书 | $9.31 | 178 | 78 | 108 | 2023-06 |  |
+| [The Jesus Storybook Bible Coloring Book for Kids: Every Story Whispers His Name (The Story](https://www.amazon.com/dp/0310769302) | Sally Lloyd-Jones | 纸书 | $7.35 | 1,071 | 75 | 64 | 2020-02 |  |
+| [Bible Coloring Dot Markers Activity Book: Easy ABC Christian Alphabet Words for Toddler an](https://www.amazon.com/dp/B0BX914RGC) | Busy Kid Press | 纸书 | $9.99 | 193 | 72 | 106 | 2023-03 | 是 |
+| [BE A LION](https://www.amazon.com/dp/B0HTSG85SQ) | Nick Cherish | 纸书 | $9.99 | 2 | 63 | 28 | 2026-12 | 是 |
 
 ## 可以细分的方向
 
-涂色书（基督徒，6-8 岁）评分75分，有200本书，评论中位数2条，价格中位数$9.99；涂色书（基督徒，3-5 岁 学前）评分74分，有107本书，评论中位数同为2条。这两个细分方向的评分较高，评论中位数也较低。圣诞节涂色书（基督徒）有59本，评分66分，评论中位数2条；成人方向有13本，评分61分，评论中位数4条。复活节涂色书（基督徒）只有16本，评论中位数1条，但评分为58分。从样本数量和评分来看，儿童方向的数据相对占优，成人和节日方向的市场规模及评分则相对较低。
+6-8 岁基督徒涂色书有 239 本上榜，评分 76 分，中位评论数 2，价格中位数 $9.99；3-5 岁学前方向有 146 本，评分 75 分，中位评论数同为 2。9-12 岁方向有 48 本，评分 69 分，中位评论数 4。圣诞节方向有 91 本，评分 64 分，中位评论数 1；复活节方向有 43 本，评分 63 分，中位评论数 2。成人方向只有 14 本，评分 61 分，中位评论数 1。6-8 岁和学前方向评分较高，评论数量也较少。成人方向样本只有 14 本，低评论数还不足以说明其需求强度。
 
 | 细分 | 榜单上的书 | 评论中位数 | 价格中位数 | 估算日销 | 评分 |
 |---|---|---|---|---|---|
-| 涂色书（基督徒，6-8 岁） | 200 | 2 | $9.99 | 42 | 75 |
-| 涂色书（基督徒，3-5 岁 学前） | 107 | 2 | $9.99 | 30 | 74 |
-| 圣诞节涂色书（基督徒） | 59 | 2 | $9.99 | 8 | 66 |
-| 涂色书（基督徒，成人） | 13 | 4 | $9.99 | 1 | 61 |
-| 涂色书（基督徒，9-12 岁） | 27 | 8 | $9.99 | 51 | 60 |
-| 复活节涂色书（基督徒） | 16 | 1 | $9.99 | 2 | 58 |
+| 涂色书（基督徒，6-8 岁） | 239 | 2 | $9.99 | 35 | 76 |
+| 涂色书（基督徒，3-5 岁 学前） | 146 | 2 | $9.99 | 33 | 75 |
+| 涂色书（基督徒，9-12 岁） | 48 | 4 | $9.99 | 119 | 69 |
+| 圣诞节涂色书（基督徒） | 91 | 1 | $9.99 | 9 | 64 |
+| 复活节涂色书（基督徒） | 43 | 2 | $9.99 | 8 | 63 |
+| 涂色书（基督徒，成人） | 14 | 1 | $9.99 | 1 | 61 |
+| 斋月 / 开斋节涂色书（基督徒） | 12 | 23 | $9.99 | 0 | 56 |
 
 ## 这些书在哪些类目上榜
 
-类目数据中，有39本书的类目字段为空，机会分37；另有38本的机会分30，26本的机会分31，18本的机会分26，17本的机会分28。圣徒信仰有17本书，机会分36。前五组类目名称缺失，无法确认它们对应的具体分类，因此也无法据此比较各具体类目的竞争情况。现有数据中，空类目组的机会分37最高，圣徒信仰的机会分36。
+榜单书籍主要分布在图片、诺亚方舟、故事、圣经研读、圣经和参考与释经等类目。图片有 54 本，机会分 35；诺亚方舟有 41 本，机会分 28；故事有 28 本，机会分 29；圣经研读有 25 本，机会分 27；圣经和参考与释经各有 21 本，机会分均为 27。图片类目的机会分最高，同时也是书籍数量最多的类目。诺亚方舟已有 41 本书，机会分相对较低。出版人可以结合类目机会分筛选选题，但仍需单独评估具体关键词的竞争情况。
 
 | 类目 | 店铺 | 细分里的书 | 机会分 |
 |---|---|---|---|
-| [Picture](https://kdptop.com/zh/kdp/categories/picture-3110/) | 纸书 | 39 | 37 |
-| [Noah's Ark](https://kdptop.com/zh/kdp/categories/noah-s-ark-266236/) | 纸书 | 38 | 30 |
-| [Jesus](https://kdptop.com/zh/kdp/categories/jesus-266237/) | 纸书 | 26 | 31 |
-| [Bible](https://kdptop.com/zh/kdp/categories/bible-3102/) | 纸书 | 18 | 26 |
-| [Stories](https://kdptop.com/zh/kdp/categories/stories-3106/) | 纸书 | 17 | 28 |
-| [圣徒信仰](https://kdptop.com/zh/kdp/categories/saints-sainthood-211758995011/) | 纸书 | 17 | 36 |
+| [图片](https://kdptop.com/zh/kdp/categories/picture-3110/) | 纸书 | 54 | 35 |
+| [诺亚方舟](https://kdptop.com/zh/kdp/categories/noah-s-ark-266236/) | 纸书 | 41 | 28 |
+| [故事](https://kdptop.com/zh/kdp/categories/stories-3106/) | 纸书 | 28 | 29 |
+| [圣经研读](https://kdptop.com/zh/kdp/categories/study-3107/) | 纸书 | 25 | 27 |
+| [圣经](https://kdptop.com/zh/kdp/categories/bible-3102/) | 纸书 | 21 | 27 |
+| [参考与释经](https://kdptop.com/zh/kdp/categories/reference-interpretation-3104/) | 纸书 | 21 | 27 |
 
 ## 值不值得做
 
-基督徒涂色书可以列入独立出版选题候选。细分评分为78分，在1716个细分市场中排名第7，说明该市场已有一定规模。独立出版占比为86.4%，评论中位数为3条，近一年新书占比为84.4%，榜单中有较多独立出版作品和新书。6-8岁和3-5岁学前方向分别获得75分和74分，评论中位数都只有2条。有儿童内容策划和插画制作能力的出版人，可以优先研究这两个方向。
-销量预期需要保持谨慎。样本月销量中位数只有6本，估算月销100本以上的书占1.4%，搜索需求也主要集中在少数关键词。头部作品目前均非独立出版，成熟出版商仍占据部分畅销位置。定价可以参考$9.99的中位数，同时核算印制成本、页数和版式。圣诞节方向的评论门槛较低，但现有数据没有提供旺季月份和上架窗口，无法仅凭节日主题确定发布时间。选题更适合有明确年龄定位、能够持续开发圣经故事和经文主题内容的出版人。对于只准备制作一本通用图案涂色书的作者，差异化空间需要提前评估。
+基督徒涂色书值得进一步筛选。细分评分为 79 分，在 2217 个细分市场中排名第 7，估算日销 197 本，说明市场有实际销售需求。独立出版占比为 87.7%，过去一年新书占比为 86.0%，评论少于 50 条的书占 94.2%，独立出版人仍有进入榜单的空间。具备原创圣经插画、儿童经文内容和年龄分层产品制作能力的出版人，可以重点考察这一细分市场。
+
+当前主要问题是销量分布。样本中月销超过 100 本的书只有 1.7%，大部分产品月销低于 30 本。儿童方向评分较高，但现有同类书数量较多；成人方向评论门槛较低，整体评分只有 61 分。圣诞节方向也没有表现出明显的搜索购买转化优势。现有数据没有识别出明确的旺季月份，无法据此确定节日上架窗口。实际选题前，建议先验证具体年龄段、经文主题和搜索词，再结合制作成本判断预期销量是否合理。
 
 ## 常见问题
 
-### 亚马逊基督徒涂色书市场有多大？
+### 亚马逊上基督徒涂色书有多少市场需求？
 
-截至2026年11月15日，亚马逊美国站榜单收录359本基督徒涂色书，估算日销量127本。该细分在1716个细分市场中排名第7，评分78分。
+截至 2026 年 12 月 12 日，亚马逊美国站有 461 本基督徒涂色书上榜，按销售排名估算日销 197 本。搜索词 christian coloring book 月搜索量为 8300 次，对应 904 次购买。
 
-### 出版一本基督徒涂色书需要多少评论才能竞争？
+### 基督徒涂色书需要多少评论才能进入市场？
 
-截至数据日期，评论中位数为3条，322本书评论少于10条，94.2%的样本评论少于50条。现有榜单中的低评论作品占比较高，新书有机会进入榜单。不过，估算月销100本以上的书仅占1.4%，进入榜单不代表能够获得稳定销量。
+截至 2026 年 12 月 12 日，样本中 94.2% 的书评论少于 50 条，中位评论数为 0。6-8 岁和 3-5 岁学前方向的中位评论数均为 2，说明这两个儿童细分方向的评论门槛较低。
 
-### 基督徒涂色书应该定价多少？
+### 基督徒涂色书定价多少比较合适？
 
-价格中位数为$9.99，P25为$8.99，P75为$10.62。193本书定价在$8-$10，77本在$10-$13，样本页数中位数为66页。定价时还需要结合具体页数和印制成本。
+截至 2026 年 12 月 12 日，样本中位价格为 $9.99，P25 为 $9.77，P75 为 $9.99，价格集中在 $8-$10 的书有 249 本。中位页数为 68 页，最常见开本为 8.5x10.98。
 
-### 哪个基督徒涂色书细分方向更值得做？
+### 基督徒涂色书哪个细分方向评分最高？
 
-涂色书（基督徒，6-8 岁）评分75分，有200本书，评论中位数2条；涂色书（基督徒，3-5 岁 学前）评分74分，有107本书，评论中位数也是2条。这两个方向的评分高于其他已列出的细分，评论中位数较低，可以优先研究。
+截至 2026 年 12 月 12 日，6-8 岁基督徒涂色书评分为 76 分，有 239 本上榜，中位评论数为 2；3-5 岁学前方向评分为 75 分，有 146 本上榜，中位评论数也为 2。这两个方向的综合评分均高于成人方向的 61 分。
 
 ## 方法与局限
 
-细分里的书是 2026-11-15 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 359 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 360 本计算；销量是根据销售排名估算的。
+细分里的书是 2026-12-12 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 461 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 434 本计算；销量是根据销售排名估算的。
 
 榜单数据来自 KDPTop 每天对亚马逊美国站全部图书和 Kindle 类目畅销榜、新品榜的抓取；书籍信息来自榜单卡片、书籍页面和 销售排名历史；搜索量是估算值。成人内容类目不在统计里。
 
@@ -166,6 +175,7 @@ English: [README.md](README.md) · 版本 1 (2026-11-16) · [方法说明](../..
 
 ## 版本记录
 
+- v2 · 2026-12-13 · 数据更新到 2026-12-12
 - v1 · 2026-11-16 · 首次发布
 
 ## 数据下载
@@ -179,11 +189,11 @@ English: [README.md](README.md) · 版本 1 (2026-11-16) · [方法说明](../..
 ## 引用本报告
 
 ```
-KDPTop Research (2026). 涂色书（基督徒） KDP 细分市场报告：规模、竞争和定价（2026 年 11 月）. 版本 1, 2026-11-16. https://kdptop.com/research/zh/niches/kids-coloring-christian-kdp/
+KDPTop Research (2026). 涂色书（基督徒） KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）. 版本 2, 2026-12-13. https://kdptop.com/research/zh/niches/kids-coloring-christian-kdp/
 ```
 
 正文和数据以 CC BY 4.0 许可发布，引用请注明「来源：KDPTop（kdptop.com）」并附链接。
 
 ---
 
-> 来源：涂色书（基督徒） KDP 细分市场报告：规模、竞争和定价（2026 年 11 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/kids-coloring-christian-kdp/
+> 来源：涂色书（基督徒） KDP 细分市场报告：规模、竞争和定价（2026 年 12 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/kids-coloring-christian-kdp/

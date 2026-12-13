@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+middle_grade,,students,,214,151,55,9.99,291,57
+middle_grade,,,13-17,622,490,76,10.99,316,52
+middle_grade,,parents,,10,8,30,10.44,8,49
+middle_grade,,,6-8,14,10,148,8.99,49,49
+middle_grade,,,9-12,8433,7026,274,8.99,16882,48
+middle_grade,,homeschool,,19,14,75,9.99,69,47
+middle_grade,black_history,,,22,13,142,9.99,9,47
+middle_grade,,boys,,494,418,205,8.99,851,46
+middle_grade,summer,,,114,87,255,8.99,282,45
+middle_grade,halloween,,,75,50,220,8.99,115,45
