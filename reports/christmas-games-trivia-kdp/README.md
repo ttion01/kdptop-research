@@ -1,156 +1,167 @@
-# Christmas games & trivia on Amazon KDP: Market Size, Competition and Prices (November 2026)
+# Christmas games & trivia on Amazon KDP: Market Size, Competition and Prices (December 2026)
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/christmas-games-trivia-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 2 (2026-11-17) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 3 (2026-12-14) · [Methodology](../../methodology.md)
 
-**Data window**: Oct 27, 2026 to Nov 16, 2026  
-**Sample**: 441 books in this niche on Amazon.com lists
+**Data window**: Nov 14, 2026 to Dec 13, 2026  
+**Sample**: 629 books in this niche on Amazon.com lists
 
-Christmas games & trivia ranks 6th among 1,715 KDP niches, with 1,412 estimated daily sales and a 74.3% independent-publisher share.
+Christmas games & trivia has 629 books and estimated daily sales of 3,303. Its niche score of 78 places it 29th among 2,237 KDP niches.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **441** | **21** | **6/1715** |
+| **629** | **19** | **29/2237** |
 
 ## Key findings
 
-1. Christmas games & trivia ranks 6th out of 1,715 niches, with a score of 78 and 441 books listed across Amazon Best Sellers and New Releases as of November 16, 2026.
-2. Amazon's Christmas games & trivia lists record 1,412 estimated daily sales. The median book has 21 reviews and a median price of $9.99.
-3. Independent publishers account for 74.3% of Christmas games & trivia books, and 75.4% of sampled titles were published in the last year.
-4. Just 3.9% of sampled Christmas games & trivia books sell 100 or more copies monthly, while 80.3% have fewer than 50 reviews.
-5. December is the peak month for Christmas games & trivia. September and October are the recommended months to publish.
+1. Christmas games & trivia had 629 books across Amazon Best Sellers and New Releases lists from November 14 to December 13, 2026. Estimated daily sales reached 3,303, and the niche scored 78.
+2. Christmas games & trivia ranked 29th among 2,237 niches in December 2026. Independently published books accounted for 75.2% of the niche, and 96.8% of books were classified as KDP-feasible.
+3. Amazon's review data for Christmas games & trivia showed that 379 books had fewer than 10 reviews. Overall, 82.0% of sampled books had fewer than 50 reviews.
+4. Search demand for Christmas games & trivia included 1,325 searches for christmas mad libs and 237 purchases, with 301 competing products during the measured period.
+5. Christmas games & trivia reached peak demand in December 2026. September to October was the recommended publishing window, giving publishers two to four months to prepare for the seasonal peak.
 
 ## How big is the niche
 
-The Christmas games & trivia niche includes 441 books across Amazon's current Best Sellers and New Releases lists: 338 print books and 103 Kindle eBooks. Together, these listings generate 1,412 estimated daily sales, showing substantial buying activity during the seasonal period.
+Amazon's Best Sellers and New Releases lists included 629 Christmas games & trivia books from November 14 to December 13, 2026. The sample comprised 408 print books and 221 Kindle eBooks, with estimated daily sales of 3,303 across the niche. The lists also recorded 96 breakouts and 113 newcomers.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/christmas-games-trivia-kdp/20261117143733/history-en.webp)
+The niche scored 78 out of 100 and ranked 29th among 2,237 niches. Strong measured demand, a relatively low review barrier and a high share of indie publishers contributed to its score. Of the books in the sample, 96.8% were classified as KDP-feasible, indicating that most fit KDP production requirements.
+
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/christmas-games-trivia-kdp/20261214093947/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 441 |
-| of which on Best Sellers | 266 |
-| of which on New Releases | 289 |
-| Categories they rank in | 362 |
-| Est. daily sales of the Best Sellers books | 1,412 |
-| Published in the last 180 days and on Best Sellers | 141 |
+| Books on lists | 629 |
+| of which on Best Sellers | 290 |
+| of which on New Releases | 435 |
+| Categories they rank in | 381 |
+| Est. daily sales of the Best Sellers books | 3,303 |
+| Published in the last 180 days and on Best Sellers | 113 |
 | Niche score (0-100) | 78 |
-| Score rank | 6 of 1715 |
+| Score rank | 29 of 2237 |
 
 ## Search demand and timing
 
-December is the peak month for the niche, and "christmas would you rather book" is its main search term. The available data contains no Amazon search-volume figures, so keyword demand cannot be measured independently. September to October is the recommended publishing window, giving books time to build rank and collect reviews ahead of December.
+The Amazon search term christmas mad libs recorded 1,325 searches and 237 purchases, with 301 competing products. By comparison, interactive christmas books generated 140 searches and 1 purchase against 3,994 products. December was the peak demand month, making September to October the recommended publishing window. Publishers who enter after October may have little time to build rankings and reviews before the seasonal peak.
+
+| Search term | Monthly searches | Monthly purchases | Competing products | Average price |
+|---|---|---|---|---|
+| christmas mad libs | 1,325 | 237 | 301 | - |
+| interactive christmas books | 140 | 1 | 3,994 | - |
 
 ## Competition and the review barrier
 
-The median review count across the sampled books is 10. The distribution includes 217 books with under 10 reviews, 137 with 10-50, 28 with 50-100, 32 with 100-500 and 27 with 500+. In total, 80.3% have fewer than 50 reviews. This points to a competitive field where most listings have relatively short review histories.
+The 629-book sample had a median of 3 reviews. A total of 379 books had fewer than 10 reviews, 137 had 10-50, 35 had 50-100, 47 had 100-500 and 31 had more than 500. Overall, 82.0% had fewer than 50 reviews, suggesting that publishers can enter without first building a large review base. However, the median monthly sales estimate was 9 units, and only 5.0% of sampled books sold 100 or more units per month.
 
-![How many reviews the books have](https://kdptop.com/research/img/christmas-games-trivia-kdp/20261117143733/reviews-en.webp)
+Independently published books made up 72.8% of the sample, and 73.8% had been published in the last year. This points to continued entry and a substantial indie presence. The top-selling titles also include established books from non-indie publishers. Low review counts make the niche accessible, but the sales figures show that gaining visibility and maintaining consistent sales remain challenging.
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/christmas-games-trivia-kdp/20261117143733/units-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/christmas-games-trivia-kdp/20261214093947/reviews-en.webp)
+
+![Estimated monthly sales per book](https://kdptop.com/research/img/christmas-games-trivia-kdp/20261214093947/units-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median reviews | 10 |
-| Books with under 50 reviews | 80.3% |
+| Median reviews | 3 |
+| Books with under 50 reviews | 82.0% |
 | Median est. monthly sales | 9 |
-| Books selling 100+ a month (est.) | 3.9% |
-| Independently published | 74.9% |
-| Published in the last 12 months | 75.4% |
+| Books selling 100+ a month (est.) | 5.0% |
+| Independently published | 72.8% |
+| Published in the last 12 months | 73.8% |
 
 ## Price, page count and trim size
 
-The median price is $9.99, with a P25 of $5.99 and P75 of $13.99. Prices range from under $5 to $20+, but only 5 books fall into the $20+ band. The median book has 108 pages. The most common trim sizes are 5.98x9.02, used by 170 books, 8.5x10.98 with 36 books and 5.98x8.27 with 17 books.
+The median price across the niche was $9.99. The 25th percentile was $4.99, and the 75th percentile was $12.99. The median book had 108 pages. The most common trim size was 5.98x9.02, used by 210 books, followed by 8.5x10.98 on 54 books and 5.0x7.99 on 23 books. The sample included 175 books priced under $5, 126 priced at $8-$10 and 139 priced at $13-$20. This range supports both low-priced stocking stuffers and longer game books at higher prices.
 
-![Price distribution](https://kdptop.com/research/img/christmas-games-trivia-kdp/20261117143733/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/christmas-games-trivia-kdp/20261214093947/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $9.99 |
-| Price range (P25-P75) | $5.99-$13.99 |
+| Price range (P25-P75) | $4.99-$12.99 |
 | Median page count | 108 |
-| Common trim size 1 | 5.98x9.02 in (170) |
-| Common trim size 2 | 8.5x10.98 in (36) |
-| Common trim size 3 | 5.98x8.27 in (17) |
+| Common trim size 1 | 5.98x9.02 in (210) |
+| Common trim size 2 | 8.5x10.98 in (54) |
+| Common trim size 3 | 5.0x7.99 in (23) |
 
 ## Best-selling books in the niche
 
-The leading books use familiar gift formats or target specific audiences with interactive seasonal concepts. Jokes for 8 Year Olds: Awesome Jokes for 8 Year Olds : Birthday - Christmas Gifts for 8 Year Olds (Funny Jokes for Kids Age 5-12) leads with 2,310 estimated monthly units. Stocking Stuffer Mad Libs: World's Greatest Word Game About Christmas follows with 1,080. More recent concepts also perform well. The Advent Calendar Challenge: 24 Days of Fun Pen-and-Paper Games for Two | A Christmas Countdown Game Book for Couples, Friends & Family has 690 estimated monthly units, while Murder Mystery Advent Calendar: The Killer Checked In | 9,600 Guests. 24 Clues. One Killer. An Interactive Christmas Mystery Game for Adults has 630.
+The leading books pair Christmas gift appeal with jokes, word games and activities that invite readers to participate. Stocking Stuffer Mad Libs: World's Greatest Word Game About Christmas recorded 11,580 estimated monthly units at $4.74. It had 48 pages and 2,503 reviews. The Advent Calendar Challenge: 24 Days of Fun Pen-and-Paper Games for Two | A Christmas Countdown Game Book for Couples, Friends & Family recorded 2,970 estimated monthly units at $15.95, with 124 pages and 107 reviews. Other leading titles include age-specific joke books and Would You Rather? Christmas Edition: Laugh-Out-Loud Holiday Game for Kids. These results show demand for both inexpensive gift books and more substantial activity books.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [Jokes for 8 Year Olds: Awesome Jokes for 8 Year Olds : Birthday - Christmas Gifts for 8 Ye](https://www.amazon.com/dp/1913485056) | Linda Summers | Print books | $3.99 | 4,456 | 2,310 | 51 | 2019-11 |  |
-| [Jokes for 7 Year Olds: Awesome Jokes for 7 Year Olds : Birthday - Christmas Gifts for 7 Ye](https://www.amazon.com/dp/1913485048) | Linda Summers | Print books | $3.99 | 2,370 | 1,530 | 51 | 2019-11 |  |
-| [Stocking Stuffer Mad Libs: World's Greatest Word Game About Christmas](https://www.amazon.com/dp/1524788139) | Leigh Olsen | Print books | $4.74 | 2,467 | 1,080 | 48 | 2018-10 |  |
-| [The Advent Calendar Challenge: 24 Days of Fun Pen-and-Paper Games for Two \| A Christmas Co](https://www.amazon.com/dp/3911099509) | Laura Eriksen | Print books | $15.95 | 56 | 690 | 124 | 2026-08 |  |
-| [Murder Mystery Advent Calendar: The Killer Checked In \| 9,600 Guests. 24 Clues. One Killer](https://www.amazon.com/dp/B0HHNGZW8S) | M. L. Winterquill | Print books | $10.99 | 63 | 630 | 124 | 2026-09 | Yes |
-| [Dad Jokes: Over 600 of the Best (Worst) Jokes Around and Perfect Christmas Gag Gift for Al](https://www.amazon.com/dp/1492675377) | Jimmy Niro | Print books | $5.01 | 9,563 | 510 | 160 | 2018-05 |  |
-| [Jokes for 9 Year Olds: Awesome Jokes for 9 Year Olds - Birthday or Christmas Gifts for 9 Y](https://www.amazon.com/dp/1913485064) | Linda Summers | Print books | $5.99 | 2,699 | 450 | 51 | 2019-11 |  |
-| [Christmas Would You Rather Book for Kids: 270 Hilarious, Silly & Magical Holiday Questions](https://www.amazon.com/dp/B0HQTZFFBT) | Jassal | Kindle eBooks | $2.99 | - | 420 | 76 | 2026-11 |  |
-| [Advent Calendar 2026: 24-Day Christmas Countdown Book with Festive Puns & Classic Groaners](https://www.amazon.com/dp/B0HD5T1W38) | Justin Fun | Print books | $9.99 | 161 | 330 | 50 | 2026-07 | Yes |
-| [Dad Jokes Holiday Edition: (Funny Christmas Gag Gift or Stocking Stuffer for the Dad Who H](https://www.amazon.com/dp/1728200202) | Jimmy Niro | Print books | $3.66 | 840 | 300 | 96 | 2019-10 |  |
-| [Dad Jokes for New Dads: The Ultimate New Dad Christmas Gift to Embarrass Your Kids Early w](https://www.amazon.com/dp/1728205298) | Jimmy Niro | Print books | $4.14 | 1,603 | 300 | 160 | 2020-05 |  |
-| [Would You Rather? Christmas Edition: Laugh-Out-Loud Holiday Game for Kids](https://www.amazon.com/dp/0593435664) | Lindsey Daly | Print books | $5.90 | 575 | 249 | 128 | 2022-09 |  |
-| [Murder on the Winterline Express – The Murder Mystery Advent Calendar: An Interactive Chri](https://www.amazon.com/dp/B0HMFXH19M) | Rosamund Kestle | Print books | $18.97 | 131 | 135 | 86 | 2026-10 | Yes |
-| [Hilarious Jokes For 9 Year Old Kids: An Awesome LOL Gag Book For Tween Boys and Girls Fill](https://www.amazon.com/dp/B088JKJ7C1) | Hayden Fox | Print books | $9.99 | 2,697 | 132 | 111 | 2020-05 | Yes |
-| [Christmas Fun Mad Libs: Stocking Stuffer Mad Libs](https://www.amazon.com/dp/0843112387) | Roger Price | Print books | $6.49 | 4,393 | 126 | 48 | 1985-10 |  |
+| [Stocking Stuffer Mad Libs: World's Greatest Word Game About Christmas](https://www.amazon.com/dp/1524788139) | Leigh Olsen | Print books | $4.74 | 2,503 | 11,580 | 48 | 2018-10 |  |
+| [Jokes for 8 Year Olds: Awesome Jokes for 8 Year Olds : Birthday - Christmas Gifts for 8 Ye](https://www.amazon.com/dp/1913485056) | Linda Summers | Print books | $3.99 | 4,531 | 3,180 | 51 | 2019-11 |  |
+| [The Advent Calendar Challenge: 24 Days of Fun Pen-and-Paper Games for Two \| A Christmas Co](https://www.amazon.com/dp/3911099509) | Laura Eriksen | Print books | $15.95 | 107 | 2,970 | 124 | 2026-08 |  |
+| [Dad Jokes Holiday Edition: (Funny Christmas Gag Gift or Stocking Stuffer for the Dad Who H](https://www.amazon.com/dp/1728200202) | Jimmy Niro | Print books | $4.30 | 878 | 2,430 | 96 | 2019-10 |  |
+| [Jokes for 7 Year Olds: Awesome Jokes for 7 Year Olds : Birthday - Christmas Gifts for 7 Ye](https://www.amazon.com/dp/1913485048) | Linda Summers | Print books | $3.99 | 2,433 | 2,400 | 51 | 2019-11 |  |
+| [Would You Rather? Christmas Edition: Laugh-Out-Loud Holiday Game for Kids](https://www.amazon.com/dp/0593435664) | Lindsey Daly | Print books | $5.90 | 595 | 2,040 | 128 | 2022-09 |  |
+| [Dad Jokes: Over 600 of the Best (Worst) Jokes Around and Perfect Christmas Gag Gift for Al](https://www.amazon.com/dp/1492675377) | Jimmy Niro | Print books | $5.89 | 9,599 | 1,320 | 160 | 2018-05 |  |
+| [Jokes for 9 Year Olds: Awesome Jokes for 9 Year Olds - Birthday or Christmas Gifts for 9 Y](https://www.amazon.com/dp/1913485064) | Linda Summers | Print books | $5.99 | 2,745 | 750 | 51 | 2019-11 |  |
+| [Would You Rather? Sports Edition: Play Ball with a Hilarious Game of Slam Dunk Scenarios (](https://www.amazon.com/dp/0593886097) | Lindsey Daly | Print books | $5.55 | 214 | 570 | 129 | 2025-03 |  |
+| [Dad Jokes for New Dads: The Ultimate New Dad Christmas Gift to Embarrass Your Kids Early w](https://www.amazon.com/dp/1728205298) | Jimmy Niro | Print books | $9.99 | 1,620 | 540 | 160 | 2020-05 |  |
+| [The Jesus Escape Room Advent Calendar: A 24-Day Christmas Mystery Adventure With Clues, Pu](https://www.amazon.com/dp/1893232263) | Maria Bergoyne | Print books | $24.95 | 163 | 390 | 107 | 2026-09 |  |
+| [99 Things Every 11-Year-Old Girl Should Try: The Birthday Gift Book of Fun Activities, Rea](https://www.amazon.com/dp/B0H3GQ2VN4) | Nicole Goodman | Print books | $15.77 | 221 | 390 | 119 | 2026-05 | Yes |
+| [The Christmas Eve Murder: An Interactive Mystery Casebook](https://www.amazon.com/dp/B0HRFPDWX3) | John Jonas | Kindle eBooks | $9.99 | - | 390 | 350 | 2026-11 | Yes |
+| [Would You Rather? Little Kids - Christmas Edition: 200+ Silly and Imaginative Questions fo](https://www.amazon.com/dp/B0HS6LT916) | B Carey | Kindle eBooks | $5.99 | - | 330 | 126 | 2026-11 |  |
+| [Christmas Fun Mad Libs: Deluxe Stocking Stuffer Edition](https://www.amazon.com/dp/0515157090) | Roger Price | Print books | $6.99 | 3,348 | 300 | 48 | 2016-10 |  |
 
 ## Sub-niches
 
-Christmas games & trivia for grandparents has the lowest review barrier, with a median of 4 reviews across 20 books and a score of 60. Christmas games & trivia for girls has a median of 11 reviews across 37 books and a score of 63. Christmas games & trivia for boys has a median of 15 across 45 books and a score of 64. Christmas games & trivia for couples scores 71, with a median of 18 reviews across 43 books. Christmas games & trivia, adults has the highest score among the listed sub-niches, with 76 across 226 books.
+Christmas games & trivia, ages 9-12 scored 77 across 170 books, with 26 median reviews and a $9.99 median price. Christmas games & trivia, adults scored 73 across 322 books, with 16 median reviews and a $9.99 median price. Christmas games & trivia, ages 6-8 scored 70 across 86 books, with just 10 median reviews and a $9.99 median price. Christmas games & trivia for couples scored 69 across 52 books, with 26 median reviews and a $13.43 median price. Among these higher-scoring segments, ages 6-8 has the lowest median review count. The adults segment has the largest book count and a relatively low median review count.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Christmas games & trivia, adults | 226 | 23 | $10.99 | 626 | 76 |
-| Christmas games & trivia, ages 9-12 | 133 | 21 | $9.99 | 580 | 75 |
-| Christmas games & trivia for couples | 43 | 18 | $13.99 | 147 | 71 |
-| Christmas games & trivia, ages 6-8 | 51 | 19 | $9.99 | 186 | 68 |
-| Christmas games & trivia for dads | 36 | 34 | $9.99 | 195 | 67 |
-| Christmas games & trivia for parents | 65 | 17 | $10.99 | 18 | 65 |
-| Christmas games & trivia for boys | 45 | 15 | $10 | 25 | 64 |
-| Christmas games & trivia for girls | 37 | 11 | $9.99 | 18 | 63 |
-| Christmas games & trivia for men | 39 | 28 | $9.99 | 35 | 62 |
-| Christmas games & trivia for grandparents | 20 | 4 | $9.99 | 4 | 60 |
+| Christmas games & trivia, ages 9-12 | 170 | 26 | $9.99 | 2,402 | 77 |
+| Christmas games & trivia, adults | 322 | 16 | $9.99 | 427 | 73 |
+| Christmas games & trivia, ages 6-8 | 86 | 10 | $9.99 | 390 | 70 |
+| Christmas games & trivia for couples | 52 | 26 | $13.43 | 105 | 69 |
+| Christmas games & trivia for parents | 156 | 16 | $9.99 | 103 | 68 |
+| Christmas games & trivia for dads | 64 | 35 | $9.99 | 324 | 67 |
+| Christmas games & trivia for men | 61 | 35 | $9.99 | 133 | 65 |
+| Christmas games & trivia for boys | 46 | 47 | $9.99 | 114 | 63 |
+| Christmas games & trivia for grandparents | 50 | 16 | $10.99 | 13 | 63 |
+| Christmas games & trivia for girls | 42 | 48 | $9.99 | 81 | 62 |
 
 ## Where these books rank
 
-The books are listed under Party Games, Quizzes, Jokes & Riddles and Questions & Answers. Party Games has two entries: one with 40 books and an opportunity score of 41, and another with 39 books and a score of 30. Quizzes has 34 books and a score of 26. Jokes & Riddles has entries with 27 books and a score of 24, and 26 books and a score of 23. Questions & Answers has 26 books and a score of 31. Party Games has the highest listed opportunity score.
+The sampled books appeared across 381 categories. Party Games appeared in two dataset entries: one covered 54 books with an opportunity score of 32, and the other covered 36 books with a score of 46. Jokes & Riddles also appeared twice, with entries covering 38 books and a score of 24, and 34 books and a score of 32. Holidays & Festivals covered 34 books with an opportunity score of 23, while Puns & Wordplay covered 33 books with a score of 29. Among the listed categories, Party Games had the highest opportunity score in its 36-book entry, at 46.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Party Games](https://kdptop.com/kdp/categories/party-games-119235586011/) | Print books | 40 | 41 |
-| [Party Games](https://kdptop.com/kdp/categories/party-games-3389/) | Print books | 39 | 30 |
-| [Quizzes](https://kdptop.com/kdp/categories/quizzes-4440/) | Print books | 34 | 26 |
-| [Jokes & Riddles](https://kdptop.com/kdp/categories/jokes-riddles-4469/) | Print books | 27 | 24 |
-| [Jokes & Riddles](https://kdptop.com/kdp/categories/jokes-riddles-3399/) | Print books | 26 | 23 |
-| [Questions & Answers](https://kdptop.com/kdp/categories/questions-answers-3391/) | Print books | 26 | 31 |
+| [Party Games](https://kdptop.com/kdp/categories/party-games-3389/) | Print books | 54 | 32 |
+| [Jokes & Riddles](https://kdptop.com/kdp/categories/jokes-riddles-3399/) | Print books | 38 | 24 |
+| [Party Games](https://kdptop.com/kdp/categories/party-games-119235586011/) | Print books | 36 | 46 |
+| [Jokes & Riddles](https://kdptop.com/kdp/categories/jokes-riddles-4469/) | Print books | 34 | 32 |
+| [Holidays & Festivals](https://kdptop.com/kdp/categories/holidays-festivals-319896011/) | Kindle eBooks | 34 | 23 |
+| [Puns & Wordplay](https://kdptop.com/kdp/categories/puns-wordplay-4475/) | Print books | 33 | 29 |
 
 ## Should you publish in this niche?
 
-Christmas games & trivia ranks well as a seasonal KDP niche, with a score of 78 and a position of 6th among 1,715 niches. Independent publishers account for 74.3% of the market, and the relatively low review barrier makes the niche worth considering for a seasonal launch. Publishers can narrow their positioning through adult, couples or age-specific children's formats. Christmas games & trivia, adults scores 76, while Christmas games & trivia for couples scores 71.
+Christmas games & trivia offers independent publishers a strong seasonal niche, with a score of 78, estimated daily sales of 3,303 and an indie share of 72.8% in the sampled books. The data points to age-specific activities, adult games and children's joke or word-game formats as potential entry points. Ages 6-8 has the lowest median review count among the higher-scoring segments, while adults has a larger selection of books and a median of 16 reviews.
+
+Timing is the main constraint. December brings peak demand, so publishers should aim for the September to October publishing window and prepare their books well before the holiday season. Competition for sales remains a concern. Median estimated monthly sales are 9 units, and only 5.0% of sampled books sell 100 or more units per month. Established titles with thousands of reviews also compete for attention. A low review barrier can make entry easier, but it does not guarantee sales.
 
 ## Common questions
 
 ### How many Christmas games and trivia books are on Amazon KDP?
 
-There are 441 books in the niche across the current Best Sellers and New Releases lists. The sample consists of 338 print books and 103 Kindle eBooks.
+Amazon's lists contained 629 Christmas games & trivia books from November 14 to December 13, 2026. The sample included 408 print books and 221 Kindle eBooks. The niche statistics showed that 75.2% of books were independently published.
 
-### How many Christmas games and trivia books sell on Amazon each day?
+### Is Christmas games & trivia a profitable KDP niche?
 
-The listed books generate 1,412 estimated daily sales across the niche. However, only 3.9% of sampled books sell 100 or more copies monthly, indicating that sales are concentrated among a relatively small group of listings.
+The niche scored 78 out of 100 and ranked 29th among 2,237 niches. Estimated daily sales were 3,303, but the median monthly sales estimate across the sample was just 9 units. Only 5.0% of books sold 100 or more units per month.
 
-### How many reviews do competing Christmas games and trivia books have?
+### When should I publish a Christmas games or trivia book?
 
-The median review count across the sampled books is 10. A total of 217 books have under 10 reviews, and 80.3% have fewer than 50 reviews.
+December is the peak demand month for Christmas games & trivia. September to October is the recommended publishing window, giving publishers two to four months to build rankings and reviews before demand peaks.
 
-### When should I publish a Christmas games and trivia book on KDP?
+### What price should I charge for a Christmas games and trivia book?
 
-December is the peak month, and September to October is the recommended publishing window. Publishing during this period gives a book time to establish its rank and collect reviews before seasonal demand peaks.
+The median price was $9.99, with the 25th and 75th percentiles at $4.99 and $12.99. The median book had 108 pages. Leading examples ranged from $3.99 for short joke books to $15.95 for a 124-page interactive game book.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-11-16 whose AI classification falls in this niche: 441 books. The review, sales and price distributions use the 441 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-13 whose AI classification falls in this niche: 629 books. The review, sales and price distributions use the 629 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -160,6 +171,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v3 · 2026-12-14 · Data refreshed to 2026-12-13
 - v2 · 2026-11-17 · Data refreshed to 2026-11-16
 - v1 · 2026-11-16 · First published
 
@@ -174,11 +186,11 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Christmas games & trivia on Amazon KDP: Market Size, Competition and Prices (November 2026). Version 2, 2026-11-17. https://kdptop.com/research/niches/christmas-games-trivia-kdp/
+KDPTop Research (2026). Christmas games & trivia on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 3, 2026-12-14. https://kdptop.com/research/niches/christmas-games-trivia-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
 
 ---
 
-> Source: Christmas games & trivia on Amazon KDP: Market Size, Competition and Prices (November 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/christmas-games-trivia-kdp/
+> Source: Christmas games & trivia on Amazon KDP: Market Size, Competition and Prices (December 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/christmas-games-trivia-kdp/
