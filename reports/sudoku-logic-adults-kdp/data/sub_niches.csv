@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+puzzle_logic,christmas,,adult,138,47,12,12.99,391,78
+puzzle_logic,,stress_relief,adult,327,191,10,10.99,402,78
+puzzle_logic,,seniors,adult,310,202,15,10.9,181,66
+puzzle_logic,,couples,adult,10,5,26,15.49,10,62
+puzzle_logic,,women,adult,19,5,8,11.99,2,60
+puzzle_logic,winter,,adult,26,7,16,11.49,1,60
+puzzle_logic,,dementia,adult,25,17,21,12.9,13,59
+puzzle_logic,,men,adult,15,7,4,12.98,3,59
+puzzle_logic,new_year,,adult,20,3,7,10.99,4,59
+puzzle_logic,,students,adult,123,76,19,10.99,27,57
