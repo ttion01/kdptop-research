@@ -1,0 +1,20 @@
+metric,value
+search_term,rpg books
+data_month,2026-11
+monthly_searches,2089
+monthly_purchases,4
+purchase_rate_pct,0.2
+growth_mom_pct,57.07
+competing_products,15107
+titles_seen_30d,774
+sample_books,200
+median_reviews,7
+under_50_reviews_pct,75.5
+median_monthly_units,3
+sell_100_plus_pct,3.0
+indie_share_pct,49.4
+published_last_year_pct,25.8
+median_price,9.99
+price_p25,5.99
+price_p75,16.59
+median_pages,152
