@@ -1,0 +1,6 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+game_book,,dads,adult,208,102,24,9.99,2755,80
+game_book,christmas,dads,,64,35,29,9.99,318,68
+game_book,birthday,dads,,44,25,22,10.47,36,63
+game_book,fathers_day,dads,,45,30,66,9.99,122,57
+game_book,,dads,9-12,12,6,30,8.99,3,49

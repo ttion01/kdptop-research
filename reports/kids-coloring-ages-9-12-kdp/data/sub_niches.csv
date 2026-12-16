@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+coloring,,girls,9-12,267,140,8,9.99,321,76
+coloring,winter,,9-12,29,11,2,9.99,170,73
+coloring,christmas,,9-12,55,20,4,9.99,178,72
+coloring,,boys,9-12,146,79,5,9.99,102,71
+coloring,,christians,9-12,59,14,7,9.99,119,68
+coloring,,stress_relief,9-12,51,34,14,9.99,199,66
+coloring,,diverse,9-12,89,34,2,10.67,7,65
+coloring,halloween,,9-12,13,3,12,9.99,3,63
+coloring,,students,9-12,90,45,7,9.99,12,62
+coloring,,homeschool,9-12,115,55,4,9.99,10,62
