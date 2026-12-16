@@ -1,175 +1,175 @@
-# Study guide & reference on Amazon KDP: Market Size, Competition and Prices (November 2026)
+# Study guide & reference on Amazon KDP: Market Size, Competition and Prices (December 2026)
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/study-guide-reference-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-11-23) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-16) · [Methodology](../../methodology.md)
 
-**Data window**: Oct 27, 2026 to Nov 22, 2026  
-**Sample**: 78,428 books in this niche on Amazon.com lists
+**Data window**: Nov 16, 2026 to Dec 15, 2026  
+**Sample**: 78,850 books in this niche on Amazon.com lists
 
-Study guide & reference contains 78,428 Amazon books, with estimated daily sales of 21,048. Its niche score is 74, placing it 108th among 2,100 niches.
+Study guide & reference contains 78,850 books and has estimated daily sales of 17,167 on Amazon. The niche scored 74, ranking 102nd among 2,238 niches.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **78,428** | **20** | **108/2100** |
+| **78,850** | **20** | **102/2238** |
 
 ## Key findings
 
-1. Amazon.com Study guide & reference lists contained 78,428 books as of November 22, 2026, with estimated daily sales of 21,048. The niche scored 74, ranking 108th among 2,100 niches.
-2. Amazon search data recorded 59,683 searches for dictionary and 20,220 for sat prep book 2026-2027. The dictionary keyword also generated 8,648 purchases.
-3. Reviews present a relatively low entry barrier in Study guide & reference: 76.0% of sampled books have fewer than 50 reviews, including 42,590 with fewer than 10.
-4. Only 0.5% of sampled Study guide & reference books sell 100 or more copies monthly. Independently published books account for 36.5% of the full niche, and books published within the last year make up 32.4% of the sample.
-5. Study guide & reference for nurses scored 77 across 5,555 books, while Study guide & reference for seniors scored 76 across 403 books. Both sub-niches have median review counts below 25.
+1. Amazon.com Study guide & reference lists contained 78,850 books from November 16 to December 15, 2026, with estimated daily sales of 17,167. The niche scored 74 and ranked 102nd among 2,238 niches.
+2. Amazon search data for Study guide & reference recorded 133,792 searches for gre, resulting in 27,025 purchases across 368 competing products. The broader keyword electronics had 534,832 searches and 213,711 competing products.
+3. Study guide & reference books had a median of 20 reviews, while 42,960 books had fewer than 10 reviews. Just 0.5% of the sample sold 100 or more copies per month.
+4. The Study guide & reference niche had a median price of $28.79 and a median length of 350 pages. Independently published books accounted for 35.0% of the niche statistics.
+5. Study guide & reference for nurses scored 76 across 5,873 books, while Study guide & reference for seniors scored 75 across 437 books. Their median review counts were 25 and 16, respectively.
 
 ## How big is the niche
 
-The Study guide & reference niche contained 78,428 books across Amazon Best Sellers and New Releases lists during October 24 to November 22, 2026. The total included 67,420 Best Sellers entries and 15,238 New Releases entries. Print books accounted for 54,073 listings, compared with 24,355 Kindle eBooks. Estimated daily sales reached 21,048 units across the niche, reflecting demand across a wide range of reference subjects.
+Study guide & reference covered 78,850 books across Amazon Best Sellers and New Releases lists from November 16 to December 15, 2026. The dataset contained 67,723 Best Sellers entries and 15,485 New Releases entries, including 53,393 print books and 25,457 Kindle eBooks. Estimated daily sales across the niche reached 17,167 units.
 
-The niche scored 74, ranking 108th among 2,100 niches. Strong demand, room for higher pricing and a relatively accessible review barrier support the score. The new-release inflow and breakout components are weaker, leaving room for improvement in those areas.
+The niche scored 74 out of 100, placing it 102nd among 2,238 niches. This score reflects strong demand, room for higher-priced books and a relatively low review barrier. The 98.4% KDP feasibility figure indicates that most books in the dataset fit KDP's print-publishing model.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/study-guide-reference-kdp/20261123073257/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/study-guide-reference-kdp/20261216093530/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 78,428 |
-| of which on Best Sellers | 67,420 |
-| of which on New Releases | 15,238 |
-| Categories they rank in | 7,260 |
-| Est. daily sales of the Best Sellers books | 21,048 |
-| Published in the last 180 days and on Best Sellers | 6,407 |
+| Books on lists | 78,850 |
+| of which on Best Sellers | 67,723 |
+| of which on New Releases | 15,485 |
+| Categories they rank in | 7,206 |
+| Est. daily sales of the Best Sellers books | 17,167 |
+| Published in the last 180 days and on Best Sellers | 7,414 |
 | Niche score (0-100) | 74 |
-| Score rank | 108 of 2100 |
+| Score rank | 102 of 2238 |
 
 ## Search demand
 
-Amazon search data shows that demand differs considerably across reference subjects. The keyword dictionary recorded 59,683 searches and 8,648 purchases. clarinet received 57,903 searches, while sat prep book 2026-2027 received 20,220. dictionary of color combinations recorded 27,059 searches against 243 products, and thesaurus generated 16,574 searches and 2,841 purchases. Publishers should assess individual subject keywords when estimating demand, since the figures vary substantially across terms.
+Amazon search volumes point to substantial interest in several relevant terms, although the data identifies no single main search term for the niche. The keyword gre recorded 133,792 searches, 27,025 purchases and 368 competing products. That combination makes it a particularly concentrated search opportunity in this dataset. Law recorded 118,764 searches and 4,109 purchases, while dictionary had 54,582 searches and 7,319 purchases. Electronics attracted 534,832 searches but faced 213,711 competing products, reflecting a much more crowded market.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
-| dictionary | 59,683 | 8,648 | 45,125 | $6.35 |
+| electronics | 534,832 | 320 | 213,711 | - |
+| bts | 163,228 | 1,012 | 13,181 | - |
+| gre | 133,792 | 27,025 | 368 | - |
+| law | 118,764 | 4,109 | 74,578 | - |
+| protocols | 82,743 | 488 | 23,800 | - |
 | clarinet | 57,903 | 694 | 6,319 | - |
+| dictionary | 54,582 | 7,319 | 45,228 | $9.99 |
 | atlas | 30,211 | 1,543 | 111,231 | - |
-| cello | 29,747 | 92 | 64,569 | - |
-| dictionary of color combinations | 27,059 | 265 | 243 | $18.10 |
-| sat prep book 2026-2027 | 20,220 | 154 | 391 | $12.99 |
-| encyclopedia | 17,205 | 301 | 67,898 | - |
-| japanese color combinations book | 16,678 | 76 | 155 | - |
-| thesaurus | 16,574 | 2,841 | 207 | $12.45 |
-| nursing | 16,556 | 99 | 118,445 | - |
+| educated by tara westover | 26,707 | 761 | 99 | - |
+| coins | 26,402 | 287 | 87,633 | - |
 
 ## Competition and the review barrier
 
-Review counts suggest that many books in this niche face a relatively low barrier to entry. Of 78,428 sampled books, 42,590 had fewer than 10 reviews, 17,052 had 10-50, and 6,489 had 50-100. The median review count was 7, while 76.0% of books had fewer than 50 reviews. A large share of competing listings has therefore accumulated relatively little reader feedback.
+The niche statistics show a median review count of 20. In the detailed sample, 42,960 books had fewer than 10 reviews, 17,132 had 10-50, 6,400 had 50-100, 9,309 had 100-500 and 3,054 had more than 500. The sample median was 6 reviews, and 76.2% of books had fewer than 50 reviews. These figures suggest that newer titles can compete in parts of the market without matching the review totals of established books.
 
-Monthly sales are concentrated among a small number of titles. A total of 298 books sell 100-300 units monthly, 80 sell 300-1,000, and 15 sell 1,000 or more. The sample's indie share was 28.7%, compared with 36.5% in the overall niche statistics. Books published within the last year accounted for 32.4% of the sample, showing that new titles continue to enter the market.
+Monthly sales were concentrated among a small share of titles. Only 0.5% of sampled books sold 100 or more copies per month. The sales bands included 270 books selling 100-300 units, 69 selling 300-1,000 and 9 selling 1,000 or more. Independently published books represented 35.0% of the niche statistics, compared with 28.3% of the detailed sample. Books published within the last year made up 30.7% of the sample, showing that new titles continue to enter the market.
 
-![How many reviews the books have](https://kdptop.com/research/img/study-guide-reference-kdp/20261123073257/reviews-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/study-guide-reference-kdp/20261216093530/reviews-en.webp)
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/study-guide-reference-kdp/20261123073257/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/study-guide-reference-kdp/20261216093530/units-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median reviews | 7 |
-| Books with under 50 reviews | 76.0% |
-| Median est. monthly sales | 3 |
+| Median reviews | 6 |
+| Books with under 50 reviews | 76.2% |
+| Median est. monthly sales | 4 |
 | Books selling 100+ a month (est.) | 0.5% |
-| Independently published | 28.7% |
-| Published in the last 12 months | 32.4% |
+| Independently published | 28.3% |
+| Published in the last 12 months | 30.7% |
 
 ## Price, page count and trim size
 
-The full niche has a median price of $28.36, with a P25 of $11.03 and a P75 of $61.69. The sample's median price was $28.99. The $20+ price band contained 45,432 listings, more than any other price band. The median book had 345 pages. The most common recorded trim size was 8.5x10.98, with 7,435 books, followed by 5.98x9.02 with 4,079 and 7.01x10.0 with 1,698. The pricing and page-count figures indicate demand for substantial print reference books, including titles at higher price points.
+The niche had a median price of $28.79, with the 25th percentile at $11.48 and the 75th percentile at $63.00. The detailed sample showed a median price of $29.16, and 46,493 books were priced above $20. Median book length was 350 pages. The most common trim sizes in the niche statistics were 8.5x10.98, with 8,617 books, 5.98x9.02, with 5,085 books, and 7.01x10.0, with 2,026 books. These figures point to an established market for longer reference books at higher price points.
 
-![Price distribution](https://kdptop.com/research/img/study-guide-reference-kdp/20261123073257/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/study-guide-reference-kdp/20261216093530/prices-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median price | $28.36 |
-| Price range (P25-P75) | $11.03-$61.69 |
-| Median page count | 345 |
-| Common trim size 1 | 8.5x10.98 in (7,435) |
-| Common trim size 2 | 5.98x9.02 in (4,079) |
-| Common trim size 3 | 7.01x10.0 in (1,698) |
+| Median price | $28.79 |
+| Price range (P25-P75) | $11.48-$63 |
+| Median page count | 350 |
+| Common trim size 1 | 8.5x10.98 in (8,617) |
+| Common trim size 2 | 5.98x9.02 in (5,085) |
+| Common trim size 3 | 7.01x10.0 in (2,026) |
 
 ## Best-selling books in the niche
 
-The leading books cover established reference subjects and offer clear editions, specialist uses or recognizable publishing brands. Rand McNally 2027 Large Scale Road Atlas ranked first, with estimated monthly sales of 8,010 at $32.99 and 304 pages. The 2027 Old Farmer's Almanac Trade Edition followed with 5,250 estimated monthly sales at $8.76 and 288 pages. Other leading titles include National Geographic 2027 USA Road Atlas: Adventure Edition, Merriam-Webster’s Elementary Dictionary - Features 37,000+ words, 900+ full-color illustrations, photos, & more, and The Official ACT Prep Guide 2026-2027: Book + Online. All of the top 10 books were non-indie, indicating that established publishers currently account for the leading titles.
+The leading titles cover established reference subjects and provide information that readers can use over a specific period. Rand McNally 2027 Large Scale Road Atlas recorded 6,390 estimated monthly units at $30.75, while Rand McNally 2027 Easy to Read Midsize Road Atlas recorded 6,240 at $19.99. The 2027 Old Farmer's Almanac Trade Edition had estimated monthly sales of 4,830 at $8.76. Annual editions also appear among the leading titles. National Geographic 2027 USA Road Atlas: Adventure Edition recorded 2,160 estimated monthly units, while The Official Red Book®: A Guide Book of United States Coins, 2027, 80th Edition – The Definitive Grade-by-Grade U.S. Coin Collecting & Retail Price ... History, Grading, GSID, & Color Images recorded 1,394. The sales figures show that established reference subjects and dated editions can attract substantial demand.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [Rand McNally 2027 Large Scale Road Atlas](https://www.amazon.com/dp/0528029509) | Rand McNally | Print books | $32.99 | 1,359 | 8,010 | 304 | 2026-04 |  |
-| [The 2027 Old Farmer's Almanac Trade Edition](https://www.amazon.com/dp/1961793245) | Old Farmer's Almanac | Print books | $8.76 | 599 | 5,250 | 288 | 2026-08 |  |
-| [Rand McNally 2027 Easy to Read Midsize Road Atlas](https://www.amazon.com/dp/0528029517) | Rand McNally | Print books | $19.99 | 1,218 | 3,630 | 184 | 2026-04 |  |
-| [National Geographic 2027 USA Road Atlas: Adventure Edition](https://www.amazon.com/dp/0792289897) | National Geographic Maps | Print books | $15.99 | 17,251 | 2,130 | 144 | 2026-05 |  |
-| [Merriam-Webster’s Elementary Dictionary - Features 37,000+ words, 900+ full-color illustra](https://www.amazon.com/dp/0877797471) | Merriam-Webster | Print books | $19.97 | 1,397 | 1,950 | 848 | 2023-10 |  |
-| [Piano Adventures: Lesson Book - Level 1, 2nd Edition \| Beginner Piano Method Book \| Sheet ](https://www.amazon.com/dp/1616770783) | Nancy Faber | Print books | $7.59 | 7,518 | 1,890 | 64 | 1996-01 |  |
-| [The Official Red Book®: A Guide Book of United States Coins, 2027, 80th Edition – The Defi](https://www.amazon.com/dp/0794854427) | Jeff Garrett | Print books | $16.73 | 518 | 1,830 | 512 | 2026-07 |  |
-| [Piano Adventures: Lesson Book - Primer Level, 2nd Edition \| Beginner Piano Method Book for](https://www.amazon.com/dp/1616770759) | Nancy Faber | Print books | $9.74 | 7,842 | 1,680 | 72 | 1996-01 |  |
-| [The Official ACT Prep Guide 2026-2027: Book + Online](https://www.amazon.com/dp/1394405510) | ACT | Print books | $30.96 | 194 | 1,650 | 752 | 2026-05 |  |
-| [PlayTime Piano: Christmas – Level 1 \| Beginner Holiday Sheet Music for Kids \|Early Element](https://www.amazon.com/dp/1616770023) | Nancy Faber | Print books | $6.99 | 1,489 | 1,560 | 24 | 1988-01 |  |
-| [2026/2027 ASVAB For Dummies: Book + 7 Practice Tests, Flashcards, and Videos Online](https://www.amazon.com/dp/1394401876) | Angie Papple Johnston | Print books | $24.19 | 349 | 1,500 | 656 | 2026-03 |  |
-| [Merriam-Webster’s Everyday Language Reference Set: Includes: The Merriam-Webster Dictionar](https://www.amazon.com/dp/0877793328) | Merriam-Webster | Print books | $16.92 | 10,451 | 1,260 | 2,480 | 2016-01 |  |
-| [The Merriam-Webster Dictionary - America's Best-Selling Dictionary - Mass Market Paperback](https://www.amazon.com/dp/0877790957) | Merriam-Webster | Print books | $8.32 | 14,584 | 1,140 | 960 | 2022-10 |  |
-| [The Well-Spoken Thesaurus: The Most Powerful Ways to Say Everyday Words and Phrases (Chris](https://www.amazon.com/dp/1402243057) | Tom Heehler | Print books | $8.96 | 3,110 | 1,050 | 400 | 2011-02 |  |
-| [ATI TEAS Secrets Study Guide: TEAS 7 Prep Book, Six Full-Length Practice Tests (1,000+ Que](https://www.amazon.com/dp/1516720008) | Matthew Bowling | Print books | $26.49 | 6,037 | 1,020 | 439 | 2022-03 |  |
+| [Rand McNally 2027 Large Scale Road Atlas](https://www.amazon.com/dp/0528029509) | Rand McNally | Print books | $30.75 | 1,538 | 6,390 | 304 | 2026-04 |  |
+| [Rand McNally 2027 Easy to Read Midsize Road Atlas](https://www.amazon.com/dp/0528029517) | Rand McNally | Print books | $19.99 | 1,308 | 6,240 | 184 | 2026-04 |  |
+| [The 2027 Old Farmer's Almanac Trade Edition](https://www.amazon.com/dp/1961793245) | Old Farmer's Almanac | Print books | $8.76 | 778 | 4,830 | 288 | 2026-08 |  |
+| [National Geographic 2027 USA Road Atlas: Adventure Edition](https://www.amazon.com/dp/0792289897) | National Geographic Maps | Print books | $21.13 | 17,289 | 2,160 | 144 | 2026-05 |  |
+| [The Official Red Book®: A Guide Book of United States Coins, 2027, 80th Edition – The Defi](https://www.amazon.com/dp/0794854427) | Jeff Garrett | Print books | $16.73 | 625 | 1,394 | 512 | 2026-07 |  |
+| [The Travel Book: A Complete Guide to Every Country in the World with Expert Travel Tips, S](https://www.amazon.com/dp/1838694595) | Lonely Planet | Print books | $21.10 | 1,609 | 1,320 | 408 | 2021-11 |  |
+| [Merriam-Webster’s Elementary Dictionary - Features 37,000+ words, 900+ full-color illustra](https://www.amazon.com/dp/0877797471) | Merriam-Webster | Print books | $19.97 | 1,445 | 1,170 | 848 | 2023-10 |  |
+| [Modern Clinical Pediatrics and Child Health 2027: Physical Examination, Differential Diagn](https://www.amazon.com/dp/B0HR9ZHPSJ) | Dean W. Hollis | Kindle eBooks | $12.99 | - | 1,155 | 708 | 2026-11 | Yes |
+| [Piano Adventures: Level 1, Lesson Book - 2nd Edition by Nancy and Randall Faber \| Faber Pi](https://www.amazon.com/dp/1616770783) | Nancy Faber | Print books | $9.48 | 7,544 | 1,028 | 64 | 1996-01 |  |
+| [The Well-Spoken Thesaurus: The Most Powerful Ways to Say Everyday Words and Phrases (Chris](https://www.amazon.com/dp/1402243057) | Tom Heehler | Print books | $8.96 | 3,147 | 960 | 400 | 2011-02 |  |
+| [The Legend of Zelda Encyclopedia](https://www.amazon.com/dp/150670638X) | Nintendo | Print books | $39.99 | 10,137 | 930 | 328 | 2018-06 |  |
+| [2026/2027 ASVAB For Dummies: Book + 7 Practice Tests, Flashcards, and Videos Online](https://www.amazon.com/dp/1394401876) | Angie Papple Johnston | Print books | $24.19 | 377 | 810 | 656 | 2026-03 |  |
+| [Merriam-Webster’s Everyday Language Reference Set: Includes: The Merriam-Webster Dictionar](https://www.amazon.com/dp/0877793328) | Merriam-Webster | Print books | $17.81 | 10,478 | 810 | 2,480 | 2016-01 |  |
+| [PlayTime Piano: Christmas – Level 1 \| Beginner Holiday Sheet Music for Kids \|Early Element](https://www.amazon.com/dp/1616770023) | Nancy Faber | Print books | $6.99 | 1,497 | 810 | 24 | 1988-01 |  |
+| [Pokémon Deluxe Character Guide (Pokemon Pikachu Press)](https://www.amazon.com/dp/1604382414) | Alex Irvine | Print books | $29.99 | 190 | 810 | 336 | 2026-08 |  |
 
 ## Sub-niches
 
-Study guide & reference for nurses leads the listed sub-niches with a score of 77 across 5,555 books. Its median review count is 25, and its median price is $40.00. Study guide & reference for seniors scores 76 across 403 books, with 16 median reviews and a $24.99 median price. Study guide & reference for students scores 74 across 49,351 books, with 23 median reviews. The seniors segment has a relatively small listing pool and the lowest median review count among the leading-scoring segments. The nurses segment has the highest median price and the strongest score.
+Study guide & reference for nurses scored 76 across 5,873 books, with 25 median reviews and a $41.46 median price. Study guide & reference for seniors scored 75 across 437 books, with 16 median reviews and a $26.06 median price. Study guide & reference for students also scored 75, although its 51,214 books create a much larger competitive field. Among these high-scoring options, the seniors segment has the lowest median review barrier, while the nurses segment combines the highest score with the highest median price. Study guide & reference for people with dementia contained only 45 books and had 6 median reviews, but its score was 63. Its small review barrier alone does not indicate a strong overall opportunity.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Study guide & reference for nurses | 5,555 | 25 | $40 | 1,421 | 77 |
-| Study guide & reference for seniors | 403 | 16 | $24.99 | 122 | 76 |
-| Study guide & reference for students | 49,351 | 23 | $26.99 | 11,727 | 74 |
-| Study guide & reference, adults | 73,766 | 20 | $29.99 | 18,777 | 74 |
-| Study guide & reference for parents | 1,008 | 24 | $20.72 | 354 | 71 |
-| Study guide & reference for teachers | 11,494 | 32 | $34.99 | 3,261 | 70 |
-| Study guide & reference for homeschoolers | 684 | 33 | $16.99 | 334 | 68 |
-| Study guide & reference Christian | 1,491 | 47 | $18.22 | 584 | 68 |
-| Study guide & reference, ages 13-17 | 2,951 | 28 | $15.93 | 927 | 67 |
-| Study guide & reference for couples | 38 | 13 | $29.06 | 12 | 63 |
+| Study guide & reference for nurses | 5,873 | 25 | $41.46 | 1,160 | 76 |
+| Study guide & reference for seniors | 437 | 16 | $26.06 | 81 | 75 |
+| Study guide & reference for students | 51,214 | 21 | $27.99 | 10,127 | 75 |
+| Study guide & reference, adults | 74,318 | 19 | $29.99 | 15,368 | 74 |
+| Study guide & reference for parents | 1,034 | 25 | $19.99 | 269 | 71 |
+| Study guide & reference for teachers | 13,124 | 27 | $37.95 | 2,821 | 70 |
+| Study guide & reference for homeschoolers | 742 | 29 | $16.99 | 260 | 70 |
+| Study guide & reference Christian | 1,564 | 51 | $18 | 575 | 68 |
+| Study guide & reference, ages 13-17 | 2,861 | 26 | $14.99 | 804 | 66 |
+| Study guide & reference for people with dementia | 45 | 6 | $99.98 | 2 | 63 |
 
 ## Where these books rank
 
-The leading listed categories include Emergency Medicine, with 184 books and an opportunity score of 32; Professional, with 182 books and a score of 34; Cardiology, with 181 books and a score of 37; and Teaching, with 181 books and a score of 36. The remaining entries are Professional, with 180 books and a score of 34, and Graduate & Professional, also with 180 books and a score of 34. Cardiology has the highest opportunity score among these six categories. All six scores remain below the overall niche score of 74.
+The books appeared across 7,206 categories. Test Prep & Study Guides and Critical Care led the listed category opportunities, each with an opportunity score of 36 and 182 and 181 books, respectively. Cardiology and Radiology & Nuclear Medicine each scored 34, with 184 and 182 books. Allied Health Services also scored 34 across 181 books. Teaching scored 29 across 187 books, the lowest opportunity score among the listed categories. Healthcare-related categories therefore have stronger measured opportunity scores than Teaching in this dataset.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Emergency Medicine](https://kdptop.com/kdp/categories/emergency-medicine-689734011/) | Print books | 184 | 32 |
-| [Professional](https://kdptop.com/kdp/categories/professional-158178011/) | Kindle eBooks | 182 | 34 |
-| [Cardiology](https://kdptop.com/kdp/categories/cardiology-689727011/) | Print books | 181 | 37 |
-| [Teaching](https://kdptop.com/kdp/categories/teaching-11664/) | Print books | 181 | 36 |
-| [Professional](https://kdptop.com/kdp/categories/professional-11657/) | Print books | 180 | 34 |
-| [Graduate & Professional](https://kdptop.com/kdp/categories/graduate-professional-158171011/) | Kindle eBooks | 180 | 34 |
+| [Teaching](https://kdptop.com/kdp/categories/teaching-11664/) | Print books | 187 | 29 |
+| [Cardiology](https://kdptop.com/kdp/categories/cardiology-689727011/) | Print books | 184 | 34 |
+| [Radiology & Nuclear Medicine](https://kdptop.com/kdp/categories/radiology-nuclear-medicine-689765011/) | Print books | 182 | 34 |
+| [Test Prep & Study Guides](https://kdptop.com/kdp/categories/test-prep-study-guides-684300011/) | Print books | 182 | 36 |
+| [Allied Health Services](https://kdptop.com/kdp/categories/allied-health-services-689671011/) | Print books | 181 | 34 |
+| [Critical Care](https://kdptop.com/kdp/categories/critical-care-689729011/) | Print books | 181 | 36 |
 
 ## Should you publish in this niche?
 
-Study guide & reference contains 78,428 books and has an overall score of 74, with estimated daily sales of 21,048. The fact that 76.0% of books have fewer than 50 reviews suggests that publishers can find subjects with a manageable review barrier. The strongest listed sub-niches are Study guide & reference for nurses and Study guide & reference for seniors, scoring 77 and 76 respectively. The nurses segment has a median price of $40.00, while the seniors segment contains just 403 books and has a median of 16 reviews.
+Study guide & reference is a large market, with an overall score of 74 and estimated daily sales of 17,167. It is a reasonable category for publishers with subject knowledge who can produce accurate reference material for a clearly defined audience. Study guide & reference for nurses and Study guide & reference for seniors merit further research as narrower segments. They scored 76 and 75, respectively, with median review counts of 25 and 16.
 
-Sales concentration is the main concern. Only 0.5% of sampled books sell 100 or more units monthly, and all of the top-selling books are non-indie. Publishers should evaluate demand by individual subject and keyword, since search volume and purchase activity vary sharply across terms. The overall niche score does not establish the sales potential of a particular study guide or reference subject. Category opportunity scores are also considerably lower than the overall niche score.
+Sales remain concentrated among a small proportion of titles: only 0.5% of sampled books sold 100 or more copies per month. Established publishers have a strong presence in several leading reference formats, and 30.7% of the sample was published within the last year. The niche's 350-page median length and $28.79 median price also deserve attention when calculating production costs and setting prices. The data supports further research into professional and audience-specific subjects, but it does not show that a new title will match the sales of established leaders.
 
 ## Common questions
 
 ### How many study guide and reference books are on Amazon?
 
-The Study guide & reference niche contained 78,428 books during October 24 to November 22, 2026. This included 67,420 Best Sellers entries and 15,238 New Releases entries.
+The Study guide & reference niche contained 78,850 books from November 16 to December 15, 2026. The dataset included 67,723 Best Sellers entries and 15,485 New Releases entries.
 
 ### How much do study guide and reference books sell on Amazon?
 
-Estimated daily sales across the niche were 21,048 units. Within the sample, 298 books sold an estimated 100-300 units monthly, 80 sold 300-1,000, and 15 sold 1,000 or more.
+Estimated daily sales across the niche were 17,167 units. In the detailed sample, only 0.5% of books sold 100 or more copies per month, while 74521 books sold fewer than 30 monthly units.
 
-### How competitive is the study guide and reference book market?
+### What is the best price for a study guide or reference book?
 
-The sample had a median review count of 7, and 76.0% of books had fewer than 50 reviews. Monthly sales were more concentrated: only 0.5% of sampled books sold 100 or more units, and the sample's indie share was 28.7%.
+The niche median price was $28.79, with a 25th percentile of $11.48 and a 75th percentile of $63.00. The median book was 350 pages long, offering a useful benchmark when estimating production costs and setting a price.
 
-### What are the best study guide and reference sub-niches for self-publishers?
+### Which study guide and reference sub-niches have the best opportunity?
 
-Study guide & reference for nurses scored 77 across 5,555 books, with a median price of $40.00 and 25 median reviews. Study guide & reference for seniors scored 76 across 403 books, with a median price of $24.99 and 16 median reviews.
+Study guide & reference for nurses scored 76 across 5,873 books, with 25 median reviews and a $41.46 median price. Study guide & reference for seniors scored 75 across 437 books, with 16 median reviews and a $26.06 median price.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-11-22 whose AI classification falls in this niche: 78,428 books. The review, sales and price distributions use the 78,428 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-15 whose AI classification falls in this niche: 78,850 books. The review, sales and price distributions use the 78,855 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -179,6 +179,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v2 · 2026-12-16 · Data refreshed to 2026-12-15
 - v1 · 2026-11-23 · First published
 
 ## Download the data
@@ -192,11 +193,11 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Study guide & reference on Amazon KDP: Market Size, Competition and Prices (November 2026). Version 1, 2026-11-23. https://kdptop.com/research/niches/study-guide-reference-kdp/
+KDPTop Research (2026). Study guide & reference on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 2, 2026-12-16. https://kdptop.com/research/niches/study-guide-reference-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
 
 ---
 
-> Source: Study guide & reference on Amazon KDP: Market Size, Competition and Prices (November 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/study-guide-reference-kdp/
+> Source: Study guide & reference on Amazon KDP: Market Size, Competition and Prices (December 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/study-guide-reference-kdp/
