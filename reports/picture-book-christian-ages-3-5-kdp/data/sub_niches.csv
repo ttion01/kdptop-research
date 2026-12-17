@@ -1,0 +1,8 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+picture_book,christmas,christians,3-5,392,174,8,10.67,917,74
+picture_book,birthday,christians,3-5,24,10,3,12.99,21,63
+picture_book,winter,christians,3-5,11,7,4,12.99,4,55
+picture_book,easter,christians,3-5,47,30,323,9.38,44,51
+picture_book,ramadan,christians,3-5,12,9,2,9.16,1,46
+picture_book,thanksgiving,christians,3-5,19,8,15,5.99,8,44
+picture_book,baby_shower,christians,3-5,10,5,2608,8.91,9,37
