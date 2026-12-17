@@ -2,168 +2,168 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/crosswords-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-02) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 3 (2026-12-17) · [Methodology](../../methodology.md)
 
-**Data window**: Nov 2, 2026 to Dec 1, 2026  
-**Sample**: 507 books in this niche on Amazon.com lists
+**Data window**: Nov 17, 2026 to Dec 16, 2026  
+**Sample**: 544 books in this niche on Amazon.com lists
 
-Crosswords includes 507 books across Amazon KDP lists, with estimated daily sales of 523. Its niche score of 65 and indie share of 72.8% indicate room for independent publishers to compete.
+Crosswords on Amazon KDP: 544 books generate an estimated 617 daily sales. The data covers search demand, competition, pricing and sub-niche opportunities.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **507** | **20** | **515/2125** |
+| **544** | **26** | **399/2223** |
 
 ## Key findings
 
-1. Amazon.com Crosswords Best Sellers and New Releases lists contained 507 books between November 2 and December 1, 2026. Estimated daily sales reached 523, and the niche scored 65.
-2. Amazon search demand for crossword books reached 7,207 searches for crossword and 6,303 for large print crossword puzzles during the measured period.
-3. The Crosswords niche had a median of 20 reviews. A total of 71.9% of sampled books had fewer than 50 reviews, while 8.5% sold 100 or more copies monthly.
-4. Independently published books made up 72.8% of the Crosswords niche. Another 45.4% of sampled books had been published within the last year.
-5. Crosswords for seniors scored 66 across 174 books. Crosswords for men scored 65 across 24 books, with a median of 18 reviews.
+1. The Amazon Crosswords niche contained 544 books across Best Sellers and New Releases lists from November 17 to December 16, 2026. Estimated daily sales reached 617, and the niche scored 68.
+2. Amazon recorded 10,505 searches for the keyword "crossword" and 8,988 searches for "large print crossword puzzles" during the measured period.
+3. New publishers can still find room in the Crosswords niche. A total of 71.7% of sampled books had fewer than 50 reviews, while 7.7% sold an estimated 100 or more copies monthly.
+4. Independently published books made up 74.4% of the Crosswords sample, and 50.2% of books had been published within the last year. Recent indie publishing accounts for a substantial share of the market.
+5. Crosswords for men had the highest score among the compared sub-niches at 73, with a median of 7 reviews across 38 books.
 
 ## How big is the niche
 
-The Crosswords niche contained 507 books across Amazon Best Sellers and New Releases lists between November 2 and December 1, 2026. This included 372 Best Sellers books and 163 New Releases books, comprising 418 print books and 89 Kindle eBooks. Estimated daily sales across the niche reached 523 units.
+The Crosswords niche contained 544 books from November 17 to December 16, 2026. Of these, 397 appeared on Best Sellers lists and 181 on New Releases lists. Print books accounted for 468 titles, compared with 76 Kindle eBooks. Estimated daily sales totaled 617, including 34 breakout books and 69 newcomers. The niche scored 68 and ranked 399 of 2,223 niches.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/crosswords-kdp/20261202061712/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/crosswords-kdp/20261217093143/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 507 |
-| of which on Best Sellers | 372 |
-| of which on New Releases | 163 |
-| Categories they rank in | 268 |
-| Est. daily sales of the Best Sellers books | 523 |
-| Published in the last 180 days and on Best Sellers | 55 |
-| Niche score (0-100) | 65 |
-| Score rank | 515 of 2125 |
+| Books on lists | 544 |
+| of which on Best Sellers | 397 |
+| of which on New Releases | 181 |
+| Categories they rank in | 309 |
+| Est. daily sales of the Best Sellers books | 617 |
+| Published in the last 180 days and on Best Sellers | 69 |
+| Niche score (0-100) | 68 |
+| Score rank | 399 of 2223 |
 
 ## Search demand
 
-The keyword crossword recorded the highest Amazon search volume, with 7,207 searches and 1,276 purchases. Large print crossword puzzles followed with 6,303 searches and 475 purchases. Mini crossword puzzle book generated 6,222 searches but only 24 purchases. Crossword books for adults recorded 3,815 searches and 633 purchases. These figures indicate substantial search interest, although purchase rates vary widely between keywords.
+Amazon search data points to demand across several crossword-related terms. The keyword "crossword" recorded 10,505 searches and 1,244 purchases. "large print crossword puzzles" generated 8,988 searches and 682 purchases. "crossword puzzles for adults" recorded 6,074 searches and 645 purchases, while "crossword book" had 5,063 searches and 1,352 purchases. By comparison, "mini crossword puzzle book" received 5,057 searches but generated only 40 purchases. That gap suggests weaker purchase conversion for this particular format.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
-| crossword | 7,207 | 1,276 | 19,778 | $10.11 |
-| large print crossword puzzles | 6,303 | 475 | 5,617 | $9.99 |
-| mini crossword puzzle book | 6,222 | 24 | 3,118 | $8.14 |
-| crossword puzzles for adults | 3,815 | 355 | 10,774 | $9.99 |
-| crossword books for adults | 3,815 | 633 | 9,852 | $19.24 |
-| crossword book | 3,026 | 678 | 15,020 | $10.11 |
-| crosswords | 2,561 | 213 | 21,123 | - |
-| crossword puzzles for seniors | 2,328 | 180 | 4,848 | $14.49 |
-| easy crossword puzzles | 2,302 | 179 | 6,820 | $10.11 |
-| adult crossword puzzle books | 1,622 | 104 | 10,372 | $15.99 |
+| spanish workbooks for adults | 12,439 | 710 | 1,799 | $1 |
+| crossword | 10,505 | 1,244 | 16,777 | $7.36 |
+| large print crossword puzzles | 8,988 | 682 | 5,323 | $12.99 |
+| crossword puzzles for adults | 6,074 | 645 | 9,754 | $15.41 |
+| crossword book | 5,063 | 1,352 | 14,913 | $15 |
+| mini crossword puzzle book | 5,057 | 40 | 632 | $7.77 |
+| crossword books for adults | 4,892 | 780 | 9,813 | $15 |
+| crossword puzzles for kids | 3,411 | 283 | 2,660 | $9.99 |
+| workbooks for adults | 3,223 | 82 | 39,725 | $9.99 |
+| crossword puzzles for seniors | 2,762 | 207 | 4,804 | $15.99 |
 
 ## Competition and the review barrier
 
-Across the sample of 498 books, the median review count was 5. A total of 271 books had fewer than 10 reviews, 87 had 10-50, 35 had 50-100, 72 had 100-500 and 33 had 500 or more. Overall, 71.9% had fewer than 50 reviews, so most competing listings had relatively modest review counts. Monthly sales were more concentrated: 8.5% of sampled books sold 100 or more copies, while 383 sold fewer than 30 units and 56 sold 30-100.
+Review counts leave room for new publishers. Of the sampled books, 312 had fewer than 10 reviews, 78 had 10-50, 38 had 50-100, 76 had 100-500, and 40 had more than 500. The sample median was 4.0 reviews, and 71.7% of books had fewer than 50 reviews. An estimated 7.7% of sampled books sold 100 or more copies monthly. Monthly sales were distributed as follows: 431 books below 30 units, 69 at 30-100, 32 at 100-300, 9 at 300-1,000, and 1 above 1,000.
 
-![How many reviews the books have](https://kdptop.com/research/img/crosswords-kdp/20261202061712/reviews-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/crosswords-kdp/20261217093143/reviews-en.webp)
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/crosswords-kdp/20261202061712/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/crosswords-kdp/20261217093143/units-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median reviews | 5 |
-| Books with under 50 reviews | 71.9% |
-| Median est. monthly sales | 6 |
-| Books selling 100+ a month (est.) | 8.5% |
-| Independently published | 73.5% |
-| Published in the last 12 months | 45.4% |
+| Median reviews | 4 |
+| Books with under 50 reviews | 71.7% |
+| Median est. monthly sales | 8 |
+| Books selling 100+ a month (est.) | 7.7% |
+| Independently published | 74.4% |
+| Published in the last 12 months | 50.2% |
 
 ## Price, page count and trim size
 
-The niche median price was $9.99, with a P25 of $7.99 and a P75 of $12.99. Within the sample, the median price was $10.75, and the median book length was 122 pages. The most common trim size was 8.5x10.98, used by 221 books. The next most common sizes were 5.98x9.02 with 91 books and 8.5x10.87 with 6 books. The $10-$13 price range included 134 books, while the $8-$10 range included 125.
+The niche median price was $10.99, with P25 at $8.99 and P75 at $13.21. Most books fell into two price bands: 149 books in the $8-$10 range and 148 in the $10-$13 range. Median book length was 121 pages. The most common trim sizes were 8.5x10.98, used by 248 books, and 5.98x9.02, used by 108 books. Another 7 books used 7.99x10.0. These figures point to an established price range of $10-$13 for publishers assessing their positioning.
 
-![Price distribution](https://kdptop.com/research/img/crosswords-kdp/20261202061712/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/crosswords-kdp/20261217093143/prices-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median price | $9.99 |
-| Price range (P25-P75) | $7.99-$12.99 |
-| Median page count | 122 |
-| Common trim size 1 | 8.5x10.98 in (221) |
-| Common trim size 2 | 5.98x9.02 in (91) |
-| Common trim size 3 | 8.5x10.87 in (6) |
+| Median price | $10.99 |
+| Price range (P25-P75) | $8.99-$13.21 |
+| Median page count | 121 |
+| Common trim size 1 | 8.5x10.98 in (248) |
+| Common trim size 2 | 5.98x9.02 in (108) |
+| Common trim size 3 | 7.99x10.0 in (7) |
 
 ## Best-selling books in the niche
 
-The leading titles use familiar puzzle formats and make their difficulty level or target audience clear. The New York Times Strictly Medium Crossword Puzzles Volume 1: 200 Medium Puzzles ranked first, with 1,230 estimated monthly units at $7.36 and 240 pages. An independently published title, Medium Crossword Puzzle Book For Adults and Seniors with 100 Puzzles: Entertaining Brain Workouts, Fuel Your Mind with Fun Challenges for Focus and Relaxation (The Perfect Gift for Crossword Lovers), recorded 600 estimated monthly units at $11.78 and 122 pages. Large-font positioning also appears in two independently published titles, which recorded 450 and 420 estimated monthly units, respectively. Both were priced at $10.99.
+The leading books use familiar puzzle formats and make their difficulty or intended audience clear. The New York Times Strictly Medium Crossword Puzzles Volume 1: 200 Medium Puzzles recorded 1,230 estimated monthly units at $7.42, with 2,133 reviews and 240 pages. The New York Times Mega Book of Sunday Crosswords: 500 Puzzles recorded 600 estimated monthly units at $15.41, with 1,486 reviews and 592 pages. Independent titles also performed well. Medium Crossword Puzzle Book For Adults and Seniors with 100 Puzzles recorded 510 estimated monthly units, while ROCK MUSIC Crossword Puzzles recorded 330. Large print formats, adult and senior audiences, music themes, and clearly defined difficulty levels appear repeatedly among the leading titles.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [The New York Times Strictly Medium Crossword Puzzles Volume 1: 200 Medium Puzzles](https://www.amazon.com/dp/1250781752) | The New York Times | Print books | $7.36 | 2,102 | 1,230 | 240 | 2021-02 |  |
-| [Medium Crossword Puzzle Book For Adults and Seniors with 100 Puzzles: Entertaining Brain W](https://www.amazon.com/dp/B0FJ8C27GQ) | Scint Publishing | Print books | $11.78 | 601 | 600 | 122 | 2025-07 | Yes |
-| [The New York Times Mega Book of Sunday Crosswords: 500 Puzzles](https://www.amazon.com/dp/1250847443) | The New York Times | Print books | $11.71 | 1,469 | 540 | 592 | 2022-05 |  |
-| [New York Times Simply Easy Crossword Puzzles](https://www.amazon.com/dp/1250781744) | The New York Times | Print books | $7.20 | 419 | 510 | 240 | 2021-02 |  |
-| [Remember That?! Crossword Puzzle Book For Adults & Seniors: Keep Your Mind Tack-Sharp and ](https://www.amazon.com/dp/B0DJWKNBNG) | Beverly Clark | Print books | $16.89 | 870 | 450 | 123 | 2024-10 |  |
-| [Easy Crossword Puzzle Books For Adults and Seniors - 100 Big Font, Eye-Friendly Puzzles: E](https://www.amazon.com/dp/B0FRYTWJM1) | Sharpness Ink | Print books | $10.99 | 342 | 450 | 117 | 2025-09 | Yes |
-| [Easy - Medium Crossword Puzzle Book For Adults and Seniors - 100 Big Font Puzzles: Engagin](https://www.amazon.com/dp/B0FY2YC986) | Sharpness Ink | Print books | $10.99 | 260 | 420 | 117 | 2025-10 | Yes |
-| [The New York Times A Puzzle a Day: 365 Crossword Puzzles for a Year of Fun](https://www.amazon.com/dp/1250623537) | The New York Times | Print books | $17.20 | 653 | 360 | 496 | 2020-05 |  |
-| [The New York Times Greatest Hits of Monday Crossword Puzzles: 100 Easy Puzzles](https://www.amazon.com/dp/1250198348) | The New York Times | Print books | $6.99 | 1,519 | 330 | 128 | 2018-10 |  |
-| [Minute Cryptic](https://www.amazon.com/dp/1250421519) | Angas Tiernan | Print books | $10.19 | 585 | 291 | 352 | 2025-12 |  |
-| [Easy Crossword Puzzle Book for Adults Seniors Large Print Edition: 90 Simple and Relaxing ](https://www.amazon.com/dp/B0GXC2Y69D) | Woopia Publishing | Print books | $6.99 | 84 | 285 | 107 | 2026-04 | Yes |
-| [The Baby Boomer Crossword Puzzle Book Large Print for Adults & Seniors: 50 Easy to Medium ](https://www.amazon.com/dp/B0HL9LHQTF) | Beverly Clark | Print books | $15.73 | 111 | 282 | 126 | 2026-09 |  |
-| [Medium Crossword Puzzle Book For Adults and Seniors with 100 Puzzles: Relaxing Medium Cros](https://www.amazon.com/dp/B0H6MSHKXT) | Resper Publishing | Print books | $9.99 | 56 | 243 | 122 | 2026-06 | Yes |
-| [ROCK MUSIC Crossword Puzzles: 1950s, 1960s, 1970s, 1980s, 1990s, 2000s - Songs, Bands, Cla](https://www.amazon.com/dp/B0C6W7MZFC) | Designer Ink. | Print books | $17.12 | 475 | 237 | 118 | 2023-06 | Yes |
-| [Brain Games - Crossword Puzzles - Large Print (Blue) (Brain Games Large Print)](https://www.amazon.com/dp/1412777615) | Publications International Ltd. | Print books | $12.98 | 4,420 | 228 | 192 | 2009-04 |  |
+| [The New York Times Strictly Medium Crossword Puzzles Volume 1: 200 Medium Puzzles](https://www.amazon.com/dp/1250781752) | The New York Times | Print books | $7.42 | 2,133 | 1,230 | 240 | 2021-02 |  |
+| [The New York Times Mega Book of Sunday Crosswords: 500 Puzzles](https://www.amazon.com/dp/1250847443) | The New York Times | Print books | $15.41 | 1,486 | 600 | 592 | 2022-05 |  |
+| [Medium Crossword Puzzle Book For Adults and Seniors with 100 Puzzles: Entertaining Brain W](https://www.amazon.com/dp/B0FJ8C27GQ) | Scint Publishing | Print books | $11.99 | 613 | 510 | 122 | 2025-07 | Yes |
+| [New York Times Simply Easy Crossword Puzzles](https://www.amazon.com/dp/1250781744) | The New York Times | Print books | $7.20 | 424 | 480 | 240 | 2021-02 |  |
+| [Remember That?! Crossword Puzzle Book For Adults & Seniors: Keep Your Mind Tack-Sharp and ](https://www.amazon.com/dp/B0DJWKNBNG) | Beverly Clark | Print books | $17.77 | 982 | 450 | 123 | 2024-10 |  |
+| [Easy - Medium Crossword Puzzle Book For Adults and Seniors - 100 Big Font Puzzles: Engagin](https://www.amazon.com/dp/B0FY2YC986) | Sharpness Ink | Print books | $12.99 | 267 | 330 | 117 | 2025-10 | Yes |
+| [ROCK MUSIC Crossword Puzzles: 1950s, 1960s, 1970s, 1980s, 1990s, 2000s - Songs, Bands, Cla](https://www.amazon.com/dp/B0C6W7MZFC) | Designer Ink. | Print books | $17.86 | 509 | 330 | 118 | 2023-06 | Yes |
+| [Easy Crossword Puzzle Books For Adults and Seniors - 100 Big Font, Eye-Friendly Puzzles: E](https://www.amazon.com/dp/B0FRYTWJM1) | Sharpness Ink | Print books | $12.78 | 358 | 330 | 117 | 2025-09 | Yes |
+| [Minute Cryptic](https://www.amazon.com/dp/1250421519) | Angas Tiernan | Print books | $10.19 | 607 | 300 | 352 | 2025-12 |  |
+| [The Baby Boomer Crossword Puzzle Book Large Print for Adults & Seniors: 50 Easy to Medium ](https://www.amazon.com/dp/B0HL9LHQTF) | Beverly Clark | Print books | $17.77 | 138 | 300 | 126 | 2026-09 |  |
+| [The New York Times Greatest Hits of Monday Crossword Puzzles: 100 Easy Puzzles](https://www.amazon.com/dp/1250198348) | The New York Times | Print books | $6.99 | 1,522 | 288 | 128 | 2018-10 |  |
+| [The New York Times A Puzzle a Day: 365 Crossword Puzzles for a Year of Fun](https://www.amazon.com/dp/1250623537) | The New York Times | Print books | $15 | 658 | 267 | 496 | 2020-05 |  |
+| [Medium Crossword Puzzle Book For Adults and Seniors with 100 Puzzles: Relaxing Medium Cros](https://www.amazon.com/dp/B0H6MSHKXT) | Resper Publishing | Print books | $9.99 | 64 | 243 | 122 | 2026-06 | Yes |
+| [Daily Moments with God: Devotional Crossword Puzzle Book, Large Print (36 Daily Devotions ](https://www.amazon.com/dp/B0F6WFPPX8) | DaySpring | Print books | $10.74 | 57 | 243 | 160 | 2025-09 |  |
+| [Easy Crossword Puzzle Book for Adults Seniors Large Print Edition: 90 Simple and Relaxing ](https://www.amazon.com/dp/B0GXC2Y69D) | Woopia Publishing | Print books | $6.99 | 107 | 237 | 107 | 2026-04 | Yes |
 
 ## Sub-niches
 
-Crosswords for seniors scored 66 across 174 books and had a median of 40 reviews. Crosswords, adults also scored 66, covering 461 books with a median of 22 reviews. Crosswords for men scored 65 across 24 books, with a median of 18 reviews. Its smaller book count and modest review levels make it worth examining. Christmas crosswords scored 63 across 26 books, with a median of 15 reviews. Crosswords for students had a median of just 4 reviews across 60 books, although its score was 54.
+Crosswords for men has the strongest combination of sub-niche score and low review barrier. It scored 73 across 38 books, with a median of 7 reviews and a median price of $14.99. Crosswords, adults scored 68 across 496 books, with 28 median reviews and a $10.99 median price. Crosswords for seniors also scored 68, covering 185 books with 49 median reviews. Christmas crosswords scored 64 across 36 books, with a median of 14 reviews and a $11.97 median price. Crosswords for students had the lowest median review count at 3 across 70 books, although its score was 55.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Crosswords for seniors | 174 | 40 | $10.99 | 255 | 66 |
-| Crosswords, adults | 461 | 22 | $10.81 | 504 | 66 |
-| Crosswords for men | 24 | 18 | $13.49 | 56 | 65 |
-| Christmas crosswords | 26 | 15 | $10.97 | 33 | 63 |
-| Crosswords for stress relief | 41 | 48 | $10.95 | 57 | 62 |
-| Crosswords for women | 19 | 87 | $12.99 | 58 | 59 |
-| Crosswords Christian | 15 | 79 | $12.50 | 32 | 55 |
-| Crosswords for students | 60 | 4 | $9.99 | 8 | 54 |
-| Crosswords, ages 9-12 | 12 | 2 | $9.99 | 8 | 52 |
-| Crosswords, ages 6-8 | 10 | 24 | $9.99 | 8 | 50 |
+| Crosswords for men | 38 | 7 | $14.99 | 80 | 73 |
+| Crosswords, adults | 496 | 28 | $10.99 | 588 | 68 |
+| Crosswords for seniors | 185 | 49 | $11.99 | 272 | 68 |
+| Christmas crosswords | 36 | 14 | $11.97 | 25 | 64 |
+| Crosswords for women | 21 | 74 | $14.99 | 53 | 63 |
+| Crosswords for stress relief | 54 | 54 | $9.99 | 52 | 57 |
+| Crosswords Christian | 22 | 72 | $10.99 | 25 | 56 |
+| Crosswords for students | 70 | 3 | $9.99 | 16 | 55 |
+| Crosswords, ages 6-8 | 11 | 12 | $9.99 | 9 | 50 |
+| Crosswords, ages 13-17 | 25 | 4 | $9.99 | 8 | 48 |
 
 ## Where these books rank
 
-The category data lists Crosswords with 112 books and an opportunity score of 36, Cryptic with 34 books and a score of 34, and Crostic with 60 books and a score of 30. Dictionaries had 52 books and a score of 27. The data also includes another Crosswords entry with 70 books and a score of 22, and another Dictionaries entry with 17 books and a score of 22. These repeated category names have different book counts and opportunity scores in the supplied data.
+The available category data contains two Crosswords entries, with 122 and 60 books and scores of 32 and 22 respectively. Crostic contained 64 books and had an opportunity score of 28, while Cryptic contained 40 books and scored 31. Dictionaries appeared in two entries with 57 and 17 books, scoring 24 and 22. Among the listed category entries, Crosswords and Cryptic had the highest opportunity scores. The data includes repeated category names, so each entry should be assessed separately.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Crosswords](https://kdptop.com/kdp/categories/crosswords-4416/) | Print books | 112 | 36 |
-| [Crosswords](https://kdptop.com/kdp/categories/crosswords-156388011/) | Kindle eBooks | 70 | 22 |
-| [Crostic](https://kdptop.com/kdp/categories/crostic-4417/) | Print books | 60 | 30 |
-| [Dictionaries](https://kdptop.com/kdp/categories/dictionaries-4420/) | Print books | 52 | 27 |
-| [Cryptic](https://kdptop.com/kdp/categories/cryptic-4418/) | Print books | 34 | 34 |
+| [Crosswords](https://kdptop.com/kdp/categories/crosswords-4416/) | Print books | 122 | 32 |
+| [Crostic](https://kdptop.com/kdp/categories/crostic-4417/) | Print books | 64 | 28 |
+| [Crosswords](https://kdptop.com/kdp/categories/crosswords-156388011/) | Kindle eBooks | 60 | 22 |
+| [Dictionaries](https://kdptop.com/kdp/categories/dictionaries-4420/) | Print books | 57 | 24 |
+| [Cryptic](https://kdptop.com/kdp/categories/cryptic-4418/) | Print books | 40 | 31 |
 | [Dictionaries](https://kdptop.com/kdp/categories/dictionaries-156392011/) | Kindle eBooks | 17 | 22 |
 
 ## Should you publish in this niche?
 
-Crosswords is a viable niche for independent publishers, with a score of 65, an indie share of 72.8% and estimated daily sales of 523. The median review count is low, and 71.9% of sampled books have fewer than 50 reviews. This suggests publishers can enter the niche without matching the review totals of established leaders. Crosswords for men and Christmas crosswords have smaller audiences and relatively low review barriers. Crosswords for seniors has the highest score among the listed sub-niches.
+Crosswords offers a workable market for independent publishers with original puzzle collections and clear audience positioning. The niche score of 68, estimated daily sales of 617, and indie share of 74.4% show an established market with substantial independent publishing activity. Review counts also leave room for newer titles. Crosswords for men is particularly worth examining, with a median of 7 reviews and a score of 73. Crosswords for seniors and Christmas crosswords offer additional options for publishers targeting narrower audiences.
 
 ## Common questions
 
-### How many crossword puzzle books sell on Amazon KDP?
+### Is the crossword book niche profitable on Amazon KDP?
 
-Amazon Best Sellers and New Releases lists contained 507 books in the Crosswords niche between November 2 and December 1, 2026. Estimated daily sales across the niche reached 523 units.
+The Crosswords niche generated estimated daily sales of 617 across 544 books and had a score of 68. However, 431 sampled books sold fewer than 30 copies monthly. Sales are therefore concentrated among a relatively small group of stronger performers.
 
-### How competitive is the crossword puzzle book niche?
+### How many reviews do crossword books need to compete on Amazon?
 
-The sampled books had a median of 5 reviews, and 71.9% had fewer than 50 reviews. Monthly sales were more concentrated: 8.5% of books sold 100 or more copies, indicating that a relatively small share of listings accounts for the stronger sales.
+The sampled books had a median of 4.0 reviews, and 71.7% had fewer than 50. A total of 312 books had fewer than 10 reviews, indicating that publishers can compete without building a large review count first.
 
-### What is the best price for a crossword puzzle book on Amazon?
+### What is the best price for a crossword puzzle book on Amazon KDP?
 
-The niche median price was $9.99, with a P25 of $7.99 and a P75 of $12.99. Sampled books had a median price of $10.75 and a median length of 122 pages.
+The niche median price was $10.99, with P25 at $8.99 and P75 at $13.21. The two largest price bands were $8-$10, with 149 books, and $10-$13, with 148 books.
 
-### Which crossword puzzle sub-niches have the best opportunities?
+### Which crossword sub-niche has the best opportunity for new publishers?
 
-Crosswords for seniors and Crosswords, adults both scored 66. Crosswords for men scored 65 across 24 books, with a median of 18 reviews. Christmas crosswords scored 63 across 26 books, with a median of 15 reviews.
+Crosswords for men had the highest sub-niche score at 73, with 38 books and a median of 7 reviews. Christmas crosswords scored 64 across 36 books, with 14 median reviews. Crosswords for students had a median of 3 reviews and a score of 55.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-01 whose AI classification falls in this niche: 507 books. The review, sales and price distributions use the 498 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-16 whose AI classification falls in this niche: 544 books. The review, sales and price distributions use the 544 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -173,6 +173,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v3 · 2026-12-17 · Data refreshed to 2026-12-16
 - v2 · 2026-12-02 · Data refreshed to 2026-12-01
 - v1 · 2026-11-30 · First published
 
@@ -187,7 +188,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Crosswords on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 2, 2026-12-02. https://kdptop.com/research/niches/crosswords-kdp/
+KDPTop Research (2026). Crosswords on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 3, 2026-12-17. https://kdptop.com/research/niches/crosswords-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.

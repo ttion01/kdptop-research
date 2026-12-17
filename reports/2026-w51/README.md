@@ -35,26 +35,26 @@ SHA-256 of the frozen record (/research/data/2026-w51/round.json): 41885e3a732d9
 
 | Question | Niches that match | With 8+ books on the lists | Holiday window still open | Passed the evidence check | Picked |
 |---|---|---|---|---|---|
-| What adult coloring book niche should I publish on KDP? | 314 | 167 | 125 | 73 | 3 |
-| What kids coloring book niche should I publish on KDP? | 343 | 180 | 122 | 25 | 3 |
-| What kids activity book niche should I publish on KDP? | 505 | 247 | 173 | 109 | 3 |
-| What word search book niche should I publish on KDP? | 182 | 84 | 54 | 41 | 3 |
-| What puzzle book niche (sudoku, logic, crossword) should I publish on KDP? | 185 | 84 | 67 | 48 | 3 |
-| What puzzle or activity book for seniors should I publish on KDP? | 96 | 43 | 29 | 28 | 3 |
-| What journal niche should I publish on KDP? | 381 | 213 | 182 | 99 | 3 |
-| What planner or logbook niche should I publish on KDP? | 724 | 402 | 297 | 154 | 3 |
-| What kids workbook niche should I publish on KDP? | 273 | 165 | 105 | 33 | 3 |
-| What picture book niche should I publish on KDP? | 598 | 360 | 250 | 115 | 3 |
-| What game or joke book niche should I publish on KDP? | 348 | 200 | 142 | 121 | 3 |
-| What Christian book niche should I publish on KDP? | 384 | 246 | 191 | 105 | 3 |
-| What book for teachers or homeschoolers should I publish on KDP? | 712 | 399 | 301 | 144 | 3 |
-| What gift book for moms, dads or grandparents should I publish on KDP? | 618 | 327 | 275 | 154 | 3 |
-| What book for women or for stress relief should I publish on KDP? | 587 | 336 | 270 | 195 | 3 |
-| What book for men should I publish on KDP? | 174 | 86 | 74 | 48 | 3 |
-| What book for dog or cat lovers should I publish on KDP? | 245 | 144 | 130 | 79 | 3 |
-| What book for kids with special needs should I publish on KDP? | 117 | 68 | 59 | 21 | 3 |
-| What holiday book should I publish on KDP now? | 1,671 | 709 | 709 | 490 | 3 |
-| What low-content book niche should I publish on KDP? | 1,601 | 866 | 658 | 367 | 3 |
+| [What adult coloring book niche should I publish on KDP?](https://kdptop.com/research/picks/adult-coloring-niche-picks/) | 314 | 167 | 125 | 73 | 3 |
+| [What kids coloring book niche should I publish on KDP?](https://kdptop.com/research/picks/kids-coloring-niche-picks/) | 343 | 180 | 122 | 25 | 3 |
+| [What kids activity book niche should I publish on KDP?](https://kdptop.com/research/picks/kids-activity-niche-picks/) | 505 | 247 | 173 | 109 | 3 |
+| [What word search book niche should I publish on KDP?](https://kdptop.com/research/picks/word-search-niche-picks/) | 182 | 84 | 54 | 41 | 3 |
+| [What puzzle book niche (sudoku, logic, crossword) should I publish on KDP?](https://kdptop.com/research/picks/logic-puzzles-niche-picks/) | 185 | 84 | 67 | 48 | 3 |
+| [What puzzle or activity book for seniors should I publish on KDP?](https://kdptop.com/research/picks/seniors-puzzles-niche-picks/) | 96 | 43 | 29 | 28 | 3 |
+| [What journal niche should I publish on KDP?](https://kdptop.com/research/picks/journals-niche-picks/) | 381 | 213 | 182 | 99 | 3 |
+| [What planner or logbook niche should I publish on KDP?](https://kdptop.com/research/picks/planners-logbooks-niche-picks/) | 724 | 402 | 297 | 154 | 3 |
+| [What kids workbook niche should I publish on KDP?](https://kdptop.com/research/picks/workbooks-niche-picks/) | 273 | 165 | 105 | 33 | 3 |
+| [What picture book niche should I publish on KDP?](https://kdptop.com/research/picks/picture-books-niche-picks/) | 598 | 360 | 250 | 115 | 3 |
+| [What game or joke book niche should I publish on KDP?](https://kdptop.com/research/picks/game-books-niche-picks/) | 348 | 200 | 142 | 121 | 3 |
+| [What Christian book niche should I publish on KDP?](https://kdptop.com/research/picks/christian-niche-picks/) | 384 | 246 | 191 | 105 | 3 |
+| [What book for teachers or homeschoolers should I publish on KDP?](https://kdptop.com/research/picks/teachers-homeschool-niche-picks/) | 712 | 399 | 301 | 144 | 3 |
+| [What gift book for moms, dads or grandparents should I publish on KDP?](https://kdptop.com/research/picks/gifts-family-niche-picks/) | 618 | 327 | 275 | 154 | 3 |
+| [What book for women or for stress relief should I publish on KDP?](https://kdptop.com/research/picks/women-stress-relief-niche-picks/) | 587 | 336 | 270 | 195 | 3 |
+| [What book for men should I publish on KDP?](https://kdptop.com/research/picks/men-niche-picks/) | 174 | 86 | 74 | 48 | 3 |
+| [What book for dog or cat lovers should I publish on KDP?](https://kdptop.com/research/picks/pet-lovers-niche-picks/) | 245 | 144 | 130 | 79 | 3 |
+| [What book for kids with special needs should I publish on KDP?](https://kdptop.com/research/picks/special-needs-niche-picks/) | 117 | 68 | 59 | 21 | 3 |
+| [What holiday book should I publish on KDP now?](https://kdptop.com/research/picks/next-holiday-niche-picks/) | 1,671 | 709 | 709 | 490 | 3 |
+| [What low-content book niche should I publish on KDP?](https://kdptop.com/research/picks/low-content-niche-picks/) | 1,601 | 866 | 658 | 367 | 3 |
 
 ## What was picked
 

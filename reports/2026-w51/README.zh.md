@@ -35,26 +35,26 @@ English: [README.md](README.md) · 版本 1 (2026-12-17) · [方法说明](../..
 
 | 问题 | 符合条件的利基 | 榜单上至少 8 本书 | 节日窗口还开着 | 通过依据检查 | 入选 |
 |---|---|---|---|---|---|
-| 成人涂色书做哪个细分 | 314 | 167 | 125 | 73 | 3 |
-| 儿童涂色书做哪个细分 | 343 | 180 | 122 | 25 | 3 |
-| 儿童活动书做哪个细分 | 505 | 247 | 173 | 109 | 3 |
-| 找词书做哪个细分 | 182 | 84 | 54 | 41 | 3 |
-| 谜题书（数独、逻辑、填字）做哪个细分 | 185 | 84 | 67 | 48 | 3 |
-| 给老年人做什么谜题书或活动书 | 96 | 43 | 29 | 28 | 3 |
-| 日记本和手账做哪个细分 | 381 | 213 | 182 | 99 | 3 |
-| 计划本和记录本做哪个细分 | 724 | 402 | 297 | 154 | 3 |
-| 儿童练习册做哪个细分 | 273 | 165 | 105 | 33 | 3 |
-| 绘本做哪个细分 | 598 | 360 | 250 | 115 | 3 |
-| 游戏书和笑话书做哪个细分 | 348 | 200 | 142 | 121 | 3 |
-| 基督教主题做什么书 | 384 | 246 | 191 | 105 | 3 |
-| 给老师和在家教育的家庭做什么书 | 712 | 399 | 301 | 144 | 3 |
-| 送给妈妈、爸爸、祖父母的礼物书做什么 | 618 | 327 | 275 | 154 | 3 |
-| 给女性或减压用途做什么书 | 587 | 336 | 270 | 195 | 3 |
-| 给男性做什么书 | 174 | 86 | 74 | 48 | 3 |
-| 给爱狗爱猫的人做什么书 | 245 | 144 | 130 | 79 | 3 |
-| 给有特殊需要的孩子做什么书 | 117 | 68 | 59 | 21 | 3 |
-| 现在该为哪个节日做什么书 | 1,671 | 709 | 709 | 490 | 3 |
-| 低内容书做哪个细分 | 1,601 | 866 | 658 | 367 | 3 |
+| [成人涂色书做哪个细分](https://kdptop.com/research/zh/picks/adult-coloring-niche-picks/) | 314 | 167 | 125 | 73 | 3 |
+| [儿童涂色书做哪个细分](https://kdptop.com/research/zh/picks/kids-coloring-niche-picks/) | 343 | 180 | 122 | 25 | 3 |
+| [儿童活动书做哪个细分](https://kdptop.com/research/zh/picks/kids-activity-niche-picks/) | 505 | 247 | 173 | 109 | 3 |
+| [找词书做哪个细分](https://kdptop.com/research/zh/picks/word-search-niche-picks/) | 182 | 84 | 54 | 41 | 3 |
+| [谜题书（数独、逻辑、填字）做哪个细分](https://kdptop.com/research/zh/picks/logic-puzzles-niche-picks/) | 185 | 84 | 67 | 48 | 3 |
+| [给老年人做什么谜题书或活动书](https://kdptop.com/research/zh/picks/seniors-puzzles-niche-picks/) | 96 | 43 | 29 | 28 | 3 |
+| [日记本和手账做哪个细分](https://kdptop.com/research/zh/picks/journals-niche-picks/) | 381 | 213 | 182 | 99 | 3 |
+| [计划本和记录本做哪个细分](https://kdptop.com/research/zh/picks/planners-logbooks-niche-picks/) | 724 | 402 | 297 | 154 | 3 |
+| [儿童练习册做哪个细分](https://kdptop.com/research/zh/picks/workbooks-niche-picks/) | 273 | 165 | 105 | 33 | 3 |
+| [绘本做哪个细分](https://kdptop.com/research/zh/picks/picture-books-niche-picks/) | 598 | 360 | 250 | 115 | 3 |
+| [游戏书和笑话书做哪个细分](https://kdptop.com/research/zh/picks/game-books-niche-picks/) | 348 | 200 | 142 | 121 | 3 |
+| [基督教主题做什么书](https://kdptop.com/research/zh/picks/christian-niche-picks/) | 384 | 246 | 191 | 105 | 3 |
+| [给老师和在家教育的家庭做什么书](https://kdptop.com/research/zh/picks/teachers-homeschool-niche-picks/) | 712 | 399 | 301 | 144 | 3 |
+| [送给妈妈、爸爸、祖父母的礼物书做什么](https://kdptop.com/research/zh/picks/gifts-family-niche-picks/) | 618 | 327 | 275 | 154 | 3 |
+| [给女性或减压用途做什么书](https://kdptop.com/research/zh/picks/women-stress-relief-niche-picks/) | 587 | 336 | 270 | 195 | 3 |
+| [给男性做什么书](https://kdptop.com/research/zh/picks/men-niche-picks/) | 174 | 86 | 74 | 48 | 3 |
+| [给爱狗爱猫的人做什么书](https://kdptop.com/research/zh/picks/pet-lovers-niche-picks/) | 245 | 144 | 130 | 79 | 3 |
+| [给有特殊需要的孩子做什么书](https://kdptop.com/research/zh/picks/special-needs-niche-picks/) | 117 | 68 | 59 | 21 | 3 |
+| [现在该为哪个节日做什么书](https://kdptop.com/research/zh/picks/next-holiday-niche-picks/) | 1,671 | 709 | 709 | 490 | 3 |
+| [低内容书做哪个细分](https://kdptop.com/research/zh/picks/low-content-niche-picks/) | 1,601 | 866 | 658 | 367 | 3 |
 
 ## 选了什么
 
