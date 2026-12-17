@@ -1,0 +1,21 @@
+question,question_text,filter,matched,enough_books,window_open,passed_evidence,picked
+adult-coloring,What adult coloring book niche should I publish on KDP?,"{""types"": [""coloring_adult""]}",314,167,125,73,3
+kids-coloring,What kids coloring book niche should I publish on KDP?,"{""kids"": true, ""types"": [""coloring""]}",343,180,122,25,3
+kids-activity,What kids activity book niche should I publish on KDP?,"{""kids"": true, ""types"": [""activity_mixed"", ""hidden_pictures"", ""cut_paste""]}",505,247,173,109,3
+word-search,What word search book niche should I publish on KDP?,"{""types"": [""word_search""]}",182,84,54,41,3
+logic-puzzles,"What puzzle book niche (sudoku, logic, crossword) should I publish on KDP?","{""types"": [""puzzle_logic"", ""crossword""]}",185,84,67,48,3
+seniors-puzzles,What puzzle or activity book for seniors should I publish on KDP?,"{""personas"": [""seniors"", ""dementia""], ""types"": [""word_search"", ""puzzle_logic"", ""crossword"", ""game_book"", ""coloring_adult""]}",96,43,29,28,3
+journals,What journal niche should I publish on KDP?,"{""types"": [""journal""]}",381,213,182,99,3
+planners-logbooks,What planner or logbook niche should I publish on KDP?,"{""types"": [""planner"", ""logbook"", ""notebook""]}",724,402,297,154,3
+workbooks,What kids workbook niche should I publish on KDP?,"{""kids"": true, ""types"": [""workbook"", ""tracing""]}",273,165,105,33,3
+picture-books,What picture book niche should I publish on KDP?,"{""kids"": true, ""types"": [""picture_book""]}",598,360,250,115,3
+game-books,What game or joke book niche should I publish on KDP?,"{""types"": [""game_book""]}",348,200,142,121,3
+christian,What Christian book niche should I publish on KDP?,"{""personas"": [""christians""]}",384,246,191,105,3
+teachers-homeschool,What book for teachers or homeschoolers should I publish on KDP?,"{""personas"": [""teachers"", ""homeschool""]}",712,399,301,144,3
+gifts-family,"What gift book for moms, dads or grandparents should I publish on KDP?","{""personas"": [""moms"", ""dads"", ""grandparents""]}",618,327,275,154,3
+women-stress-relief,What book for women or for stress relief should I publish on KDP?,"{""personas"": [""women"", ""stress_relief""]}",587,336,270,195,3
+men,What book for men should I publish on KDP?,"{""personas"": [""men""]}",174,86,74,48,3
+pet-lovers,What book for dog or cat lovers should I publish on KDP?,"{""personas"": [""dog_lovers"", ""cat_lovers""]}",245,144,130,79,3
+special-needs,What book for kids with special needs should I publish on KDP?,"{""kids"": true, ""personas"": [""special_needs""]}",117,68,59,21,3
+next-holiday,What holiday book should I publish on KDP now?,"{""season"": true}",1671,709,709,490,3
+low-content,What low-content book niche should I publish on KDP?,"{""types"": [""journal"", ""notebook"", ""logbook"", ""planner"", ""coloring_adult"", ""word_search""]}",1601,866,658,367,3
