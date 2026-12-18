@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+coloring_adult,winter,,adult,313,112,5,9.99,265,79
+coloring_adult,,stress_relief,adult,3938,2320,13,9.99,4948,78
+coloring_adult,christmas,,adult,455,177,7,9.99,500,77
+coloring_adult,,women,adult,1059,578,10,9.99,1026,75
+coloring_adult,,seniors,adult,327,194,12,9.99,614,72
+coloring_adult,,students,adult,212,154,29,13.97,143,72
+coloring_adult,,christians,adult,147,68,20,9.99,145,70
+coloring_adult,,nurses,adult,183,127,17,10.95,76,68
+coloring_adult,,diverse,adult,138,78,4,9.99,22,66
+coloring_adult,,dog_lovers,adult,147,86,12,9.99,100,65
