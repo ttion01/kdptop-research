@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+picture_book,,grandparents,3-5,736,367,11,11.99,910,76
+picture_book,,grandparents,6-8,395,157,7,12.46,133,74
+picture_book,christmas,grandparents,,167,83,10,12.11,661,72
+picture_book,,grandparents,0-2,52,36,14,11.61,36,58
+picture_book,winter,grandparents,,34,15,20,12.99,18,56
+picture_book,,grandparents,9-12,11,2,2,9.99,0,56
+picture_book,baby_shower,grandparents,,54,40,25,11.8,43,54
+picture_book,birthday,grandparents,,60,40,19,11.99,78,54
+picture_book,mothers_day,grandparents,,24,20,26,11.99,40,51
+picture_book,thanksgiving,grandparents,,20,4,4,12.99,2,51

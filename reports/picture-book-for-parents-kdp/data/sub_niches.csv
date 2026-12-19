@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+picture_book,,parents,3-5,2999,1407,13,11.95,2343,79
+picture_book,christmas,parents,,442,209,10,11.99,1233,77
+picture_book,,parents,6-8,1398,712,17,12.99,829,76
+picture_book,winter,parents,,64,34,8,12.99,51,68
+picture_book,baby_shower,parents,,229,120,23,10.66,326,65
+picture_book,,parents,0-2,429,271,15,9.97,305,64
+picture_book,birthday,parents,,93,45,11,11.99,205,64
+picture_book,back_to_school,parents,,84,39,17,11.99,34,60
+picture_book,,parents,9-12,61,28,5,14.95,7,59
+picture_book,easter,parents,,35,21,64,10.99,17,57
