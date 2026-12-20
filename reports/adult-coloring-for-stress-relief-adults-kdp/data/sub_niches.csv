@@ -1,0 +1,10 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+coloring_adult,winter,stress_relief,adult,285,97,5,9.99,255,79
+coloring_adult,christmas,stress_relief,adult,375,138,6,9.99,469,76
+coloring_adult,new_year,stress_relief,adult,20,4,10,9.99,1,58
+coloring_adult,thanksgiving,stress_relief,adult,21,8,2,9.99,5,58
+coloring_adult,summer,stress_relief,adult,39,28,7,9.99,4,57
+coloring_adult,valentines,stress_relief,adult,19,12,45,9.99,8,56
+coloring_adult,halloween,stress_relief,adult,121,72,14,9.99,69,56
+coloring_adult,birthday,stress_relief,adult,17,13,57,9.99,50,50
+coloring_adult,easter,stress_relief,adult,10,7,16,9.99,6,47
