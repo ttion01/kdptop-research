@@ -2,21 +2,21 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/picks/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-12-17) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-21) · [Methodology](../../methodology.md)
 
-**Data window**: Dec 17, 2026  
-**Sample**: 7,654 niches in KDPTop's niche table (Amazon.com)
+**Data window**: Dec 17, 2026 to Dec 21, 2026  
+**Sample**: 7,647 niches in KDPTop's niche table (Amazon.com)
 
-Every week KDPTop publishes KDP niches picked by a fixed rule, then reports the outcome 30, 60 and 90 days later. 1 round(s) on record, 20 questions.
+Every week KDPTop publishes KDP niches picked by a fixed rule, then reports the outcome 30, 60 and 90 days later. 2 round(s) on record, 20 questions.
 
 | rounds on record | questions | picks made | results in |
 |---|---|---|---|
-| **1** | **20** | **60** | **0** |
+| **2** | **20** | **120** | **0** |
 
 ## Key findings
 
 1. Every week KDPTop answers 20 questions a KDP author asks by one published rule, freezes and publishes the picked niches the same day, and 30, 60 and 90 days later reports how new books in those niches did.
-2. The first round was frozen on Dec 17, 2026; 1 round(s) and 60 picks are on record.
+2. The first round was frozen on Dec 17, 2026; 2 round(s) and 120 picks are on record.
 3. No round has been scored yet; the first result is due on Jan 16, 2027 and goes on this page whatever it is.
 4. Results use only facts public on Amazon (Best Sellers Rank, review count), not KDPTop's own sales estimate; the comparison group is all new books of the same book type, not another tool.
 5. Each round's frozen record, picks and results are downloadable and are committed, with their time, to a public GitHub repository.
@@ -33,26 +33,26 @@ Each question has its own page: this week's answer, each filtering step, and eve
 
 | Question | This week's top pick | Score |
 |---|---|---|
-| [What adult coloring book niche should I publish on KDP?](https://kdptop.com/research/picks/adult-coloring-niche-picks/) | Winter adult coloring | 80 |
-| [What kids coloring book niche should I publish on KDP?](https://kdptop.com/research/picks/kids-coloring-niche-picks/) | Kids coloring for girls, ages 9-12 | 76 |
-| [What kids activity book niche should I publish on KDP?](https://kdptop.com/research/picks/kids-activity-niche-picks/) | Winter seek and find | 74 |
+| [What adult coloring book niche should I publish on KDP?](https://kdptop.com/research/picks/adult-coloring-niche-picks/) | Winter adult coloring for stress relief | 79 |
+| [What kids coloring book niche should I publish on KDP?](https://kdptop.com/research/picks/kids-coloring-niche-picks/) | Kids coloring for girls, ages 9-12 | 75 |
+| [What kids activity book niche should I publish on KDP?](https://kdptop.com/research/picks/kids-activity-niche-picks/) | Winter seek and find | 76 |
 | [What word search book niche should I publish on KDP?](https://kdptop.com/research/picks/word-search-niche-picks/) | Word search for seniors, adults | 74 |
-| [What puzzle book niche (sudoku, logic, crossword) should I publish on KDP?](https://kdptop.com/research/picks/logic-puzzles-niche-picks/) | Sudoku & logic for stress relief | 77 |
-| [What puzzle or activity book for seniors should I publish on KDP?](https://kdptop.com/research/picks/seniors-puzzles-niche-picks/) | Games & trivia for seniors | 75 |
-| [What journal niche should I publish on KDP?](https://kdptop.com/research/picks/journals-niche-picks/) | Journal for students, ages 13-17 | 68 |
-| [What planner or logbook niche should I publish on KDP?](https://kdptop.com/research/picks/planners-logbooks-niche-picks/) | Planner for stress relief | 66 |
+| [What puzzle book niche (sudoku, logic, crossword) should I publish on KDP?](https://kdptop.com/research/picks/logic-puzzles-niche-picks/) | Sudoku & logic for stress relief, adults | 78 |
+| [What puzzle or activity book for seniors should I publish on KDP?](https://kdptop.com/research/picks/seniors-puzzles-niche-picks/) | Games & trivia for seniors | 77 |
+| [What journal niche should I publish on KDP?](https://kdptop.com/research/picks/journals-niche-picks/) | Journal for students, ages 13-17 | 70 |
+| [What planner or logbook niche should I publish on KDP?](https://kdptop.com/research/picks/planners-logbooks-niche-picks/) | Planner for stress relief | 68 |
 | [What kids workbook niche should I publish on KDP?](https://kdptop.com/research/picks/workbooks-niche-picks/) | Tracing for stress relief | 70 |
-| [What picture book niche should I publish on KDP?](https://kdptop.com/research/picks/picture-books-niche-picks/) | Picture book for boys | 61 |
+| [What picture book niche should I publish on KDP?](https://kdptop.com/research/picks/picture-books-niche-picks/) | Picture book for grandparents, ages 0-2 | 62 |
 | [What game or joke book niche should I publish on KDP?](https://kdptop.com/research/picks/game-books-niche-picks/) | Games & trivia for dads, adults | 80 |
-| [What Christian book niche should I publish on KDP?](https://kdptop.com/research/picks/christian-niche-picks/) | New Year christian & faith Christian | 72 |
+| [What Christian book niche should I publish on KDP?](https://kdptop.com/research/picks/christian-niche-picks/) | New Year christian & faith Christian | 74 |
 | [What book for teachers or homeschoolers should I publish on KDP?](https://kdptop.com/research/picks/teachers-homeschool-niche-picks/) | Kids nonfiction for homeschoolers, ages 9-12 | 73 |
 | [What gift book for moms, dads or grandparents should I publish on KDP?](https://kdptop.com/research/picks/gifts-family-niche-picks/) | Games & trivia for dads, adults | 80 |
 | [What book for women or for stress relief should I publish on KDP?](https://kdptop.com/research/picks/women-stress-relief-niche-picks/) | Winter adult coloring for stress relief | 79 |
 | [What book for men should I publish on KDP?](https://kdptop.com/research/picks/men-niche-picks/) | Games & trivia for men | 76 |
-| [What book for dog or cat lovers should I publish on KDP?](https://kdptop.com/research/picks/pet-lovers-niche-picks/) | Games & trivia for cat lovers, adults | 65 |
-| [What book for kids with special needs should I publish on KDP?](https://kdptop.com/research/picks/special-needs-niche-picks/) | Fiction for kids with special needs | 63 |
-| [What holiday book should I publish on KDP now?](https://kdptop.com/research/picks/next-holiday-niche-picks/) | Winter adult coloring | 80 |
-| [What low-content book niche should I publish on KDP?](https://kdptop.com/research/picks/low-content-niche-picks/) | Winter adult coloring | 80 |
+| [What book for dog or cat lovers should I publish on KDP?](https://kdptop.com/research/picks/pet-lovers-niche-picks/) | Games & trivia for dog lovers | 64 |
+| [What book for kids with special needs should I publish on KDP?](https://kdptop.com/research/picks/special-needs-niche-picks/) | Fiction for kids with special needs | 61 |
+| [What holiday book should I publish on KDP now?](https://kdptop.com/research/picks/next-holiday-niche-picks/) | Winter adult coloring for stress relief | 79 |
+| [What low-content book niche should I publish on KDP?](https://kdptop.com/research/picks/low-content-niche-picks/) | Winter adult coloring for stress relief | 79 |
 
 ## Every round and its results
 
@@ -60,6 +60,7 @@ One page a round; never changed after the freeze, only the scoring results are a
 
 | Round | Frozen on | Picks | Day 30 | Day 60 | Day 90 |
 |---|---|---|---|---|---|
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | 2026-12-21 | 60 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | 2026-12-17 | 60 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
 
 _Each cell: of the books published in the picked niches after the freeze, the share with a Best Sellers Rank of 100,000 or better on the scoring day; in brackets, the same share for all new books of the same book types._
@@ -92,6 +93,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 
 ## Version history
 
+- v2 · 2026-12-21 · Data refreshed to 2026-12-21
 - v1 · 2026-12-17 · First published
 
 ## Download the data
@@ -101,7 +103,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 ## Cite this report
 
 ```
-KDPTop Research (2026). KDP Niche Picks on the Record: Picked in Public Every Week, Scored Later. Version 1, 2026-12-17. https://kdptop.com/research/picks/
+KDPTop Research (2026). KDP Niche Picks on the Record: Picked in Public Every Week, Scored Later. Version 2, 2026-12-21. https://kdptop.com/research/picks/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.

@@ -2,36 +2,36 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/picks/special-needs-niche-picks/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-12-17) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-21) · [Methodology](../../methodology.md)
 
-**Data window**: Dec 17, 2026  
-**Sample**: 7,654 niches in KDPTop's niche table (Amazon.com)
+**Data window**: Dec 17, 2026 to Dec 21, 2026  
+**Sample**: 7,647 niches in KDPTop's niche table (Amazon.com)
 
-What book for kids with special needs should I publish on KDP? The answer picked by a fixed rule on Dec 17, 2026: Fiction for kids with special needs; Tracing for kids with special needs, ages 9-12; Early reader for kids with special needs, ages 9-12. With each filtering step and how every earlier answer did.
+What book for kids with special needs should I publish on KDP? The answer picked by a fixed rule on Dec 21, 2026: Fiction for kids with special needs; Tracing for kids with special needs, ages 9-12; Cookbook for kids with special needs. With each filtering step and how every earlier answer did.
 
 | latest round | top pick's score | niches match the question | rounds on record |
 |---|---|---|---|
-| **Dec 17, 2026** | **63** | **117** | **1** |
+| **Dec 21, 2026** | **61** | **116** | **2** |
 
 ## Key findings
 
-1. For the week frozen on Dec 17, 2026, KDPTop's rule answers: Fiction for kids with special needs; Tracing for kids with special needs, ages 9-12; Early reader for kids with special needs, ages 9-12.
-2. How the list narrowed: 117 niches match the question, 68 have 8+ books on the lists, 59 have an open holiday window, 21 pass the evidence check, and the top 3 by score are taken.
-3. The top pick, Fiction for kids with special needs: score 63, 58 books on the lists selling an estimated 79 copies a day together, median 16 reviews; 85 new books came out in the last 12 months and 4 of them sell a copy a day now.
+1. For the week frozen on Dec 21, 2026, KDPTop's rule answers: Fiction for kids with special needs; Tracing for kids with special needs, ages 9-12; Cookbook for kids with special needs.
+2. How the list narrowed: 116 niches match the question, 71 have 8+ books on the lists, 62 have an open holiday window, 23 pass the evidence check, and the top 3 by score are taken.
+3. The top pick, Fiction for kids with special needs: score 61, 54 books on the lists selling an estimated 77 copies a day together, median 27 reviews; 88 new books came out in the last 12 months and 5 of them sell a copy a day now.
 4. No results yet: each round is scored 30, 60 and 90 days after its freeze, and the first result is due on Jan 16, 2027.
-5. The question is answered again every week by the same rule; 1 round(s) are on record so far, and a round's picks are never changed once frozen.
+5. The question is answered again every week by the same rule; 2 round(s) are on record so far, and a round's picks are never changed once frozen.
 
 ## This week's answer
 
-The question: What book for kids with special needs should I publish on KDP? The table is the answer frozen on Dec 17, 2026, with that day's figures. It is what the rule answered, not a promise; before making a book, open the niche on KDPTop's product opportunities page and look at what its best sellers are.
+The question: What book for kids with special needs should I publish on KDP? The table is the answer frozen on Dec 21, 2026, with that day's figures. It is what the rule answered, not a promise; before making a book, open the niche on KDPTop's product opportunities page and look at what its best sellers are.
 
 | Niche picked | Score | Books on the lists | Est. daily sales | Median reviews | Median price | New books, last 12 months | of which sell a copy a day |
 |---|---|---|---|---|---|---|---|
-| Fiction for kids with special needs | 63 | 58 | 79 | 16 | $10.00 | 85 | 4 |
-| Tracing for kids with special needs, ages 9-12 | 56 | 8 | 2 | 2 | $11.48 | 14 | 0 |
-| Early reader for kids with special needs, ages 9-12 | 55 | 11 | 3 | 11 | $9.99 | 9 | 0 |
+| Fiction for kids with special needs | 61 | 54 | 77 | 27 | $9.99 | 88 | 5 |
+| Tracing for kids with special needs, ages 9-12 | 59 | 11 | 2 | 2 | $11.97 | 15 | 0 |
+| Cookbook for kids with special needs | 55 | 54 | 12 | 20 | $14.99 | 49 | 2 |
 
-_Figures as frozen on 2026-12-17._
+_Figures as frozen on 2026-12-21._
 
 ## How it was picked, step by step
 
@@ -39,10 +39,10 @@ The filter for this question: reader is for kids with special needs; not the adu
 
 | Step | Niches left |
 |---|---|
-| 1. Match the question and name a holiday or a reader | 117 |
-| 2. Have 8+ books on the lists | 68 |
-| 3. Holiday window still open (or not a holiday niche) | 59 |
-| 4. Pass the evidence check | 21 |
+| 1. Match the question and name a holiday or a reader | 116 |
+| 2. Have 8+ books on the lists | 71 |
+| 3. Holiday window still open (or not a holiday niche) | 62 |
+| 4. Pass the evidence check | 23 |
 | 5. Top 3 different ideas by score | 3 |
 
 ## Every week's answer and what became of it
@@ -51,6 +51,9 @@ Each row is one pick of one week. The last three columns are its results 30, 60 
 
 | Round | Niche picked | Score then | Day 30 | Day 60 | Day 90 |
 |---|---|---|---|---|---|
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Fiction for kids with special needs | 61 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Tracing for kids with special needs, ages 9-12 | 59 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Cookbook for kids with special needs | 55 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | Fiction for kids with special needs | 63 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | Tracing for kids with special needs, ages 9-12 | 56 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | Early reader for kids with special needs, ages 9-12 | 55 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
@@ -65,7 +68,7 @@ A pick rests on the books already on the lists and on the last 12 months' new bo
 
 ### What book for kids with special needs should I publish on KDP?
 
-On the data of Dec 17, 2026 the rule picks: Fiction for kids with special needs; Tracing for kids with special needs, ages 9-12; Early reader for kids with special needs, ages 9-12. The answer is renewed every week, and every earlier answer stays on this page with its result.
+On the data of Dec 21, 2026 the rule picks: Fiction for kids with special needs; Tracing for kids with special needs, ages 9-12; Cookbook for kids with special needs. The answer is renewed every week, and every earlier answer stays on this page with its result.
 
 ### Is this a person's recommendation?
 
@@ -85,6 +88,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 
 ## Version history
 
+- v2 · 2026-12-21 · Data refreshed to 2026-12-21
 - v1 · 2026-12-17 · First published
 
 ## Download the data
@@ -94,7 +98,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 ## Cite this report
 
 ```
-KDPTop Research (2026). What book for kids with special needs should I publish on KDP? The Data-Picked Answer, Week by Week. Version 1, 2026-12-17. https://kdptop.com/research/picks/special-needs-niche-picks/
+KDPTop Research (2026). What book for kids with special needs should I publish on KDP? The Data-Picked Answer, Week by Week. Version 2, 2026-12-21. https://kdptop.com/research/picks/special-needs-niche-picks/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.

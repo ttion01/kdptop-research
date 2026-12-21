@@ -1,0 +1,61 @@
+question,book_type,occasion,persona,age_band,score,books_on_lists,est_daily_sales,median_reviews,median_price,monthly_searches,new_books_12m,new_books_selling,new_books_10_reviews,evidence,cautions
+adult-coloring,coloring_adult,winter,stress_relief,,79.1,346,284.9,5.0,9.99,,1039,33,54,ok,no_searches
+adult-coloring,coloring_adult,,girls,,72.3,374,550.1,17.0,9.99,,548,27,35,ok,no_searches
+adult-coloring,coloring_adult,,students,,72.1,233,145.3,29.0,13.79,,230,8,24,ok,no_searches
+kids-coloring,coloring,,girls,9-12,75.1,275,278.0,10.0,9.99,31681,391,15,12,ok,
+kids-coloring,coloring,,stress_relief,,71.5,263,314.7,8.0,9.99,18383,497,19,18,ok,
+kids-coloring,coloring,,boys,9-12,68.8,157,106.4,7.0,9.99,13562,260,14,5,ok,
+kids-activity,hidden_pictures,winter,,,75.7,48,429.2,7.5,12.91,,86,4,5,ok,no_searches
+kids-activity,hidden_pictures,,seniors,,74.4,75,35.6,11.5,13.99,,102,12,35,ok,no_searches
+kids-activity,activity_mixed,,stress_relief,,72.7,318,383.1,16.0,11.99,,506,36,92,ok,no_searches
+word-search,word_search,,seniors,adult,74.0,752,743.0,17.5,9.99,24525,1140,53,158,ok,
+word-search,word_search,,stress_relief,,73.1,430,526.0,18.0,10.99,,698,48,117,ok,no_searches
+word-search,word_search,,christians,adult,67.5,147,296.0,27.0,9.99,5648,223,8,24,ok,
+logic-puzzles,puzzle_logic,,stress_relief,adult,77.5,335,402.2,10.0,10.99,,572,45,80,ok,no_searches
+logic-puzzles,puzzle_logic,,students,9-12,75.4,116,212.7,14.0,10.99,,161,7,18,ok,no_searches
+logic-puzzles,crossword,,men,adult,71.4,33,99.9,6.5,14.99,,43,7,8,ok,no_searches
+seniors-puzzles,game_book,,seniors,,76.6,236,136.1,23.0,12.99,,457,17,117,ok,no_searches
+seniors-puzzles,word_search,,seniors,adult,74.0,752,743.0,17.5,9.99,24525,1140,53,158,ok,
+seniors-puzzles,coloring_adult,,seniors,,71.7,356,655.1,14.0,9.99,,602,21,49,ok,no_searches
+journals,journal,,students,13-17,70.2,182,39.5,10.0,12.99,,247,8,14,ok,no_searches
+journals,journal,,girls,13-17,68.4,155,172.2,20.0,11.99,,188,9,15,ok,no_searches
+journals,journal,new_year,christians,,64.2,20,5.1,1.0,13.49,,45,2,2,fair,low_sales no_searches
+planners-logbooks,planner,,stress_relief,,67.7,53,36.5,9.0,16.77,,112,5,8,ok,no_searches
+planners-logbooks,planner,new_year,women,,61.6,182,47.1,4.5,14.99,,424,13,20,ok,no_searches
+planners-logbooks,planner,graduation,,,60.6,22,13.7,24.5,14.99,,24,2,3,fair,low_sales no_searches
+workbooks,tracing,,stress_relief,,69.8,173,77.4,9.0,10.99,,306,16,34,ok,no_searches
+workbooks,workbook,,girls,9-12,64.3,43,20.0,32.5,14.87,,54,7,21,fair,low_sales no_searches
+workbooks,workbook,,boys,9-12,59.0,25,7.8,27.0,13.44,,29,2,7,fair,low_sales no_searches
+picture-books,picture_book,,grandparents,0-2,61.9,50,35.1,13.0,11.99,,78,3,11,ok,no_searches
+picture-books,picture_book,,boys,,61.5,679,703.7,34.0,9.99,,855,31,102,ok,no_searches
+picture-books,picture_book,birthday,,3-5,57.9,267,578.2,45.0,10.99,,330,10,30,ok,no_searches
+game-books,game_book,,dads,adult,79.9,209,2757.2,19.5,9.99,,329,16,84,ok,no_searches
+game-books,game_book,,parents,,76.9,488,736.7,20.0,9.99,,756,23,150,ok,no_searches
+game-books,game_book,,seniors,,76.6,236,136.1,23.0,12.99,,457,17,117,ok,no_searches
+christian,religious,new_year,christians,,73.6,134,88.1,12.0,12.99,,230,19,13,ok,no_searches
+christian,cookbook,,christians,adult,68.5,398,251.0,59.0,15.99,,350,17,99,ok,no_searches
+christian,word_search,,christians,adult,67.5,147,296.0,27.0,9.99,5648,223,8,24,ok,
+teachers-homeschool,kids_nonfiction,,homeschool,9-12,72.8,1710,700.1,16.0,11.99,,1827,55,259,ok,no_searches
+teachers-homeschool,cookbook,,homeschool,,71.9,162,124.5,39.0,12.99,,213,23,71,ok,no_searches
+teachers-homeschool,puzzle_logic,,homeschool,9-12,68.2,59,26.8,12.0,9.99,,96,3,7,fair,low_sales no_searches
+gifts-family,game_book,,dads,adult,79.9,209,2757.2,19.5,9.99,,329,16,84,ok,no_searches
+gifts-family,game_book,,grandparents,,72.0,144,39.8,16.0,11.99,,306,15,66,ok,no_searches
+gifts-family,fiction_novel,,dads,adult,71.5,506,2214.2,98.0,3.99,,1204,408,650,ok,no_searches
+women-stress-relief,coloring_adult,winter,stress_relief,,79.1,346,284.9,5.0,9.99,,1039,33,54,ok,no_searches
+women-stress-relief,puzzle_logic,,stress_relief,adult,77.5,335,402.2,10.0,10.99,,572,45,80,ok,no_searches
+women-stress-relief,word_search,,stress_relief,,73.1,430,526.0,18.0,10.99,,698,48,117,ok,no_searches
+men,game_book,,men,,75.6,438,438.5,22.0,10.99,,627,49,157,ok,no_searches
+men,fiction_novel,,men,,72.3,551,1094.7,53.0,4.99,,1341,310,498,ok,no_searches
+men,crossword,,men,adult,71.4,33,99.9,6.5,14.99,,43,7,8,ok,no_searches
+pet-lovers,game_book,,dog_lovers,,64.1,64,71.9,13.0,9.99,,81,8,17,ok,no_searches
+pet-lovers,game_book,,cat_lovers,adult,64.0,22,91.1,10.5,10.07,,29,2,4,ok,no_searches
+pet-lovers,fiction_novel,,dog_lovers,,62.1,366,532.4,144.5,6.99,,573,107,311,ok,no_searches
+special-needs,fiction_novel,,special_needs,,61.4,54,76.6,27.0,9.99,,88,5,19,ok,no_searches
+special-needs,tracing,,special_needs,9-12,58.7,11,2.2,1.5,11.97,,15,0,0,fair,low_sales no_searches
+special-needs,cookbook,,special_needs,,55.3,54,11.7,20.0,14.99,,49,2,1,fair,low_sales no_searches
+next-holiday,coloring_adult,winter,stress_relief,,79.1,346,284.9,5.0,9.99,,1039,33,54,ok,no_searches
+next-holiday,hidden_pictures,winter,,,75.7,48,429.2,7.5,12.91,,86,4,5,ok,no_searches
+next-holiday,religious,new_year,christians,,73.6,134,88.1,12.0,12.99,,230,19,13,ok,no_searches
+low-content,coloring_adult,winter,stress_relief,,79.1,346,284.9,5.0,9.99,,1039,33,54,ok,no_searches
+low-content,word_search,,seniors,adult,74.0,752,743.0,17.5,9.99,24525,1140,53,158,ok,
+low-content,word_search,,stress_relief,,73.1,430,526.0,18.0,10.99,,698,48,117,ok,no_searches

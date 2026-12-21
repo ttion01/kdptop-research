@@ -1,4 +1,7 @@
 round,frozen_on,book_type,occasion,persona,age_band,score,books_on_lists,est_daily_sales,median_reviews,d30_new_books,d30_ranked,d30_reviewed,d30_type_new_books,d30_type_ranked,d60_new_books,d60_ranked,d60_reviewed,d60_type_new_books,d60_type_ranked,d90_new_books,d90_ranked,d90_reviewed,d90_type_new_books,d90_type_ranked
+2026-w52,2026-12-21,game_book,,seniors,,76.6,236,136.1,23.0,,,,,,,,,,,,,,,
+2026-w52,2026-12-21,word_search,,seniors,adult,74.0,752,743.0,17.5,,,,,,,,,,,,,,,
+2026-w52,2026-12-21,coloring_adult,,seniors,,71.7,356,655.1,14.0,,,,,,,,,,,,,,,
 2026-w51,2026-12-17,game_book,,seniors,,75.1,247,140.8,25.0,,,,,,,,,,,,,,,
 2026-w51,2026-12-17,word_search,,seniors,adult,74.0,774,791.9,16.0,,,,,,,,,,,,,,,
 2026-w51,2026-12-17,coloring_adult,,seniors,,72.1,372,654.5,12.0,,,,,,,,,,,,,,,

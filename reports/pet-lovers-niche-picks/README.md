@@ -2,36 +2,36 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/picks/pet-lovers-niche-picks/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-12-17) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-21) · [Methodology](../../methodology.md)
 
-**Data window**: Dec 17, 2026  
-**Sample**: 7,654 niches in KDPTop's niche table (Amazon.com)
+**Data window**: Dec 17, 2026 to Dec 21, 2026  
+**Sample**: 7,647 niches in KDPTop's niche table (Amazon.com)
 
-What book for dog or cat lovers should I publish on KDP? The answer picked by a fixed rule on Dec 17, 2026: Games & trivia for cat lovers, adults; Games & trivia for dog lovers, adults; Sudoku & logic for cat lovers. With each filtering step and how every earlier answer did.
+What book for dog or cat lovers should I publish on KDP? The answer picked by a fixed rule on Dec 21, 2026: Games & trivia for dog lovers; Games & trivia for cat lovers, adults; Fiction for dog lovers. With each filtering step and how every earlier answer did.
 
 | latest round | top pick's score | niches match the question | rounds on record |
 |---|---|---|---|
-| **Dec 17, 2026** | **65** | **245** | **1** |
+| **Dec 21, 2026** | **64** | **242** | **2** |
 
 ## Key findings
 
-1. For the week frozen on Dec 17, 2026, KDPTop's rule answers: Games & trivia for cat lovers, adults; Games & trivia for dog lovers, adults; Sudoku & logic for cat lovers.
-2. How the list narrowed: 245 niches match the question, 144 have 8+ books on the lists, 130 have an open holiday window, 79 pass the evidence check, and the top 3 by score are taken.
-3. The top pick, Games & trivia for cat lovers, adults: score 65, 23 books on the lists selling an estimated 91 copies a day together, median 10 reviews; 28 new books came out in the last 12 months and 3 of them sell a copy a day now.
+1. For the week frozen on Dec 21, 2026, KDPTop's rule answers: Games & trivia for dog lovers; Games & trivia for cat lovers, adults; Fiction for dog lovers.
+2. How the list narrowed: 242 niches match the question, 144 have 8+ books on the lists, 131 have an open holiday window, 79 pass the evidence check, and the top 3 by score are taken.
+3. The top pick, Games & trivia for dog lovers: score 64, 64 books on the lists selling an estimated 72 copies a day together, median 13 reviews; 81 new books came out in the last 12 months and 8 of them sell a copy a day now.
 4. No results yet: each round is scored 30, 60 and 90 days after its freeze, and the first result is due on Jan 16, 2027.
-5. The question is answered again every week by the same rule; 1 round(s) are on record so far, and a round's picks are never changed once frozen.
+5. The question is answered again every week by the same rule; 2 round(s) are on record so far, and a round's picks are never changed once frozen.
 
 ## This week's answer
 
-The question: What book for dog or cat lovers should I publish on KDP? The table is the answer frozen on Dec 17, 2026, with that day's figures. It is what the rule answered, not a promise; before making a book, open the niche on KDPTop's product opportunities page and look at what its best sellers are.
+The question: What book for dog or cat lovers should I publish on KDP? The table is the answer frozen on Dec 21, 2026, with that day's figures. It is what the rule answered, not a promise; before making a book, open the niche on KDPTop's product opportunities page and look at what its best sellers are.
 
 | Niche picked | Score | Books on the lists | Est. daily sales | Median reviews | Median price | New books, last 12 months | of which sell a copy a day |
 |---|---|---|---|---|---|---|---|
-| Games & trivia for cat lovers, adults | 65 | 23 | 91 | 10 | $10.14 | 28 | 3 |
-| Games & trivia for dog lovers, adults | 64 | 54 | 24 | 12 | $10.99 | 65 | 8 |
-| Sudoku & logic for cat lovers | 62 | 12 | 3 | 13 | $14.99 | 28 | 4 |
+| Games & trivia for dog lovers | 64 | 64 | 72 | 13 | $9.99 | 81 | 8 |
+| Games & trivia for cat lovers, adults | 64 | 22 | 91 | 10 | $10.07 | 29 | 2 |
+| Fiction for dog lovers | 62 | 366 | 532 | 144 | $6.99 | 573 | 107 |
 
-_Figures as frozen on 2026-12-17._
+_Figures as frozen on 2026-12-21._
 
 ## How it was picked, step by step
 
@@ -39,9 +39,9 @@ The filter for this question: reader is for dog lovers or for cat lovers. The ta
 
 | Step | Niches left |
 |---|---|
-| 1. Match the question and name a holiday or a reader | 245 |
+| 1. Match the question and name a holiday or a reader | 242 |
 | 2. Have 8+ books on the lists | 144 |
-| 3. Holiday window still open (or not a holiday niche) | 130 |
+| 3. Holiday window still open (or not a holiday niche) | 131 |
 | 4. Pass the evidence check | 79 |
 | 5. Top 3 different ideas by score | 3 |
 
@@ -51,6 +51,9 @@ Each row is one pick of one week. The last three columns are its results 30, 60 
 
 | Round | Niche picked | Score then | Day 30 | Day 60 | Day 90 |
 |---|---|---|---|---|---|
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Games & trivia for dog lovers | 64 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Games & trivia for cat lovers, adults | 64 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Fiction for dog lovers | 62 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | Games & trivia for cat lovers, adults | 65 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | Games & trivia for dog lovers, adults | 64 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | Sudoku & logic for cat lovers | 62 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
@@ -65,7 +68,7 @@ A pick rests on the books already on the lists and on the last 12 months' new bo
 
 ### What book for dog or cat lovers should I publish on KDP?
 
-On the data of Dec 17, 2026 the rule picks: Games & trivia for cat lovers, adults; Games & trivia for dog lovers, adults; Sudoku & logic for cat lovers. The answer is renewed every week, and every earlier answer stays on this page with its result.
+On the data of Dec 21, 2026 the rule picks: Games & trivia for dog lovers; Games & trivia for cat lovers, adults; Fiction for dog lovers. The answer is renewed every week, and every earlier answer stays on this page with its result.
 
 ### Is this a person's recommendation?
 
@@ -85,6 +88,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 
 ## Version history
 
+- v2 · 2026-12-21 · Data refreshed to 2026-12-21
 - v1 · 2026-12-17 · First published
 
 ## Download the data
@@ -94,7 +98,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 ## Cite this report
 
 ```
-KDPTop Research (2026). What book for dog or cat lovers should I publish on KDP? The Data-Picked Answer, Week by Week. Version 1, 2026-12-17. https://kdptop.com/research/picks/pet-lovers-niche-picks/
+KDPTop Research (2026). What book for dog or cat lovers should I publish on KDP? The Data-Picked Answer, Week by Week. Version 2, 2026-12-21. https://kdptop.com/research/picks/pet-lovers-niche-picks/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.

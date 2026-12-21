@@ -2,36 +2,36 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/picks/planners-logbooks-niche-picks/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-12-17) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-21) · [Methodology](../../methodology.md)
 
-**Data window**: Dec 17, 2026  
-**Sample**: 7,654 niches in KDPTop's niche table (Amazon.com)
+**Data window**: Dec 17, 2026 to Dec 21, 2026  
+**Sample**: 7,647 niches in KDPTop's niche table (Amazon.com)
 
-What planner or logbook niche should I publish on KDP? The answer picked by a fixed rule on Dec 17, 2026: Planner for stress relief; Planner Christian; Graduation planner. With each filtering step and how every earlier answer did.
+What planner or logbook niche should I publish on KDP? The answer picked by a fixed rule on Dec 21, 2026: Planner for stress relief; New Year planner for women; Graduation planner. With each filtering step and how every earlier answer did.
 
 | latest round | top pick's score | niches match the question | rounds on record |
 |---|---|---|---|
-| **Dec 17, 2026** | **66** | **724** | **1** |
+| **Dec 21, 2026** | **68** | **729** | **2** |
 
 ## Key findings
 
-1. For the week frozen on Dec 17, 2026, KDPTop's rule answers: Planner for stress relief; Planner Christian; Graduation planner.
-2. How the list narrowed: 724 niches match the question, 402 have 8+ books on the lists, 297 have an open holiday window, 154 pass the evidence check, and the top 3 by score are taken.
-3. The top pick, Planner for stress relief: score 66, 54 books on the lists selling an estimated 36 copies a day together, median 23 reviews; 102 new books came out in the last 12 months and 4 of them sell a copy a day now.
+1. For the week frozen on Dec 21, 2026, KDPTop's rule answers: Planner for stress relief; New Year planner for women; Graduation planner.
+2. How the list narrowed: 729 niches match the question, 395 have 8+ books on the lists, 298 have an open holiday window, 150 pass the evidence check, and the top 3 by score are taken.
+3. The top pick, Planner for stress relief: score 68, 53 books on the lists selling an estimated 36 copies a day together, median 9 reviews; 112 new books came out in the last 12 months and 5 of them sell a copy a day now.
 4. No results yet: each round is scored 30, 60 and 90 days after its freeze, and the first result is due on Jan 16, 2027.
-5. The question is answered again every week by the same rule; 1 round(s) are on record so far, and a round's picks are never changed once frozen.
+5. The question is answered again every week by the same rule; 2 round(s) are on record so far, and a round's picks are never changed once frozen.
 
 ## This week's answer
 
-The question: What planner or logbook niche should I publish on KDP? The table is the answer frozen on Dec 17, 2026, with that day's figures. It is what the rule answered, not a promise; before making a book, open the niche on KDPTop's product opportunities page and look at what its best sellers are.
+The question: What planner or logbook niche should I publish on KDP? The table is the answer frozen on Dec 21, 2026, with that day's figures. It is what the rule answered, not a promise; before making a book, open the niche on KDPTop's product opportunities page and look at what its best sellers are.
 
 | Niche picked | Score | Books on the lists | Est. daily sales | Median reviews | Median price | New books, last 12 months | of which sell a copy a day |
 |---|---|---|---|---|---|---|---|
-| Planner for stress relief | 66 | 54 | 36 | 23 | $16.88 | 102 | 4 |
-| Planner Christian | 59 | 151 | 18 | 6 | $14.99 | 258 | 8 |
-| Graduation planner | 58 | 18 | 14 | 14 | $13.02 | 22 | 2 |
+| Planner for stress relief | 68 | 53 | 36 | 9 | $16.77 | 112 | 5 |
+| New Year planner for women | 62 | 182 | 47 | 4 | $14.99 | 424 | 13 |
+| Graduation planner | 61 | 22 | 14 | 24 | $14.99 | 24 | 2 |
 
-_Figures as frozen on 2026-12-17._
+_Figures as frozen on 2026-12-21._
 
 ## How it was picked, step by step
 
@@ -39,10 +39,10 @@ The filter for this question: book type is Planner or Log book or Notebook. The 
 
 | Step | Niches left |
 |---|---|
-| 1. Match the question and name a holiday or a reader | 724 |
-| 2. Have 8+ books on the lists | 402 |
-| 3. Holiday window still open (or not a holiday niche) | 297 |
-| 4. Pass the evidence check | 154 |
+| 1. Match the question and name a holiday or a reader | 729 |
+| 2. Have 8+ books on the lists | 395 |
+| 3. Holiday window still open (or not a holiday niche) | 298 |
+| 4. Pass the evidence check | 150 |
 | 5. Top 3 different ideas by score | 3 |
 
 ## Every week's answer and what became of it
@@ -51,6 +51,9 @@ Each row is one pick of one week. The last three columns are its results 30, 60 
 
 | Round | Niche picked | Score then | Day 30 | Day 60 | Day 90 |
 |---|---|---|---|---|---|
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Planner for stress relief | 68 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | New Year planner for women | 62 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Graduation planner | 61 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | Planner for stress relief | 66 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | Planner Christian | 59 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | Graduation planner | 58 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
@@ -65,7 +68,7 @@ A pick rests on the books already on the lists and on the last 12 months' new bo
 
 ### What planner or logbook niche should I publish on KDP?
 
-On the data of Dec 17, 2026 the rule picks: Planner for stress relief; Planner Christian; Graduation planner. The answer is renewed every week, and every earlier answer stays on this page with its result.
+On the data of Dec 21, 2026 the rule picks: Planner for stress relief; New Year planner for women; Graduation planner. The answer is renewed every week, and every earlier answer stays on this page with its result.
 
 ### Is this a person's recommendation?
 
@@ -85,6 +88,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 
 ## Version history
 
+- v2 · 2026-12-21 · Data refreshed to 2026-12-21
 - v1 · 2026-12-17 · First published
 
 ## Download the data
@@ -94,7 +98,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 ## Cite this report
 
 ```
-KDPTop Research (2026). What planner or logbook niche should I publish on KDP? The Data-Picked Answer, Week by Week. Version 1, 2026-12-17. https://kdptop.com/research/picks/planners-logbooks-niche-picks/
+KDPTop Research (2026). What planner or logbook niche should I publish on KDP? The Data-Picked Answer, Week by Week. Version 2, 2026-12-21. https://kdptop.com/research/picks/planners-logbooks-niche-picks/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.

@@ -2,36 +2,36 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/picks/logic-puzzles-niche-picks/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-12-17) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-21) · [Methodology](../../methodology.md)
 
-**Data window**: Dec 17, 2026  
-**Sample**: 7,654 niches in KDPTop's niche table (Amazon.com)
+**Data window**: Dec 17, 2026 to Dec 21, 2026  
+**Sample**: 7,647 niches in KDPTop's niche table (Amazon.com)
 
-What puzzle book niche (sudoku, logic, crossword) should I publish on KDP? The answer picked by a fixed rule on Dec 17, 2026: Sudoku & logic for stress relief; Sudoku & logic for students, ages 9-12; Crosswords for men. With each filtering step and how every earlier answer did.
+What puzzle book niche (sudoku, logic, crossword) should I publish on KDP? The answer picked by a fixed rule on Dec 21, 2026: Sudoku & logic for stress relief, adults; Sudoku & logic for students, ages 9-12; Crosswords for men, adults. With each filtering step and how every earlier answer did.
 
 | latest round | top pick's score | niches match the question | rounds on record |
 |---|---|---|---|
-| **Dec 17, 2026** | **77** | **185** | **1** |
+| **Dec 21, 2026** | **78** | **178** | **2** |
 
 ## Key findings
 
-1. For the week frozen on Dec 17, 2026, KDPTop's rule answers: Sudoku & logic for stress relief; Sudoku & logic for students, ages 9-12; Crosswords for men.
-2. How the list narrowed: 185 niches match the question, 84 have 8+ books on the lists, 67 have an open holiday window, 48 pass the evidence check, and the top 3 by score are taken.
-3. The top pick, Sudoku & logic for stress relief: score 77, 359 books on the lists selling an estimated 408 copies a day together, median 11 reviews; 572 new books came out in the last 12 months and 51 of them sell a copy a day now.
+1. For the week frozen on Dec 21, 2026, KDPTop's rule answers: Sudoku & logic for stress relief, adults; Sudoku & logic for students, ages 9-12; Crosswords for men, adults.
+2. How the list narrowed: 178 niches match the question, 83 have 8+ books on the lists, 66 have an open holiday window, 47 pass the evidence check, and the top 3 by score are taken.
+3. The top pick, Sudoku & logic for stress relief, adults: score 78, 335 books on the lists selling an estimated 402 copies a day together, median 10 reviews; 572 new books came out in the last 12 months and 45 of them sell a copy a day now.
 4. No results yet: each round is scored 30, 60 and 90 days after its freeze, and the first result is due on Jan 16, 2027.
-5. The question is answered again every week by the same rule; 1 round(s) are on record so far, and a round's picks are never changed once frozen.
+5. The question is answered again every week by the same rule; 2 round(s) are on record so far, and a round's picks are never changed once frozen.
 
 ## This week's answer
 
-The question: What puzzle book niche (sudoku, logic, crossword) should I publish on KDP? The table is the answer frozen on Dec 17, 2026, with that day's figures. It is what the rule answered, not a promise; before making a book, open the niche on KDPTop's product opportunities page and look at what its best sellers are.
+The question: What puzzle book niche (sudoku, logic, crossword) should I publish on KDP? The table is the answer frozen on Dec 21, 2026, with that day's figures. It is what the rule answered, not a promise; before making a book, open the niche on KDPTop's product opportunities page and look at what its best sellers are.
 
 | Niche picked | Score | Books on the lists | Est. daily sales | Median reviews | Median price | New books, last 12 months | of which sell a copy a day |
 |---|---|---|---|---|---|---|---|
-| Sudoku & logic for stress relief | 77 | 359 | 408 | 11 | $10.99 | 572 | 51 |
-| Sudoku & logic for students, ages 9-12 | 76 | 110 | 211 | 14 | $11.99 | 150 | 9 |
-| Crosswords for men | 73 | 38 | 80 | 7 | $14.99 | 44 | 7 |
+| Sudoku & logic for stress relief, adults | 78 | 335 | 402 | 10 | $10.99 | 572 | 45 |
+| Sudoku & logic for students, ages 9-12 | 75 | 116 | 213 | 14 | $10.99 | 161 | 7 |
+| Crosswords for men, adults | 71 | 33 | 100 | 6 | $14.99 | 43 | 7 |
 
-_Figures as frozen on 2026-12-17._
+_Figures as frozen on 2026-12-21._
 
 ## How it was picked, step by step
 
@@ -39,10 +39,10 @@ The filter for this question: book type is Sudoku & logic or Crosswords. The tab
 
 | Step | Niches left |
 |---|---|
-| 1. Match the question and name a holiday or a reader | 185 |
-| 2. Have 8+ books on the lists | 84 |
-| 3. Holiday window still open (or not a holiday niche) | 67 |
-| 4. Pass the evidence check | 48 |
+| 1. Match the question and name a holiday or a reader | 178 |
+| 2. Have 8+ books on the lists | 83 |
+| 3. Holiday window still open (or not a holiday niche) | 66 |
+| 4. Pass the evidence check | 47 |
 | 5. Top 3 different ideas by score | 3 |
 
 ## Every week's answer and what became of it
@@ -51,6 +51,9 @@ Each row is one pick of one week. The last three columns are its results 30, 60 
 
 | Round | Niche picked | Score then | Day 30 | Day 60 | Day 90 |
 |---|---|---|---|---|---|
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Sudoku & logic for stress relief, adults | 78 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Sudoku & logic for students, ages 9-12 | 75 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
+| [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Crosswords for men, adults | 71 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | Sudoku & logic for stress relief | 77 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | Sudoku & logic for students, ages 9-12 | 76 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
 | [2026-w51](https://kdptop.com/research/picks/2026-w51/) | Crosswords for men | 73 | due 2027-01-16 | due 2027-02-15 | due 2027-03-17 |
@@ -65,7 +68,7 @@ A pick rests on the books already on the lists and on the last 12 months' new bo
 
 ### What puzzle book niche (sudoku, logic, crossword) should I publish on KDP?
 
-On the data of Dec 17, 2026 the rule picks: Sudoku & logic for stress relief; Sudoku & logic for students, ages 9-12; Crosswords for men. The answer is renewed every week, and every earlier answer stays on this page with its result.
+On the data of Dec 21, 2026 the rule picks: Sudoku & logic for stress relief, adults; Sudoku & logic for students, ages 9-12; Crosswords for men, adults. The answer is renewed every week, and every earlier answer stays on this page with its result.
 
 ### Is this a person's recommendation?
 
@@ -85,6 +88,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 
 ## Version history
 
+- v2 · 2026-12-21 · Data refreshed to 2026-12-21
 - v1 · 2026-12-17 · First published
 
 ## Download the data
@@ -94,7 +98,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 ## Cite this report
 
 ```
-KDPTop Research (2026). What puzzle book niche (sudoku, logic, crossword) should I publish on KDP? The Data-Picked Answer, Week by Week. Version 1, 2026-12-17. https://kdptop.com/research/picks/logic-puzzles-niche-picks/
+KDPTop Research (2026). What puzzle book niche (sudoku, logic, crossword) should I publish on KDP? The Data-Picked Answer, Week by Week. Version 2, 2026-12-21. https://kdptop.com/research/picks/logic-puzzles-niche-picks/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
