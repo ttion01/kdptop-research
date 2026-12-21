@@ -1,0 +1,20 @@
+metric,value
+search_term,llama llama book
+data_month,
+monthly_searches,46645
+monthly_purchases,3950
+purchase_rate_pct,8.5
+growth_mom_pct,
+competing_products,3770
+titles_seen_30d,1200
+sample_books,182
+median_reviews,5
+under_50_reviews_pct,77.5
+median_monthly_units,3
+sell_100_plus_pct,2.2
+indie_share_pct,68.0
+published_last_year_pct,14.3
+median_price,7.24
+price_p25,4.89
+price_p75,9.99
+median_pages,73
