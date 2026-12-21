@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+journal,new_year,,adult,111,35,4,13.95,62,75
+journal,,grandparents,adult,286,153,14,14.99,336,75
+journal,,moms,adult,246,121,27,14.9,378,74
+journal,,parents,adult,322,161,24,14.72,204,73
+journal,,christians,adult,410,167,16,12.99,186,72
+journal,,women,adult,713,383,22,12.99,475,70
+journal,,dads,adult,140,75,24,12.99,226,68
+journal,winter,,adult,18,7,2,12.99,11,65
+journal,,men,adult,183,113,20,12.95,119,65
+journal,,couples,adult,148,80,37,12.99,167,64
