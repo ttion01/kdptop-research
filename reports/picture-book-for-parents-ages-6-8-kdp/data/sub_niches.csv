@@ -1,0 +1,10 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+picture_book,christmas,parents,6-8,109,55,18,12.45,114,67
+picture_book,winter,parents,6-8,20,10,18,10.99,33,55
+picture_book,new_year,parents,6-8,10,9,32,10.31,1,53
+picture_book,independence_day,parents,6-8,13,7,8,11.99,2,52
+picture_book,easter,parents,6-8,13,6,192,14.77,8,51
+picture_book,black_history,parents,6-8,18,16,4,12.97,2,51
+picture_book,thanksgiving,parents,6-8,19,1,2,9.99,1,46
+picture_book,back_to_school,parents,6-8,26,14,72,11.99,9,45
+picture_book,ramadan,parents,6-8,12,6,367,12.49,2,40
