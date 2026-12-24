@@ -1,0 +1,16 @@
+measure,value,books_counted
+median_title_words,5.0,122
+with_subtitle_pct,100.0,122
+median_subtitle_words,20.0,122
+states_a_count_pct,58.2,122
+median_pages_stated,110,64
+median_puzzles_stated,5,9
+title_says_educational_pct,12.3,122
+title_names_use_classroom_pct,17.2,122
+model_title_pattern_topic_pct,95.1,122
+model_listing_promise_educational_pct,12.3,122
+model_used_for_classroom_pct,55.7,122
+model_used_for_daily_practice_pct,13.1,122
+model_used_for_homeschool_pct,12.3,122
+model_likely_buyer_self_pct,88.5,122
+model_likely_buyer_parent_pct,6.6,122
