@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+activity_mixed,christmas,,adult,75,28,11,12.99,40,73
+activity_mixed,,stress_relief,adult,247,152,19,11.99,289,73
+activity_mixed,,seniors,adult,332,198,24,12.99,391,72
+activity_mixed,,women,adult,102,63,20,12.99,56,70
+activity_mixed,winter,,adult,23,8,5,11.97,20,66
+activity_mixed,,men,adult,59,36,20,11.99,31,66
+activity_mixed,,dementia,adult,115,74,26,12.99,51,65
+activity_mixed,,christians,adult,28,13,11,12.99,11,65
+activity_mixed,,grandparents,adult,25,10,11,14.99,5,64
+activity_mixed,new_year,,adult,16,6,7,17.34,3,63
