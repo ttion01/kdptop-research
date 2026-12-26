@@ -1,0 +1,5 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+puzzle_logic,,stress_relief,adult,327,180,10,10.99,396,78
+puzzle_logic,christmas,stress_relief,,31,8,11,12.99,75,70
+puzzle_logic,,stress_relief,13-17,14,5,11,9.99,2,53
+puzzle_logic,winter,stress_relief,,11,1,1,12.97,0,52
