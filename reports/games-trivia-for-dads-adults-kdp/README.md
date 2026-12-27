@@ -2,56 +2,54 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/games-trivia-for-dads-adults-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-12-13) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-27) · [Methodology](../../methodology.md)
 
-**Data window**: Nov 13, 2026 to Dec 12, 2026  
-**Sample**: 207 books in this niche on Amazon.com lists
+**Data window**: Nov 27, 2026 to Dec 26, 2026  
+**Sample**: 187 books in this niche on Amazon.com lists
 
-Games & trivia for dads scores 80 out of 100, placing 6th among 2,217 KDP niches, with an estimated 2,749 daily sales.
+Games & trivia for dads scored 77/100 and ranked 33rd among 2,154 niches, with estimated daily sales of 2,742 books on Amazon.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **207** | **27** | **6/2217** |
+| **187** | **26** | **33/2154** |
 
 ## Key findings
 
-1. Games & trivia for dads, adults ranked 6th among 2,217 Amazon KDP niches as of December 12, 2026, with a niche score of 80 out of 100 and 2,749 estimated daily sales.
-2. Amazon.com lists included 207 books in Games & trivia for dads, adults, comprising 107 Best Sellers and 127 New Releases during November 13 to December 12, 2026.
-3. The Games & trivia for dads, adults niche had a median of 27 reviews. In the 209-book research sample, 69.9% of titles had fewer than 50 reviews.
-4. Christmas games & trivia for dads, adults led the three measured sub-niches with a score of 67, a median of 34 reviews and a median price of $9.99.
-5. Independently published books made up 69.0% of the Games & trivia for dads, adults niche. The presence of 27 breakout books and 34 newcomers shows that new publishers continue to enter the market.
+1. Games & trivia for dads, adults ranked 33rd among 2,154 KDP niches as of December 26, 2026. It received a niche score of 77, with 2,742 estimated daily sales.
+2. Amazon search data showed 7,429 searches and 185 purchases for dad jokes book. The broader term joke book recorded 13,150 searches and 1,553 purchases during the measured period.
+3. The Games & trivia for dads, adults sample had a median of 11 reviews. A total of 70.2% of books had fewer than 50 reviews.
+4. Independently published books made up 67.9% of the niche. Also, 66.3% of sampled books had been published within the last year.
+5. Christmas games & trivia for dads, adults scored 70 and had 22 median reviews, giving it the highest score among the three measured seasonal and occasion-based sub-niches.
 
 ## How big is the niche
 
-The niche includes 207 books across Amazon Best Sellers and New Releases lists, with 107 Best Sellers and 127 New Releases. Estimated daily sales total 2,749 units across the combined market. The research sample includes 145 print books and 62 Kindle eBooks.
+The Games & trivia for dads, adults niche contained 187 books across the current Best Sellers and New Releases lists from November 27 to December 26, 2026. The lists included 94 Best Sellers entries and 112 New Releases entries. Of the sampled books, 127 were print books and 60 were Kindle eBooks. Estimated daily sales across the niche reached 2,742 units.
 
-The niche scores 80 out of 100 and ranks 6th among 2,217 niches. Its score reflects strong estimated demand, a relatively low review barrier, ongoing new-release activity and breakout performance. Production feasibility is also high, with 97.1% of books classified as feasible for KDP.
-
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/games-trivia-for-dads-adults-kdp/20261213150546/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/games-trivia-for-dads-adults-kdp/20261227093556/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 207 |
-| of which on Best Sellers | 107 |
-| of which on New Releases | 127 |
-| Categories they rank in | 190 |
-| Est. daily sales of the Best Sellers books | 2,749 |
-| Published in the last 180 days and on Best Sellers | 34 |
-| Niche score (0-100) | 80 |
-| Score rank | 6 of 2217 |
+| Books on lists | 187 |
+| of which on Best Sellers | 94 |
+| of which on New Releases | 112 |
+| Categories they rank in | 157 |
+| Est. daily sales of the Best Sellers books | 2,742 |
+| Published in the last 180 days and on Best Sellers | 21 |
+| Niche score (0-100) | 77 |
+| Score rank | 33 of 2154 |
 
 ## Search demand
 
-The primary search term is "would you rather book for dads", but the supplied search-term table does not include an exact search volume for this phrase. Related demand appears under "dad jokes book", which records 7,429 searches and 185 purchases. The broader term "joke book" records 13,150 searches and 1,553 purchases, while "trivia books" has 5,367 searches and 208 purchases. These figures show activity around related formats, but they do not establish the exact search volume for the main niche term.
+The main search term was would you rather book for dads, although no search-volume figure was available for that exact phrase. Related terms provide a clearer picture of demand. Dad jokes book recorded 7,429 searches and 185 purchases, while joke book generated 13,150 searches and 1,553 purchases. Pranks for adults recorded 31,342 searches and 912 purchases. The broader joke and humor terms attracted more search activity than the narrower dad-focused phrase. These figures also include competing products outside this niche.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
-| the witcher books | 22,083 | 1,035 | 446 | - |
-| gifts for nurses | 13,168 | 331 | 140,605 | - |
+| pranks for adults | 31,342 | 912 | 9,299 | - |
+| sports advent calendar | 15,163 | 735 | 1,032 | $64.99 |
 | joke book | 13,150 | 1,553 | 27,666 | $5.60 |
 | kids joke book | 9,971 | 1,137 | 7,853 | $0 |
+| advent calendar kids | 9,396 | 97 | 6,361 | - |
 | solo rpg | 8,398 | 50 | 287 | - |
-| witcher books | 8,221 | 475 | 1,522 | - |
 | dad jokes book | 7,429 | 185 | 2,402 | - |
 | trivia | 5,758 | 81 | 73,167 | - |
 | hockey advent calendar | 5,651 | 313 | 273 | - |
@@ -59,110 +57,106 @@ The primary search term is "would you rather book for dads", but the supplied se
 
 ## Competition and the review barrier
 
-The 209-book research sample has a median of 11 reviews. Of these books, 101 have fewer than 10 reviews, 45 have 10-50, 8 have 50-100, 25 have 100-500 and 30 have 500+. Overall, 69.9% have fewer than 50 reviews, which gives new publishers a relatively accessible starting point. The niche-level statistics show a median of 27 reviews, a separate aggregate from the research sample.
+The sampled books had a median of 11 reviews. The distribution included 89 books with fewer than 10 reviews, 43 with 10-50, 8 with 50-100, 21 with 100-500 and 27 with 500 or more. Overall, 70.2% had fewer than 50 reviews, suggesting a relatively low review barrier for new entrants. Sales were more concentrated: 10.8% of books with sales estimates sold 100 or more units monthly.
 
-An estimated 7.5% of sampled books sell 100+ copies per month, while 158 books record fewer than 30 monthly sales. Independently published titles account for 64.6% of the sample, and 65.9% were published within the last year. These figures show substantial indie participation and continued publishing activity. However, only a small proportion of sampled titles reach higher monthly sales.
+![How many reviews the books have](https://kdptop.com/research/img/games-trivia-for-dads-adults-kdp/20261227093556/reviews-en.webp)
 
-![How many reviews the books have](https://kdptop.com/research/img/games-trivia-for-dads-adults-kdp/20261213150546/reviews-en.webp)
-
-![Estimated monthly sales per book](https://kdptop.com/research/img/games-trivia-for-dads-adults-kdp/20261213150546/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/games-trivia-for-dads-adults-kdp/20261227093556/units-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median reviews | 11 |
-| Books with under 50 reviews | 69.9% |
+| Books with under 50 reviews | 70.2% |
 | Median est. monthly sales | 9 |
-| Books selling 100+ a month (est.) | 7.5% |
-| Independently published | 64.6% |
-| Published in the last 12 months | 65.9% |
+| Books selling 100+ a month (est.) | 10.8% |
+| Independently published | 64.2% |
+| Published in the last 12 months | 66.3% |
 
 ## Price, page count and trim size
 
-The median book price is $9.99. The 25th percentile is $4.99, and the 75th percentile is $12.99. By price band, 50 books sell for under $5, 19 are priced at $5-$8, 52 at $8-$10, 39 at $10-$13 and 46 at $13-$20. No sampled books fall into the $20+ band. The median book length is 128 pages. The most common trim size is 5.98x9.02, used by 73 books, followed by 5.0x7.99 on 12 books and 5.51x8.5 on 7 books. Most titles therefore use a compact paperback format, with a median price below $10.
+The median price was $9.99, with the 25th percentile at $4.99 and the 75th percentile at $12.99. The median book contained 130 pages. The most common trim size was 5.98x9.02, used by 65 books. The next most common sizes were 5.0x7.99 on 7 books and 5.51x8.5 on 6 books. Prices varied across the sample, with 54 books under $5 and 37 priced between $13 and $20. This distribution leaves room for several established price points and book formats.
 
-![Price distribution](https://kdptop.com/research/img/games-trivia-for-dads-adults-kdp/20261213150546/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/games-trivia-for-dads-adults-kdp/20261227093556/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $9.99 |
 | Price range (P25-P75) | $4.99-$12.99 |
-| Median page count | 128 |
-| Common trim size 1 | 5.98x9.02 in (73) |
-| Common trim size 2 | 5.0x7.99 in (12) |
-| Common trim size 3 | 5.51x8.5 in (7) |
+| Median page count | 130 |
+| Common trim size 1 | 5.98x9.02 in (65) |
+| Common trim size 2 | 5.0x7.99 in (7) |
+| Common trim size 3 | 5.51x8.5 in (6) |
 
 ## Best-selling books in the niche
 
-The leading titles cover general trivia, dad jokes and gift-focused themes. The Book of Unusual Knowledge: Big Book of Fascinating Facts & Information | Hardcover Gift for Trivia Buffs, Curious Minds, Adults, Dad & Knowledge Seekers has 704 pages and 30,840 estimated monthly units. Dad Jokes Holiday Edition: (Funny Christmas Gag Gift or Stocking Stuffer for the Dad Who Has Everything) has 96 pages and 2,430 estimated monthly units. Seasonal titles also feature among the leaders. Advent Calendar 2026: 24-Day Christmas Countdown Book with Festive Puns & Classic Groaners | The Ultimate Holiday Gag Gift, Stocking Stuffers & Secret Santa Idea. has 50 pages and 570 estimated monthly units. Across these titles, gift-focused wording, familiar dad-joke themes and specific holiday references are common positioning choices.
+The leading books draw on broad trivia, dad jokes and gift appeal. The Book of Unusual Knowledge: Big Book of Fascinating Facts & Information | Hardcover Gift for Trivia Buffs, Curious Minds, Adults, Dad & Knowledge Seekers recorded 56,097 estimated monthly units, 25,274 reviews and 704 pages. Dad Jokes: Over 600 of the Best (Worst) Jokes Around and Perfect Christmas Gag Gift for All Ages! recorded 14,936 estimated monthly units and 9,638 reviews. Dad Jokes Holiday Edition: (Funny Christmas Gag Gift or Stocking Stuffer for the Dad Who Has Everything) reached 11,141 estimated monthly units. The sales figures point to established demand for substantial fact collections and affordable joke books with clear gift positioning.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [The Book of Unusual Knowledge: Big Book of Fascinating Facts & Information \| Hardcover Gif](https://www.amazon.com/dp/1450845800) | Publications International Ltd. | Print books | $10.18 | 25,023 | 30,840 | 704 | 2012-04 |  |
-| [Dad Jokes Holiday Edition: (Funny Christmas Gag Gift or Stocking Stuffer for the Dad Who H](https://www.amazon.com/dp/1728200202) | Jimmy Niro | Print books | $4.30 | 876 | 2,430 | 96 | 2019-10 |  |
-| [Dad Jokes: Over 600 of the Best (Worst) Jokes Around and Perfect Christmas Gag Gift for Al](https://www.amazon.com/dp/1492675377) | Jimmy Niro | Print books | $5.89 | 9,594 | 1,320 | 160 | 2018-05 |  |
-| [Advent Calendar 2026: 24-Day Christmas Countdown Book with Festive Puns & Classic Groaners](https://www.amazon.com/dp/B0HD5T1W38) | Justin Fun | Print books | $14.99 | 198 | 570 | 50 | 2026-07 | Yes |
-| [Dad Jokes for New Dads: The Ultimate New Dad Christmas Gift to Embarrass Your Kids Early w](https://www.amazon.com/dp/1728205298) | Jimmy Niro | Print books | $9.99 | 1,619 | 540 | 160 | 2020-05 |  |
-| [Simply Ho-Ho-Horrible Dad Jokes Advent Calendar: 24 Days of Hilarious Christmas Jokes, Che](https://www.amazon.com/dp/B0HFM4W3MM) | Offline Adventures Press | Print books | $12.99 | 229 | 231 | 75 | 2026-08 | Yes |
-| [The Book of Useless Information: Big Book of Fascinating Facts & Stories \| Hardcover Gift ](https://www.amazon.com/dp/1450807461) | Publications International Ltd. | Print books | $16.98 | 2,192 | 225 | 704 | 2011-01 |  |
-| [The Book of Incredible Information: Big Book of Fascinating Facts & Stories \| Hardcover Gi](https://www.amazon.com/dp/1450888437) | Publications International Ltd. | Print books | $16.98 | 2,486 | 216 | 704 | 2015-04 |  |
-| [The Book of Extraordinary Facts: Big Book of Pop Culture, History, Crime & Weird Trivia \| ](https://www.amazon.com/dp/1450853951) | Publications International Ltd. | Print books | $15.99 | 3,306 | 201 | 704 | 2012-09 |  |
-| [Star Wars Dad Jokes: The Best Worst Jokes and Puns from a Galaxy Far, Far Away . . . .](https://www.amazon.com/dp/1797227459) | Kelly Knox | Print books | $8.91 | 626 | 177 | 128 | 2024-04 |  |
-| [The Book of Answers: Big Book of Questions & Fascinating Facts \| Hardcover Gift for Trivia](https://www.amazon.com/dp/1645581322) | Publications International Ltd. | Print books | $15.83 | 1,431 | 171 | 632 | 2020-05 |  |
-| [Dad Jokes: Terribly Good Dad Jokes](https://www.amazon.com/dp/1979369658) | Share The Love Gifts | Print books | $5.99 | 12,249 | 137 | 51 | 2017-11 | Yes |
-| [101 Ways NOT to Become a Grumpy Old Man: The Perfect Gift for Men with Humor, Sarcasm and ](https://www.amazon.com/dp/B0H4L6VZ1P) | Julian Wagner | Print books | $13.99 | 105 | 114 | 115 | 2026-06 | Yes |
-| [The Book of Weird and Unusual Trivia: Big Book of Bizarre Facts & Stories \| Hardcover Gift](https://www.amazon.com/dp/1450871453) | Publications International Ltd. | Print books | $16.98 | 1,219 | 111 | 704 | 2014-12 |  |
-| [The Great Book of Dad Jokes - Extra Cheesy Edition - This Dad Jokes Book Features 100's of](https://www.amazon.com/dp/B0F4W28RXD) | Samuel Davie | Print books | $9.50 | 231 | 111 | 185 | 2025-05 |  |
+| [The Book of Unusual Knowledge: Big Book of Fascinating Facts & Information \| Hardcover Gif](https://www.amazon.com/dp/1450845800) | Publications International Ltd. | Print books | $10.18 | 25,274 | 56,097 | 704 | 2012-04 |  |
+| [Dad Jokes: Over 600 of the Best (Worst) Jokes Around and Perfect Christmas Gag Gift for Al](https://www.amazon.com/dp/1492675377) | Jimmy Niro | Print books | $5.89 | 9,638 | 14,936 | 160 | 2018-05 |  |
+| [Dad Jokes Holiday Edition: (Funny Christmas Gag Gift or Stocking Stuffer for the Dad Who H](https://www.amazon.com/dp/1728200202) | Jimmy Niro | Print books | $4.30 | 903 | 11,141 | 96 | 2019-10 |  |
+| [Dad Jokes for New Dads: The Ultimate New Dad Christmas Gift to Embarrass Your Kids Early w](https://www.amazon.com/dp/1728205298) | Jimmy Niro | Print books | $9.99 | 1,633 | 1,026 | 160 | 2020-05 |  |
+| [The Book of Useless Information: Big Book of Fascinating Facts & Stories \| Hardcover Gift ](https://www.amazon.com/dp/1450807461) | Publications International Ltd. | Print books | $16.98 | 2,199 | 662 | 704 | 2011-01 |  |
+| [Star Wars Dad Jokes: The Best Worst Jokes and Puns from a Galaxy Far, Far Away . . . .](https://www.amazon.com/dp/1797227459) | Kelly Knox | Print books | $4.73 | 637 | 469 | 128 | 2024-04 |  |
+| [The Book of Extraordinary Facts: Big Book of Pop Culture, History, Crime & Weird Trivia \| ](https://www.amazon.com/dp/1450853951) | Publications International Ltd. | Print books | $15.83 | 3,320 | 455 | 704 | 2012-09 |  |
+| [Exceptionally Bad Dad Jokes: So frightfully awful.. yet wonderfully spiffing](https://www.amazon.com/dp/1099879965) | Spiffy McChappy | Print books | $11.25 | 9,462 | 347 | 106 | 2019-05 | Yes |
+| [The Book of Weird and Unusual Trivia: Big Book of Bizarre Facts & Stories \| Hardcover Gift](https://www.amazon.com/dp/1450871453) | Publications International Ltd. | Print books | $15.83 | 1,225 | 287 | 704 | 2014-12 |  |
+| [The Book of Answers: Big Book of Questions & Fascinating Facts \| Hardcover Gift for Trivia](https://www.amazon.com/dp/1645581322) | Publications International Ltd. | Print books | $12.69 | 1,439 | 286 | 632 | 2020-05 |  |
+| [The Book of Incredible Information: Big Book of Fascinating Facts & Stories \| Hardcover Gi](https://www.amazon.com/dp/1450888437) | Publications International Ltd. | Print books | $16.98 | 2,492 | 270 | 704 | 2015-04 |  |
+| [The Great Book of Dad Jokes - Extra Cheesy Edition - This Dad Jokes Book Features 100's of](https://www.amazon.com/dp/B0F4W28RXD) | Samuel Davie | Print books | $18.95 | 236 | 238 | 185 | 2025-05 |  |
+| [101 Ways NOT to Become a Grumpy Old Man: The Perfect Gift for Men with Humor, Sarcasm and ](https://www.amazon.com/dp/B0H4L6VZ1P) | Julian Wagner | Print books | $13.99 | 134 | 229 | 115 | 2026-06 | Yes |
+| [Emergency Dad Jokes](https://www.amazon.com/dp/0735382700) | Brass Brass Monkey | Print books | $11.18 | 106 | 193 | - | 2024-04 |  |
+| [The Book of Strange but True Science: Big Book of Amazing Discoveries, Weird Experiments &](https://www.amazon.com/dp/1640308334) | Publications International Ltd. | Print books | $15.83 | 1,209 | 185 | 632 | 2019-12 |  |
 
 ## Sub-niches
 
-Christmas games & trivia for dads, adults ranks first among the measured sub-niches, with a score of 67, 56 books and a median of 34 reviews. Birthday games & trivia for dads, adults scores 62 across 39 books, with a median of 38 reviews. Father's Day games & trivia for dads, adults scores 58 across 41 books and has a higher median of 109 reviews. Christmas has the strongest combination of score and relatively low review barrier in this comparison. The supplied data does not include peak-month or publishing-window figures, so it cannot establish the best time to launch a seasonal title.
+Christmas games & trivia for dads, adults led the measured sub-niches with a score of 70, across 46 books, and had 22 median reviews and a $9.99 median price. Birthday games & trivia for dads, adults scored 61 across 27 books, with 25 median reviews and an $11.99 median price. Father's Day games & trivia for dads, adults scored 56 across 34 books and had 51 median reviews. Christmas has the strongest combination of score and lower review barrier among the three segments.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Christmas games & trivia for dads, adults | 56 | 34 | $9.99 | 325 | 67 |
-| Birthday games & trivia for dads, adults | 39 | 38 | $9.99 | 36 | 62 |
-| Father's Day games & trivia for dads, adults | 41 | 109 | $9.99 | 120 | 58 |
+| Christmas games & trivia for dads, adults | 46 | 22 | $9.99 | 300 | 70 |
+| Birthday games & trivia for dads, adults | 27 | 25 | $11.99 | 26 | 61 |
+| Father's Day games & trivia for dads, adults | 34 | 51 | $9.99 | 111 | 56 |
 
 ## Where these books rank
 
-The books appear across 190 categories. Jokes & Riddles has one entry with 37 books and an opportunity score of 32, and another with 27 books and a score of 30. Puns & Wordplay appears in an entry with 35 books and a score of 25, and another with 34 books and a score of 30. Parenting & Families has 20 books and a score of 28, while Fatherhood has 17 books and a score of 24. Jokes & Riddles has the highest listed category opportunity score and is worth considering when positioning a humor-led title. The repeated category names refer to separate entries in the supplied data.
+The books appeared across 157 categories. Jokes & Riddles had entries with opportunity scores of 26 and 27. Puns & Wordplay had entries with scores of 25 and 30. Trivia & Fun Facts scored 31 across 15 books, while Trivia scored 36 across 14 books. Trivia had the highest listed opportunity score, though its smaller book count is worth considering when evaluating the category.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Jokes & Riddles](https://kdptop.com/kdp/categories/jokes-riddles-4469/) | Print books | 37 | 32 |
-| [Puns & Wordplay](https://kdptop.com/kdp/categories/puns-wordplay-16232540011/) | Kindle eBooks | 35 | 25 |
-| [Puns & Wordplay](https://kdptop.com/kdp/categories/puns-wordplay-4475/) | Print books | 34 | 30 |
-| [Jokes & Riddles](https://kdptop.com/kdp/categories/jokes-riddles-156283011/) | Kindle eBooks | 27 | 30 |
-| [Parenting & Families](https://kdptop.com/kdp/categories/parenting-families-761128/) | Print books | 20 | 28 |
-| [Fatherhood](https://kdptop.com/kdp/categories/fatherhood-11378/) | Print books | 17 | 24 |
+| [Jokes & Riddles](https://kdptop.com/kdp/categories/jokes-riddles-4469/) | Print books | 38 | 26 |
+| [Puns & Wordplay](https://kdptop.com/kdp/categories/puns-wordplay-16232540011/) | Kindle eBooks | 38 | 25 |
+| [Puns & Wordplay](https://kdptop.com/kdp/categories/puns-wordplay-4475/) | Print books | 37 | 30 |
+| [Jokes & Riddles](https://kdptop.com/kdp/categories/jokes-riddles-156283011/) | Kindle eBooks | 30 | 27 |
+| [Trivia & Fun Facts](https://kdptop.com/kdp/categories/trivia-fun-facts-11871/) | Print books | 15 | 31 |
+| [Trivia](https://kdptop.com/kdp/categories/trivia-4452/) | Print books | 14 | 36 |
 
 ## Should you publish in this niche?
 
-Games & trivia for dads, adults is a promising market for independent publishers. Its score of 80 and rank of 6 out of 2,217 point to favorable market activity and entry conditions. Independent publishers account for 69.0% of the niche, while 27 breakouts and 34 newcomers indicate an established level of indie participation. Christmas is the strongest measured sub-niche, with a score of 67 and a median of 34 reviews.
-
-The main limitation is the lack of confirmed search volume for the exact target phrase. Only 7.5% of the sample sells 100+ copies monthly, and the leading titles include established books with substantial review histories. Publishers should also consider the $9.99 median price and the concentration of competing titles around jokes, trivia and gift-focused positioning. The figures support testing a differentiated concept aimed at dads, but they do not establish that a new title can match the sales of current leaders.
+The niche offers a viable option for independent publishers developing gift-oriented humor, dad jokes and trivia books. Its score of 77, estimated daily sales of 2,742 and indie share of 67.9% point to an active market with substantial independent-publisher participation. The median review count of 11 also suggests that new publishers can enter without first matching the review totals of established titles.
 
 ## Common questions
 
-### How big is the Amazon KDP market for games and trivia books for dads?
+### How many books are in the games and trivia for dads KDP niche?
 
-The niche includes 207 books across Best Sellers and New Releases lists and has 2,749 estimated daily sales. It scores 80 out of 100, ranking 6th among 2,217 niches.
+The niche contained 187 books from November 27 to December 26, 2026. The lists included 94 Best Sellers entries and 112 New Releases entries, comprising 127 print books and 60 Kindle eBooks.
 
-### How competitive are dad joke and trivia books on Amazon KDP?
+### How much can a book in the dad jokes niche sell?
 
-The 209-book sample has a median of 11 reviews, and 69.9% of titles have fewer than 50 reviews. An estimated 7.5% sell 100+ copies monthly, while 65.9% were published within the last year.
+Estimated sales across the niche reached 2,742 units per day. Among the sampled books, 10.8% sold 100 or more units monthly. The leading title, The Book of Unusual Knowledge: Big Book of Fascinating Facts & Information | Hardcover Gift for Trivia Buffs, Curious Minds, Adults, Dad & Knowledge Seekers, recorded 56,097 estimated monthly units.
 
-### What price should publishers charge for games and trivia books for dads?
+### How competitive is the KDP market for dad jokes books?
 
-The median price is $9.99, with the 25th percentile at $4.99 and the 75th percentile at $12.99. The median book has 128 pages, and the most common trim size is 5.98x9.02.
+The sample had a median of 11 reviews, and 70.2% of books had fewer than 50 reviews. Independently published books accounted for 64.2% of the sample, showing that independent publishers make up a substantial share of the market.
 
-### What is the best sub-niche for publishing games and trivia books for dads?
+### What is the best sub-niche for games and trivia books for dads?
 
-Christmas games & trivia for dads, adults leads the measured sub-niches with a score of 67 across 56 books and a median of 34 reviews. Birthday games & trivia for dads, adults scores 62, while Father's Day games & trivia for dads, adults scores 58.
+Christmas games & trivia for dads, adults had the highest measured sub-niche score at 70, with 46 books and 22 median reviews. Birthday games & trivia for dads, adults scored 61, while Father's Day games & trivia for dads, adults scored 56.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-12 whose AI classification falls in this niche: 207 books. The review, sales and price distributions use the 209 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-26 whose AI classification falls in this niche: 187 books. The review, sales and price distributions use the 188 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -172,6 +166,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v2 · 2026-12-27 · Data refreshed to 2026-12-26
 - v1 · 2026-12-13 · First published
 
 ## Download the data
@@ -185,7 +180,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Games & trivia for dads, adults on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 1, 2026-12-13. https://kdptop.com/research/niches/games-trivia-for-dads-adults-kdp/
+KDPTop Research (2026). Games & trivia for dads, adults on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 2, 2026-12-27. https://kdptop.com/research/niches/games-trivia-for-dads-adults-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.

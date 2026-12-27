@@ -2,47 +2,49 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/christmas-kids-coloring-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 3 (2026-12-12) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 4 (2026-12-27) · [Methodology](../../methodology.md)
 
-**Data window**: Nov 12, 2026 to Dec 11, 2026  
-**Sample**: 556 books in this niche on Amazon.com lists
+**Data window**: Nov 27, 2026 to Dec 26, 2026  
+**Sample**: 442 books in this niche on Amazon.com lists
 
-Christmas kids coloring has 556 books and 309 estimated daily sales, with an Amazon niche score of 79. The data covers search demand, competition, pricing and leading sellers.
+Christmas kids coloring ranks 14th among 2,154 KDP niches, with 442 books, estimated daily sales of 282 and a 93.6% indie share.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **556** | **2** | **11/2217** |
+| **442** | **2** | **14/2154** |
 
 ## Key findings
 
-1. Christmas kids coloring had 556 books across Amazon Best Sellers and New Releases lists from November 12 to December 11, 2026. The niche recorded 309 estimated daily sales and a score of 79.
-2. The search term "christmas coloring book" recorded 133086 searches and 16596 purchases, making it the leading search term in the Christmas coloring market.
-3. Most Christmas kids coloring books have few reviews: 505 of 556 titles have fewer than 10 reviews, and 96.2% have fewer than 50.
-4. Independently published books account for 92.8% of Christmas kids coloring listings. Also, 86.5% of sampled books were published in the last year.
-5. Christmas kids coloring ranks 11th among 2217 niches. December is its peak month, and September to October is the recommended publishing window.
+1. Christmas kids coloring ranked 14th among 2,154 KDP niches as of December 26, 2026. It scored 79 and had 442 books across Best Sellers and New Releases lists.
+2. Amazon recorded 133,086 searches for christmas coloring book and 41,141 searches for christmas coloring book for kids in December 2026.
+3. As of December 26, 2026, the Christmas kids coloring niche had a median of 2 reviews and a 93.6% independently published share. These figures point to a relatively low review barrier for new publishers.
+4. The Christmas kids coloring market had estimated daily sales of 282 units, alongside 40 breakout books and 49 newcomers during the measured period.
+5. Christmas kids coloring books had a median price of $9.99 and a median length of 78 pages. The strongest age-specific sub-niches were ages 3-5 and ages 6-8, with scores of 76 and 75 respectively.
 
 ## How big is the niche
 
-Amazon's Christmas kids coloring niche contained 556 books across Best Sellers and New Releases lists from November 12 to December 11, 2026. The sample includes 547 print books and 9 Kindle eBooks, with estimated daily sales of 309 units across the niche. Its score of 79 places it 11th among 2217 niches. The 41 breakouts and 50 newcomers show that both established titles and recent releases are gaining traction.
+The Christmas kids coloring niche included 442 books across Amazon Best Sellers and New Releases lists from November 27 to December 26, 2026. The dataset covered 100 Best Sellers and 382 New Releases, comprising 435 print books and 7 Kindle eBooks. Estimated daily sales across the niche reached 282 units. Its score of 79 placed it 14th among 2,154 tracked niches, putting it in the upper tier of opportunities identified by the scoring model.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/christmas-kids-coloring-kdp/20261212093638/history-en.webp)
+During the measured period, the market had 40 breakout books and 49 newcomers. KDP feasibility was 98.0%, meaning most books in the sample were suitable for independent print publishing. Demand, low review counts and the flow of new releases contributed to the high score. The seasonal timing component, however, scored 0.3.
+
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/christmas-kids-coloring-kdp/20261227093445/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 556 |
-| of which on Best Sellers | 129 |
-| of which on New Releases | 468 |
-| Categories they rank in | 344 |
-| Est. daily sales of the Best Sellers books | 309 |
-| Published in the last 180 days and on Best Sellers | 50 |
+| Books on lists | 442 |
+| of which on Best Sellers | 100 |
+| of which on New Releases | 382 |
+| Categories they rank in | 287 |
+| Est. daily sales of the Best Sellers books | 282 |
+| Published in the last 180 days and on Best Sellers | 49 |
 | Niche score (0-100) | 79 |
-| Score rank | 11 of 2217 |
+| Score rank | 14 of 2154 |
 
 ## Search demand and timing
 
-The leading Amazon search term, "christmas coloring book", recorded 133086 searches and 16596 purchases, at an average price of 8.99. The term "christmas coloring book for kids" recorded 41141 searches and 5595 purchases. Demand peaks in December. Publishers should aim to release books between September and October, giving new titles time to build rank and reviews ahead of the seasonal rush.
+The main search term, christmas coloring book, received 133,086 Amazon searches and generated 16,596 purchases. The term christmas coloring book for kids received 41,141 searches and 5,595 purchases. December is the niche's peak month. The data points to September through October as the preferred publishing window, giving new titles time to gain ranking and reviews before seasonal demand peaks. Publishers preparing for the next Christmas season should plan around this window rather than wait until December to release their books.
 
-![Search interest by month](https://kdptop.com/research/img/christmas-kids-coloring-kdp/20261212093638/season-en.webp)
+![Search interest by month](https://kdptop.com/research/img/christmas-kids-coloring-kdp/20261227093445/season-en.webp)
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
@@ -59,113 +61,117 @@ The leading Amazon search term, "christmas coloring book", recorded 133086 searc
 
 ## Competition and the review barrier
 
-Most competing books have very few reviews. Of the 556 listings, 505 have fewer than 10 reviews, 30 have 10-50, 11 have 50-100, 8 have 100-500, and 2 have 500+. The sample median is 0 reviews, and 96.2% of books have fewer than 50 reviews. Sales figures tell a more cautious story: 522 books sell fewer than 30 units monthly, while only 1.8% sell 100+ units per month. The monthly sales bands include 8 books at 100-300, 1 at 300-1,000 and 1 at 1,000+.
+The niche had a median of 2 reviews, and 407 books in the broader sample had fewer than 10 reviews. Across the sample, the median review count was 0, and 96.4% of books had fewer than 50 reviews. Estimated monthly sales varied considerably: 8 books sold 100-300 units, 1 sold 300-1,000 units and 2 sold 1,000+ units. These figures are estimated monthly unit sales based on sales rank. Most titles had limited sales, while a small group reached substantially higher volumes. Those results suggest that books with a stronger market position can find buyers within the niche.
 
-![How many reviews the books have](https://kdptop.com/research/img/christmas-kids-coloring-kdp/20261212093638/reviews-en.webp)
+Independently published books made up 93.6% of the niche and 93.2% of the broader sample. Another 88.7% of books in the sample had been published within the last year. Indie publishers account for most of the market, but the steady arrival of new titles adds competition. Low review counts give new publishers room to enter, although a clear audience and product concept remain important in a market with so many recent releases.
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/christmas-kids-coloring-kdp/20261212093638/units-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/christmas-kids-coloring-kdp/20261227093445/reviews-en.webp)
+
+![Estimated monthly sales per book](https://kdptop.com/research/img/christmas-kids-coloring-kdp/20261227093445/units-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median reviews | 0 |
-| Books with under 50 reviews | 96.2% |
-| Median est. monthly sales | 6 |
-| Books selling 100+ a month (est.) | 1.8% |
-| Independently published | 92.7% |
-| Published in the last 12 months | 86.5% |
+| Books with under 50 reviews | 96.4% |
+| Median est. monthly sales | 4 |
+| Books selling 100+ a month (est.) | 2.5% |
+| Independently published | 93.2% |
+| Published in the last 12 months | 88.7% |
 
 ## Price, page count and trim size
 
-The median price is 9.99, with P25 at 9.95 and P75 at 9.99. Most books are priced between $8-$10, a band containing 365 listings. Another 84 are priced at $5-$8. The median book has 82 pages. The most common trim size is 8.5x10.98, used by 382 books, followed by 8.5x8.5 with 106 books. A price around 9.99 fits the current market midpoint. The relatively small number of books priced above $13 points to a limited premium segment.
+The median price was $9.99, and both the 25th and 75th price percentiles were also $9.99. The largest price group was $8-$10, with 295 titles. Another 66 books fell into the $10-$13 band, while 51 were priced in the $5-$8 band. The median book had 78 pages. The most common trim size was 8.5x10.98, used by 308 books, followed by 8.5x8.5, used by 84. These figures provide a practical benchmark for a conventional print coloring book priced around $9.99. The data does not establish an optimal page count.
 
-![Price distribution](https://kdptop.com/research/img/christmas-kids-coloring-kdp/20261212093638/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/christmas-kids-coloring-kdp/20261227093445/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $9.99 |
-| Price range (P25-P75) | $9.95-$9.99 |
-| Median page count | 82 |
-| Common trim size 1 | 8.5x10.98 in (382) |
-| Common trim size 2 | 8.5x8.5 in (106) |
-| Common trim size 3 | 5.98x9.02 in (8) |
+| Price range (P25-P75) | $9.99-$9.99 |
+| Median page count | 78 |
+| Common trim size 1 | 8.5x10.98 in (308) |
+| Common trim size 2 | 8.5x8.5 in (84) |
+| Common trim size 3 | 5.98x9.02 in (6) |
 
 ## Best-selling books in the niche
 
-The leading titles follow two different sales patterns. Cozy Christmas: Coloring Book for Adults and Kids (Cozy Spaces Coloring) leads with 8880 estimated monthly units, 2205 reviews and 96 pages. Bluey: Merry Christmas: A Coloring Book has 570 estimated monthly units and 814 reviews. Recent independent releases also have a place among the leading titles. Merry Christmas Coloring Book for Kids: 50+ Fun & Easy Coloring Pages Featuring Santa Claus, Christmas Tree, Snowman, Reindeer, Gifts, and More! records 240 estimated monthly units with 7 reviews, while Cozy Winter: Bold & Easy Coloring Book (Little Hands Coloring) has 140 estimated monthly units with 2 reviews. Across the leading books, familiar Christmas subjects and straightforward coloring activities appeal to clearly defined audiences.
+The leading titles use familiar Christmas themes and accessible coloring or activity formats. Cozy Christmas: Coloring Book for Adults and Kids (Cozy Spaces Coloring) recorded 3,951 estimated monthly units at $7.98, with 96 pages and 2,314 reviews. Bluey: Merry Christmas: A Coloring Book recorded 1,160 estimated monthly units at $4.56, with 64 pages and 837 reviews. Among indie titles, Merry Christmas Coloring Book for Kids: 50+ Fun & Easy Coloring Pages Featuring Santa Claus, Christmas Tree, Snowman, Reindeer, Gifts, and More! recorded 148 estimated monthly units at $9.99, with 105 pages and 9 reviews. Christmas Color by Number for Kids: Coloring Activity for Ages 4 – 8 (Christmas Activity Books for Kids) recorded 130 estimated monthly units at $14.99, with 131 pages and 47 reviews. The leading products include licensed characters, broad Christmas themes and clearly defined coloring activities. Independent titles also appear among the books with meaningful estimated sales.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [Cozy Christmas: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0DJ27336M) | Coco Wyo | Print books | $5.35 | 2,205 | 8,880 | 96 | 2024-12 |  |
-| [Bluey: Merry Christmas: A Coloring Book](https://www.amazon.com/dp/0593661435) | Penguin Young Readers Licenses | Print books | $4.56 | 814 | 570 | 64 | 2023-10 |  |
-| [Merry Christmas Coloring Book for Kids: 50+ Fun & Easy Coloring Pages Featuring Santa Clau](https://www.amazon.com/dp/B0HLXPB9Y4) | HolidayColor Press | Print books | $9.99 | 7 | 240 | 105 | 2026-10 | Yes |
-| [Advent Calendar Christmas Coloring Book: 25 Bold and Easy Designs Featuring Snowman, Cute ](https://www.amazon.com/dp/B0DH4ZN6KY) | Jeanett Veronica | Print books | $7.99 | 314 | 225 | 56 | 2024-09 | Yes |
-| [I am 4 and I Sparkle : Coloring Book With Unicorns , Mermaids , Fairies & Princesses Full ](https://www.amazon.com/dp/B0GSWFD26T) | AMA GA Press | Print books | $10.99 | 69 | 162 | 118 | 2026-03 | Yes |
-| [First Magic Painting Christmas: A Festive Water Coloring Activity Book for Kids, with Simp](https://www.amazon.com/dp/1805317148) | Matthew Oldham | Print books | $6.80 | 58 | 162 | 32 | 2023-09 |  |
-| [Enchanted Christmas Magic Painting Book: An Interactive Holiday Activity Book for Kids to ](https://www.amazon.com/dp/1805078704) | Fiona Watt | Print books | $9.99 | 374 | 144 | 32 | 2024-09 |  |
-| [Cozy Winter: Bold & Easy Coloring Book (Little Hands Coloring)](https://www.amazon.com/dp/B0HMFZBNJX) | Fox & Frog Editions | Print books | $9.99 | 2 | 140 | 84 | 2026-10 | Yes |
-| [Winter Color By Number Coloring Book: Large Print Winter Christmas Season Coloring For Adu](https://www.amazon.com/dp/B0DGT4L7NQ) | Ivy Rivers | Print books | $9.99 | 218 | 132 | 63 | 2024-09 | Yes |
-| [Christmas Coloring Book for Kids: 50+ Super Cute, Big and Easy Designs with Santas, Snowme](https://www.amazon.com/dp/B0BKMNW9Y8) | MBM Designs | Print books | $6.75 | 360 | 108 | 110 | 2022-10 | Yes |
-| [Fireside Christmas: A Cute & Cozy Coloring Book](https://www.amazon.com/dp/1419794779) | Beatrice Douville | Print books | $6.57 | 32 | 99 | 64 | 2026-08 |  |
-| [Cozy, Coco & Christmas: Bold and Easy Cute Holiday Coloring Book with Cozy Christmas Desig](https://www.amazon.com/dp/B0FZGKKT5P) | Nichole Throndsen | Print books | $9.99 | 28 | 96 | 101 | 2025-11 | Yes |
-| [Brambly Hedge: Festive Coloring Book](https://www.amazon.com/dp/0008699542) | Jill Barklem | Print books | $10.24 | 93 | 93 | 48 | 2024-09 |  |
-| [Cozy Christmas: Bold & Easy Coloring Book (Little Hands Coloring)](https://www.amazon.com/dp/B0HMGF5V9X) | Fox & Frog Editions | Print books | $9.99 | 2 | 89 | 84 | 2026-10 | Yes |
-| [Christmas Animals: Christmas Inspired Bold and Easy Coloring Book for Adults or Kids](https://www.amazon.com/dp/B0HSWM9F6Q) | Sunflo Colors | Print books | $9.99 | 1 | 81 | 88 | 2026-11 | Yes |
+| [Cozy Christmas: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0DJ27336M) | Coco Wyo | Print books | $7.98 | 2,314 | 3,951 | 96 | 2024-12 |  |
+| [Bluey: Merry Christmas: A Coloring Book](https://www.amazon.com/dp/0593661435) | Penguin Young Readers Licenses | Print books | $4.56 | 837 | 1,160 | 64 | 2023-10 |  |
+| [Enchanted Christmas Magic Painting Book: An Interactive Holiday Activity Book for Kids to ](https://www.amazon.com/dp/1805078704) | Fiona Watt | Print books | $9.99 | 377 | 376 | 32 | 2024-09 |  |
+| [Merry Christmas Coloring Book for Kids: 50+ Fun & Easy Coloring Pages Featuring Santa Clau](https://www.amazon.com/dp/B0HLXPB9Y4) | HolidayColor Press | Print books | $9.99 | 9 | 148 | 105 | 2026-10 | Yes |
+| [I am 4 and I Sparkle : Coloring Book With Unicorns , Mermaids , Fairies & Princesses Full ](https://www.amazon.com/dp/B0GSWFD26T) | AMA GA Press | Print books | $10.99 | 75 | 136 | 118 | 2026-03 | Yes |
+| [First Magic Painting Christmas: A Festive Water Coloring Activity Book for Kids, with Simp](https://www.amazon.com/dp/1805317148) | Matthew Oldham | Print books | $7.40 | 59 | 136 | 32 | 2023-09 |  |
+| [Christmas Color by Number for Kids: Coloring Activity for Ages 4 – 8 (Christmas Activity B](https://www.amazon.com/dp/B08NS4FYXG) | Zoey Bird | Print books | $14.99 | 47 | 130 | 131 | 2020-11 | Yes |
+| [Christmas Coloring Book for Kids: 50+ Super Cute, Big and Easy Designs with Santas, Snowme](https://www.amazon.com/dp/B0BKMNW9Y8) | MBM Designs | Print books | $6.75 | 361 | 110 | 110 | 2022-10 | Yes |
+| [Cozy, Coco & Christmas: Bold and Easy Cute Holiday Coloring Book with Cozy Christmas Desig](https://www.amazon.com/dp/B0FZGKKT5P) | Nichole Throndsen | Print books | $9.99 | 33 | 104 | 101 | 2025-11 | Yes |
+| [Brambly Hedge: Festive Coloring Book](https://www.amazon.com/dp/0008699542) | Jill Barklem | Print books | $10.24 | 95 | 101 | 48 | 2024-09 |  |
+| [Winter Color By Number Coloring Book: Large Print Winter Christmas Season Coloring For Adu](https://www.amazon.com/dp/B0DGT4L7NQ) | Ivy Rivers | Print books | $9.99 | 227 | 101 | 63 | 2024-09 | Yes |
+| [Cozy Winter: Bold & Easy Coloring Book (Little Hands Coloring)](https://www.amazon.com/dp/B0HMFZBNJX) | Fox & Frog Editions | Print books | $9.99 | 4 | 97 | 84 | 2026-10 | Yes |
+| [A Hogwarts Christmas: An Official Harry Potter Coloring Book](https://www.amazon.com/dp/B0DWWLRXTH) | Dizzy Devil Designs | Print books | $8.40 | 46 | 89 | 96 | 2025-10 |  |
+| [Super Simple Merry Christmas! A Cozy Coloring Book with Stickers! (Super Simple Kids Color](https://www.amazon.com/dp/0486856704) | Super Simple & Dover Publications | Print books | $5.99 | 6 | 87 | 32 | 2026-10 |  |
+| [Christmas Animals: Christmas Inspired Bold and Easy Coloring Book for Adults or Kids](https://www.amazon.com/dp/B0HSWM9F6Q) | Sunflo Colors | Print books | $9.99 | 3 | 73 | 88 | 2026-11 | Yes |
 
 ## Sub-niches
 
-Among the age-specific segments, Christmas kids coloring, ages 3-5 and Christmas kids coloring, ages 6-8 have the strongest combination of niche score and review barrier. The ages 3-5 segment contains 183 books, has 2 median reviews and scores 76. The ages 6-8 segment contains 237 books, also has 2 median reviews and scores 76. Christmas kids coloring, ages 9-12 scores 72 across 54 books, with 5 median reviews. Christmas kids coloring for stress relief scores 70 across 44 books, with 3 median reviews. Each segment offers a more focused audience while maintaining a relatively low review barrier.
+Christmas kids coloring, ages 3-5 had the highest sub-niche score at 76, with 154 books, a median of 2 reviews and a median price of $9.99. Christmas kids coloring, ages 6-8 scored 75 across 185 books, also with a median of 2 reviews and a $9.99 median price. Christmas kids coloring, ages 9-12 scored 70 across 44 books, with a median of 6 reviews. Christmas kids coloring, adults scored 69 across 32 books, with a median of 2 reviews. The ages 3-5 and 6-8 segments have the strongest scores and low review barriers, making them the most promising narrower opportunities in the dataset. Christmas kids coloring Christian also has a median of just 1 review, although its score is 61.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Christmas kids coloring, ages 3-5 | 183 | 2 | $9.99 | 68 | 76 |
-| Christmas kids coloring, ages 6-8 | 237 | 2 | $9.99 | 46 | 76 |
-| Christmas kids coloring, ages 9-12 | 54 | 5 | $9.99 | 177 | 72 |
-| Christmas kids coloring for stress relief | 44 | 3 | $9.99 | 172 | 70 |
-| Christmas kids coloring, adults | 41 | 1 | $9.99 | 2 | 69 |
-| Christmas kids coloring, ages 0-2 | 26 | 4 | $9.99 | 6 | 69 |
-| Christmas kids coloring for girls | 68 | 5 | $9.99 | 20 | 64 |
-| Christmas kids coloring Christian | 91 | 1 | $9.99 | 9 | 64 |
-| Christmas kids coloring for boys | 57 | 3 | $9.99 | 5 | 62 |
-| Christmas kids coloring for parents | 50 | 1 | $9.99 | 5 | 61 |
+| Christmas kids coloring, ages 3-5 | 154 | 2 | $9.99 | 58 | 76 |
+| Christmas kids coloring, ages 6-8 | 185 | 2 | $9.99 | 34 | 75 |
+| Christmas kids coloring, ages 9-12 | 44 | 6 | $9.99 | 176 | 70 |
+| Christmas kids coloring, adults | 32 | 2 | $9.99 | 2 | 69 |
+| Christmas kids coloring for stress relief | 33 | 4 | $9.99 | 173 | 68 |
+| Christmas kids coloring, ages 0-2 | 15 | 6 | $9.99 | 4 | 66 |
+| Christmas kids coloring for girls | 52 | 3 | $9.99 | 13 | 64 |
+| Christmas kids coloring Christian | 67 | 1 | $9.99 | 3 | 61 |
+| Christmas kids coloring, ages 13-17 | 12 | 11 | $9.99 | 9 | 60 |
+| Christmas kids coloring for parents | 35 | 1 | $9.99 | 3 | 60 |
 
 ## Where these books rank
 
-The books appear in several Amazon categories. Painting contains 19 books and has an opportunity score of 37. Religious & Inspirational contains 12 books and scores 32, while Around the World contains 14 books and scores 31. Non-religious contains 12 books and scores 22. Coloring Books and Colors each have opportunity scores of 21, with 14 and 12 books respectively. Painting has the highest opportunity score among the listed categories, though its sample is relatively small.
+The books appeared across 287 categories. Several smaller category groups recorded different opportunity scores. Picture had 10 books and an opportunity score of 36, the highest among the listed categories. Around the World had 12 books and scored 31. Kwanzaa contained 13 books and scored 26, while Painting had 12 books and also scored 26. Seasons had 10 books and scored 22, and Coloring Books had 11 books and scored 21. Picture and Around the World lead this selection by opportunity score. Their relatively small book counts make it worth checking category relevance before choosing either for placement.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Painting](https://kdptop.com/kdp/categories/painting-2879/) | Print books | 19 | 37 |
-| [Coloring Books](https://kdptop.com/kdp/categories/coloring-books-3374/) | Print books | 14 | 21 |
-| [Around the World](https://kdptop.com/kdp/categories/around-the-world-3070/) | Print books | 14 | 31 |
-| [Colors](https://kdptop.com/kdp/categories/colors-2758/) | Print books | 12 | 21 |
-| [Non-religious](https://kdptop.com/kdp/categories/non-religious-3088/) | Print books | 12 | 22 |
-| [Religious & Inspirational](https://kdptop.com/kdp/categories/religious-inspirational-14279732011/) | Print books | 12 | 32 |
+| [Kwanzaa](https://kdptop.com/kdp/categories/kwanzaa-3087/) | Print books | 13 | 26 |
+| [Painting](https://kdptop.com/kdp/categories/painting-2879/) | Print books | 12 | 26 |
+| [Around the World](https://kdptop.com/kdp/categories/around-the-world-3070/) | Print books | 12 | 31 |
+| [Coloring Books](https://kdptop.com/kdp/categories/coloring-books-3374/) | Print books | 11 | 21 |
+| [Picture](https://kdptop.com/kdp/categories/picture-3110/) | Print books | 10 | 36 |
+| [Seasons](https://kdptop.com/kdp/categories/seasons-3564976011/) | Print books | 10 | 22 |
 
 ## Should you publish in this niche?
 
-Sales are concentrated among a small share of the market. The niche generates 309 estimated daily sales, but 522 of 556 books sell fewer than 30 units monthly, and only 1.8% reach 100+ monthly units. Seasonality also affects the publishing schedule. Demand peaks in December, making September to October the recommended release window. Publishers should weigh production costs against the short peak-demand period and avoid assuming that low review counts will translate into sales.
+Christmas kids coloring offers a strong seasonal opportunity for independent publishers producing print-ready books for specific children's age groups. The niche scored 79 and ranked 14th among 2,154 niches, with estimated daily sales of 282 and an indie share of 93.6%. The strongest entry points are ages 3-5 and ages 6-8, which scored 76 and 75 respectively and each had a median review count of 2. The $9.99 median price and 78-page median book length also provide useful benchmarks when planning a new title.
+
+Competition from recent releases and the seasonal sales cycle are the main considerations. With 88.7% of the broader sample published within the last year, new titles enter the market regularly. December is the peak month, and the data identifies September through October as the preferred publishing window. Publishers should give their books a clear audience through a defined age group, a recognizable activity format or a focused Christmas theme. Sales estimates also show that most sampled books sell fewer than 30 units monthly. The niche's overall demand therefore should not be treated as a likely sales outcome for every new title.
 
 ## Common questions
 
-### How many Christmas kids coloring books are on Amazon?
+### How many Christmas kids coloring books are on Amazon KDP?
 
-There are 556 books across Amazon Best Sellers and New Releases lists for November 12 to December 11, 2026. The sample includes 547 print books and 9 Kindle eBooks.
+The niche contained 442 books across Amazon Best Sellers and New Releases from November 27 to December 26, 2026. The dataset included 435 print books and 7 Kindle eBooks, with 382 books appearing on New Releases lists.
 
-### Is Christmas kids coloring a profitable KDP niche?
+### How much can a Christmas kids coloring book sell on Amazon?
 
-The niche records 309 estimated daily sales and has a score of 79, ranking 11th among 2217 niches. Sales are concentrated among a small group of titles: 522 books sell fewer than 30 units monthly, while only 1.8% sell 100+ units monthly.
+Tracked books in the niche had estimated daily sales of 282 units combined. In the broader sample, 8 books fell into the estimated 100-300 monthly unit band, 1 into the 300-1,000 band and 2 into the 1,000+ band. Sales varied considerably between individual titles.
 
-### When should I publish a Christmas coloring book on KDP?
+### What is the best time to publish a Christmas coloring book?
 
-December is the peak month for Christmas kids coloring. September to October is the recommended publishing window, giving a new title time to build rank and reviews before seasonal demand reaches its peak.
+December is the peak month for Christmas kids coloring searches and sales. The indicated publishing window is September through October, giving publishers time to build ranking and reviews ahead of the seasonal peak.
 
-### How many reviews do competing Christmas kids coloring books have?
+### How much should I charge for a Christmas coloring book for kids?
 
-The sample median is 0 reviews, and 505 of 556 books have fewer than 10 reviews. Overall, 96.2% have fewer than 50 reviews, giving new independent publishers a relatively low review barrier to enter the niche.
+The median price was $9.99, with both the 25th and 75th price percentiles also at $9.99. The median page count was 78, and 8.5x10.98 was the most common trim size, appearing on 308 books.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-11 whose AI classification falls in this niche: 556 books. The review, sales and price distributions use the 556 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-26 whose AI classification falls in this niche: 442 books. The review, sales and price distributions use the 443 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -175,6 +181,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v4 · 2026-12-27 · Data refreshed to 2026-12-26
 - v3 · 2026-12-12 · Data refreshed to 2026-12-11
 - v2 · 2026-11-09 · Data refreshed to 2026-11-08
 - v1 · 2026-11-09 · First published
@@ -190,7 +197,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Christmas kids coloring on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 3, 2026-12-12. https://kdptop.com/research/niches/christmas-kids-coloring-kdp/
+KDPTop Research (2026). Christmas kids coloring on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 4, 2026-12-27. https://kdptop.com/research/niches/christmas-kids-coloring-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.

@@ -1,8 +1,7 @@
 product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
-coloring_adult,winter,stress_relief,,386,158,5,9.99,320,79
-coloring_adult,winter,,adult,329,130,5,9.99,268,78
-coloring_adult,winter,women,,105,39,3,9.99,54,72
-coloring_adult,winter,,13-17,93,38,7,9.99,55,72
-coloring_adult,winter,seniors,,58,32,9,9.99,71,70
-coloring_adult,winter,girls,,28,16,2,9.99,10,64
-coloring_adult,winter,men,,11,4,7,9.99,0,56
+coloring_adult,winter,stress_relief,,312,120,5,9.99,276,79
+coloring_adult,winter,,adult,264,101,6,9.99,229,78
+coloring_adult,winter,,13-17,72,27,3,9.99,50,73
+coloring_adult,winter,women,,81,21,3,9.99,37,69
+coloring_adult,winter,seniors,,48,25,11,9.99,68,69
+coloring_adult,winter,girls,,26,7,3,9.99,7,64
