@@ -1,183 +1,192 @@
-# "Dot To Dot Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (November 2026)
+# "Dot To Dot Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (December 2026)
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/keywords/dot-to-dot-books-for-adults/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-11-27) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-27) · [Methodology](../../methodology.md)
 
-**Data window**: Oct 28, 2026 to Nov 26, 2026  
+**Data window**: Nov 27, 2026 to Dec 26, 2026  
 **Sample**: the 200 best-selling books on Amazon.com with the words "dot to dot books for adults" in the title
 
-Dot to dot books for adults generated 12,089 Amazon searches in October 2026. The median price was $9.99, and independently published books accounted for 90% of the market.
+Dot to dot books for adults generated 15,978 Amazon searches in November 2026, with 2,548 purchases and a median selling price of $9.99.
 
 | Monthly searches | Median reviews | Median price |
 |---|---|---|
-| **12,089** | **3** | **$9.99** |
+| **15,978** | **2** | **$9.99** |
 
 ## Key findings
 
-1. Amazon.com recorded 12,089 searches for dot to dot books for adults in October 2026, followed by 1,423 purchases. Search volume fell 5.68% from the previous month.
-2. Across the 200 selling books in the dot to dot books for adults market, the median review count was 3. A total of 79.5% had fewer than 50 reviews, suggesting that new listings can enter the market without first building a large review base.
-3. Independently published books made up 90.0% of the 200 selling books for dot to dot books for adults. An estimated 58.4% had been published within the last year.
-4. Selling dot to dot books for adults had a median price of $9.99, with the middle half priced between $9.99 and $11.99. The median page count was 105.
-5. Relaxation is a common selling point in dot to dot books for adults. A total of 45.0% of titles explicitly use relaxing wording, while 25.0% specify a number of designs or puzzles.
+1. Amazon.com recorded 15,978 searches for dot to dot books for adults in November 2026, followed by 2,548 purchases. Search demand increased 32.17% month over month, with seasonal peaks in March and May.
+2. Across the 200 selling books in the dot to dot books for adults market, the median review count was 2, and 79.5% had fewer than 50 reviews. As of December 26, 2026, much of the observed competition had relatively few reviews.
+3. Independently published books made up 91.5% of the 200 selling books for dot to dot books for adults as of December 26, 2026. An estimated 60.7% were published within the last year, while only 1.5% sold 100 or more copies per month.
+4. The median selling price for dot to dot books for adults was $9.99 as of December 26, 2026. The middle half of books were priced between $9.99 and $11.99, and the median page count was 106.
+5. Relaxation is a common selling point in titles: 44.5% of the dot to dot books for adults titles use this wording, while 22.5% state a quantity. The related search term extreme dot to dot books for adults recorded 936 searches and 482 competing products in November 2026.
 
 ## How many people search for "dot to dot books for adults" on Amazon?
 
-Amazon.com recorded an estimated 12,089 searches for dot to dot books for adults in October 2026, followed by 1,423 purchases. This represents an 11.8% purchase rate. Search volume fell 5.68% month over month. The market contained 4,098 products, including 3,841 titles observed during the data period.
+Amazon.com recorded an estimated 15,978 searches for dot to dot books for adults in November 2026, followed by 2,548 purchases, giving the term a 16.0% purchase rate. Search demand increased 32.17% month over month, with seasonal peaks in Mar and May. The 2,567 competing products point to an established market with measurable buyer activity.
+
+![Search interest by month](https://kdptop.com/research/img/dot-to-dot-books-for-adults/20261227203301/season-en.webp)
 
 | Metric | Value |
 |---|---|
-| Monthly searches (estimate) | 12,089 |
-| Month of the data | 2026-10 |
-| Monthly purchases (estimate) | 1,423 |
-| Searches that end in a purchase | 11.8% |
-| Change from the month before | -5.7% |
-| Competing products in search | 4,098 |
-| Books seen in 30 days with these words in the title | 3,841 |
+| Monthly searches (estimate) | 15,978 |
+| Month of the data | 2026-11 |
+| Monthly purchases (estimate) | 2,548 |
+| Searches that end in a purchase | 16.0% |
+| Change from the month before | +32.2% |
+| Competing products in search | 2,567 |
+| Books seen in 30 days with these words in the title | 1,426 |
+| Peak months | Mar, May |
 
 ## How hard is it to compete for "dot to dot books for adults"?
 
-The 200 selling books had a median of 3 reviews, while 79.5% had fewer than 50. On the first organic search page, each format showed 10 books. Print books had a median of 230 reviews and a 60.0% indie share. Kindle eBooks had a median of 4 reviews and a 50.0% indie share. Across the wider selling-book sample, 90.0% were independently published, and 58.4% had been published within the last year. Only 1.5% had estimated monthly sales of 100 or more copies. Independent publishers dominate the listings, but most titles have relatively modest estimated sales.
+The 200 selling books had a median of 2 reviews, and 79.5% had fewer than 50 reviews. By comparison, the first Print books search page had a median of 426 reviews across its top 10 organic books, while the Kindle eBooks page had a median of 25. Review counts across the broader selling-book sample are therefore considerably lower than those of leading print results.
 
-![How many reviews the books have](https://kdptop.com/research/img/dot-to-dot-books-for-adults/20261127180943/reviews-en.webp)
+Independently published books account for 91.5% of the selling books, and 60.7% were published in the last year. An estimated 1.5% sell 100 or more copies monthly. Print books make up 197 of the 200 selling books, compared with just 3 Kindle eBooks. On the first search page, independently published books account for 40.0% of the leading print books and 55.6% of the leading Kindle eBooks.
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/dot-to-dot-books-for-adults/20261127180943/units-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/dot-to-dot-books-for-adults/20261227203301/reviews-en.webp)
+
+![Estimated monthly sales per book](https://kdptop.com/research/img/dot-to-dot-books-for-adults/20261227203301/units-en.webp)
 
 | First search page | Print books | Kindle eBooks |
 |---|---|---|
 | Top organic books | 10 | 10 |
-| Median reviews | 230 | 4 |
-| Independently published | 60.0% | 50.0% |
-| Published in the last 90 days | 10.0% | 10.0% |
-| Est. monthly revenue of those books | - | $300 |
+| Median reviews | 426 | 25 |
+| Independently published | 40.0% | 55.6% |
+| Published in the last 90 days | 10.0% | 40.0% |
+| Est. monthly revenue of those books | $31,825 | $736 |
 | Sponsored cards (one reading) | 27.3% | 0.0% |
-| Read on | 2026-11-27 | 2026-11-26 |
+| Read on | 2026-12-26 | 2026-12-26 |
 
 | Metric | Value |
 |---|---|
-| Median reviews | 3 |
+| Median reviews | 2 |
 | Books with under 50 reviews | 79.5% |
-| Median est. monthly sales | 6 |
+| Median est. monthly sales | 5 |
 | Books selling 100+ a month (est.) | 1.5% |
-| Independently published | 90.0% |
-| Published in the last 12 months | 58.4% |
+| Independently published | 91.5% |
+| Published in the last 12 months | 60.7% |
 
 ## What do "dot to dot books for adults" books cost, and how long are they?
 
-The median selling price was $9.99, and the middle half of books fell between $9.99 and $11.99. The median page count was 105, based on 197 books with page data. Most listed prices were between $8 and $13. Of the books in the sample, 100 were priced from $8 to $10, and 70 were priced from $10 to $13.
+The median selling price is $9.99, and the middle half of books are priced between $9.99 and $11.99. Based on the 195 books with page data, the median book has 106 pages. Most observed prices fall between $8 and $13.
 
-![Price distribution](https://kdptop.com/research/img/dot-to-dot-books-for-adults/20261127180943/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/dot-to-dot-books-for-adults/20261227203301/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $9.99 |
 | Price range (P25-P75) | $9.99-$11.99 |
-| Median page count | 105 |
+| Median page count | 106 |
 | Print books | 197 |
 | Kindle eBooks | 3 |
 
 ## Which "dot to dot books for adults" books sell best?
 
-The strongest examples pair numbered coloring or dot-based activities with relaxation themes. 100 Color by Number Mysteries: A Coloring Book for Adults Relaxation and Wonder – Squares, Diamonds, Dots (Pixelcolorist Quest) had 990 estimated monthly sales, 2,084 reviews and 209 pages at $11.43. 100 Color by Number Dots Mysteries: A Dot Coloring Book For Adults Relaxation and Wonder – Color Dots by Number and Letter (Pixelcolorist Quest) recorded 840 estimated monthly sales and 488 reviews at $12.36. More traditional connect-the-dots books also have a place in the market. Ultimate Dot to Dot: A Connect the Dots Activity Book for Kids and Adults (With 30 Pictures and Over 30,000 Dots to Connect! Great Stocking Stuffer!) recorded 96 estimated monthly sales and 2,207 reviews.
+The leading books indicate demand for both traditional connect-the-dots puzzles and number-based coloring formats. 100 Color by Number Mysteries: A Coloring Book for Adults Relaxation and Wonder – Squares, Diamonds, Dots (Pixelcolorist Quest) leads with estimated monthly sales of 1,966 and 2,227 reviews. 100 Color by Number Dots Mysteries: A Dot Coloring Book For Adults Relaxation and Wonder – Color Dots by Number and Letter (Pixelcolorist Quest) also records estimated monthly sales of 1,966, with 601 reviews. Traditional formats remain in the market through DOT-TO-DOT For Children & Adults Fun and Challenging Join the Dots: The mindful way to relax and unwind, with estimated monthly sales of 69, and Ultimate Dot to Dot 1000 Dots: Connect The Dots For Kids And Adults | Hard Puzzle | Extreme Game For Children | Brain Activity Book | Logic Trace ... Activities | Animals | Scenes | Objects, with estimated monthly sales of 60. The top 10 also feature newer cozy and monochrome variations.
 
 | Title | Author | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|
-| [100 Color by Number Mysteries: A Coloring Book for Adults Relaxation and Wonder – Squares,](https://www.amazon.com/dp/B0DVQ5ZH66) | Pixelcolorist Books | $11.43 | 2,084 | 990 | 209 | 2025-01 | Yes |
-| [100 Color by Number Dots Mysteries: A Dot Coloring Book For Adults Relaxation and Wonder –](https://www.amazon.com/dp/B0GSJMBZF9) | Pixelcolorist Books | $12.36 | 488 | 840 | 209 | 2026-03 |  |
-| [100 Color by Number Mysteries: White-Background Edition – A Coloring Book for Adults Relax](https://www.amazon.com/dp/B0F87HV3YY) | Pixelcolorist Books | $11.24 | 621 | 141 | 209 | 2025-05 |  |
-| [Ultimate Dot to Dot: A Connect the Dots Activity Book for Kids and Adults (With 30 Picture](https://www.amazon.com/dp/1438008554) | Gareth Moore | $12.08 | 2,207 | 96 | 64 | 2016-02 |  |
-| [DOT-TO-DOT For Children & Adults Fun and Challenging Join the Dots: The mindful way to rel](https://www.amazon.com/dp/B087R9LSXB) | Puzzling Books | $9.99 | 1,488 | 69 | 52 | 2020-04 | Yes |
-| [101 Color by Number Cozy Mysteries: A Cute Coloring Book for Adults Relaxation and Mosaics](https://www.amazon.com/dp/1969103086) | Jennifer L. Trace | $12.97 | 95 | 60 | 205 | 2026-07 |  |
-| [Ultimate Dot to Dot 1000 Dots: Connect The Dots For Kids And Adults \| Hard Puzzle \| Extrem](https://www.amazon.com/dp/B09YYYYTJN) | Extreme Madness Books | $11.93 | 376 | 54 | 184 | 2022-04 | Yes |
-| [DOT-TO-DOT For Adults Fun and Challenging Join the Dots: The mindful way to relax and unwi](https://www.amazon.com/dp/1718636083) | Puzzling Books | $9.99 | 1,421 | 48 | 49 | 2018-05 | Yes |
-| [Mystery Color by Number Dots: Autumn & Harvest: 50 Hidden Autumn Pictures to Reveal Dot by](https://www.amazon.com/dp/B0HHDTBSWW) | MindMaze Publishing | $11.99 | 3 | 48 | 112 | 2026-08 | Yes |
-| [Cozy & Mindful Winter Monochrome Coloring Book: 50 Dot-Guided One-Color Scenes of Cozy Hom](https://www.amazon.com/dp/B0HQX2Q5C9) | Frostellune Studio | $5.95 | 1 | 39 | 104 | 2026-11 | Yes |
-| [Color by Number Christmas Mysteries: 100 Dots & Shapes Designs for Adults: Hidden Holiday ](https://www.amazon.com/dp/B0HN29NKNB) | KOKOMA Press | $9.99 | 2 | 36 | 208 | 2026-10 | Yes |
-| [Mystery Dots - Dot by Letter Coloring Book for Adults: 150 Hidden Pictures to Color and Re](https://www.amazon.com/dp/B0HKD2NRW7) | Chromatic Labs | $12.99 | 42 | 36 | 170 | 2026-09 | Yes |
-| [100,000 Dot-to-Dot for Adults No. 1: Extreme Connect-the-Dots Puzzles](https://www.amazon.com/dp/2822606358) | Lenivitz Production | $9.99 | 26 | 33 | 132 | 2026-04 |  |
-| [Extreme Dot To Dot Books for Adults : The Ultimate Coloring Book With +20,000 Dots of Anim](https://www.amazon.com/dp/B0CRHP1CBF) | S.B Lane Austin | $9.99 | 147 | 31 | 102 | 2024-01 | Yes |
-| [100 Color by Number Mystery Mosaics: Seasons Coloring Book for Adults Featuring Spring, Su](https://www.amazon.com/dp/B0HH9CBZWX) | Sachin Sachdeva | $12.99 | 16 | 30 | 214 | 2026-08 | Yes |
+| [100 Color by Number Mysteries: A Coloring Book for Adults Relaxation and Wonder – Squares,](https://www.amazon.com/dp/B0DVQ5ZH66) | Pixelcolorist Books | $11.56 | 2,227 | 1,966 | 209 | 2025-01 | Yes |
+| [100 Color by Number Dots Mysteries: A Dot Coloring Book For Adults Relaxation and Wonder –](https://www.amazon.com/dp/B0GSJMBZF9) | Pixelcolorist Books | $12.20 | 601 | 1,966 | 209 | 2026-03 |  |
+| [100 Color by Number Mysteries: White-Background Edition – A Coloring Book for Adults Relax](https://www.amazon.com/dp/B0F87HV3YY) | Pixelcolorist Books | $11.83 | 648 | 198 | 209 | 2025-05 |  |
+| [101 Color by Number Cozy Mysteries: A Cute Coloring Book for Adults Relaxation and Mosaics](https://www.amazon.com/dp/1969103086) | Jennifer L. Trace | $12.97 | 98 | 74 | 205 | 2026-07 |  |
+| [DOT-TO-DOT For Children & Adults Fun and Challenging Join the Dots: The mindful way to rel](https://www.amazon.com/dp/B087R9LSXB) | Puzzling Books | $9.99 | 1,495 | 69 | 52 | 2020-04 | Yes |
+| [Cozy Mystery Dot Coloring Book for Adults: 100 Hidden Pictures to Color by Number and Dot ](https://www.amazon.com/dp/B0HR7ZN969) | BRAINY COLOR BOOKS | $13.99 | 24 | 68 | 209 | 2026-11 | Yes |
+| [Ultimate Dot to Dot 1000 Dots: Connect The Dots For Kids And Adults \| Hard Puzzle \| Extrem](https://www.amazon.com/dp/B09YYYYTJN) | Extreme Madness Books | $12.99 | 385 | 60 | 184 | 2022-04 | Yes |
+| [Cozy & Mindful Winter Monochrome Coloring Book: 50 Dot-Guided One-Color Scenes of Cozy Hom](https://www.amazon.com/dp/B0HQX2Q5C9) | Frostellune Studio | $9.99 | 4 | 52 | 104 | 2026-11 | Yes |
+| [DOT-TO-DOT For Adults Fun and Challenging Join the Dots: The mindful way to relax and unwi](https://www.amazon.com/dp/1718636083) | Puzzling Books | $9.99 | 1,423 | 51 | 49 | 2018-05 | Yes |
+| [Spiroglyphics One Color Mystery Creatures: Spiral Coloring Book for Adults, Hidden Picture](https://www.amazon.com/dp/B0CM1H5Z38) | Maximus Prime | $9.99 | 107 | 49 | 81 | 2023-10 | Yes |
+| [Mindful Dot to Dot Book for Adults: Large-Print Connecting Puzzles to Enhance Concentratio](https://www.amazon.com/dp/B0HSK1HLVQ) | Serene Coloring | $6.69 | 6 | 45 | 97 | 2026-11 | Yes |
+| [MindWare Extreme Dot to Dot World of Dots Savannah – Connect-the-Dots Coloring Book for Ki](https://www.amazon.com/dp/B07Y8RMWJS) | - | $9.95 | 104 | 44 | - | - |  |
+| [Extreme Dot To Dot Books for Adults : The Ultimate Coloring Book With +20,000 Dots of Anim](https://www.amazon.com/dp/B0CRHP1CBF) | S.B Lane Austin | $11.99 | 153 | 41 | 102 | 2024-01 | Yes |
+| [Adult Activity Book: An Adult Activity Book Featuring Coloring, Sudoku, Word Search And Do](https://www.amazon.com/dp/1523262257) | Adult Activity Book | $10.95 | 2,959 | 36 | 188 | 2016-01 | Yes |
+| [Spiroglyphics Mystery Pictures Dots Lines Spirals Beautiful Flowers: Bloom Coloring Book f](https://www.amazon.com/dp/B0D98MNQ28) | Lily Ann | $9.99 | 23 | 34 | 84 | 2024-07 | Yes |
 
 ## How do the best sellers word their titles?
 
-Relaxation is the most common title promise, appearing in 45.0% of titles. The median title length is 6 words, and 98.5% include a subtitle, with a median length of 17 words. A stated quantity appears in 25.0% of titles. Among books that specify designs, the median stated count is 50 across 29 books. Books that specify puzzles also have a median stated count of 50 across 13 books. Other claims include large print in 15.5% of titles, challenging in 15.0%, and easy or for beginners in 13.0%. These figures reflect title wording and do not verify the contents of the books.
+Relaxation is the most common promise in titles, appearing in 44.5% of the 200 books. The median title contains 6 words, and 98.5% include subtitles, with a median length of 18 words. A stated quantity appears in 22.5% of titles. Among titles specifying designs, the median quantity is 100; among those specifying puzzles, it is 76. Large print appears in 15.5% of titles, challenging in 14.0%, easy or for beginners in 13.0%, and answers included in 6.0%. These figures reflect title wording and do not verify the actual contents of the books.
 
 | What the titles say | Share or value |
 |---|---|
 | Median title length (words) | 6 |
 | Books with a subtitle | 98.5% |
-| Median subtitle length (words) | 17 |
-| Books that state a count in the title | 25.0% |
-| Median number of designs stated | 50 (29 books) |
-| Median number of puzzles stated | 50 (13 books) |
-| Title says: relaxing | 45.0% |
+| Median subtitle length (words) | 18 |
+| Books that state a count in the title | 22.5% |
+| Median number of designs stated | 100 (28 books) |
+| Median number of puzzles stated | 76 (12 books) |
+| Title says: relaxing | 44.5% |
 | Title says: large print | 15.5% |
-| Title says: challenging | 15.0% |
+| Title says: challenging | 14.0% |
 | Title says: easy / for beginners | 13.0% |
-| Title says: complete / all-in-one | 5.5% |
-| Title says: answers included | 5.5% |
+| Title says: answers included | 6.0% |
+| Title says: complete / all-in-one | 5.0% |
 
-| A language model's reading of 182 of the listings | Share |
+| A language model's reading of 200 of the listings | Share |
 |---|---|
-| Title built as: subject + format | 59.9% |
-| Title built as: leads with a number | 31.9% |
-| Listing promises: relaxing | 84.1% |
-| Listing promises: easy / for beginners | 39.6% |
-| Listing promises: challenging | 27.5% |
-| Listing promises: large print | 19.2% |
-| Listing promises: screen-free | 15.9% |
-| Listing promises: single-sided pages | 14.3% |
-| Used for: gift | 41.8% |
-| Used for: daily practice | 12.6% |
-| Likely buyer (a guess): the reader | 90.7% |
-| Likely buyer (a guess): a gift giver | 6.0% |
+| Title built as: subject + format | 68.0% |
+| Title built as: leads with a number | 27.0% |
+| Listing promises: relaxing | 84.5% |
+| Listing promises: easy / for beginners | 43.5% |
+| Listing promises: challenging | 22.0% |
+| Listing promises: large print | 19.5% |
+| Listing promises: screen-free | 16.5% |
+| Listing promises: single-sided pages | 14.0% |
+| Used for: gift | 44.5% |
+| Used for: daily practice | 16.0% |
+| Used for: self-improvement | 9.5% |
+| Likely buyer (a guess): the reader | 87.5% |
+| Likely buyer (a guess): a gift giver | 7.0% |
 
 | Who the books are for | Share |
 |---|---|
-| adults | 69.2% |
-| ages 13-17 | 24.7% |
-| ages 6-8 | 3.3% |
-| ages 9-12 | 2.2% |
-| for stress relief | 90.1% |
-| for seniors | 17.0% |
-| for women | 3.3% |
-| for dog lovers | 2.2% |
+| adults | 75.0% |
+| ages 13-17 | 17.0% |
+| ages 6-8 | 3.5% |
+| ages 9-12 | 3.5% |
+| for stress relief | 86.5% |
+| for seniors | 18.0% |
+| for dog lovers | 2.0% |
+| Christian | 2.0% |
 
 ## Which related search terms and categories should you use?
 
-The related term dot to dot books for adults large print recorded 626 searches and 4 purchases. It had 1,025 competing products and an average price of $9.99. The search volume suggests some demand, but the purchase count is low and competition remains substantial. No category ranking data was supplied, so these results do not support recommendations for specific categories.
+The related term extreme dot to dot books for adults recorded 936 searches, 6 purchases, and 482 competing products, with an average price of $9.99. dot to dot books for adults large print recorded 903 searches, 3 purchases, and 503 competing products, also with an average price of $9.99. Both terms face fewer competing products than the main search term, which has 2,567, but their recorded purchase counts remain low. No category ranking data was supplied, so the available figures do not identify specific Amazon categories.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
-| dot to dot books for adults large print | 626 | 4 | 1,025 | $9.99 |
+| extreme dot to dot books for adults | 936 | 6 | 482 | $9.99 |
+| dot to dot books for adults large print | 903 | 3 | 503 | $9.99 |
 
 ## Should you publish a "dot to dot books for adults" book?
 
-The data supports a cautious entry into dot to dot books for adults, especially for independent publishers with a distinct activity format. In October 2026, the market recorded 12,089 searches and 1,423 purchases. Independently published books accounted for 90.0% of selling titles, and the median review count was 3. These figures suggest that new indie listings can compete for visibility, although the median estimated monthly sales figure was only 6 units.
+The data supports a cautious entry into dot to dot books for adults, particularly in print. Independently published titles account for 91.5% of the selling-book list, and the median review count is just 2. The 15,978 monthly searches and 2,548 purchases recorded in November 2026 confirm established demand. However, an estimated 1.5% of books sell 100 or more copies monthly, suggesting that high sales are concentrated among a small share of titles.
+
+This niche is suitable for publishers who can develop a distinct puzzle or coloring format for adults and make its intended experience clear. The leading books cover both traditional dot-to-dot puzzles and color-by-number variations, so publishers need to make a deliberate format choice. The main risks are the 2,567 competing products, the high review counts of leading print titles, and the low purchase counts for both related search terms. The available data does not show which categories offer the strongest ranking opportunities.
 
 ## Common questions
 
 ### How many people search for dot to dot books for adults on Amazon?
 
-Amazon.com recorded an estimated 12,089 searches for dot to dot books for adults in October 2026. These searches were followed by 1,423 purchases, giving the market an 11.8% purchase rate.
+Amazon.com recorded an estimated 15,978 searches for the exact term in November 2026, followed by 2,548 purchases. The purchase rate was 16.0%, and search demand increased 32.17% month over month.
 
-### How much do dot to dot books for adults sell for?
+### How competitive are dot to dot books for adults on Amazon KDP?
 
-The median selling price was $9.99, with the middle half of books priced between $9.99 and $11.99. The median book contained 105 pages.
+The selling-book sample contains 200 books, and 91.5% are independently published. The median review count is 2, while 79.5% have fewer than 50 reviews. Leading print results have stronger review positions, with a median of 426 reviews on the first Print books search page.
 
-### Is the dot to dot books for adults niche competitive for new KDP publishers?
+### What price should a dot to dot book for adults sell for?
 
-The 200 selling books had a median of 3 reviews, and 79.5% had fewer than 50 reviews. Independently published books made up 90.0% of the sample, although only 1.5% had estimated monthly sales of 100 or more copies.
+The median selling price is $9.99, with the middle half of books priced between $9.99 and $11.99. The median page count is 106, based on 195 books with page data.
 
-### Which related keyword should publishers consider for adult dot to dot books?
+### Which keywords should publishers target for adult dot to dot books?
 
-The related keyword dot to dot books for adults large print recorded 626 searches and 4 purchases, against 1,025 competing products. Its average price was $9.99. The term has some search demand, but publishers would face substantial existing competition.
+extreme dot to dot books for adults recorded 936 searches and 482 competing products. dot to dot books for adults large print recorded 903 searches and 503 competing products. Both had average prices of $9.99, but their recorded purchase counts were just 6 and 3, respectively.
 
 ## Method and limits
 
-Search volume, purchases and the monthly change are estimates for 2026-10. The selling books are those KDPTop saw in the last 30 days whose title has every word of "dot to dot books for adults" (any order, singular or plural): 3,841 books. Reviews, sales, prices and title wording are counted on the 200 best sellers among those with a sales estimate, so the figures describe the top a new book stands next to, not every book of the kind. Sales are estimated from sales rank.
+Search volume, purchases and the monthly change are estimates for 2026-11. The selling books are those KDPTop saw in the last 30 days whose title has every word of "dot to dot books for adults" (any order, singular or plural): 1,426 books. Reviews, sales, prices and title wording are counted on the 200 best sellers among those with a sales estimate, so the figures describe the top a new book stands next to, not every book of the kind. Sales are estimated from sales rank.
 
-Title length, the counts a title states ("100 puzzles") and promise words are read off the titles by rule: they say what the title says, and nobody checked the book holds that many. "Title built as", "listing promises", "used for" and "likely buyer" are a language model's choices from fixed lists after reading 182 of the listings; the last is a guess.
+Title length, the counts a title states ("100 puzzles") and promise words are read off the titles by rule: they say what the title says, and nobody checked the book holds that many. "Title built as", "listing promises", "used for" and "likely buyer" are a language model's choices from fixed lists after reading 200 of the listings; the last is a guess.
 
 The first search page is one reading of the page by KDPTop. Sponsored cards change with the time, the shopper and the delivery location, so their share is a sample of that one reading.
 
@@ -189,6 +198,7 @@ Definitions used in this report: [Monthly searches](../../methodology.md#search-
 
 ## Version history
 
+- v2 · 2026-12-27 · Data refreshed to 2026-12-26
 - v1 · 2026-11-27 · First published
 
 ## Download the data
@@ -201,11 +211,11 @@ Definitions used in this report: [Monthly searches](../../methodology.md#search-
 ## Cite this report
 
 ```
-KDPTop Research (2026). "Dot To Dot Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (November 2026). Version 1, 2026-11-27. https://kdptop.com/research/keywords/dot-to-dot-books-for-adults/
+KDPTop Research (2026). "Dot To Dot Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (December 2026). Version 2, 2026-12-27. https://kdptop.com/research/keywords/dot-to-dot-books-for-adults/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
 
 ---
 
-> Source: "Dot To Dot Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (November 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/keywords/dot-to-dot-books-for-adults/
+> Source: "Dot To Dot Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (December 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/keywords/dot-to-dot-books-for-adults/

@@ -1,198 +1,181 @@
-# 「maze books for kids ages 4-8」KDP 关键词报告：搜索量、竞争和在卖的书（2026 年 11 月）
+# 「maze books for kids ages 4-8」KDP 关键词报告：搜索量、竞争和在卖的书（2026 年 12 月）
 
 > 来源：KDPTop 研究报告，KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/keywords/maze-books-for-kids-ages-4-8/
 
-English: [README.md](README.md) · 版本 1 (2026-11-27) · [方法说明](../../methodology.md)
+English: [README.md](README.md) · 版本 2 (2026-12-27) · [方法说明](../../methodology.md)
 
-**数据区间**: 2026年10月28日 至 2026年11月26日  
+**数据区间**: 2026年11月27日 至 2026年12月26日  
 **样本**: 亚马逊美国站标题里有「maze books for kids ages 4-8」这几个词、卖得最好的 200 本书
 
-maze books for kids ages 4-8 在亚马逊美国站月搜索量为 9,320 次，搜索后购买量为 517 次。目前有 200 本在售书籍，评论数中位数为 1 条，92% 属于独立出版，价格中位数为 $9.99。
+maze books for kids ages 4-8 在2026年11月的亚马逊美国站月搜索量为16,880次，购买量为967次。该细分以独立出版纸书为主，整体评论门槛较低，但销量集中在少数头部产品，定价中位数为$9.99。
 
 | 月搜索量 | 评论数中位数 | 价格中位数 |
 |---|---|---|
-| **9,320** | **1** | **$9.99** |
+| **16,880** | **0** | **$9.99** |
 
 ## 核心结论
 
-1. 2026 年 10 月，亚马逊美国站 maze books for kids ages 4-8 的月搜索量为 9,320 次，搜索后购买量为 517 次，购买率为 5.5%。
-2. 截至 2026 年 11 月 26 日，该细分共有 200 本在售书籍，评论数中位数为 1 条，其中 83.0% 的书少于 50 条评论。
-3. 截至 2026 年 11 月 26 日，该细分在售书籍的价格中位数为 $9.99，四分位区间为 $8.99 至 $11.3。月销 100 本以上的书占 2.5%。
-4. 截至 2026 年 11 月 26 日，该细分在售书籍中 92.0% 属于独立出版，64.0% 出版于最近一年。新书仍有进入市场的空间，但实际销量主要集中在少数产品。
-5. 亚马逊美国站 maze books for kids ages 4-8 的纸书搜索第一页有 10 本自然排名书，评论数中位数为 570；Kindle 电子书第一页的评论数中位数为 16。
+1. 2026年11月，maze books for kids ages 4-8 在亚马逊美国站获得16,880次月搜索和967次购买，购买率为5.7%，搜索量环比增长81.12%。
+2. 该细分共有200本在售书，评论数中位数为0，85.5%的书少于50条评论，93.0%属于独立出版。数据截至2026年12月26日。
+3. 该细分在售书的价格中位数为$9.99，P25为$9.99，P75为$10.99，页数中位数为100页。数据截至2026年12月26日。
+4. 200本在售书中，月销量估算达到100本以上的仅占3.0%。头部产品 Mazes for Kids: Maze Activity Book for Ages 4 – 8 (Puzzle Books for Kids) 的月销量估算为1,734本。
+5. 该细分有99.5%的书带副标题，标题词数中位数为6，副标题词数中位数为18。32.5%的标题写明题目或活动数量，其中标注题目数量的书，数量中位数为80题。
 
 ## 「maze books for kids ages 4-8」在亚马逊上有多少人搜
 
-2026 年 10 月，maze books for kids ages 4-8 在亚马逊美国站的月搜索量为 9,320 次，搜索后购买量为 517 次，购买率为 5.5%，搜索量环比增长 9.08%。该关键词有明确的购买需求，但搜索量与实际购买量之间仍存在明显差距。
+2026年11月，maze books for kids ages 4-8 在亚马逊美国站的月搜索量估算为16,880次，搜索后购买量为967次，购买率为5.7%。搜索量环比增长81.12%。关键词有明确的购买记录，近期搜索热度也有明显上升。
 
 | 指标 | 数值 |
 |---|---|
-| 月搜索量（估算） | 9,320 |
-| 数据月份 | 2026-10 |
-| 月购买量（估算） | 517 |
-| 搜索后购买的比例 | 5.5% |
-| 环比 | +9.1% |
-| 搜索结果数 | 23,887 |
-| 近 30 天见到的、标题里有这几个词的书 | 4,280 |
+| 月搜索量（估算） | 16,880 |
+| 数据月份 | 2026-11 |
+| 月购买量（估算） | 967 |
+| 搜索后购买的比例 | 5.7% |
+| 环比 | +81.1% |
+| 搜索结果数 | 2,941 |
+| 近 30 天见到的、标题里有这几个词的书 | 4,089 |
 
 ## 做「maze books for kids ages 4-8」的书，竞争有多强
 
-截至 2026 年 11 月 26 日，该细分共有 200 本在售书籍，评论数中位数为 1 条。其中，少于 10 条评论的有 140 本，少于 50 条评论的占 83.0%。
+截至2026年12月26日，亚马逊美国站该细分共有200本在售书，评论数中位数为0，85.5%的书少于50条评论。纸书搜索第一页的10本自然排名书，评论数中位数为285，独立出版占60.0%；Kindle电子书第一页的10本自然排名书，评论数中位数为21，独立出版占100.0%。纸书第一页中，最近90天出版的书占0.0%，Kindle电子书这一比例为30.0%。从全部200本在售书来看，93.0%属于独立出版，75.0%在最近一年出版，月销量估算达到100本以上的只有3.0%。纸书第一页这10本书的月销售额估算为$39,189，该数值来自单次读取。
 
-纸书搜索第一页有 10 本自然排名书，评论数中位数为 570，独立出版占 50.0%；Kindle 电子书第一页同样有 10 本自然排名书，评论数中位数为 16，独立出版占 100.0%。纸书第一页的头部竞争更强，电子书第一页的评论门槛相对较低。纸书第一页近 90 天出版的书占 0.0%，Kindle 电子书占 10.0%。
+![评论数分布](https://kdptop.com/research/img/maze-books-for-kids-ages-4-8/20261227203153/reviews-zh.webp)
 
-全部 200 本在售书籍中，64.0% 出版于最近一年，92.0% 属于独立出版。月销 100 本以上的书占 2.5%，其中月销 100 至 300 本的有 4 本，300 至 1,000 本的有 1 本，1,000 本及以上的有 0 本。销量均根据销售排名估算。
-
-![评论数分布](https://kdptop.com/research/img/maze-books-for-kids-ages-4-8/20261127181519/reviews-zh.webp)
-
-![估算月销量分布](https://kdptop.com/research/img/maze-books-for-kids-ages-4-8/20261127181519/units-zh.webp)
+![估算月销量分布](https://kdptop.com/research/img/maze-books-for-kids-ages-4-8/20261227203153/units-zh.webp)
 
 | 搜索第一页 | 纸书 | Kindle 电子书 |
 |---|---|---|
 | 前排的自然结果（本） | 10 | 10 |
-| 评论数中位数 | 570 | 16 |
-| 独立出版 | 50.0% | 100.0% |
-| 近 90 天出版 | 0.0% | 10.0% |
-| 这些书的估算月销售额合计 | $20,483 | - |
-| 广告位占比（单次读取） | 27.3% | 15.8% |
-| 读取日期 | 2026-11-26 | 2026-11-26 |
+| 评论数中位数 | 285 | 21 |
+| 独立出版 | 60.0% | 100.0% |
+| 近 90 天出版 | 0.0% | 30.0% |
+| 这些书的估算月销售额合计 | $39,189 | - |
+| 广告位占比（单次读取） | 0.0% | 0.0% |
+| 读取日期 | 2026-12-26 | 2026-12-26 |
 
 | 指标 | 数值 |
 |---|---|
-| 评论数中位数 | 1 |
-| 少于 50 条评论的书 | 83.0% |
-| 估算月销中位数 | 6 |
-| 估算月销 100 本以上的书 | 2.5% |
-| 独立出版占比 | 92.0% |
-| 近 12 个月出版的书 | 64.0% |
+| 评论数中位数 | 0 |
+| 少于 50 条评论的书 | 85.5% |
+| 估算月销中位数 | 5 |
+| 估算月销 100 本以上的书 | 3.0% |
+| 独立出版占比 | 93.0% |
+| 近 12 个月出版的书 | 75.0% |
 
 ## 「maze books for kids ages 4-8」的书卖多少钱、做多少页
 
-在售书籍的价格中位数为 $9.99，常见价格区间为 $8.99 至 $11.3。196 本有价格记录的书中，91 本定价在 $8-$10，48 本定价在 $10-$13。199 本有页数记录的书，页数中位数为 100 页。
+亚马逊美国站该细分在售书的价格中位数为$9.99，常见价格区间为$9.99至$10.99，P25为$9.99，P75为$10.99。200本书均有页数数据，页数中位数为100页。其中，102本定价在$8-$10区间，52本定价在$10-$13区间。市场主流价格集中在10美元左右。
 
-目前的定价主要集中在 $8-$13。出版人需要根据页数、迷宫数量和内容形式确定价格，单纯降低售价并不足以形成竞争优势。
-
-![价格分布](https://kdptop.com/research/img/maze-books-for-kids-ages-4-8/20261127181519/prices-zh.webp)
+![价格分布](https://kdptop.com/research/img/maze-books-for-kids-ages-4-8/20261227203153/prices-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 价格中位数 | $9.99 |
-| 价格区间（P25-P75） | $8.99-$11.30 |
+| 价格区间（P25-P75） | $9.99-$10.99 |
 | 页数中位数 | 100 |
-| 纸书 | 193 |
-| Kindle 电子书 | 7 |
+| 纸书 | 196 |
+| Kindle 电子书 | 4 |
 
 ## 哪些「maze books for kids ages 4-8」的书卖得最好
 
-头部书的月销量估算在 48 本至 540 本之间。Mazes for Kids: Maze Activity Book for Ages 4 – 8 (Puzzle Books for Kids) 有 1,998 条评论、109 页，月销估算 540 本；Mazes For Kids Ages 4-8: Maze Activity Book | 4-6, 6-8 | Games, Puzzles and Problem-Solving for Children (Maze Books for Kids) 有 265 条评论、109 页，月销估算 174 本；So Many Mazes: 100+ Mazes for Kids Ages 4-8 (Awesome Activity Books for Kids) 有 94 条评论、120 页，月销估算 162 本。
-
-其他进入前五的书页数为 103 至 321 页，月销估算为 117 至 159 本。头部书的标题通常会直接标明适用年龄，以及迷宫或活动书的产品属性。不过，各书在页数和评论数上的差异较大。
+头部产品通常会在标题中标明适用年龄和活动类型。Mazes for Kids: Maze Activity Book for Ages 4 – 8 (Puzzle Books for Kids) 有2,017条评论，月销量估算为1,734本，售价$14.99，109页。Mazes For Kids Ages 4-8: Maze Activity Book | 4-6, 6-8 | Games, Puzzles and Problem-Solving for Children (Maze Books for Kids) 有271条评论，月销量估算为220本，售价$6.99，109页。So Many Mazes: 100+ Mazes for Kids Ages 4-8 (Awesome Activity Books for Kids) 在标题中标明100+ Mazes，有108条评论，月销量估算为156本，售价$13.97，120页。三本书的月销量估算差距较大，进入这个关键词市场并不意味着能够获得头部产品的销量。
 
 | 书名 | 作者 | 价格 | 评论 | 估算月销 | 页数 | 出版 | 独立出版 |
 |---|---|---|---|---|---|---|---|
-| [Mazes for Kids: Maze Activity Book for Ages 4 – 8 (Puzzle Books for Kids)](https://www.amazon.com/dp/B08FP9Z5CK) | Zoey Bird | $10.90 | 1,998 | 540 | 109 | 2020-08 | 是 |
-| [Mazes For Kids Ages 4-8: Maze Activity Book \| 4-6, 6-8 \| Games, Puzzles and Problem-Solvin](https://www.amazon.com/dp/1914329244) | Splendid Youth | $6.99 | 265 | 174 | 109 | 2021-04 |  |
-| [So Many Mazes: 100+ Mazes for Kids Ages 4-8 (Awesome Activity Books for Kids)](https://www.amazon.com/dp/195880391X) | Alli Koch | $14.99 | 94 | 162 | 120 | 2025-07 |  |
-| [Maze Book for Kids Ages 4-8](https://www.amazon.com/dp/B0FCMY7RQV) | BJB Publishing | $5.99 | 278 | 159 | 103 | 2025-06 | 是 |
-| [Activity Book for Kids: Mazes, Dot to Dots, and Color by Numbers for Ages 4 – 8 (Puzzle Bo](https://www.amazon.com/dp/B0948LNSBJ) | Zoey Bird | $16.30 | 519 | 117 | 321 | 2021-05 | 是 |
-| [Interactive Airplane Activity Book for Girls Ages 4–8: 240+ Screen-Free Puzzles, Games, Ma](https://www.amazon.com/dp/B0H9NTPKWY) | BZB Kids | $11.99 | 47 | 69 | 156 | 2026-07 | 是 |
-| [Mazes For Kids Ages 4-8: Maze Activity Book For Kids \| More Than 101 Mazes](https://www.amazon.com/dp/B0B1ZPVLJX) | Samira Taj | $9.99 | 953 | 66 | 113 | 2022-05 | 是 |
-| [Halloween Activity Book for Kids Ages 4–8: Mazes, Coloring pages, Word Search, I Spy and M](https://www.amazon.com/dp/B0FS7MGYL8) | Sofia Heavenly | $11.99 | 10 | 66 | 137 | 2025-09 | 是 |
-| [Halloween Activity Book For Kids Ages 4-8: I Spy Halloween Book \| Fun Activity Book Includ](https://www.amazon.com/dp/B0CKKBHQ6X) | Little Child Press | $9.99 | 21 | 51 | 128 | 2023-10 | 是 |
-| [Seek and Find: The First Christmas Activity Book: Packed with Puzzles, Mazes, Counting, an](https://www.amazon.com/dp/1784987816) | Sarah Parker | $5.99 | 74 | 48 | 32 | 2022-10 |  |
-| [Train Activity Book For Kids: A Fun Train Themed Coloring And Activity Book \| Ideal For Tr](https://www.amazon.com/dp/B0CKHTYYX6) | Activity Bandits | $7.99 | 146 | 48 | 66 | 2023-10 | 是 |
-| [Thanksgiving Games and Activities for Kids: Fun-Filled Mazes, Crosswords, Coloring Pages, ](https://www.amazon.com/dp/B0H5J733K9) | SMINDS | $7.99 | 9 | 42 | 101 | 2026-06 | 是 |
-| [Army Activity Book For Kids: The Perfect Military Activity & Coloring Book \| Soldiers, Maz](https://www.amazon.com/dp/B0B7QDGZSN) | Activity Bandits | $7.99 | 127 | 36 | 80 | 2022-07 | 是 |
-| [Amazing Mazes for Kids Ages 4-8: Awesome Hand-Drawn Maze Book for Kids (Maze Activity Book](https://www.amazon.com/dp/B0DW95B5QV) | Matthew Slenk | $9.99 | 91 | 36 | 108 | 2025-02 | 是 |
-| [The Big Activity Book for Kids: 80+ Fun Mazes, Coloring Pages, Puzzles, Tracing Activities](https://www.amazon.com/dp/B0GY5G51VQ) | Roman and Lisa Monti | $10.24 | 1 | 35 | 83 | 2026-04 | 是 |
+| [Mazes for Kids: Maze Activity Book for Ages 4 – 8 (Puzzle Books for Kids)](https://www.amazon.com/dp/B08FP9Z5CK) | Zoey Bird | $14.99 | 2,017 | 1,734 | 109 | 2020-08 | 是 |
+| [Mazes For Kids Ages 4-8: Maze Activity Book \| 4-6, 6-8 \| Games, Puzzles and Problem-Solvin](https://www.amazon.com/dp/1914329244) | Splendid Youth | $6.99 | 271 | 220 | 109 | 2021-04 |  |
+| [Maze Book for Kids Ages 4-8](https://www.amazon.com/dp/B0FCMY7RQV) | BJB Publishing | $5.99 | 299 | 185 | 103 | 2025-06 | 是 |
+| [So Many Mazes: 100+ Mazes for Kids Ages 4-8 (Awesome Activity Books for Kids)](https://www.amazon.com/dp/195880391X) | Alli Koch | $13.97 | 108 | 156 | 120 | 2025-07 |  |
+| [Activity Book for Kids: Mazes, Dot to Dots, and Color by Numbers for Ages 4 – 8 (Puzzle Bo](https://www.amazon.com/dp/B0948LNSBJ) | Zoey Bird | $18.82 | 536 | 145 | 321 | 2021-05 | 是 |
+| [Stocking Stuffer for Kids Ages 4-8 - Mazes: Christmas Activity Book for 4, 5, 6, 7 and 8 Y](https://www.amazon.com/dp/1835100708) | Splendid Youth | $9.99 | 4 | 111 | 72 | 2026-11 |  |
+| [Army Activity Book For Kids: The Perfect Military Activity & Coloring Book \| Soldiers, Maz](https://www.amazon.com/dp/B0B7QDGZSN) | Activity Bandits | $7.99 | 134 | 58 | 80 | 2022-07 | 是 |
+| [Train Activity Book For Kids: A Fun Train Themed Coloring And Activity Book \| Ideal For Tr](https://www.amazon.com/dp/B0CKHTYYX6) | Activity Bandits | $7.99 | 149 | 57 | 66 | 2023-10 | 是 |
+| [Interactive Airplane Activity Book for Girls Ages 4–8: 240+ Screen-Free Puzzles, Games, Ma](https://www.amazon.com/dp/B0H9NTPKWY) | BZB Kids | $12.99 | 47 | 42 | 156 | 2026-07 | 是 |
+| [The Big Activity Book for Kids: 80+ Fun Mazes, Coloring Pages, Puzzles, Tracing Activities](https://www.amazon.com/dp/B0GY5G51VQ) | Roman and Lisa Monti | $10.99 | 1 | 38 | 83 | 2026-04 | 是 |
+| [Amazing Mazes for Kids Ages 4-8: Awesome Hand-Drawn Maze Book for Kids (Maze Activity Book](https://www.amazon.com/dp/B0DW95B5QV) | Matthew Slenk | $9.99 | 93 | 36 | 108 | 2025-02 | 是 |
+| [The Big Maze Activity Book: 120 Fun Challenges for Kids from Easy to Tricky (Ages 4-8)](https://www.amazon.com/dp/B0HF7B6JB8) | Zeitgeist | $10.99 | 5 | 35 | 144 | 2026-11 |  |
+| [Mazes For Kids Ages 4-8: Maze Activity Book For Kids \| More Than 101 Mazes](https://www.amazon.com/dp/B0B1ZPVLJX) | Samira Taj | $6.99 | 958 | 30 | 113 | 2022-05 | 是 |
+| [Shark Activity Book For Kids: The Ultimate Shark Themed Activities And Coloring Book \| Per](https://www.amazon.com/dp/B0CHLC1XR9) | Activity Bandits | $7.99 | 72 | 30 | 73 | 2023-09 | 是 |
+| [Christmas Activity Book for Kids: Over 100 Fun Holiday Puzzles, Coloring Pages & Games: Ma](https://www.amazon.com/dp/B0G5JS2Q96) | Brenda Sanders | $9.99 | 2 | 30 | 109 | 2025-12 | 是 |
 
 ## 卖得好的书，标题怎么写
 
-现有书名通常将题材与书型组合，并标明适用年龄。200 本书的标题中位数为 6 个词，99.5% 带副标题，副标题中位数为 18 个词。
-
-33.5% 的标题标明了数量。其中，写题数的有 36 本，数量中位数为 80 题；写活动数量的有 17 本，数量中位数为 84 个活动；写页数的有 15 本，数量中位数为 80 页。这些数字属于标题中的宣传信息，不能据此确认实际内容。
-
-标题中还有 25 本提到学习练习，19 本提到简单易上手，15 本提到不用屏幕，12 本提到有难度；22 本提到送礼，13 本提到旅途。
+该细分最常见的标题结构是年龄范围加迷宫活动书类型，86.0%的书采用题材加书型的写法。200本书的标题词数中位数为6，99.5%带副标题，副标题词数中位数为18。32.5%的标题写明数量，其中38本标注题目数量，数量中位数为80题；另有16本标注活动数量，数量中位数为93个。标题中常见的内容承诺包括简单易上手（9.5%）、学习练习（8.0%）、不用屏幕（6.5%）、带答案（6.0%）和有难度（5.0%）。这些数据只反映标题中出现的描述和承诺，无法据此确认书内内容是否与标题一致。
 
 | 标题上写了什么 | 占比或数值 |
 |---|---|
 | 主标题长度中位数（词） | 6 |
 | 带副标题的书 | 99.5% |
 | 副标题长度中位数（词） | 18 |
-| 标题里写了数量的书 | 33.5% |
-| 写了多少题的书，数量中位数 | 80（36 本） |
-| 写了多少个活动的书，数量中位数 | 84（17 本） |
-| 写了多少页的书，数量中位数 | 80（15 本） |
-| 标题里写了：学习练习 | 12.5% |
+| 标题里写了数量的书 | 32.5% |
+| 写了多少题的书，数量中位数 | 80（38 本） |
+| 写了多少个活动的书，数量中位数 | 93（16 本） |
 | 标题里写了：简单易上手 | 9.5% |
-| 标题里写了：不用屏幕 | 7.5% |
-| 标题里写了：有难度 | 6.0% |
-| 标题里写了用途：送礼 | 11.0% |
-| 标题里写了用途：旅途 | 6.5% |
+| 标题里写了：学习练习 | 8.0% |
+| 标题里写了：不用屏幕 | 6.5% |
+| 标题里写了：带答案 | 6.0% |
+| 标题里写了：有难度 | 5.0% |
+| 标题里写了用途：送礼 | 8.0% |
+| 标题里写了用途：旅途 | 6.0% |
 
-| 语言模型读 184 本书的商品页得出的判断 | 占比 |
+| 语言模型读 200 本书的商品页得出的判断 | 占比 |
 |---|---|
-| 标题写法：题材加书型 | 78.3% |
-| 标题写法：写明给谁 | 6.5% |
-| 商品页承诺：不用屏幕 | 66.3% |
-| 商品页承诺：学习练习 | 62.5% |
-| 商品页承诺：简单易上手 | 29.9% |
-| 商品页承诺：彩色或带插图 | 28.3% |
-| 商品页承诺：难度分级 | 16.3% |
-| 商品页承诺：内容全 | 16.3% |
-| 用在：送礼 | 58.7% |
-| 用在：一起做 | 35.3% |
-| 用在：旅途 | 28.8% |
-| 用在：每日练习 | 21.2% |
-| 用在：家庭教学 | 14.7% |
-| 多半谁在买（推测）：家长 | 90.2% |
-| 多半谁在买（推测）：送礼的人 | 9.8% |
+| 标题写法：题材加书型 | 86.0% |
+| 商品页承诺：不用屏幕 | 73.0% |
+| 商品页承诺：学习练习 | 69.0% |
+| 商品页承诺：简单易上手 | 44.0% |
+| 商品页承诺：彩色或带插图 | 23.0% |
+| 商品页承诺：难度分级 | 21.0% |
+| 商品页承诺：内容全 | 19.5% |
+| 用在：送礼 | 71.5% |
+| 用在：旅途 | 60.0% |
+| 用在：一起做 | 30.0% |
+| 用在：每日练习 | 17.5% |
+| 用在：课堂 | 17.0% |
+| 多半谁在买（推测）：家长 | 92.0% |
+| 多半谁在买（推测）：送礼的人 | 8.0% |
 
 | 写给谁 | 占比 |
 |---|---|
-| 6-8 岁 | 97.3% |
-| 3-5 岁 学前 | 1.6% |
-| 9-12 岁 | 1.1% |
-| 家长 | 17.9% |
-| 女孩 | 14.1% |
-| 在家教育 | 13.6% |
-| 男孩 | 10.3% |
+| 6-8 岁 | 97.0% |
+| 3-5 岁 学前 | 1.5% |
+| 9-12 岁 | 1.5% |
+| 男孩 | 16.0% |
+| 女孩 | 15.5% |
+| 家长 | 10.5% |
+| 在家教育 | 9.5% |
 
 ## 还可以用哪些搜索词和类目
 
-目前没有相关词数据，无法比较其他搜索词的搜索量和竞争书数量；类目数据也未提供，无法确认哪些书进入了哪些类目的榜单。
-
-现阶段有数据支持的细分词是 maze books for kids ages 4-8，月搜索量为 9,320 次，在售书籍为 200 本。现有书名中常见的年龄表达包括 4-8 岁、6-8 岁和 4-6 岁。这些表达只能反映当前书名的写法，不能用来判断对应关键词是否有独立的搜索需求。
+当前没有相关搜索词数据，无法比较不同相关词的搜索量和竞争程度，也没有可用的类目榜单数据。目前能够确认的主要分析词是 maze books for kids ages 4-8。该词在纸书和Kindle电子书搜索第一页的独立出版占比分别为60.0%和100.0%。
 
 ## 值不值得做一本「maze books for kids ages 4-8」的书
 
-根据 2026 年 10 月的搜索数据和截至 2026 年 11 月 26 日的竞争数据，maze books for kids ages 4-8 可以列入选题候选。这个细分有实际需求，但销量集中在少数产品，纸书搜索第一页的竞争也比较强。月搜索量为 9,320 次，购买量为 517 次，在售书籍有 200 本，评论数中位数仅 1 条，但月销 100 本以上的书只有 2.5%。新书有机会获得一定订单，不过整体评论数较低并不代表容易取得较高销量。
-
-这个选题适合能够制作原创迷宫、明确年龄和难度定位，并控制印刷页数的独立出版人。纸书第一页评论数中位数为 570，头部书已经积累了较多评论；Kindle 电子书第一页评论数中位数为 16，可以作为不同出版形式的参考。标题可以借鉴现有书籍的题材、书型和年龄表达，但数量、难度、彩色插图等宣传内容需要与实际产品一致。目前缺少相关词和类目数据，无法据此制定更具体的关键词扩展或类目排名策略。
+现有数据支持对 maze books for kids ages 4-8 开展有针对性的测试。该细分整体评论门槛较低，但销量明显集中在头部产品。2026年11月月搜索量估算为16,880次，购买量为967次，搜索量环比增长81.12%。200本在售书的评论数中位数为0，独立出版占93.0%，但月销量估算达到100本以上的书只有3.0%。对于能够制作儿童迷宫纸书、明确区分年龄和难度，并在标题中标明具体题目数量的独立出版作者，这个关键词有测试价值。定价可以参考$9.99的中位数，以及$9.99至$10.99的常见区间。竞争方面，纸书搜索第一页的评论数中位数达到285，头部产品的月销量估算也远高于普通在售书。搜索量增长不能直接转化为新书销量预期。由于缺少相关搜索词和类目数据，目前还无法进一步判断其他关键词的机会和细分市场的完整竞争情况。
 
 ## 常见问题
 
 ### maze books for kids ages 4-8 每个月有多少人搜索？
 
-2026 年 10 月，亚马逊美国站该词的月搜索量为 9,320 次，搜索后购买量为 517 次，购买率为 5.5%。搜索量环比增长 9.08%。
+2026年11月，亚马逊美国站该词的月搜索量估算为16,880次，搜索后购买量为967次，购买率为5.7%。搜索量环比增长81.12%。
 
-### 这个关键词的竞争激烈吗？新书容易进入吗？
+### 这个细分市场的新书需要多少评论才能竞争？
 
-截至 2026 年 11 月 26 日，该细分共有 200 本在售书籍，评论数中位数为 1 条，83.0% 的书少于 50 条评论。不过，纸书搜索第一页的评论数中位数为 570，进入头部位置仍面临较高的竞争门槛。
+200本在售书的评论数中位数为0，85.5%的书少于50条评论。不过，纸书搜索第一页的10本自然排名书，评论数中位数为285，第一页的竞争强度明显更高。
 
-### 迷宫书定价多少比较常见？应该做多少页？
+### 儿童迷宫活动书应该定价多少？
 
-在售书籍价格中位数为 $9.99，P25 至 P75 为 $8.99 至 $11.3。页数中位数为 100 页，可以根据迷宫数量、难度和实际排版确定最终篇幅。
+在售书价格中位数为$9.99，P25为$9.99，P75为$10.99。其中102本书定价在$8-$10之间，页数中位数为100页。
 
-### 这个关键词适合独立出版吗？能卖多少本？
+### 独立出版作者在这个关键词下有机会获得销量吗？
 
-截至 2026 年 11 月 26 日，该细分在售书籍中 92.0% 属于独立出版，64.0% 出版于最近一年。月销 100 本以上的书占 2.5%，销量根据亚马逊销售排名估算。这个细分可以考虑小规模出版，但不宜直接将头部书的销量作为新书的预期销量。
+在售书中93.0%属于独立出版，75.0%在最近一年出版，但月销量估算达到100本以上的书只有3.0%。头部产品 Mazes for Kids: Maze Activity Book for Ages 4 – 8 (Puzzle Books for Kids) 的月销量估算为1,734本。市场有实际需求，但头部产品与普通在售书之间的销量差距较大。
 
 ## 方法与局限
 
-搜索量、购买量和环比是 2026-10 的估算值。在卖的书是近 30 天 KDPTop 见到的、标题里有「maze books for kids ages 4-8」每个单词（不分先后、单复数）的书，共 4,280 本；评论、销量、价格和标题的统计用其中有销量估算、卖得最好的 200 本，所以这些数字说的是一本新书要面对的头部，不是全部同类书。销量是根据销售排名估算的。
+搜索量、购买量和环比是 2026-11 的估算值。在卖的书是近 30 天 KDPTop 见到的、标题里有「maze books for kids ages 4-8」每个单词（不分先后、单复数）的书，共 4,089 本；评论、销量、价格和标题的统计用其中有销量估算、卖得最好的 200 本，所以这些数字说的是一本新书要面对的头部，不是全部同类书。销量是根据销售排名估算的。
 
-标题长度、标题里写的数量（比如“100 puzzles”）和承诺用词是按规则从标题里读出来的，说的是标题上写了什么，没有核对书里是不是真有这么多。“标题写法”“商品页承诺”“用在”和“多半谁在买”是语言模型读其中 184 本书的商品页后从固定选项里选的，最后一项是推测。
+标题长度、标题里写的数量（比如“100 puzzles”）和承诺用词是按规则从标题里读出来的，说的是标题上写了什么，没有核对书里是不是真有这么多。“标题写法”“商品页承诺”“用在”和“多半谁在买”是语言模型读其中 200 本书的商品页后从固定选项里选的，最后一项是推测。
 
 搜索第一页的数据来自 KDPTop 对这个词的一次页面读取。广告位随时间、买家和收货地变化，占比只是这一次读到的样本。
 
@@ -204,6 +187,7 @@ maze books for kids ages 4-8 在亚马逊美国站月搜索量为 9,320 次，�
 
 ## 版本记录
 
+- v2 · 2026-12-27 · 数据更新到 2026-12-26
 - v1 · 2026-11-27 · 首次发布
 
 ## 数据下载
@@ -216,11 +200,11 @@ maze books for kids ages 4-8 在亚马逊美国站月搜索量为 9,320 次，�
 ## 引用本报告
 
 ```
-KDPTop Research (2026). 「maze books for kids ages 4-8」KDP 关键词报告：搜索量、竞争和在卖的书（2026 年 11 月）. 版本 1, 2026-11-27. https://kdptop.com/research/zh/keywords/maze-books-for-kids-ages-4-8/
+KDPTop Research (2026). 「maze books for kids ages 4-8」KDP 关键词报告：搜索量、竞争和在卖的书（2026 年 12 月）. 版本 2, 2026-12-27. https://kdptop.com/research/zh/keywords/maze-books-for-kids-ages-4-8/
 ```
 
 正文和数据以 CC BY 4.0 许可发布，引用请注明「来源：KDPTop（kdptop.com）」并附链接。
 
 ---
 
-> 来源：「maze books for kids ages 4-8」KDP 关键词报告：搜索量、竞争和在卖的书（2026 年 11 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/keywords/maze-books-for-kids-ages-4-8/
+> 来源：「maze books for kids ages 4-8」KDP 关键词报告：搜索量、竞争和在卖的书（2026 年 12 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/keywords/maze-books-for-kids-ages-4-8/
