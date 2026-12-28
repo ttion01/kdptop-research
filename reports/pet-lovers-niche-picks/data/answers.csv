@@ -1,4 +1,7 @@
 round,frozen_on,book_type,occasion,persona,age_band,score,books_on_lists,est_daily_sales,median_reviews,d30_new_books,d30_ranked,d30_reviewed,d30_type_new_books,d30_type_ranked,d60_new_books,d60_ranked,d60_reviewed,d60_type_new_books,d60_type_ranked,d90_new_books,d90_ranked,d90_reviewed,d90_type_new_books,d90_type_ranked
+2026-w53,2026-12-28,fiction_novel,,dog_lovers,adult,62.0,340,544.4,162.0,,,,,,,,,,,,,,,
+2026-w53,2026-12-28,game_book,,dog_lovers,adult,61.8,52,23.3,11.0,,,,,,,,,,,,,,,
+2026-w53,2026-12-28,word_search,,cat_lovers,,60.6,17,4.7,8.0,,,,,,,,,,,,,,,
 2026-w52,2026-12-21,game_book,,dog_lovers,,64.1,64,71.9,13.0,,,,,,,,,,,,,,,
 2026-w52,2026-12-21,game_book,,cat_lovers,adult,64.0,22,91.1,10.5,,,,,,,,,,,,,,,
 2026-w52,2026-12-21,fiction_novel,,dog_lovers,,62.1,366,532.4,144.5,,,,,,,,,,,,,,,

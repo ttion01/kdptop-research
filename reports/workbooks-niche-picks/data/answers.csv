@@ -1,4 +1,7 @@
 round,frozen_on,book_type,occasion,persona,age_band,score,books_on_lists,est_daily_sales,median_reviews,d30_new_books,d30_ranked,d30_reviewed,d30_type_new_books,d30_type_ranked,d60_new_books,d60_ranked,d60_reviewed,d60_type_new_books,d60_type_ranked,d90_new_books,d90_ranked,d90_reviewed,d90_type_new_books,d90_type_ranked
+2026-w53,2026-12-28,tracing,,stress_relief,,69.3,179,75.4,8.0,,,,,,,,,,,,,,,
+2026-w53,2026-12-28,workbook,,boys,,62.9,61,23.0,36.0,,,,,,,,,,,,,,,
+2026-w53,2026-12-28,workbook,,girls,,62.6,93,34.9,39.0,,,,,,,,,,,,,,,
 2026-w52,2026-12-21,tracing,,stress_relief,,69.8,173,77.4,9.0,,,,,,,,,,,,,,,
 2026-w52,2026-12-21,workbook,,girls,9-12,64.3,43,20.0,32.5,,,,,,,,,,,,,,,
 2026-w52,2026-12-21,workbook,,boys,9-12,59.0,25,7.8,27.0,,,,,,,,,,,,,,,

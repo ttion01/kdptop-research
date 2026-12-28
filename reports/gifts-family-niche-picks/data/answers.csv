@@ -1,4 +1,7 @@
 round,frozen_on,book_type,occasion,persona,age_band,score,books_on_lists,est_daily_sales,median_reviews,d30_new_books,d30_ranked,d30_reviewed,d30_type_new_books,d30_type_ranked,d60_new_books,d60_ranked,d60_reviewed,d60_type_new_books,d60_type_ranked,d90_new_books,d90_ranked,d90_reviewed,d90_type_new_books,d90_type_ranked
+2026-w53,2026-12-28,game_book,,dads,adult,79.0,178,2741.3,29.0,,,,,,,,,,,,,,,
+2026-w53,2026-12-28,fiction_novel,,dads,adult,72.0,489,2112.5,89.5,,,,,,,,,,,,,,,
+2026-w53,2026-12-28,fiction_novel,,moms,adult,68.5,302,850.8,59.0,,,,,,,,,,,,,,,
 2026-w52,2026-12-21,game_book,,dads,adult,79.9,209,2757.2,19.5,,,,,,,,,,,,,,,
 2026-w52,2026-12-21,game_book,,grandparents,,72.0,144,39.8,16.0,,,,,,,,,,,,,,,
 2026-w52,2026-12-21,fiction_novel,,dads,adult,71.5,506,2214.2,98.0,,,,,,,,,,,,,,,

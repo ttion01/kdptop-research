@@ -2,36 +2,36 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/picks/low-content-niche-picks/
 
-中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-21) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 3 (2026-12-28) · [Methodology](../../methodology.md)
 
-**Data window**: Dec 17, 2026 to Dec 21, 2026  
-**Sample**: 7,647 niches in KDPTop's niche table (Amazon.com)
+**Data window**: Dec 17, 2026 to Dec 28, 2026  
+**Sample**: 7,350 niches in KDPTop's niche table (Amazon.com)
 
-What low-content book niche should I publish on KDP? The answer picked by a fixed rule on Dec 21, 2026: Winter adult coloring for stress relief; Word search for seniors, adults; Word search for stress relief. With each filtering step and how every earlier answer did.
+What low-content book niche should I publish on KDP? The answer picked by a fixed rule on Dec 28, 2026: Word search for seniors, adults; Word search for stress relief, adults; Adult coloring for girls. With each filtering step and how every earlier answer did.
 
 | latest round | top pick's score | niches match the question | rounds on record |
 |---|---|---|---|
-| **Dec 21, 2026** | **79** | **1,593** | **2** |
+| **Dec 28, 2026** | **75** | **1,493** | **3** |
 
 ## Key findings
 
-1. For the week frozen on Dec 21, 2026, KDPTop's rule answers: Winter adult coloring for stress relief; Word search for seniors, adults; Word search for stress relief.
-2. How the list narrowed: 1,593 niches match the question, 850 have 8+ books on the lists, 662 have an open holiday window, 335 pass the evidence check, and the top 3 by score are taken.
-3. The top pick, Winter adult coloring for stress relief: score 79, 346 books on the lists selling an estimated 285 copies a day together, median 5 reviews; 1,039 new books came out in the last 12 months and 33 of them sell a copy a day now.
+1. For the week frozen on Dec 28, 2026, KDPTop's rule answers: Word search for seniors, adults; Word search for stress relief, adults; Adult coloring for girls.
+2. How the list narrowed: 1,493 niches match the question, 808 have 8+ books on the lists, 636 have an open holiday window, 281 pass the evidence check, and the top 3 by score are taken.
+3. The top pick, Word search for seniors, adults: score 75, 671 books on the lists selling an estimated 701 copies a day together, median 19 reviews; 1,221 new books came out in the last 12 months and 39 of them sell a copy a day now.
 4. No results yet: each round is scored 30, 60 and 90 days after its freeze, and the first result is due on Jan 16, 2027.
-5. The question is answered again every week by the same rule; 2 round(s) are on record so far, and a round's picks are never changed once frozen.
+5. The question is answered again every week by the same rule; 3 round(s) are on record so far, and a round's picks are never changed once frozen.
 
 ## This week's answer
 
-The question: What low-content book niche should I publish on KDP? The table is the answer frozen on Dec 21, 2026, with that day's figures. It is what the rule answered, not a promise; before making a book, open the niche on KDPTop's product opportunities page and look at what its best sellers are.
+The question: What low-content book niche should I publish on KDP? The table is the answer frozen on Dec 28, 2026, with that day's figures. It is what the rule answered, not a promise; before making a book, open the niche on KDPTop's product opportunities page and look at what its best sellers are.
 
 | Niche picked | Score | Books on the lists | Est. daily sales | Median reviews | Median price | New books, last 12 months | of which sell a copy a day |
 |---|---|---|---|---|---|---|---|
-| Winter adult coloring for stress relief | 79 | 346 | 285 | 5 | $9.99 | 1,039 | 33 |
-| Word search for seniors, adults | 74 | 752 | 743 | 18 | $9.99 | 1,140 | 53 |
-| Word search for stress relief | 73 | 430 | 526 | 18 | $10.99 | 698 | 48 |
+| Word search for seniors, adults | 75 | 671 | 701 | 19 | $10.47 | 1,221 | 39 |
+| Word search for stress relief, adults | 75 | 371 | 505 | 16 | $10.99 | 709 | 37 |
+| Adult coloring for girls | 74 | 376 | 550 | 14 | $9.99 | 601 | 25 |
 
-_Figures as frozen on 2026-12-21._
+_Figures as frozen on 2026-12-28._
 
 ## How it was picked, step by step
 
@@ -39,10 +39,10 @@ The filter for this question: book type is Journal or Notebook or Log book or Pl
 
 | Step | Niches left |
 |---|---|
-| 1. Match the question and name a holiday or a reader | 1,593 |
-| 2. Have 8+ books on the lists | 850 |
-| 3. Holiday window still open (or not a holiday niche) | 662 |
-| 4. Pass the evidence check | 335 |
+| 1. Match the question and name a holiday or a reader | 1,493 |
+| 2. Have 8+ books on the lists | 808 |
+| 3. Holiday window still open (or not a holiday niche) | 636 |
+| 4. Pass the evidence check | 281 |
 | 5. Top 3 different ideas by score | 3 |
 
 ## Every week's answer and what became of it
@@ -51,6 +51,9 @@ Each row is one pick of one week. The last three columns are its results 30, 60 
 
 | Round | Niche picked | Score then | Day 30 | Day 60 | Day 90 |
 |---|---|---|---|---|---|
+| [2026-w53](https://kdptop.com/research/picks/2026-w53/) | Word search for seniors, adults | 75 | due 2027-01-27 | due 2027-02-26 | due 2027-03-28 |
+| [2026-w53](https://kdptop.com/research/picks/2026-w53/) | Word search for stress relief, adults | 75 | due 2027-01-27 | due 2027-02-26 | due 2027-03-28 |
+| [2026-w53](https://kdptop.com/research/picks/2026-w53/) | Adult coloring for girls | 74 | due 2027-01-27 | due 2027-02-26 | due 2027-03-28 |
 | [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Winter adult coloring for stress relief | 79 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
 | [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Word search for seniors, adults | 74 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
 | [2026-w52](https://kdptop.com/research/picks/2026-w52/) | Word search for stress relief | 73 | due 2027-01-20 | due 2027-02-19 | due 2027-03-21 |
@@ -68,7 +71,7 @@ A pick rests on the books already on the lists and on the last 12 months' new bo
 
 ### What low-content book niche should I publish on KDP?
 
-On the data of Dec 21, 2026 the rule picks: Winter adult coloring for stress relief; Word search for seniors, adults; Word search for stress relief. The answer is renewed every week, and every earlier answer stays on this page with its result.
+On the data of Dec 28, 2026 the rule picks: Word search for seniors, adults; Word search for stress relief, adults; Adult coloring for girls. The answer is renewed every week, and every earlier answer stays on this page with its result.
 
 ### Is this a person's recommendation?
 
@@ -88,6 +91,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 
 ## Version history
 
+- v3 · 2026-12-28 · Data refreshed to 2026-12-28
 - v2 · 2026-12-21 · Data refreshed to 2026-12-21
 - v1 · 2026-12-17 · First published
 
@@ -98,7 +102,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 ## Cite this report
 
 ```
-KDPTop Research (2026). What low-content book niche should I publish on KDP? The Data-Picked Answer, Week by Week. Version 2, 2026-12-21. https://kdptop.com/research/picks/low-content-niche-picks/
+KDPTop Research (2026). What low-content book niche should I publish on KDP? The Data-Picked Answer, Week by Week. Version 3, 2026-12-28. https://kdptop.com/research/picks/low-content-niche-picks/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
