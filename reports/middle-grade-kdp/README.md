@@ -2,174 +2,174 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/middle-grade-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-12-13) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-28) · [Methodology](../../methodology.md)
 
-**Data window**: Nov 13, 2026 to Dec 12, 2026  
-**Sample**: 9,069 books in this niche on Amazon.com lists
+**Data window**: Nov 28, 2026 to Dec 27, 2026  
+**Sample**: 8,617 books in this niche on Amazon.com lists
 
-Middle grade has 9,069 books on Amazon lists and estimated daily sales of 17,247. The data covers search demand, competition, pricing and niche scores.
+The Middle grade Amazon KDP market contains 8,617 books, with estimated daily sales of 16,541 units and a niche score of 49 out of 100.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **9,069** | **255** | **1730/2217** |
+| **8,617** | **265** | **1684/2142** |
 
 ## Key findings
 
-1. Amazon.com Middle grade Best Sellers and New Releases lists contained 9,069 books from November 13 to December 12, 2026, with estimated daily sales of 17,247.
-2. The Middle grade niche scored 49 out of 100 and ranked 1,730 of 2,217 niches during November 13 to December 12, 2026.
-3. Middle grade competition remained established in December 2026. The median review count across niche statistics was 255, while 36.6% of sampled books had fewer than 50 reviews.
-4. Amazon search demand included 34,479 searches for "wild robot" and 27,119 for "the wingfeather saga" during the measured period.
-5. Middle grade for students scored 57 with 55 median reviews, while Middle grade, ages 13-17 scored 52 with 76 median reviews. These were the highest-scoring narrower segments in the supplied data.
+1. The Middle grade niche contained 8,617 books across Amazon Best Sellers and New Releases lists between November 28 and December 27, 2026, with estimated daily sales of 16,541 units.
+2. The Middle grade niche scored 49 out of 100, placing it 1,684th among 2,142 niches in the December 2026 data.
+3. The Middle grade market has a median of 265 reviews. Of the sampled books, 1,940 have fewer than 10 reviews, and 35.3% have fewer than 50 reviews.
+4. Amazon search data recorded 87,871 searches for warrior cats, 34,479 for wild robot and 27,130 for minecraft books during the measured period.
+5. Middle grade for students scored 59 across 231 books, with a median of 48 reviews. It was the highest-scoring narrower audience segment in the December 2026 data.
 
 ## How big is the niche
 
-The Middle grade niche contained 9,069 books across Amazon Best Sellers and New Releases lists from November 13 to December 12, 2026. Best Sellers accounted for 7,526 books, while New Releases accounted for 1,823. The listings included 4,704 print books and 4,365 Kindle eBooks. Estimated daily sales across the niche reached 17,247 units.
+Amazon's Middle grade lists contained 8,617 books between November 28 and December 27, 2026. This included 7,161 Best Sellers entries and 1,715 New Releases entries. The market covered 4,139 print books and 4,478 Kindle eBooks across 1,621 categories. Estimated daily sales reached 16,541 units, reflecting substantial demand across the niche.
 
-The niche scored 49 out of 100 and ranked 1,730 of 2,217 niches. Its demand component was 1.0, compared with a breakout component of 0.181 and an indie component of 0.132. The figures point to substantial market activity, although the niche offers limited relative opportunity for new independent publishers.
+The niche scored 49 out of 100, ranking 1,684th among 2,142 niches. Demand was strong, but the review barrier and relatively low indie share pulled down the overall opportunity score. The market has considerable scale, although established titles hold many of its strongest commercial positions.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/middle-grade-kdp/20261213143138/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/middle-grade-kdp/20261228093140/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 9,069 |
-| of which on Best Sellers | 7,526 |
-| of which on New Releases | 1,823 |
+| Books on lists | 8,617 |
+| of which on Best Sellers | 7,161 |
+| of which on New Releases | 1,715 |
 | Categories they rank in | 1,621 |
-| Est. daily sales of the Best Sellers books | 17,247 |
-| Published in the last 180 days and on Best Sellers | 402 |
+| Est. daily sales of the Best Sellers books | 16,541 |
+| Published in the last 180 days and on Best Sellers | 372 |
 | Niche score (0-100) | 49 |
-| Score rank | 1730 of 2217 |
+| Score rank | 1684 of 2142 |
 
 ## Search demand
 
-Amazon search data points to strong interest in established series and recognizable titles. "wild robot" received 34,479 searches and 861 purchases, while "the wingfeather saga" received 27,119 searches and 471 purchases. "historical fiction books" recorded 23,615 searches and 5,141 purchases, with 133,364 competing products. Other active terms included "eragon" with 21,883 searches, "redwall" with 18,615 and "big nate books" with 15,877. The figures show demand for recognizable series, authors and established middle grade reading interests. However, the search data does not point to one dominant generic keyword.
+Amazon search data points to strong interest in established middle grade properties. warrior cats received 87,871 searches and 1,818 purchases, while wild robot recorded 34,479 searches and 861 purchases. minecraft books generated 27,130 searches and 1,321 purchases. Other notable search terms include national park mystery series with 26,378 searches, historical fiction books with 23,615, and eragon with 21,883. The figures indicate demand for familiar series, fantasy and specific story concepts. However, broad search interest does not guarantee that an independent title will capture those purchases.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
+| warrior cats | 87,871 | 1,818 | 843 | - |
 | wild robot | 34,479 | 861 | 213 | - |
-| the wingfeather saga | 27,119 | 471 | 77 | - |
+| minecraft books | 27,130 | 1,321 | 3,512 | - |
+| national park mystery series | 26,378 | 287 | 1,081 | - |
 | historical fiction books | 23,615 | 5,141 | 133,364 | $1 |
-| eragon | 21,883 | 737 | 209 | - |
+| eragon | 21,883 | 737 | 204 | - |
 | redwall | 18,615 | 2,351 | 157 | - |
 | wingfeather saga | 16,944 | 347 | 85 | - |
-| big nate books | 15,877 | 2,686 | 260 | - |
-| harry potter illustrated | 15,106 | 1,564 | 514 | - |
 | land of stories | 13,896 | 2,731 | 468 | - |
-| the hobbit illustrated | 13,777 | 1,118 | 196 | - |
+| mysterious benedict society | 12,934 | 814 | 39 | - |
 
 ## Competition and the review barrier
 
-The niche-wide median review count was 255. Among the 7,344 sampled books, the median was 172 reviews, and 36.6% had fewer than 50 reviews. The distribution included 1,777 books with fewer than 10 reviews, 911 with 10-50, 486 with 50-100, 1,568 with 100-500 and 2,602 with 500 or more. A meaningful share of listings has relatively few reviews, but established titles create a substantial credibility barrier.
+The main niche statistics show a median of 265 reviews, compared with 174 reviews across the sampled books. The sample includes 1,940 books with fewer than 10 reviews, 1,102 with 10-50, 633 with 50-100, 1,946 with 100-500 and 2,994 with 500 or more. Although 35.3% of sampled books have fewer than 50 reviews, suggesting some room for newer entrants, established titles account for much of the market.
 
-Only 7.8% of sampled books sold 100 or more units monthly, and the median monthly sales estimate was 9 units. The indie share was 13.2% in the niche statistics and 11.3% in the sample. Books published within the last year accounted for 26.8% of the sample. The 402 newcomers and 280 breakouts show that new titles continue to enter the market and gain some traction, although independent publishers still account for a relatively small share.
+Only 6.8% of sampled books sell 100 or more copies monthly, while 6,108 sell fewer than 30 monthly units. The indie share stands at 11.0% in the sample and 13.5% in the main niche statistics. Books published in the last year make up 24.5% of the sample, showing that new titles continue to enter the market alongside a substantial established backlist.
 
-![How many reviews the books have](https://kdptop.com/research/img/middle-grade-kdp/20261213143138/reviews-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/middle-grade-kdp/20261228093140/reviews-en.webp)
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/middle-grade-kdp/20261213143138/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/middle-grade-kdp/20261228093140/units-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median reviews | 172 |
-| Books with under 50 reviews | 36.6% |
-| Median est. monthly sales | 9 |
-| Books selling 100+ a month (est.) | 7.8% |
-| Independently published | 11.3% |
-| Published in the last 12 months | 26.8% |
+| Median reviews | 174 |
+| Books with under 50 reviews | 35.3% |
+| Median est. monthly sales | 8 |
+| Books selling 100+ a month (est.) | 6.8% |
+| Independently published | 11.0% |
+| Published in the last 12 months | 24.5% |
 
 ## Price, page count and trim size
 
-The median price was $8.99. The 25th percentile was $6.38, and the 75th percentile was $11.99. The $5-$8 band was the largest, with 1,961 books, followed by the $8-$10 band with 1,620. The median book had 264 pages. The most common trim sizes were 5.98x9.02, with 495 books, 5.12x7.64 with 459 and 5.51x8.5 with 304. The figures show that conventional paperback pricing and established middle grade formats account for much of the market.
+The median price is $8.99, with the 25th percentile at $6.2 and the 75th percentile at $11.99. Most sampled books fall into the $5-$8 price band, which contains 2,304 books, or the $8-$10 band, which contains 1,888. The median page count is 256. The most common trim sizes are 5.98x9.02 with 439 books, 5.12x7.64 with 354 and 5.51x8.5 with 255. Standard paperback formats and prices near the market median are therefore common.
 
-![Price distribution](https://kdptop.com/research/img/middle-grade-kdp/20261213143138/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/middle-grade-kdp/20261228093140/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $8.99 |
-| Price range (P25-P75) | $6.38-$11.99 |
-| Median page count | 264 |
-| Common trim size 1 | 5.98x9.02 in (495) |
-| Common trim size 2 | 5.12x7.64 in (459) |
-| Common trim size 3 | 5.51x8.5 in (304) |
+| Price range (P25-P75) | $6.20-$11.99 |
+| Median page count | 256 |
+| Common trim size 1 | 5.98x9.02 in (439) |
+| Common trim size 2 | 5.12x7.64 in (354) |
+| Common trim size 3 | 5.51x8.5 in (255) |
 
 ## Best-selling books in the niche
 
-Established series and authors dominated the top-selling books, which generally had substantial review histories. Harry Potter and the Sorcerer's Stone ranked first, with estimated monthly sales of 13,440 and 167,516 reviews. Harry Potter and the Half-Blood Prince: The Illustrated Edition (Harry Potter, Book 6) followed with 7,500 estimated monthly sales and 696 reviews. Trapped in a Video Game: The Complete Series recorded 4,410 estimated monthly sales and 10,259 reviews, while Hatchet had 3,030 estimated monthly sales and 28,847 reviews. Recent releases also featured among the leaders. Fight or Flight (Diary of a Wimpy Kid #21), published 2026-10-20, recorded 2,490 estimated monthly sales and 3,248 reviews. All 10 listed top books were marked as non-indie.
+Established fantasy series and recognizable properties dominate the top-selling titles. Harry Potter and the Sorcerer's Stone leads with estimated monthly sales of 38,137, 168,398 reviews and a price of 11.99. Harry Potter and the Half-Blood Prince: The Illustrated Edition (Harry Potter, Book 6) records estimated monthly sales of 10,899 at 43.99, while Trapped in a Video Game: The Complete Series records 7,278 at 35.69. Illustrated editions, collector-oriented formats and complete series feature among the leading titles. Review counts across the top books range from 857 to 168,398.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [Harry Potter and the Sorcerer's Stone](https://www.amazon.com/dp/B0192CTMYG) | J.K. Rowling | Kindle eBooks | $11.99 | 167,516 | 13,440 | 314 | 2015-12 |  |
-| [Harry Potter and the Half-Blood Prince: The Illustrated Edition (Harry Potter, Book 6)](https://www.amazon.com/dp/0545791448) | J. K. Rowling | Print books | $43.99 | 696 | 7,500 | 432 | 2026-10 |  |
-| [Trapped in a Video Game: The Complete Series](https://www.amazon.com/dp/1449499554) | Dustin Brady | Print books | $45.67 | 10,259 | 4,410 | - | 2019-09 |  |
-| [Harry Potter and the Chamber of Secrets](https://www.amazon.com/dp/B0192CTMW8) | J.K. Rowling | Print books | $11.99 | 124,931 | 3,360 | 344 | 2015-12 |  |
-| [Hatchet](https://www.amazon.com/dp/1416936475) | Gary Paulsen | Print books | $5.41 | 28,847 | 3,030 | 192 | 2006-12 |  |
-| [Warriors Box Set: Volumes 1 to 6: The Complete First Series (Warriors: The Prophecies Begi](https://www.amazon.com/dp/0062367145) | Erin Hunter | Print books | $34.99 | 9,770 | 2,910 | 2,112 | 2015-03 |  |
-| [Harry Potter and the Prisoner of Azkaban](https://www.amazon.com/dp/B0192CTMX2) | J.K. Rowling | Print books | $11.99 | 119,472 | 2,520 | 437 | 2015-12 |  |
-| [Fight or Flight (Diary of a Wimpy Kid #21)](https://www.amazon.com/dp/B0GKD8Y65Q) | Jeff Kinney | Kindle eBooks | $7.59 | 3,248 | 2,490 | 224 | 2026-10 |  |
-| [Partypooper (Diary of a Wimpy Kid Book #20): A side-splitting birthday disaster from the #](https://www.amazon.com/dp/141978269X) | Jeff Kinney | Print books | $8.64 | 11,117 | 2,250 | 224 | 2025-10 |  |
-| [The Giver: A Story About Conformity, Control, and Society (Giver Quartet, 1)](https://www.amazon.com/dp/0544336267) | Lois Lowry | Print books | $6.34 | 47,676 | 2,220 | 240 | 1993-07 |  |
-| [Harry Potter and the Goblet of Fire](https://www.amazon.com/dp/B0192CTMUU) | J.K. Rowling | Print books | $11.99 | 107,549 | 2,190 | 740 | 2015-12 |  |
-| [Holes](https://www.amazon.com/dp/0440414806) | Louis Sachar | Print books | $6.99 | 37,240 | 2,040 | 288 | 2000-05 |  |
-| [Harry Potter and the Order of the Phoenix](https://www.amazon.com/dp/B0192CTMXM) | J.K. Rowling | Print books | $11.99 | 104,915 | 1,980 | 877 | 2015-12 |  |
-| [Harry Potter and the Sorcerer's Stone: The Illustrated Edition (Harry Potter, Book 1)](https://www.amazon.com/dp/0545790352) | J.K. Rowling | Print books | $20.99 | 17,225 | 1,770 | 256 | 2015-10 |  |
-| [I Survived: Ten Thrilling Books (Boxed Set)](https://www.amazon.com/dp/1338565850) | Lauren Tarshis | Print books | $27.54 | 4,250 | 1,680 | 1,120 | 2019-02 |  |
+| [Harry Potter and the Sorcerer's Stone](https://www.amazon.com/dp/B0192CTMYG) | J.K. Rowling | Kindle eBooks | $11.99 | 168,398 | 38,137 | 314 | 2015-12 |  |
+| [Harry Potter and the Half-Blood Prince: The Illustrated Edition (Harry Potter, Book 6)](https://www.amazon.com/dp/0545791448) | J. K. Rowling | Print books | $43.99 | 857 | 10,899 | 432 | 2026-10 |  |
+| [Trapped in a Video Game: The Complete Series](https://www.amazon.com/dp/1449499554) | Dustin Brady | Print books | $35.69 | 10,278 | 7,278 | - | 2019-09 |  |
+| [Harry Potter and the Order of the Phoenix: The Illustrated Edition (Harry Potter, Book 5)](https://www.amazon.com/dp/054579143X) | J. K. Rowling | Print books | $34.98 | 9,521 | 4,408 | 576 | 2022-10 |  |
+| [Harry Potter and the Chamber of Secrets](https://www.amazon.com/dp/B0192CTMW8) | J.K. Rowling | Print books | $11.99 | 125,413 | 3,939 | 344 | 2015-12 |  |
+| [Howl's Moving Castle Collector’s Deluxe Edition: A Stunning Edition of the Modern Classic,](https://www.amazon.com/dp/0063416468) | Diana Wynne Jones | Print books | $12.32 | 24,544 | 3,338 | 352 | 2025-09 |  |
+| [Harry Potter and the Sorcerer's Stone: The Illustrated Edition (Harry Potter, Book 1)](https://www.amazon.com/dp/0545790352) | J.K. Rowling | Print books | $20.99 | 17,239 | 2,921 | 256 | 2015-10 |  |
+| [Warriors Box Set: Volumes 1 to 6: The Complete First Series (Warriors: The Prophecies Begi](https://www.amazon.com/dp/0062367145) | Erin Hunter | Print books | $45.30 | 9,804 | 2,803 | 2,112 | 2015-03 |  |
+| [Harry Potter and the Prisoner of Azkaban](https://www.amazon.com/dp/B0192CTMX2) | J.K. Rowling | Print books | $11.99 | 119,882 | 2,599 | 437 | 2015-12 |  |
+| [Harry Potter and the Chamber of Secrets (Book 2)](https://www.amazon.com/dp/0807281948) | J.K. Rowling | Print books | $32.99 | 125,374 | 2,582 | 10 | 1999-12 |  |
+| [Mystery In Rocky Mountain National Park (National Park Mystery Series)](https://www.amazon.com/dp/098971165X) | Aaron Johnson | Print books | $8.70 | 2,483 | 2,579 | 258 | 2022-05 |  |
+| [The Getaway (Diary of a Wimpy Kid #12): A holiday vacation gone hilariously wrong from the](https://www.amazon.com/dp/B06XY3NFJY) | Jeff Kinney | Kindle eBooks | $7.61 | 35,235 | 2,552 | 224 | 2017-11 |  |
+| [Harry Potter and the Goblet of Fire](https://www.amazon.com/dp/B0192CTMUU) | J.K. Rowling | Print books | $11.99 | 107,906 | 2,456 | 740 | 2015-12 |  |
+| [Wrecking Ball (Diary of a Wimpy Kid #14)](https://www.amazon.com/dp/B07P339X27) | Jeff Kinney | Kindle eBooks | $8.60 | 6,718 | 2,389 | 224 | 2019-11 |  |
+| [Hatchet](https://www.amazon.com/dp/1416936475) | Gary Paulsen | Print books | $5.41 | 28,924 | 2,335 | 192 | 2006-12 |  |
 
 ## Sub-niches
 
-Middle grade for students led the listed narrower segments with a score of 57, 214 books, 55 median reviews and a $9.99 median price. Middle grade, ages 13-17 scored 52, with 622 books and 76 median reviews. Middle grade for parents scored 49, with just 10 books and 30 median reviews. Its small sample makes that score less dependable. Middle grade for homeschoolers scored 47, with 19 books and 75 median reviews. These segments have lower review barriers than the broad Middle grade niche, particularly for student-focused titles and books aimed at older readers.
+Middle grade for students has the strongest combination of score and relatively low review barrier, with a score of 59, 231 books and a median of 48 reviews. Middle grade, ages 13-17 scores 51 across 601 books, with a median of 76 reviews. Middle grade, ages 6-8 scores 50, but the sample contains only 13 books and has a median of 288 reviews, so this result warrants caution. The broader Middle grade, ages 9-12 segment contains 8,003 books, scores 48 and has a median of 285 reviews. Based on these figures, audience-specific positioning for students and older readers offers a more favorable combination of scores and review counts.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Middle grade for students | 214 | 55 | $9.99 | 291 | 57 |
-| Middle grade, ages 13-17 | 622 | 76 | $10.99 | 316 | 52 |
-| Middle grade for parents | 10 | 30 | $10.44 | 8 | 49 |
-| Middle grade, ages 6-8 | 14 | 148 | $8.99 | 49 | 49 |
-| Middle grade, ages 9-12 | 8,433 | 274 | $8.99 | 16,882 | 48 |
-| Middle grade for homeschoolers | 19 | 75 | $9.99 | 69 | 47 |
-| Black History Month middle grade | 22 | 142 | $9.99 | 9 | 47 |
-| Middle grade for boys | 494 | 205 | $8.99 | 851 | 46 |
-| Summer middle grade | 114 | 255 | $8.99 | 282 | 45 |
-| Halloween middle grade | 75 | 220 | $8.99 | 115 | 45 |
+| Middle grade for students | 231 | 48 | $9.99 | 268 | 59 |
+| Middle grade, ages 13-17 | 601 | 76 | $9.99 | 301 | 51 |
+| Middle grade, ages 6-8 | 13 | 288 | $10.99 | 48 | 50 |
+| Middle grade, ages 9-12 | 8,003 | 285 | $8.99 | 16,191 | 48 |
+| Summer middle grade | 99 | 192 | $8.54 | 268 | 48 |
+| Middle grade for homeschoolers | 21 | 190 | $9.99 | 70 | 47 |
+| Middle grade for boys | 465 | 218 | $8.99 | 802 | 45 |
+| Winter middle grade | 76 | 228 | $8.99 | 187 | 44 |
+| Middle grade Christian | 457 | 202 | $9.99 | 675 | 44 |
+| Middle grade for girls | 508 | 177 | $8.99 | 308 | 44 |
 
 ## Where these books rank
 
-Coming of Age was the largest listed category, with 129 books and an opportunity score of 13. Paranormal contained 105 books and scored 20, the highest opportunity score among the listed categories. Historical Fiction had 100 books and scored 17. Fantasy & Magic contained 98 books and scored 11, while Fantasy & Supernatural had 97 books and scored 13. Orphans & Foster Homes had 96 books and scored 18. Paranormal and Orphans & Foster Homes have relatively high opportunity scores alongside established category representation. Fantasy & Magic has the lowest opportunity score in this selection.
+Orphans & Foster Homes has the highest listed category opportunity score at 21, with 104 books. Action & Adventure follows with 99 books and a score of 20, while Fantasy & Supernatural has 98 books and a score of 19. Coming of Age contains 126 books and scores 15. Fantasy & Magic has 109 books and scores 14. A second Action & Adventure entry contains 98 books and scores 16. Orphans & Foster Homes and Action & Adventure have the strongest category-level scores among the listed opportunities. Their relatively small book counts should still be considered when assessing potential demand.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Coming of Age](https://kdptop.com/kdp/categories/coming-of-age-7006698011/) | Kindle eBooks | 129 | 13 |
-| [Paranormal](https://kdptop.com/kdp/categories/paranormal-8944237011/) | Print books | 105 | 20 |
-| [Historical Fiction](https://kdptop.com/kdp/categories/historical-fiction-155152011/) | Kindle eBooks | 100 | 17 |
-| [Fantasy & Magic](https://kdptop.com/kdp/categories/fantasy-magic-10124609011/) | Kindle eBooks | 98 | 11 |
-| [Fantasy & Supernatural](https://kdptop.com/kdp/categories/fantasy-supernatural-7006696011/) | Kindle eBooks | 97 | 13 |
-| [Orphans & Foster Homes](https://kdptop.com/kdp/categories/orphans-foster-homes-3060/) | Print books | 96 | 18 |
+| [Coming of Age](https://kdptop.com/kdp/categories/coming-of-age-7006698011/) | Kindle eBooks | 126 | 15 |
+| [Fantasy & Magic](https://kdptop.com/kdp/categories/fantasy-magic-10124609011/) | Kindle eBooks | 109 | 14 |
+| [Orphans & Foster Homes](https://kdptop.com/kdp/categories/orphans-foster-homes-3060/) | Print books | 104 | 21 |
+| [Action & Adventure](https://kdptop.com/kdp/categories/action-adventure-2967/) | Print books | 99 | 20 |
+| [Fantasy & Supernatural](https://kdptop.com/kdp/categories/fantasy-supernatural-7006696011/) | Kindle eBooks | 98 | 19 |
+| [Action & Adventure](https://kdptop.com/kdp/categories/action-adventure-155190011/) | Kindle eBooks | 98 | 16 |
 
 ## Should you publish in this niche?
 
-Middle grade records estimated daily sales of 17,247, but its score of 49 and indie share of 13.2% point to a difficult general-entry market for independent publishers. The top-selling books rely on established series and substantial review histories. Only 7.8% of sampled books sell 100 or more units monthly. Publishers are likely to have a stronger starting position with a distinct concept and a clearly defined readership than with a broad middle grade title.
+Middle grade is a large market, with estimated daily sales of 16,541 units, but its score of 49 and sample indie share of 11.0% indicate challenging conditions for independent publishers. Established franchises dominate many of the strongest sellers, and only 6.8% of sampled books reach 100 or more monthly sales. Publishers with a distinct concept and a defined audience may have better entry conditions in Middle grade for students or Middle grade, ages 13-17, where median review counts are lower.
 
-Middle grade for students and Middle grade, ages 13-17 have the strongest combinations of score and review barrier among the listed segments. Publishers should account for the small samples behind some narrower segments before relying on their scores as forecasts. The category data also supports further investigation of Paranormal and Orphans & Foster Homes rather than entering the most crowded broad categories without a clear point of difference. The data shows no seasonal peak, so there is no evidence to support a niche-specific launch window.
+The main risk is treating demand across the entire category as a reliable indicator of sales potential for a new title. Leading books have extensive review histories, and 2,994 sampled books already have 500 or more reviews. Pricing near the $8.99 median and choosing established middle grade trim sizes would bring a new book in line with common market practices, but neither guarantees visibility. Publishers should also separate opportunities for original stories from search terms dominated by existing intellectual properties such as warrior cats, Harry Potter and minecraft books.
 
 ## Common questions
 
-### How many middle grade books are on Amazon KDP lists?
+### How many books are in the Amazon Middle grade market?
 
-The Middle grade niche contained 9,069 books on Amazon Best Sellers and New Releases lists from November 13 to December 12, 2026. Of these, 7,526 were Best Sellers listings and 1,823 were New Releases listings.
+Amazon's Middle grade lists contained 8,617 books between November 28 and December 27, 2026. The total included 7,161 Best Sellers entries and 1,715 New Releases entries across 1,621 categories.
 
-### How many middle grade books sell 100 copies a month on Amazon?
+### How many books sell at least 100 copies per month in the Middle grade niche?
 
-An estimated 7.8% of the 7,344 sampled books sold 100 or more units monthly. The sample had a median monthly sales estimate of 9 units, indicating that substantial sales were concentrated among a relatively small share of listings.
+According to the sample, 6.8% of books sell 100 or more copies monthly. Another 6,108 sampled books sell fewer than 30 copies per month, showing that sales are concentrated among a relatively small group of titles.
 
-### What is the best middle grade sub-niche for independent publishers?
+### What is the best price for a Middle grade paperback on Amazon KDP?
 
-Middle grade for students scored 57, with 214 books and 55 median reviews. Middle grade, ages 13-17 scored 52, with 622 books and 76 median reviews. Both had lower review barriers than the broad niche, where the median was 255.
+The median Middle grade book price is $8.99. The 25th percentile is $6.2 and the 75th percentile is $11.99. The median page count is 256, and the most common listed trim size is 5.98x9.02.
 
-### What price should I charge for a middle grade paperback?
+### Which Middle grade sub-niche has the best opportunity for independent publishers?
 
-The niche median price was $8.99, with a 25th percentile of $6.38 and a 75th percentile of $11.99. The median page count was 264, and the most common listed trim size was 5.98x9.02, with 495 books.
+Middle grade for students has the highest listed sub-niche score at 59, with 231 books and a median of 48 reviews. Middle grade, ages 13-17 scores 51 across 601 books and has a median of 76 reviews, making it another segment with a relatively low review barrier.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-12 whose AI classification falls in this niche: 9,069 books. The review, sales and price distributions use the 7,344 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-27 whose AI classification falls in this niche: 8,617 books. The review, sales and price distributions use the 8,615 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -179,6 +179,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v2 · 2026-12-28 · Data refreshed to 2026-12-27
 - v1 · 2026-12-13 · First published
 
 ## Download the data
@@ -192,7 +193,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Middle grade on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 1, 2026-12-13. https://kdptop.com/research/niches/middle-grade-kdp/
+KDPTop Research (2026). Middle grade on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 2, 2026-12-28. https://kdptop.com/research/niches/middle-grade-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.

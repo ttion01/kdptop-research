@@ -2,51 +2,53 @@
 
 > 来源：KDPTop 研究报告，KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/word-search-kdp/
 
-English: [README.md](README.md) · 版本 3 (2026-12-13) · [方法说明](../../methodology.md)
+English: [README.md](README.md) · 版本 4 (2026-12-28) · [方法说明](../../methodology.md)
 
-**数据区间**: 2026年11月13日 至 2026年12月12日  
-**样本**: 亚马逊美国站榜单上这个细分的 1,593 本书
+**数据区间**: 2026年11月28日 至 2026年12月27日  
+**样本**: 亚马逊美国站榜单上这个细分的 1,494 本书
 
-2026年11月至12月，亚马逊美国站找字书细分市场收录1593本书，估算日销量1764本，细分评分76分，独立出版占比82%。报告涵盖搜索需求、竞争情况、定价分布及细分方向。
+2026年11月至12月，美国亚马逊找字书细分市场收录1494本书，估算日销量1685本，细分评分76分，在2142个细分市场中排名第43位。搜索需求明确，评论门槛较低，独立出版占比较高，是该细分市场的主要特征。
 
 | 榜单上的书 | 评论数中位数 | 细分评分排名 |
 |---|---|---|
-| **1,593** | **10** | **53/2217** |
+| **1,494** | **10** | **43/2142** |
 
 ## 核心结论
 
-1. 2026年11月13日至12月12日，亚马逊美国站找字书细分共有1593本书，估算日销量1764本，在2217个细分市场中排名第53，细分评分为76分。
-2. 截至2026年12月12日，找字书相关搜索词中，large print bible 搜索量为48619，pocket word search 为42094，puzzle book 为40649。这些关键词显示出明确的搜索需求。
-3. 2026年11月至12月的榜单样本中，评论少于50条的书占85.1%，评论中位数为10条。月销100本以上的书分别有54本、26本和7本，分布在三个销量档位。低评论门槛与头部产品的高销量同时存在。
-4. 截至2026年12月12日，找字书的独立出版占比为81.6%，过去一年出版的书占56.2%，新品流入量为196本，KDP可行性为98.7%。
-5. 2026年11月至12月，找字书价格中位数为$9.99，页数中位数为123页。找字书（成人）评分76分，圣诞节找字书评分74分，冬季找字书评论中位数仅6条。
+1. 2026年11月28日至12月27日，亚马逊美国站找字书细分共有1494本在榜图书，估算日销量1685本，细分评分76分，在2142个细分市场中排名第43位。
+2. 截至2026年12月27日，找字书榜单评论数中位数为10，少于10条评论的书有1066本，月销100本以上的书占6.5%。新书仍有进入空间，但实际销量主要集中在少数头部产品。
+3. 2026年11月至12月，找字书独立出版占比为81.5%，过去一年出版的新书占59.8%。KDP作者构成了这个市场的主要供给力量，市场也保持着较高的新书流入量。
+4. 截至2026年12月27日，相关搜索词中large print bible有48619次搜索，pocket word search有42094次搜索，puzzle book有40649次搜索，需求涉及宗教、大字版和通用益智书等方向。
+5. 截至2026年12月27日，找字书价格中位数为$9.99，P25为$9.96，P75为$12.98，页数中位数为125页；成人找字书评分76分，男性找字书评论中位数仅为6条。
 
 ## 市场有多大
 
-2026年11月13日至12月12日，亚马逊美国站找字书细分收录1593本书，其中畅销榜1041本、新品榜663本。两个榜单有部分书籍重叠，不能直接相加。纸书有1502本，Kindle电子书有91本。细分市场估算日销量1764本，在2217个细分市场中排名第53，评分76分。
-样本中有1535本书具备销量数据，月销量中位数为5本。月销100本以上的书分布在100-300本、300-1,000本和1,000本及以上三个档位，分别有54本、26本和7本。销量数据根据BSR排名估算，不能视为亚马逊公布的实际订单量。
+2026年11月28日至12月27日，亚马逊美国站找字书细分收录1494本书，其中畅销榜950本、新品榜652本。榜单包括纸书1409本、Kindle电子书85本，估算日销量1685本。这个细分评分为76分，在2142个细分市场中排名第43位，市场规模和排名都处于较高水平。
 
-![畅销榜上的书（每天）](https://kdptop.com/research/img/word-search-kdp/20261213150531/history-zh.webp)
+销量数据根据销售排名估算，并非亚马逊公布的实际订单。1494本在榜图书说明市场供给已经比较充分。新出版产品需要明确主题或目标读者，直接进入通用找字书方向，容易遇到较强的同质化竞争。
+
+![畅销榜上的书（每天）](https://kdptop.com/research/img/word-search-kdp/20261228093433/history-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 榜单上的书 | 1,593 |
-| 其中在畅销榜 | 1,041 |
-| 其中在新品榜 | 663 |
-| 上榜类目数 | 959 |
-| 畅销榜上的书估算日销合计 | 1,764 |
-| 近 180 天出版且上畅销榜 | 196 |
+| 榜单上的书 | 1,494 |
+| 其中在畅销榜 | 950 |
+| 其中在新品榜 | 652 |
+| 上榜类目数 | 871 |
+| 畅销榜上的书估算日销合计 | 1,685 |
+| 近 180 天出版且上畅销榜 | 197 |
 | 细分评分（0-100） | 76 |
-| 评分排名 | 53 / 2217 |
+| 评分排名 | 43 / 2142 |
 
 ## 搜索需求
 
-亚马逊搜索数据中，large print bible 搜索量为48619，pocket word search 为42094，puzzle book 为40649，word search for kids 为23767，christmas word search 为23713。搜索需求涉及大字版、儿童、圣经和节日主题。
-pocket word search 搜索量为42094，对应购买量404；murder mystery word search 搜索量为16536，对应购买量71。两个关键词的搜索量与购买量之间都有明显差距。出版人筛选关键词时，需要同时考察搜索需求和相关产品的竞争数量。这些搜索词反映了不同的需求入口，不能相加作为找字书整个细分市场的去重搜索总量。
+亚马逊搜索数据中，large print bible有48619次搜索和10273次购买，pocket word search有42094次搜索和404次购买，puzzle book有40649次搜索和2516次购买。word search for kids有23767次搜索，christmas word search有23713次搜索，bible word search有15227次搜索。murder mystery word search有16536次搜索、71次购买和1569个产品，说明特定主题也能获得明确的搜索需求。
+
+不同搜索词对应的购买量和产品数量差异明显。搜索量反映用户对关键词的关注程度，不能直接作为找字书整体销量的依据。
 
 | 搜索词 | 月搜索量 | 月购买量 | 搜索结果数 | 平均价格 |
 |---|---|---|---|---|
-| large print bible | 48,619 | 10,273 | 19,618 | - |
+| large print bible | 48,619 | 10,273 | 19,384 | - |
 | pocket word search | 42,094 | 404 | 1,109 | $11.49 |
 | puzzle book | 40,649 | 2,516 | 87,280 | - |
 | word search for kids | 23,767 | 965 | 9,103 | $8.38 |
@@ -55,126 +57,133 @@ pocket word search 搜索量为42094，对应购买量404；murder mystery word 
 | bible word search | 15,227 | 547 | 3,814 | $9 |
 | large print word search | 14,619 | 570 | 16,095 | $14.99 |
 | word search large print | 12,840 | 498 | 15,947 | $14.99 |
-| thanksgiving word search | 12,291 | 647 | 974 | $15.99 |
+| kill grid | 12,468 | 134 | 122 | - |
 
 ## 竞争和评论门槛
 
-榜单样本中，评论少于10条的书有1114本，10-50条有232本，50-100条有84本，100-500条有103本，500条及以上有49本。评论中位数为10条，评论少于50条的书占85.1%。从评论数量看，新书进入榜单有一定空间，但评论少并不代表容易获得销量。
-月销100-300本的书有54本，300-1,000本的有26本，1,000本及以上的有7本；月销少于30本的书有1338本。独立出版占比为81.6%，过去一年出版的书占56.2%，说明已有大量KDP作者参与这个细分，同时仍有新书进入。榜单新品流入量为196本。
-这个市场的主要竞争压力来自销量分布。样本月销量中位数只有5本，少数头部产品与普通产品之间存在明显的销售差距。
+找字书的评论门槛相对较低。榜单评论数中位数为10，少于10条评论的书有1066本，10至50条有208本，50至100条有66本。低于50条评论的书占85.3%，说明多数在榜产品尚未积累大量评论。不过，评论数量少并不意味着产品容易获得销量。
 
-![评论数分布](https://kdptop.com/research/img/word-search-kdp/20261213150531/reviews-zh.webp)
+样本中月销100本以上的书占6.5%，月销少于30本的有1271本。独立出版占比为81.5%，过去一年出版的书占59.8%，KDP出版人已经构成市场的主要供给方，新书也持续进入榜单。对新产品来说，难点在于如何从大量低销量产品中获得稳定曝光，而不是单纯达到较低的评论数量门槛。
 
-![估算月销量分布](https://kdptop.com/research/img/word-search-kdp/20261213150531/units-zh.webp)
+![评论数分布](https://kdptop.com/research/img/word-search-kdp/20261228093433/reviews-zh.webp)
+
+![估算月销量分布](https://kdptop.com/research/img/word-search-kdp/20261228093433/units-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 评论数中位数 | 1 |
-| 少于 50 条评论的书 | 85.1% |
-| 估算月销中位数 | 5 |
-| 估算月销 100 本以上的书 | 5.7% |
-| 独立出版占比 | 81.6% |
-| 近 12 个月出版的书 | 56.2% |
+| 少于 50 条评论的书 | 85.3% |
+| 估算月销中位数 | 4 |
+| 估算月销 100 本以上的书 | 6.5% |
+| 独立出版占比 | 81.5% |
+| 近 12 个月出版的书 | 59.8% |
 
 ## 定价、页数和开本
 
-找字书价格中位数为$9.99，P25为$9.21，P75为$12.95。价格主要集中在$8-$10区间，有600本；$10-$13区间有435本；$5-$8区间有206本；$13-$20区间有245本。样本中价格低于$5的有88本，$20及以上的有8本。页数中位数为123页。
-常见开本为8.5x10.98，有889本；5.98x9.02有344本；7.01x10.0有34本。当前榜单价格中位数为$9.99，可以作为新书定价时的比较基准。
+找字书价格中位数为$9.99，P25为$9.96，P75为$12.98。价格主要分布在$8-$10区间，共有568本；$10-$13区间有411本，$5-$8区间有188本。页数中位数为125页。常见开本为8.5x10.98，共有805本，其次是5.98x9.02，有346本。
 
-![价格分布](https://kdptop.com/research/img/word-search-kdp/20261213150531/prices-zh.webp)
+定价可以参考$9.99至$12.98这一主要价格区间。实际利润还需要结合页数、印刷成本和内容定位判断，不能只根据榜单价格确定售价。
+
+![价格分布](https://kdptop.com/research/img/word-search-kdp/20261228093433/prices-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 价格中位数 | $9.99 |
-| 价格区间（P25-P75） | $9.21-$12.95 |
-| 页数中位数 | 123 |
-| 常见开本 1 | 8.5x10.98 in (889) |
-| 常见开本 2 | 5.98x9.02 in (344) |
-| 常见开本 3 | 7.01x10.0 in (34) |
+| 价格区间（P25-P75） | $9.96-$12.98 |
+| 页数中位数 | 125 |
+| 常见开本 1 | 8.5x10.98 in (805) |
+| 常见开本 2 | 5.98x9.02 in (346) |
+| 常见开本 3 | 4.02x5.98 in (22) |
 
 ## 卖得最好的书
 
-头部畅销书涉及谋杀悬疑、儿童、大字版、圣经和综合主题。Kill Grid Volume 1 | Murder Mystery Word Search 有137页、273条评论、估算月销量4440本，售价$9.99；KAPPA Super Saver LARGE PRINT Word Search Puzzle Pack - (Pack of 6) Full Size Books 有80页、9271条评论、估算月销量1710本，售价$15.99；Word Search For Kids Puzzle Book 有108页、2344条评论、估算月销量1470本，售价$3.99。100 Days of Strength for Women: Bible Word Search Devotional 有224页、767条评论、估算月销量1380本。Big Book of Large Print Word Search Puzzles: 5000 Words - 224 Themed Puzzles - For Adults, Seniors, and Teens (Large Print Puzzle Gifts for Men and Women) 有114页、3580条评论、估算月销量810本。
-这些头部产品在主题、页数、评论数量和定价上差异较大。仅凭谜题数量无法解释它们的销量差异，现有数据也无法判断封面、内页设计和广告投入分别产生了多大影响。
+头部10本书中，月销量最高的是Brain Games - Large Print Bible Word Search: The Words of Jesus (Brain Games - Bible)，估算月销量6053本，3303条评论，192页，售价$9.0。Kill Grid Volume 1 | Murder Mystery Word Search: 120 Connected Detective Crime Cases for Adults & Teens | Follow the Clues, Unmask the Killer | Whodunit Word Find Puzzle Book, Gift for Mystery Lovers估算月销量4900本，355条评论，137页，售价$9.99。
+
+头部产品的估算月销量从1116本到6053本，售价从$3.97到$15.99，页数从34页到224页。榜单中的主题包括宗教、大字版、儿童、怀旧和谋杀谜题，不同产品在内容和目标读者上有明显区别。头部销量表现也说明，找字书市场中已经存在多个具备竞争力的细分定位。
 
 | 书名 | 作者 | 店铺 | 价格 | 评论 | 估算月销 | 页数 | 出版 | 独立出版 |
 |---|---|---|---|---|---|---|---|---|
-| [Kill Grid Volume 1 \| Murder Mystery Word Search: 120 Connected Detective Crime Cases for A](https://www.amazon.com/dp/B0H7S181HY) | Hazel Woods | 纸书 | $9.99 | 273 | 4,440 | 137 | 2026-07 | 是 |
-| [KAPPA Super Saver LARGE PRINT Word Search Puzzle Pack - (Pack of 6) Full Size Books](https://www.amazon.com/dp/1559930063) | Kappa Books Publishers | 纸书 | $15.99 | 9,271 | 1,710 | 80 | 2020-09 |  |
-| [Word Search For Kids Puzzle Book: 100+ Word Puzzles \| Fun Challenges For Children Ages 4-8](https://www.amazon.com/dp/1960790196) | Lucas & Friends by RV AppStudios | 纸书 | $3.99 | 2,344 | 1,470 | 108 | 2023-06 |  |
-| [100 Days of Strength for Women: Bible Word Search Devotional](https://www.amazon.com/dp/1424569788) | BroadStreet Publishing Group LLC | 纸书 | $9.74 | 767 | 1,380 | 224 | 2025-02 |  |
-| [Brain Games - Large Print Bible Word Search: The Words of Jesus (Brain Games - Bible)](https://www.amazon.com/dp/1645587754) | Publications International Ltd. | 纸书 | $9 | 3,253 | 1,290 | 192 | 2021-11 |  |
-| [Murder Among the Stacks: Book 1: Solve the Puzzles―and the Plot of a Cozy Bookstore Myster](https://www.amazon.com/dp/150722527X) | Rosie A. Point | 纸书 | $11.98 | 382 | 1,230 | 128 | 2025-11 |  |
-| [Jumbo Large Print Word-Finds Word Search Puzzle Book](https://www.amazon.com/dp/1559910755) | Kappa Books Publishers | 纸书 | $4.99 | 315 | 1,080 | 144 | 2023-08 |  |
-| [Brain Games - Relax and Solve: Word Search (Toile)](https://www.amazon.com/dp/1645584070) | Publications International Ltd. | 纸书 | $12.98 | 1,369 | 960 | 192 | 2020-09 |  |
-| [CRIMESEARCH \| The Ultimate Murder Mystery & Crime Word Search Book: Solve 120 Detective Ca](https://www.amazon.com/dp/1996805045) | Kelly A. Mayer | 纸书 | $12.99 | 519 | 840 | 156 | 2026-05 |  |
-| [Big Book of Large Print Word Search Puzzles: 5000 Words - 224 Themed Puzzles - For Adults,](https://www.amazon.com/dp/B0D9TGNKKG) | Martin Littlewolf | 纸书 | $6.99 | 3,580 | 810 | 114 | 2024-07 | 是 |
-| [Nostalgic Word Search for Adults & Seniors: Large Print Word Puzzles for Sparking Memories](https://www.amazon.com/dp/B0FNJTX8BG) | TG Edition | 纸书 | $14.99 | 630 | 750 | 104 | 2025-08 |  |
-| [The Ultimate Book of Large Print Word Search Puzzles: 6,000 Words - 224 Themed Puzzles - L](https://www.amazon.com/dp/B0HHNSF5LW) | Nova Publishing XR | 纸书 | $4.99 | 155 | 750 | 117 | 2026-08 | 是 |
-| [Christmas Word Search For Adults Large Print: 2400+ Words, Winter Themed Word Find Puzzles](https://www.amazon.com/dp/B0FP9GGH4F) | Orion Puzzling | 纸书 | $6.99 | 349 | 720 | 107 | 2025-08 | 是 |
-| [Fun Christmas Word Search Puzzle for Adults . 20 Puzzles Stocking Stuffer Office Present G](https://www.amazon.com/dp/B09M84ZRJB) | The Good Life Publishing | 纸书 | $3.97 | 60 | 660 | 34 | 2021-11 | 是 |
-| [Easy Jumbo Word Search for Seniors: Extra Large Print Word Puzzles for Relaxation and an A](https://www.amazon.com/dp/B0FPP68P5H) | TG Edition | 纸书 | $14.99 | 594 | 600 | 157 | 2025-09 |  |
+| [Brain Games - Large Print Bible Word Search: The Words of Jesus (Brain Games - Bible)](https://www.amazon.com/dp/1645587754) | Publications International Ltd. | 纸书 | $9 | 3,303 | 6,053 | 192 | 2021-11 |  |
+| [Kill Grid Volume 1 \| Murder Mystery Word Search: 120 Connected Detective Crime Cases for A](https://www.amazon.com/dp/B0H7S181HY) | Hazel Woods | 纸书 | $9.99 | 355 | 4,900 | 137 | 2026-07 | 是 |
+| [KAPPA Super Saver LARGE PRINT Word Search Puzzle Pack - (Pack of 6) Full Size Books](https://www.amazon.com/dp/1559930063) | Kappa Books Publishers | 纸书 | $15.99 | 9,305 | 2,256 | 80 | 2020-09 |  |
+| [Nostalgic Word Search for Adults & Seniors: Large Print Word Puzzles for Sparking Memories](https://www.amazon.com/dp/B0FNJTX8BG) | TG Edition | 纸书 | $14.99 | 658 | 1,923 | 104 | 2025-08 |  |
+| [100 Days of Strength for Women: Bible Word Search Devotional](https://www.amazon.com/dp/1424569788) | BroadStreet Publishing Group LLC | 纸书 | $9.74 | 815 | 1,902 | 224 | 2025-02 |  |
+| [Word Search For Kids Puzzle Book: 100+ Word Puzzles \| Fun Challenges For Children Ages 4-8](https://www.amazon.com/dp/1960790196) | Lucas & Friends by RV AppStudios | 纸书 | $3.99 | 2,379 | 1,731 | 108 | 2023-06 |  |
+| [Murder Among the Stacks: Book 1: Solve the Puzzles―and the Plot of a Cozy Bookstore Myster](https://www.amazon.com/dp/150722527X) | Rosie A. Point | 纸书 | $11.48 | 414 | 1,588 | 128 | 2025-11 |  |
+| [New Word Search Book for Adults: Large Print Word Find Puzzles for Seniors with 10000 Uniq](https://www.amazon.com/dp/B0FTWW8XTL) | My Brain Is Busy | 纸书 | $9.99 | 741 | 1,577 | 122 | 2025-10 | 是 |
+| [Brain Games - Calm: Word Search Puzzles - Large Print (Brain Games Large Print)](https://www.amazon.com/dp/1639385800) | Publications International Ltd. | 纸书 | $9 | 1,135 | 1,129 | 192 | 2024-07 |  |
+| [Fun Christmas Word Search Puzzle for Adults . 20 Puzzles Stocking Stuffer Office Present G](https://www.amazon.com/dp/B09M84ZRJB) | The Good Life Publishing | 纸书 | $3.97 | 109 | 1,116 | 34 | 2021-11 | 是 |
+| [Big Book of Large Print Word Search Puzzles: 5000 Words - 224 Themed Puzzles - For Adults,](https://www.amazon.com/dp/B0D9TGNKKG) | Martin Littlewolf | 纸书 | $5.99 | 3,622 | 1,047 | 114 | 2024-07 | 是 |
+| [Christmas Word Search For Adults Large Print: 2400+ Words, Winter Themed Word Find Puzzles](https://www.amazon.com/dp/B0FP9GGH4F) | Orion Puzzling | 纸书 | $6.99 | 373 | 909 | 107 | 2025-08 | 是 |
+| [KAPPA Super Saver LARGE PRINT Word Search Puzzle Pack-Set of 9 Carry-Along Digest Size Boo](https://www.amazon.com/dp/155993008X) | Kappa Books Publishers | 纸书 | $17.73 | 5,085 | 764 | - | 2020-09 |  |
+| [CRIMESEARCH \| The Ultimate Murder Mystery & Crime Word Search Book: Solve 120 Detective Ca](https://www.amazon.com/dp/1996805045) | Kelly A. Mayer | 纸书 | $12.99 | 625 | 750 | 156 | 2026-05 |  |
+| [Brain Games - Relax and Solve: Word Search (Toile)](https://www.amazon.com/dp/1645584070) | Publications International Ltd. | 纸书 | $12.10 | 1,381 | 708 | 192 | 2020-09 |  |
 
 ## 可以细分的方向
 
-找字书（成人）有1321本，评分76分，评论中位数11条；圣诞节找字书有160本，评分74分，评论中位数12条；找字书（解压 / 焦虑）有446本，评分73分，评论中位数15条。冬季找字书有86本，评分71分，评论中位数仅6条；找字书（祖父母）有21本，评分67分，评论中位数8条。找字书（男性）有65本，评分65分，评论中位数6条；找字书（13-17 岁 青少年）有117本，评分63分，评论中位数5条。
-成人方向评分最高，但样本数量也最多。冬季、男性和青少年方向的评论中位数较低，可以进一步核对这些主题对应的具体搜索词和产品需求。评论门槛较低只能说明竞争样本的评论积累较少，不能单独证明市场需求充足。
+找字书（成人）评分76分，收录1247本，评论数中位数12；找字书（解压 / 焦虑）评分75分，收录409本，评论中位数16；找字书（老年人）评分73分，收录740本，评论中位数16；圣诞节找字书评分73分，收录112本，评论中位数14。
+
+冬季找字书评分70分，评论中位数仅8；找字书（男性）评分67分，评论中位数仅6，收录57本。男性和冬季方向的评论门槛较低，但评分也低于成人和解压方向。找字书（基督徒）有151本，评分68分，评论中位数31，现有产品的评论积累相对较高。
+
+从这些数据看，男性和冬季方向值得进一步研究，但较低的评论中位数还不足以证明其销售潜力。成人和解压方向的市场规模更大，已有产品也更多。
 
 | 细分 | 榜单上的书 | 评论中位数 | 价格中位数 | 估算日销 | 评分 |
 |---|---|---|---|---|---|
-| 找字书（成人） | 1,321 | 11 | $9.99 | 1,360 | 76 |
-| 圣诞节找字书 | 160 | 12 | $9.99 | 197 | 74 |
-| 找字书（解压 / 焦虑） | 446 | 15 | $10.59 | 586 | 73 |
-| 找字书（老年人） | 806 | 16 | $9.99 | 868 | 73 |
-| 冬季找字书 | 86 | 6 | $9.99 | 156 | 71 |
-| 找字书（祖父母） | 21 | 8 | $12.99 | 26 | 67 |
-| 找字书（基督徒） | 156 | 34 | $9.99 | 309 | 66 |
-| 找字书（男性） | 65 | 6 | $9.99 | 116 | 65 |
-| 找字书（女性） | 80 | 15 | $9.99 | 226 | 64 |
-| 找字书（13-17 岁 青少年） | 117 | 5 | $9.99 | 271 | 63 |
+| 找字书（成人） | 1,247 | 12 | $9.99 | 1,287 | 76 |
+| 找字书（解压 / 焦虑） | 409 | 16 | $10.99 | 541 | 75 |
+| 找字书（老年人） | 740 | 16 | $9.99 | 766 | 73 |
+| 圣诞节找字书 | 112 | 14 | $9.99 | 152 | 73 |
+| 冬季找字书 | 66 | 8 | $9.99 | 116 | 70 |
+| 找字书（基督徒） | 151 | 31 | $9.99 | 287 | 68 |
+| 找字书（男性） | 57 | 6 | $9.99 | 84 | 67 |
+| 找字书（女性） | 74 | 20 | $10.21 | 184 | 66 |
+| 找字书（13-17 岁 青少年） | 115 | 5 | $9.99 | 267 | 65 |
+| 找字书（6-8 岁） | 55 | 12 | $9.99 | 78 | 62 |
 
 ## 这些书在哪些类目上榜
 
-找字书主要分布在单词搜索、文字游戏、眼部疾病和语录等类目。单词搜索类目有116本，机会分32；文字游戏有104本，机会分31；眼部疾病有79本，机会分33。另一组单词搜索有65本，机会分25；文字游戏有50本，机会分26；语录有54本，机会分24。
-眼部疾病当前机会分最高，为33分，该类目有79本书。单词搜索和文字游戏的书籍数量较多，机会分分别为32分和31分。机会分与细分评分衡量的内容不同，选择类目时还需要检查书籍实际内容是否符合类目要求。
+榜单类目中，单词搜索有122本，机会分30；文字游戏有110本，机会分33；眼部疾病有75本，机会分34；另一组单词搜索有60本，机会分34；文字游戏有57本，机会分33；语录有55本，机会分23。
+
+眼部疾病和单词搜索的机会分为34，是这组数据中的最高值。不过，眼部疾病与找字书的实际对应关系需要结合具体产品确认。单词搜索和文字游戏聚集了较多产品，语录的机会分则相对较低。类目机会分和细分评分采用不同指标，不能直接比较。
 
 | 类目 | 店铺 | 细分里的书 | 机会分 |
 |---|---|---|---|
-| [单词搜索](https://kdptop.com/zh/kdp/categories/word-search-4455/) | 纸书 | 116 | 32 |
-| [文字游戏](https://kdptop.com/zh/kdp/categories/word-games-4454/) | 纸书 | 104 | 31 |
-| [眼部疾病](https://kdptop.com/zh/kdp/categories/eye-problems-282842/) | 纸书 | 79 | 33 |
-| [单词搜索](https://kdptop.com/zh/kdp/categories/word-search-156412011/) | Kindle 电子书 | 65 | 25 |
-| [语录](https://kdptop.com/zh/kdp/categories/quotations-12218/) | 纸书 | 54 | 24 |
-| [文字游戏](https://kdptop.com/zh/kdp/categories/word-games-156411011/) | Kindle 电子书 | 50 | 26 |
+| [单词搜索](https://kdptop.com/zh/kdp/categories/word-search-4455/) | 纸书 | 122 | 30 |
+| [文字游戏](https://kdptop.com/zh/kdp/categories/word-games-4454/) | 纸书 | 110 | 33 |
+| [眼部疾病](https://kdptop.com/zh/kdp/categories/eye-problems-282842/) | 纸书 | 75 | 34 |
+| [单词搜索](https://kdptop.com/zh/kdp/categories/word-search-156412011/) | Kindle 电子书 | 60 | 34 |
+| [文字游戏](https://kdptop.com/zh/kdp/categories/word-games-156411011/) | Kindle 电子书 | 57 | 33 |
+| [语录](https://kdptop.com/zh/kdp/categories/quotations-12218/) | 纸书 | 55 | 23 |
 
 ## 值不值得做
 
-找字书适合有持续内容生产能力、能够细分主题并改进内页设计的KDP出版人继续研究。当前细分评分76分，排名第53，独立出版占比81.6%，评论少于50条的书占85.1%。独立出版者参与度较高，新书在评论数量上也有一定进入空间。
-成人找字书评分76分，圣诞节找字书评分74分，可以作为进一步研究的方向。冬季找字书评分71分、评论中位数6条；祖父母方向评分67分、评论中位数8条，这两个方向的评论积累相对较少。
-销量预期需要谨慎。样本月销量中位数只有5本，月销少于30本的书有1338本，达到较高月销量的产品只是少数。头部产品既有独立出版的新书，也有积累了大量评论的成熟产品。出版人需要分别验证具体主题的搜索购买表现、内容质量和定价空间，不能直接用整个找字书市场的估算日销量推断单本书的销售潜力。
-当前数据没有明确的季节峰值月份和上架窗口，因此无法据此确定统一的节日上架时间。
+找字书细分评分76分，独立出版占比81.5%，过去一年新书占59.8%，低于50条评论的产品占85.3%。这些数据表明，KDP出版人仍有进入空间，但市场供给已经成熟，常规题库和宽泛关键词很难形成稳定的竞争优势。
+
+更值得研究的是围绕具体读者和主题开发产品，例如成人大字版、解压主题、男性找字书和冬季找字书。男性方向的评论中位数为6，冬季方向为8，可以作为进一步调研的切入口。需要结合销量数据判断这些方向是否具备实际需求，低评论门槛本身并不能降低获客难度。月销100本以上的书只有6.5%，说明获得较高销量仍然不容易。
+
+宗教和大字版方向已经出现明显的头部产品，进入这些方向时需要评估现有产品的主题覆盖和差异化空间。现有数据没有提供明确的季节峰值月份和上架窗口，因此无法据此确定节日书的具体发布时间。
 
 ## 常见问题
 
-### 亚马逊找字书市场有多大？
+### 亚马逊美国站找字书市场有多大？
 
-2026年11月13日至12月12日，亚马逊美国站找字书细分收录1593本书，估算日销量1764本，在2217个细分市场中排名第53。销量根据BSR排名估算，不代表亚马逊实际订单统计。
+截至2026年12月27日，找字书细分收录1494本在榜图书，估算日销量1685本。细分评分76分，在2142个细分市场中排名第43位。
 
-### 找字书在亚马逊上有多少搜索量？
+### 找字书有多少搜索需求？
 
-large print bible 的搜索量为48619，pocket word search 为42094，puzzle book 为40649，word search for kids 为23767。这些数据分别对应不同关键词，不能直接相加作为整个细分市场的总搜索量。
+large print bible有48619次搜索，pocket word search有42094次搜索，puzzle book有40649次搜索。word search for kids和christmas word search分别有23767次和23713次搜索。
 
-### KDP新作者做找字书需要多少评论才能竞争？
+### 找字书需要多少评论才能参与竞争？
 
-样本评论中位数为10条，评论少于50条的书占85.1%，其中少于10条的有1114本。低评论数量的书比较多，但样本月销量中位数只有5本。评论少并不意味着能够获得稳定销量。
+截至2026年12月27日，榜单评论数中位数为10，少于10条评论的书有1066本，低于50条评论的书占85.3%。月销100本以上的书占6.5%，说明低评论产品数量较多，但达到较高销量仍有难度。
 
-### 找字书定价多少比较合适，哪个细分值得研究？
+### KDP出版找字书应该定价多少？
 
-当前价格中位数为$9.99，P25为$9.21，P75为$12.95，页数中位数为123页。找字书（成人）评分76分，圣诞节找字书评分74分，冬季找字书评分71分。冬季找字书的评论中位数为6条，评论积累相对较少，可以进一步核对其搜索需求和产品竞争情况。
+找字书价格中位数为$9.99，P25为$9.96，P75为$12.98，$8-$10区间有568本书。页数中位数为125页，最常见开本为8.5x10.98，有805本。
 
 ## 方法与局限
 
-细分里的书是 2026-12-12 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 1,593 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 1,582 本计算；销量是根据销售排名估算的。
+细分里的书是 2026-12-27 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 1,494 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 1,494 本计算；销量是根据销售排名估算的。
 
 榜单数据来自 KDPTop 每天对亚马逊美国站全部图书和 Kindle 类目畅销榜、新品榜的抓取；书籍信息来自榜单卡片、书籍页面和 销售排名历史；搜索量是估算值。成人内容类目不在统计里。
 
@@ -184,6 +193,7 @@ large print bible 的搜索量为48619，pocket word search 为42094，puzzle bo
 
 ## 版本记录
 
+- v4 · 2026-12-28 · 数据更新到 2026-12-27
 - v3 · 2026-12-13 · 数据更新到 2026-12-12
 - v2 · 2026-11-17 · 文字修订
 - v1 · 2026-11-17 · 首次发布
@@ -199,7 +209,7 @@ large print bible 的搜索量为48619，pocket word search 为42094，puzzle bo
 ## 引用本报告
 
 ```
-KDPTop Research (2026). 找字书 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）. 版本 3, 2026-12-13. https://kdptop.com/research/zh/niches/word-search-kdp/
+KDPTop Research (2026). 找字书 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）. 版本 4, 2026-12-28. https://kdptop.com/research/zh/niches/word-search-kdp/
 ```
 
 正文和数据以 CC BY 4.0 许可发布，引用请注明「来源：KDPTop（kdptop.com）」并附链接。

@@ -2,174 +2,174 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/activity-book-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 3 (2026-12-13) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 4 (2026-12-28) · [Methodology](../../methodology.md)
 
-**Data window**: Nov 13, 2026 to Dec 12, 2026  
-**Sample**: 3,862 books in this niche on Amazon.com lists
+**Data window**: Nov 28, 2026 to Dec 27, 2026  
+**Sample**: 3,644 books in this niche on Amazon.com lists
 
-The Activity book niche contains 3,862 books, with estimated daily sales of 2,394 and an opportunity score of 79. Amazon search data shows demand across several audience-specific terms, alongside measurable competition.
+The Activity book niche scores 80 and ranks 4th among 2,142 niches. It records 2,294 estimated daily sales, with independent publishers accounting for 74.6% of the market.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **3,862** | **14** | **12/2217** |
+| **3,644** | **15** | **4/2142** |
 
 ## Key findings
 
-1. The Activity book niche contained 3,862 books across Amazon Best Sellers and New Releases lists between November 13 and December 12, 2026, with estimated daily sales of 2,394 units.
-2. The Activity book niche scored 79 out of 100, placing 12th among 2,217 niches in the KDP market data for November 13 to December 12, 2026.
-3. Amazon search data recorded 30,451 searches for activity book for adults and 33,728 for toddler busy book. The broader term activity book received 20,253 searches during the same period.
-4. The Activity book niche had a median of 14 reviews, and 83.5% of sampled books had fewer than 50 reviews. Independently published books made up 73.9% of the niche.
-5. The Activity book niche included 318 breakout books and 492 newcomers between November 13 and December 12, 2026. Only 3.1% of sampled books had estimated monthly sales above 100 units.
+1. The Amazon KDP Activity book niche scored 80 during the November 28 to December 27, 2026 data period, placing 4th among 2,142 niches.
+2. Amazon Best Sellers and New Releases lists include 3,644 Activity book titles, with estimated daily sales of 2,294 units.
+3. The Activity book market has a median of 15 reviews. Among sampled books, 83.5% have fewer than 50 reviews, while 3.5% sell 100 or more copies monthly.
+4. Independent publishers account for 74.6% of the Activity book niche, and 69.3% of sampled books were published within the last year.
+5. Activity book for adults scores 78 across 838 books. Activity book, ages 3-5 scores 76 across 461 books, with a median of 6 reviews.
 
 ## How big is the niche
 
-The Activity book niche contained 3,862 books across Amazon Best Sellers and New Releases lists between November 13 and December 12, 2026. The lists included 2,035 Best Sellers entries and 2,145 New Releases entries. Print books accounted for 3,500 listings, while Kindle eBooks accounted for 362. Estimated daily sales reached 2,394 units, reflecting considerable sales activity across a large product market.
+The Activity book niche includes 3,644 books across Amazon Best Sellers and New Releases lists. These comprise 1,804 Best Sellers and 2,132 New Releases. Estimated daily sales total 2,294 units, showing consistent purchasing activity across the broader market. Print books make up 3,251 titles, compared with 393 Kindle eBooks.
 
-The niche scored 79 out of 100, ranking 12th among 2,217 niches. It received a full score for demand, while the review barrier scored 0.947 and new-release inflow scored 0.77. These results place Activity book among the stronger opportunities in the measured KDP market.
+The niche scores 80 out of 100 and ranks 4th among 2,142 niches. Its score reflects strong demand, a relatively low review barrier and a steady supply of new releases. The 95.8% KDP-feasible share also indicates that most books in the sample can be produced through standard KDP publishing.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/activity-book-kdp/20261213150053/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/activity-book-kdp/20261228093304/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 3,862 |
-| of which on Best Sellers | 2,035 |
-| of which on New Releases | 2,145 |
-| Categories they rank in | 1,929 |
-| Est. daily sales of the Best Sellers books | 2,394 |
-| Published in the last 180 days and on Best Sellers | 492 |
-| Niche score (0-100) | 79 |
-| Score rank | 12 of 2217 |
+| Books on lists | 3,644 |
+| of which on Best Sellers | 1,804 |
+| of which on New Releases | 2,132 |
+| Categories they rank in | 1,846 |
+| Est. daily sales of the Best Sellers books | 2,294 |
+| Published in the last 180 days and on Best Sellers | 461 |
+| Niche score (0-100) | 80 |
+| Score rank | 4 of 2142 |
 
 ## Search demand
 
-Amazon search data points to demand from several distinct activity-book audiences. toddler busy book received 33,728 searches and 870 purchases, while activity book for adults recorded 30,451 searches and 12,394 purchases. adult activity book generated 29,344 searches and 1,062 purchases, and kids puzzles received 25,092 searches. The broader term activity book recorded 20,253 searches against 107,594 products. For keyword research, audience-specific terms offer a more useful starting point than the generic phrase on its own.
+Amazon search data shows demand for both adult and children's activity books. The term "halloween puzzle" receives 82,320 searches and 7,079 purchases. "toddler puzzles ages 2-4" records 41,262 searches, while "activity book for adults" receives 30,451 searches and 12,394 purchases. The broader term "activity book" has 20,253 searches against 107,594 products, indicating considerable competition for generic keywords. More specific terms tied to an audience or format give publishers a clearer way to position their books.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
-| toddler busy book | 33,728 | 870 | 5,813 | $28.99 |
+| halloween puzzle | 82,320 | 7,079 | 5,308 | - |
+| toddler puzzles ages 2-4 | 41,262 | 1,539 | 4,953 | $13.99 |
 | activity book for adults | 30,451 | 12,394 | 70,366 | $8.49 |
 | adult activity book | 29,344 | 1,062 | 70,531 | $8.49 |
 | kids puzzles | 25,092 | 913 | 24,423 | - |
 | toddler activity book | 23,275 | 435 | 55,459 | $9.59 |
 | activity book | 20,253 | 741 | 107,594 | $12.48 |
+| kids activity book | 18,982 | 1,608 | 91,315 | $9.16 |
+| minecraft advent calendar | 18,182 | 709 | 623 | - |
 | christmas activity book | 11,438 | 742 | 47,589 | $9.99 |
-| dot art for kids | 9,772 | 69 | 8,652 | - |
-| anime advent calendar | 7,963 | 428 | 1,098 | - |
-| preschool activity book | 5,351 | 207 | 40,604 | $9.74 |
 
 ## Competition and the review barrier
 
-The niche had a median of 14 reviews, compared with a median of 1 review across the wider sample of 3,599 books. The review distribution included 2,452 books with fewer than 10 reviews, 552 with 10-50, 194 with 50-100, 244 with 100-500 and 157 with 500 or more. Overall, 83.5% of sampled books had fewer than 50 reviews, so publishers can find competing listings with relatively short review histories. Sales figures present a tougher picture: only 3.1% of sampled books had estimated monthly sales above 100 units. The monthly sales bands included 3,100 books under 30 units, 290 in the 30-100 range, 79 in the 100-300 range, 26 in the 300-1,000 range and 4 above 1,000.
+Review counts suggest that new publishers can enter the market without competing exclusively against established titles. Among sampled books, 2,510 have fewer than 10 reviews, 533 have 10-50, 191 have 50-100, 250 have 100-500 and 161 have 500 or more. The sample median is 1 review, and 83.5% of books have fewer than 50 reviews. This leaves a substantial group of competitors with limited review histories. Sales are less evenly distributed: 3.5% of sampled books sell 100 or more copies monthly, indicating that a relatively small group accounts for much of the stronger performance.
 
-Independently published books accounted for 73.9% of the niche, showing that KDP publishers make up a substantial share of the market. The sample also showed that 68.5% of books had been published within the last year, reflecting a steady flow of new releases. The low median review count and high share of recent publications leave room for new entrants. However, the small proportion of books with estimated monthly sales above 100 suggests that gaining visibility and maintaining sales are the harder parts of the market.
+Independent publishing represents 74.6% of the niche statistics, compared with 73.9% in the broader sample. Both figures show that independent publishers already hold a substantial share of the market. New titles also enter regularly, with 69.3% of sampled books published within the last year. Monthly sales figures show 3,192 books below 30 units, 292 in the 30-100 range, 83 in the 100-300 range, 35 in the 300-1,000 range and 7 above 1,000.
 
-![How many reviews the books have](https://kdptop.com/research/img/activity-book-kdp/20261213150053/reviews-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/activity-book-kdp/20261228093304/reviews-en.webp)
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/activity-book-kdp/20261213150053/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/activity-book-kdp/20261228093304/units-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median reviews | 1 |
 | Books with under 50 reviews | 83.5% |
-| Median est. monthly sales | 6 |
-| Books selling 100+ a month (est.) | 3.1% |
-| Independently published | 74.5% |
-| Published in the last 12 months | 68.5% |
+| Median est. monthly sales | 5 |
+| Books selling 100+ a month (est.) | 3.5% |
+| Independently published | 73.9% |
+| Published in the last 12 months | 69.3% |
 
 ## Price, page count and trim size
 
-The median price was $10.99, with the 25th percentile at $9.99 and the 75th percentile at $13.99. The most common price bands were $8-$10, with 1,150 books, and $10-$13, with 969 books. The median book had 100 pages. The most common trim size was 8.5x10.98, represented by 2,213 books, followed by 5.98x9.02 with 335 books and 7.99x10.0 with 132 books. The figures point to a typical print product priced in the mid-range, with around 100 pages. Larger trim sizes account for most of the listings.
+The median price for an Activity book is $10.99. The 25th percentile is $9.99, and the 75th percentile is $13.99. The largest price bands are $8-$10, containing 1,129 books, and $10-$13, containing 987 books. Median length is 99 pages. The most common trim size is 8.5x10.98, used by 2,119 books, followed by 5.98x9.02 with 265 and 8.5x8.5 with 117. The figures show that most titles compete in the standard, affordable print activity book market.
 
-![Price distribution](https://kdptop.com/research/img/activity-book-kdp/20261213150053/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/activity-book-kdp/20261228093304/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $10.99 |
 | Price range (P25-P75) | $9.99-$13.99 |
-| Median page count | 100 |
-| Common trim size 1 | 8.5x10.98 in (2,213) |
-| Common trim size 2 | 5.98x9.02 in (335) |
-| Common trim size 3 | 7.99x10.0 in (132) |
+| Median page count | 99 |
+| Common trim size 1 | 8.5x10.98 in (2,119) |
+| Common trim size 2 | 5.98x9.02 in (265) |
+| Common trim size 3 | 8.5x8.5 in (117) |
 
 ## Best-selling books in the niche
 
-The leading books tend to combine several activities in one product. Common formats include puzzles, mazes, word searches, crosswords, Sudoku and brain games. The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswords, Acrostics, Coloring, and More! (White Elephant Gifts; Stocking Stuffer for Adults) topped the table with estimated monthly sales of 3,030 units at $13.99 and 192 pages. Ultimate Puzzle Challenge!: 125+ Brain Games for Kids, Mazes, Brain Teasers, Word Searches, Crossword Puzzles, Sudoku, Logic Puzzles and More, Kids Activity Book (Highlights Jumbo Books & Pads) recorded estimated monthly sales of 2,190 units. Other titles in the table include large-print puzzle books, activity books aimed at specific age groups and seasonal Christmas products. Some leading titles have substantial review histories. However, brainPLAY Super Hard Christmas Puzzles: 200+ Challenging Christmas Puzzles, Mazes, Logic Games and Wordplay. Holiday-Themed Activity Book Gift for Kids 7 and Up (brainPLAY Puzzle Books) recorded estimated monthly sales of 840 units with 62 reviews. The sales figures suggest that buyers respond to clearly defined audiences and books that bring related activities together.
+Leading titles often include several types of activities or target a specific readership. Ultimate Puzzle Challenge!: 125+ Brain Games for Kids, Mazes, Brain Teasers, Word Searches, Crossword Puzzles, Sudoku, Logic Puzzles and More, Kids Activity Book (Highlights Jumbo Books & Pads) records 3,927 estimated monthly units at $6.13 across 256 pages. Brain Games - Large Print Merriam-Webster Puzzles: 10 Booklet Set | Word Search, Crosswords, Fill Ins, Word Scrambles & More | Lightweight, Easy to Hold Variety Puzzle Books for Adults & Seniors records 3,143 estimated monthly units at $11.78 across 320 pages. The Ultimate Activity Book for Smart Girls: Tricky Brain Teasers, Mind Games and Logic Puzzle Activities for Girls 8-12 (Activity Books for Kids) records 2,395 estimated monthly units at $11.55 across 136 pages. These titles show how broad activity selections and clear audience targeting feature in the leading group.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswo](https://www.amazon.com/dp/0593886453) | Julie Demyanovich | Print books | $13.99 | 543 | 3,030 | 192 | 2024-11 |  |
-| [Ultimate Puzzle Challenge!: 125+ Brain Games for Kids, Mazes, Brain Teasers, Word Searches](https://www.amazon.com/dp/1684372615) | Highlights | Print books | $6.13 | 6,125 | 2,190 | 256 | 2019-02 |  |
-| [Brain Games - Large Print Merriam-Webster Puzzles: 10 Booklet Set \| Word Search, Crossword](https://www.amazon.com/dp/1450890598) | Publications International Ltd. | Print books | $10.68 | 4,107 | 1,590 | 320 | 2014-08 |  |
-| [The Ultimate Activity Book for Smart Girls: Tricky Brain Teasers, Mind Games and Logic Puz](https://www.amazon.com/dp/B0DPMY4MJP) | IQ Street | Print books | $11.55 | 1,118 | 1,230 | 136 | 2024-11 |  |
-| [Christmas Puzzles: Kids Christmas Puzzle Book with Mazes, Hidden Pictures, Matching Games ](https://www.amazon.com/dp/1629798304) | Highlights | Print books | $6.98 | 1,118 | 870 | 144 | 2018-10 |  |
-| [Top Secret: The Ultimate Invisible Ink Activity Book (Klutz Activity Book)](https://www.amazon.com/dp/133874528X) | Editors of Klutz | Print books | $10.24 | 563 | 870 | 60 | 2021-06 |  |
-| [Large Print Memory Puzzles: 175+ Puzzles and Activities for Adults to Exercise Memory and ](https://www.amazon.com/dp/1646385039) | Parragon Books | Print books | $11.17 | 834 | 870 | 240 | 2023-09 |  |
-| [Kindergarten Big Fun Workbook: Prep Workbook with Kindergarten Learning Activities Featuri](https://www.amazon.com/dp/1629797634) | Highlights Learning | Print books | $6.99 | 7,274 | 840 | 256 | 2017-04 |  |
-| [brainPLAY Super Hard Christmas Puzzles: 200+ Challenging Christmas Puzzles, Mazes, Logic G](https://www.amazon.com/dp/1639623434) | Highlights | Print books | $8.38 | 62 | 840 | 72 | 2025-09 |  |
-| [Brain Games - 3-In-1 Puzzle Book: Word Search, Crosswords & Sudoku \| 256 Pages, Spiral Bou](https://www.amazon.com/dp/168022588X) | Publications International Ltd. | Print books | $13.44 | 2,457 | 810 | 256 | 2016-08 |  |
-| [OMG I'm So Bored ! The Activity Book for Teens: 100 Games for 12-17 years old \| Sudoku - W](https://www.amazon.com/dp/B093RWX7XP) | La Bibli des Ados | Print books | $9.99 | 2,021 | 810 | 109 | 2021-04 | Yes |
-| [On The Plane Activity Book: Includes puzzles, mazes, dot-to-dots and drawing activities (O](https://www.amazon.com/dp/1782407405) | Heather Alexander | Print books | $6.46 | 869 | 750 | 64 | 2019-03 |  |
-| [The Easy and Relaxing Memory Activity Book for Adults: Includes Relaxing Memory Activities](https://www.amazon.com/dp/1988923182) | J. D. Kinnest | Print books | $9.99 | 6,423 | 690 | 154 | 2020-02 |  |
-| [Construction Site Preschool Activity Book: Fun Learning with Trucks, Tools, and Mighty Mac](https://www.amazon.com/dp/0593885856) | Liv Wan | Print books | $11.99 | 415 | 510 | 112 | 2025-05 |  |
-| [399 Games, Puzzles & Trivia Challenges Specially Designed to Keep Your Brain Young.](https://www.amazon.com/dp/0761168257) | Nancy Linde | Print books | $9.05 | 7,989 | 480 | 424 | 2012-09 |  |
+| [Ultimate Puzzle Challenge!: 125+ Brain Games for Kids, Mazes, Brain Teasers, Word Searches](https://www.amazon.com/dp/1684372615) | Highlights | Print books | $6.13 | 6,153 | 3,927 | 256 | 2019-02 |  |
+| [Brain Games - Large Print Merriam-Webster Puzzles: 10 Booklet Set \| Word Search, Crossword](https://www.amazon.com/dp/1450890598) | Publications International Ltd. | Print books | $11.78 | 4,175 | 3,143 | 320 | 2014-08 |  |
+| [The Ultimate Activity Book for Smart Girls: Tricky Brain Teasers, Mind Games and Logic Puz](https://www.amazon.com/dp/B0DPMY4MJP) | IQ Street | Print books | $11.55 | 1,145 | 2,395 | 136 | 2024-11 |  |
+| [Brain Games - 3-In-1 Puzzle Book: Word Search, Crosswords & Sudoku \| 256 Pages, Spiral Bou](https://www.amazon.com/dp/168022588X) | Publications International Ltd. | Print books | $13.93 | 2,475 | 1,961 | 256 | 2016-08 |  |
+| [OMG I'm So Bored ! The Activity Book for Teens: 100 Games for 12-17 years old \| Sudoku - W](https://www.amazon.com/dp/B093RWX7XP) | La Bibli des Ados | Print books | $9.99 | 2,062 | 1,580 | 109 | 2021-04 | Yes |
+| [The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswo](https://www.amazon.com/dp/0593886453) | Julie Demyanovich | Print books | $13.99 | 558 | 1,570 | 192 | 2024-11 |  |
+| [Top Secret: The Ultimate Invisible Ink Activity Book (Klutz Activity Book)](https://www.amazon.com/dp/133874528X) | Editors of Klutz | Print books | $10.24 | 590 | 1,277 | 60 | 2021-06 |  |
+| [The Easy and Relaxing Memory Activity Book for Adults: Includes Relaxing Memory Activities](https://www.amazon.com/dp/1988923182) | J. D. Kinnest | Print books | $9.99 | 6,457 | 968 | 154 | 2020-02 |  |
+| [Christmas Puzzles: Kids Christmas Puzzle Book with Mazes, Hidden Pictures, Matching Games ](https://www.amazon.com/dp/1629798304) | Highlights | Print books | $10.99 | 1,131 | 909 | 144 | 2018-10 |  |
+| [brainPLAY Super Hard Christmas Puzzles: 200+ Challenging Christmas Puzzles, Mazes, Logic G](https://www.amazon.com/dp/1639623434) | Highlights | Print books | $6.20 | 85 | 863 | 72 | 2025-09 |  |
+| [Large Print Memory Puzzles: 175+ Puzzles and Activities for Adults to Exercise Memory and ](https://www.amazon.com/dp/1646385039) | Parragon Books | Print books | $11.17 | 847 | 845 | 240 | 2023-09 |  |
+| [Kindergarten Big Fun Workbook: Prep Workbook with Kindergarten Learning Activities Featuri](https://www.amazon.com/dp/1629797634) | Highlights Learning | Print books | $6.99 | 7,286 | 839 | 256 | 2017-04 |  |
+| [The Ultimate Brain Games And Puzzles Book For Adults: Tricky But Fun Brain Teasers, Trivia](https://www.amazon.com/dp/B0B9QM23D3) | Donovan Ellis | Print books | $12.87 | 2,229 | 824 | 139 | 2022-08 |  |
+| [399 Games, Puzzles & Trivia Challenges Specially Designed to Keep Your Brain Young.](https://www.amazon.com/dp/0761168257) | Nancy Linde | Print books | $19.99 | 8,001 | 696 | 424 | 2012-09 |  |
+| [The Dangerous Book for Boys: A Handbook of Boyhood Skills and Outdoor Projects](https://www.amazon.com/dp/0062208977) | Conn Iggulden | Print books | $22.38 | 7,426 | 691 | 288 | 2012-04 |  |
 
 ## Sub-niches
 
-Christmas activity book scored 76 with 478 books and a median of 12 reviews. Activity book for parents scored 75 with 722 books and a median of 11 reviews, while Activity book, adults scored 75 with 905 books and a median of 14 reviews. Publishers looking for a lower review barrier may want to examine Activity book, ages 3-5, which scored 75 and had a median of 5 reviews across 470 books. Winter activity book scored 74 with 183 books and a median of 6 reviews. Activity book for homeschoolers scored 72 with 682 books and a median of 7 reviews, while Activity book for students scored 71 with 500 books and a median of 9 reviews. The younger-age, winter and homeschool segments offer the most attractive combination of score and review barrier in this group. Their smaller audiences and, in some cases, seasonal demand should factor into the decision.
+Activity book for adults has the highest listed score at 78, with 838 books, a median of 18 reviews and a median price of $12.95. Activity book for parents scores 76 across 682 books, with 13 median reviews. Activity book, ages 3-5 offers a lower review threshold, scoring 76 across 461 books with a median of 6 reviews. Activity book, ages 6-8 also scores 76, with 1,175 books and 10 median reviews. Winter activity book has the lowest median review count among the listed sub-niches at 3, with 136 books and a score of 72. Christmas activity book scores 75 across 357 books, with 11 median reviews.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Christmas activity book | 478 | 12 | $11.96 | 288 | 76 |
-| Activity book for parents | 722 | 11 | $10.99 | 199 | 75 |
-| Activity book, adults | 905 | 14 | $11.99 | 797 | 75 |
-| Activity book, ages 3-5 | 470 | 5 | $9.99 | 153 | 75 |
-| Activity book, ages 9-12 | 1,024 | 20 | $11.99 | 760 | 74 |
-| Activity book, ages 6-8 | 1,241 | 10 | $9.99 | 524 | 74 |
-| Winter activity book | 183 | 6 | $9.99 | 108 | 74 |
-| Activity book for homeschoolers | 682 | 7 | $10.99 | 134 | 72 |
-| Activity book for stress relief | 324 | 16 | $11.49 | 380 | 72 |
-| Activity book for students | 500 | 9 | $10.99 | 195 | 71 |
+| Activity book, adults | 838 | 18 | $12.95 | 761 | 78 |
+| Activity book for parents | 682 | 13 | $10.99 | 181 | 76 |
+| Activity book, ages 6-8 | 1,175 | 10 | $9.99 | 494 | 76 |
+| Activity book, ages 3-5 | 461 | 6 | $9.99 | 168 | 76 |
+| Christmas activity book | 357 | 11 | $11.74 | 240 | 75 |
+| Activity book for stress relief | 293 | 18 | $11.99 | 372 | 74 |
+| Activity book, ages 9-12 | 963 | 21 | $11.99 | 728 | 74 |
+| Activity book for students | 472 | 8 | $11.79 | 185 | 73 |
+| Activity book for homeschoolers | 641 | 8 | $10.99 | 126 | 73 |
+| Winter activity book | 136 | 3 | $9.99 | 78 | 72 |
 
 ## Where these books rank
 
-Mazes had the largest sample among the listed categories, with 116 books and an opportunity score of 36. Word Games scored 31 across 51 books, while Travel scored 30 across 62 books. Dot to Dot recorded an opportunity score of 29 with 86 books, followed by Puzzles at 27 with 63 books and Memory Improvement at 26 with 44 books. Mazes and Word Games lead this selection on opportunity score, with Travel also worth further examination. These category-level figures give publishers a more focused basis for choosing a category than the broader Activity book niche alone.
+The listed Amazon categories have opportunity scores ranging from 25 to 32. Questions & Answers leads with an opportunity score of 32 across 35 books, the highest category score in the supplied data. Mazes includes 117 books and has an opportunity score of 31. Dot to Dot and Travel each score 29, with 70 and 64 books respectively. Word Games scores 26 across 52 books, while Puzzles scores 25 across 48 books. Based on the supplied scores, Questions & Answers and Mazes are the strongest category-level candidates.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Mazes](https://kdptop.com/kdp/categories/mazes-3380/) | Print books | 116 | 36 |
-| [Dot to Dot](https://kdptop.com/kdp/categories/dot-to-dot-3377/) | Print books | 86 | 29 |
-| [Puzzles](https://kdptop.com/kdp/categories/puzzles-3390/) | Print books | 63 | 27 |
-| [Travel](https://kdptop.com/kdp/categories/travel-3392/) | Print books | 62 | 30 |
-| [Word Games](https://kdptop.com/kdp/categories/word-games-3394/) | Print books | 51 | 31 |
-| [Memory Improvement](https://kdptop.com/kdp/categories/memory-improvement-4743/) | Print books | 44 | 26 |
+| [Mazes](https://kdptop.com/kdp/categories/mazes-3380/) | Print books | 117 | 31 |
+| [Dot to Dot](https://kdptop.com/kdp/categories/dot-to-dot-3377/) | Print books | 70 | 29 |
+| [Travel](https://kdptop.com/kdp/categories/travel-3392/) | Print books | 64 | 29 |
+| [Word Games](https://kdptop.com/kdp/categories/word-games-3394/) | Print books | 52 | 26 |
+| [Puzzles](https://kdptop.com/kdp/categories/puzzles-3390/) | Print books | 48 | 25 |
+| [Questions & Answers](https://kdptop.com/kdp/categories/questions-answers-10367816011/) | Print books | 35 | 32 |
 
 ## Should you publish in this niche?
 
-Activity book is a strong option for independent publishers prepared to target a defined audience or activity format. Its score of 79, ranking of 12 among 2,217 niches, estimated daily sales of 2,394 and indie share of 73.9% point to an established market with substantial independent-publisher participation. The median review count of 14 also indicates that publishers can find competing listings without thousands of reviews. Activity book, ages 3-5 and Winter activity book deserve particular attention from publishers considering narrower segments, with median review counts of 5 and 6 respectively.
+The Activity book niche is worth considering for independent publishers. It scores 80, has a 74.6% indie share and records 2,294 estimated daily sales. Review counts remain low across much of the sample, suggesting that new titles do not need to enter with established review totals to compete. Publishers can target specific audiences and formats, with adults, preschool children and younger school-age readers offering several options. Activity book for adults has the highest sub-niche score, while Activity book, ages 3-5 pairs a score of 76 with a median of just 6 reviews.
 
-The main concern is the difference between overall market activity and the sales performance of individual books. Only 3.1% of sampled books had estimated monthly sales above 100, and 68.5% of the sample had been published within the last year. Leading titles also show how established publishers compete: they combine multiple activities, build recognizable series and target specific audiences. New publishers should define the intended age group, activity mix, page count and presentation before developing a product. The data supports testing a focused concept in this niche, but it does not show that a generic activity book will generate meaningful sales.
+The main concern is the difference between overall market demand and the sales of individual books. Although the niche contains thousands of titles, 3.5% of sampled books sell 100 or more copies monthly, while 3,192 remain below 30 monthly units. Generic keywords such as "activity book" also face substantial product competition. Publishers must account for established titles in the top-selling group, including books with thousands of reviews and substantial monthly sales. The overall niche score supports considering market entry, but it cannot predict how an individual title will perform.
 
 ## Common questions
 
 ### How many activity books are on Amazon KDP?
 
-The Activity book niche contained 3,862 books across Amazon Best Sellers and New Releases lists between November 13 and December 12, 2026. The lists included 3,500 print books and 362 Kindle eBooks. Independently published books accounted for 73.9% of the niche.
+The Activity book niche includes 3,644 books across Amazon Best Sellers and New Releases lists for November 28 to December 27, 2026. The sample contains 3,251 print books and 393 Kindle eBooks.
 
 ### How much do activity books sell on Amazon?
 
-The Activity book niche recorded estimated daily sales of 2,394 units between November 13 and December 12, 2026. Among sampled listings, 3.1% had estimated monthly sales above 100 units, while 3,100 books fell into the under-30 monthly sales band.
+The niche records 2,294 estimated daily sales across its listed books. In the broader sample, 3.5% of books sell 100 or more copies monthly, while 3,192 books sell fewer than 30 units per month.
 
-### What is the best price for an activity book on Amazon KDP?
+### What is the best activity book niche to publish?
 
-The median price in the Activity book niche was $10.99, with a 25th percentile of $9.99 and a 75th percentile of $13.99. The median book had 100 pages, and the most common trim size was 8.5x10.98.
+Activity book for adults has the highest supplied sub-niche score at 78 across 838 books, with a median of 18 reviews. Activity book, ages 3-5 scores 76 across 461 books and has a lower median of 6 reviews.
 
-### Which activity book sub-niches have the lowest competition?
+### What price should an activity book have on Amazon KDP?
 
-Activity book, ages 3-5 scored 75, with a median of 5 reviews across 470 books. Winter activity book scored 74 with a median of 6 reviews across 183 books, while Activity book for homeschoolers scored 72 with a median of 7 reviews across 682 books. Each segment combines a relatively low review barrier with a competitive niche score.
+The median price in the Activity book niche is $10.99. The 25th percentile is $9.99, and the 75th percentile is $13.99. The median book has 99 pages, and the most common trim size is 8.5x10.98, represented by 2,119 books.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-12 whose AI classification falls in this niche: 3,862 books. The review, sales and price distributions use the 3,599 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-27 whose AI classification falls in this niche: 3,644 books. The review, sales and price distributions use the 3,645 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -179,6 +179,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v4 · 2026-12-28 · Data refreshed to 2026-12-27
 - v3 · 2026-12-13 · Data refreshed to 2026-12-12
 - v2 · 2026-11-17 · Text revised
 - v1 · 2026-11-17 · First published
@@ -194,7 +195,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Activity book on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 3, 2026-12-13. https://kdptop.com/research/niches/activity-book-kdp/
+KDPTop Research (2026). Activity book on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 4, 2026-12-28. https://kdptop.com/research/niches/activity-book-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.

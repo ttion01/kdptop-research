@@ -2,55 +2,55 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/log-book-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 3 (2026-12-13) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 4 (2026-12-28) · [Methodology](../../methodology.md)
 
-**Data window**: Nov 13, 2026 to Dec 12, 2026  
-**Sample**: 5,160 books in this niche on Amazon.com lists
+**Data window**: Nov 28, 2026 to Dec 27, 2026  
+**Sample**: 4,989 books in this niche on Amazon.com lists
 
-The Amazon KDP Log book niche contains 5,160 books, with estimated daily sales of 1,164 units and a niche score of 72.
+The Amazon KDP log book niche scored 72 out of 100, with 4,989 books, estimated daily sales of 1,098 units and a low review barrier.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **5,160** | **8** | **179/2217** |
+| **4,989** | **8** | **181/2142** |
 
 ## Key findings
 
-1. The Amazon KDP Log book niche contained 5,160 books across the Best Sellers and New Releases lists from November 13 to December 12, 2026, with estimated daily sales of 1,164 units.
-2. The Log book niche scored 72 out of 100, placing it 179th among 2,217 niches during the November 13 to December 12, 2026 data period.
-3. Amazon search data recorded 110,940 searches for password book and 72,540 for address book. The niche sample has a median of 8 reviews.
-4. Independent publishers account for 95.0% of the Log book niche, and 42.3% of sampled books were published within the last year.
-5. Just 0.4% of sampled Log book titles sell 100+ estimated monthly units. The median price is $9.99, and the median length is 112 pages.
+1. The Amazon.com Log book niche contained 4,989 books across Best Sellers and New Releases lists from November 28 to December 27, 2026, with estimated daily sales of 1,098 units.
+2. The Log book niche scored 72 out of 100 and ranked 181st among 2,142 niches in the December 2026 data.
+3. The Log book niche had a median of 8 reviews, and 3,683 books had fewer than 10 reviews, suggesting that new publishers face a relatively low review barrier.
+4. Independently published books accounted for 94.4% of the Log book niche, while 44.0% of sampled books were published in the last year.
+5. Amazon searches for password book reached 110,940, while address book received 72,540 searches during the measured period. Both terms show substantial demand for specific record-keeping products.
 
 ## How big is the niche
 
-The Log book niche contained 5,160 books from November 13 to December 12, 2026. This included 3,854 Best Sellers list entries and 1,540 New Releases entries. Print dominates the market, with 5,115 print books compared with 45 Kindle eBooks. Estimated daily sales across the niche reached 1,164 units.
+The Log book niche contained 4,989 books, including 3,646 on Best Sellers lists and 1,588 on New Releases lists. Estimated daily sales reached 1,098 units across the niche. Print books accounted for 4,931 listings, compared with 58 Kindle eBooks. A total of 99.1% of the books were considered feasible for KDP production.
 
-The niche score of 72 places the market 179th among 2,217 niches. This score reflects strong demand, a low review barrier and a KDP feasibility rate of 99.1%. With a substantial number of existing titles, publishers need to target a clearly defined use case to compete effectively.
+The niche scored 72 out of 100, ranking 181st among 2,142 niches. Its demand component scored 0.922, while its review-barrier component scored 0.969. Price room scored 0.333 and breakouts scored 0.392. Strong demand and accessible review competition support the overall ranking. The price component, however, points to limited room for higher-priced standard notebooks.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/log-book-kdp/20261213150954/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/log-book-kdp/20261228093558/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 5,160 |
-| of which on Best Sellers | 3,854 |
-| of which on New Releases | 1,540 |
-| Categories they rank in | 1,732 |
-| Est. daily sales of the Best Sellers books | 1,164 |
-| Published in the last 180 days and on Best Sellers | 500 |
+| Books on lists | 4,989 |
+| of which on Best Sellers | 3,646 |
+| of which on New Releases | 1,588 |
+| Categories they rank in | 1,711 |
+| Est. daily sales of the Best Sellers books | 1,098 |
+| Published in the last 180 days and on Best Sellers | 470 |
 | Niche score (0-100) | 72 |
-| Score rank | 179 of 2217 |
+| Score rank | 181 of 2142 |
 
 ## Search demand
 
-Amazon search data shows demand across several specific log book applications. password book received 110,940 searches and 3,672 purchases, while address book recorded 72,540 searches and 2,734 purchases. yahtzee generated 60,319 searches and 3,046 purchases, and password books for seniors received 40,378 searches and 1,433 purchases. These terms point to customer interest in record keeping, scorekeeping and personal organization. Search volume differs considerably between applications, so publishers should assess each term separately.
+Amazon search data shows that buyers are looking for log books designed around specific uses. password book generated 110,940 searches and 3,672 purchases, while address book recorded 72,540 searches and 2,734 purchases. yahtzee generated 60,319 searches and 3,046 purchases. savings challenge book received 55,311 searches and 315 purchases. password books for seniors also attracted 40,378 searches and 1,433 purchases. These figures give publishers a stronger basis for targeting a defined recording task or audience than relying on the broad Log book term alone.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
 | password book | 110,940 | 3,672 | 5,426 | $5.99 |
-| freeze dryer | 91,302 | 182 | 1,019 | - |
 | address book | 72,540 | 2,734 | 15,572 | - |
 | yahtzee | 60,319 | 3,046 | 1,430 | - |
-| disney autograph book | 44,868 | 1,445 | 446 | $10.43 |
+| savings challenge book | 55,311 | 315 | 2,980 | - |
+| recipe binder | 49,785 | 1,080 | 5,459 | - |
 | wedding guest book | 41,190 | 519 | 8,916 | $8.99 |
 | password books for seniors | 40,378 | 1,433 | 952 | - |
 | guest book | 37,692 | 539 | 30,285 | $19.99 |
@@ -59,117 +59,117 @@ Amazon search data shows demand across several specific log book applications. p
 
 ## Competition and the review barrier
 
-The sample contains 5,123 books, with a median of 1 review. A total of 3,774 books have fewer than 10 reviews, and 89.3% have fewer than 50. The remaining review distribution includes 800 books with 10-50 reviews, 231 with 50-100, 234 with 100-500 and 84 with 500+. Review counts suggest that new publishers can enter much of this market without having to compete against highly reviewed titles.
+Review counts point to a relatively low entry barrier across much of the niche. Of the 4,993 sampled books, 3,683 had fewer than 10 reviews, 786 had 10-50, 232 had 50-100, 209 had 100-500, and 83 had more than 500. The sample median was 1 review, and 89.5% of books had fewer than 50 reviews. Only 0.7% sold 100 or more copies monthly, while 4,830 sold fewer than 30. Many listings have limited review histories, but few books show evidence of high monthly sales.
 
-Sales are concentrated among a small number of books. Only 0.4% of sampled titles sell 100+ estimated monthly units. The monthly sales distribution includes 4,846 books below 30 units, 127 at 30-100, 16 at 100-300, 4 at 300-1,000 and 1 at 1,000+. Independent publishers account for 94.2% of the sample, and 42.3% of books were published within the last year. The high indie share indicates that self-publishers have a substantial presence, but the limited number of higher-selling titles shows that accessible entry conditions do not necessarily lead to strong sales.
+Independently published books represented 93.9% of the sample. Books published in the last year accounted for 44.0%, showing that new titles continue to enter the niche. The data recorded 470 newcomers and 245 breakouts. Review competition is accessible, but publishers still need a focused product concept and enough buyer demand to generate meaningful sales.
 
-![How many reviews the books have](https://kdptop.com/research/img/log-book-kdp/20261213150954/reviews-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/log-book-kdp/20261228093558/reviews-en.webp)
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/log-book-kdp/20261213150954/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/log-book-kdp/20261228093558/units-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median reviews | 1 |
-| Books with under 50 reviews | 89.3% |
+| Books with under 50 reviews | 89.5% |
 | Median est. monthly sales | 3 |
-| Books selling 100+ a month (est.) | 0.4% |
-| Independently published | 94.2% |
-| Published in the last 12 months | 42.3% |
+| Books selling 100+ a month (est.) | 0.7% |
+| Independently published | 93.9% |
+| Published in the last 12 months | 44.0% |
 
 ## Price, page count and trim size
 
-The median price is $9.99, and the middle 50% of books sell for between $7.99 and $11.99. The largest price band is $8-$10, with 2,080 books, followed by $5-$8 with 1,286. The median book contains 112 pages. The most common trim sizes are 8.5x10.98, used by 1,931 books, and 5.98x9.02, used by 1,636. The next most common is 5.98x8.27, with 178 books. These figures provide practical benchmarks for publishers planning their formats and pricing.
+The median price was $9.99, with the 25th percentile at $7.99 and the 75th percentile at $11.99. The median book had 114 pages. The most common trim sizes were 8.5x10.98, with 1,830 books, and 5.98x9.02, with 1,587 books. The 5.98x8.27 size accounted for 168 books. Most listings were priced in the $8-$10 band, which contained 1,973 books, followed by the $5-$8 band with 1,202. Standard log books cluster around $9.99, so publishers need a clear reason to price a product above that level.
 
-![Price distribution](https://kdptop.com/research/img/log-book-kdp/20261213150954/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/log-book-kdp/20261228093558/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $9.99 |
 | Price range (P25-P75) | $7.99-$11.99 |
-| Median page count | 112 |
-| Common trim size 1 | 8.5x10.98 in (1,931) |
-| Common trim size 2 | 5.98x9.02 in (1,636) |
-| Common trim size 3 | 5.98x8.27 in (178) |
+| Median page count | 114 |
+| Common trim size 1 | 8.5x10.98 in (1,830) |
+| Common trim size 2 | 5.98x9.02 in (1,587) |
+| Common trim size 3 | 5.98x8.27 in (168) |
 
 ## Best-selling books in the niche
 
-The leading titles pair a defined recording task with a format suited to its intended use. Clever Fox Password Book with Alphabetical Tabs, 4"x5.5" Keeper Brown has estimated monthly sales of 1,122 units at $13.99. Bill Tracker Notebook: Monthly Bill Payment Checklist - 8.5" x 11" 100+ Pages sells an estimated 510 units at $9.99. Yahtzee Score Pads: 660 Score Games For Scorekeeping - Yahtzee Score Sheets 6x9 Inches has estimated monthly sales of 330 units at $5.95 and 118 reviews. Other strong examples include National Parks Stamp Book with Sticker Set: Passport-Sized National Park Book with Passport Stickers, Travel Planner, Map, and Parks Checklist Tracker, with estimated monthly sales of 288 units, and Crowns Score Sheets: 150 Pages for Scorekeeping. The sales figures show that compact personal record books and task-specific scorekeeping products both have room to attract buyers.
+The top-selling books focus on specific recording tasks, including password management, national park collecting, game scorekeeping, bill tracking, movie logging and coin collecting. Clever Fox Password Book with Alphabetical Tabs, 4"x5.5" Keeper Rose Gold had estimated monthly sales of 2,070 at $13.99. National Parks Stamp Book with Sticker Set: Passport-Sized National Park Book with Passport Stickers, Travel Planner, Map, and Parks Checklist Tracker had estimated monthly sales of 498 at $15.99. Among indie titles, Yatzee Score Pads: Large Print Sheets for Scorekeeping (Score Book) had estimated monthly sales of 479 at $9.99. A23- Movie Log: My Movie Log Book had estimated monthly sales of 260 at $14.99 with 26 reviews. The sales data favors interiors built around a defined task over generic blank notebooks.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [Clever Fox Password Book with Alphabetical Tabs, 4"x5.5" Keeper Brown](https://www.amazon.com/dp/B084RHQV14) | Clever Fox | Print books | $13.99 | 41,978 | 1,122 | - | - | Yes |
-| [Bill Tracker Notebook: Monthly Bill Payment Checklist - 8.5" x 11" 100+ Pages](https://www.amazon.com/dp/B0C7J5GL8Q) | Wendy Brinton | Print books | $9.99 | 2,826 | 510 | 110 | 2023-06 |  |
-| [State Quarter 1999-2009: Collector's State Quarter Folder](https://www.amazon.com/dp/1440212953) | Warman's | Print books | $6.50 | 12,434 | 510 | 3 | 2009-11 |  |
-| [Yahtzee Score Pads: 660 Score Games For Scorekeeping - Yahtzee Score Sheets 6x9 Inches](https://www.amazon.com/dp/B0CCXVM9CG) | Walter Sal | Print books | $5.95 | 118 | 330 | 112 | 2023-07 | Yes |
-| [Yatzee Score Pads: Large Print Sheets for Scorekeeping (Score Book)](https://www.amazon.com/dp/B0B19Z18CN) | Andy White | Print books | $9.99 | 1,706 | 294 | 125 | 2022-05 | Yes |
-| [National Parks Stamp Book with Sticker Set: Passport-Sized National Park Book with Passpor](https://www.amazon.com/dp/B0DQ2D4Q5B) | Alpine Authors | Print books | $15.99 | 301 | 288 | 66 | 2025-01 |  |
-| [Yahtzee Score Sheets: 720+ Score Games for Scorekeeping, Yahtzee Score Pads, 6 X 9 Large P](https://www.amazon.com/dp/B0FLTRLVWS) | Tally_Mark Press | Print books | $5.90 | 303 | 231 | 121 | 2025-08 | Yes |
-| [Official Whitman® Coin Folder - Crossing the Delaware and American Women Quarters: 2021-20](https://www.amazon.com/dp/0794849504) | Whitman Publishing | Print books | $8.99 | 2,168 | 228 | - | 2022-01 |  |
-| [Crowns Score Sheets: 150 Pages for Scorekeeping. Track Up to 8 Players \| Clear Design in 6](https://www.amazon.com/dp/B0CVF5G37X) | RideSecure Publishing | Print books | $7.49 | 679 | 192 | 151 | 2024-02 | Yes |
-| [Pilot Log Book](https://www.amazon.com/dp/1441331093) | Inc. Peter Pauper Press | Print books | $10.24 | 1,960 | 189 | 96 | 2019-07 |  |
-| [Monthly Bill Payment Checklist: Bill Tracker Notebook, The 4-Year Guide for Families & Mon](https://www.amazon.com/dp/B0CSSJMQP1) | Hamish Berrani | Print books | $9.99 | 3,213 | 183 | 128 | 2024-01 | Yes |
-| [A23- Movie Log: My Movie Log Book](https://www.amazon.com/dp/B0GLWW6V9G) | Miss Ayushi Dalvi | Print books | $14.99 | 19 | 162 | 176 | 2026-02 | Yes |
-| [The Standard Pilot Log (Black): ASA-SP-30](https://www.amazon.com/dp/1560273283) | ASA Staff | Print books | $12.07 | 1,828 | 150 | 104 | 2012-09 |  |
-| [Accounting Ledger Book: Account Ledger Book, Bookkeeping Record Book, Small Business Incom](https://www.amazon.com/dp/B09WQ2PNJR) | Vintage Anime | Print books | $3.99 | 454 | 147 | 100 | 2022-03 | Yes |
-| [Blood Pressure Log Book: Large Print Blood Pressure Daily Tracking Record Log for Track an](https://www.amazon.com/dp/B0C1JGPP83) | HA & S0 Publishing | Print books | $9.99 | 327 | 141 | 110 | 2023-04 | Yes |
+| [Clever Fox Password Book with Alphabetical Tabs, 4"x5.5" Keeper Rose Gold](https://www.amazon.com/dp/B07X5968ZF) | Clever Fox | Print books | $13.99 | 42,059 | 2,070 | - | - |  |
+| [National Parks Stamp Book with Sticker Set: Passport-Sized National Park Book with Passpor](https://www.amazon.com/dp/B0DQ2D4Q5B) | Alpine Authors | Print books | $15.99 | 313 | 498 | 66 | 2025-01 |  |
+| [Yatzee Score Pads: Large Print Sheets for Scorekeeping (Score Book)](https://www.amazon.com/dp/B0B19Z18CN) | Andy White | Print books | $9.99 | 1,724 | 479 | 125 | 2022-05 | Yes |
+| [State Quarter 1999-2009: Collector's State Quarter Folder](https://www.amazon.com/dp/1440212953) | Warman's | Print books | $6.50 | 12,466 | 441 | 3 | 2009-11 |  |
+| [Bill Tracker Notebook: Monthly Bill Payment Checklist - 8.5" x 11" 100+ Pages](https://www.amazon.com/dp/B0C7J5GL8Q) | Wendy Brinton | Print books | $9.99 | 2,860 | 390 | 110 | 2023-06 |  |
+| [Yahtzee Score Pads: 660 Score Games For Scorekeeping - Yahtzee Score Sheets 6x9 Inches](https://www.amazon.com/dp/B0CCXVM9CG) | Walter Sal | Print books | $4.95 | 129 | 331 | 112 | 2023-07 | Yes |
+| [A23- Movie Log: My Movie Log Book](https://www.amazon.com/dp/B0GLWW6V9G) | Miss Ayushi Dalvi | Print books | $14.99 | 26 | 260 | 176 | 2026-02 | Yes |
+| [Gifts For Men Who Have Everything: Password Notebook Internet Account Web Addresses, Usern](https://www.amazon.com/dp/B0DFWQJFQF) | Conroy Publishing | Print books | $6.99 | 123 | 254 | 109 | 2024-08 | Yes |
+| [Crowns Score Sheets: 150 Pages for Scorekeeping. Track Up to 8 Players \| Clear Design in 6](https://www.amazon.com/dp/B0CVF5G37X) | RideSecure Publishing | Print books | $7.49 | 688 | 205 | 151 | 2024-02 | Yes |
+| [Official Whitman® Coin Folder - Crossing the Delaware and American Women Quarters: 2021-20](https://www.amazon.com/dp/0794849504) | Whitman Publishing | Print books | $8.99 | 2,181 | 205 | - | 2022-01 |  |
+| [The Hiking Logbook](https://www.amazon.com/dp/1441337334) | Peter Pauper Press | Print books | $14.99 | 461 | 202 | 160 | 2021-07 |  |
+| [Monthly Bill Payment Checklist: Bill Tracker Notebook, The 4-Year Guide for Families & Mon](https://www.amazon.com/dp/B0CSSJMQP1) | Hamish Berrani | Print books | $9.99 | 3,236 | 200 | 128 | 2024-01 | Yes |
+| [Yahtzee Score Sheets: 720+ Score Games for Scorekeeping, Yahtzee Score Pads, 6 X 9 Large P](https://www.amazon.com/dp/B0FLTRLVWS) | Tally_Mark Press | Print books | $4.90 | 326 | 195 | 121 | 2025-08 | Yes |
+| [Stocking Stuffers For Adults: Password Books For Seniors A To Z Tabs Large Print Logbook F](https://www.amazon.com/dp/B0DNSPHMXL) | Elijah Publishing | Print books | $6.91 | 46 | 189 | 110 | 2024-11 | Yes |
+| [Pilot Log Book](https://www.amazon.com/dp/1441331093) | Inc. Peter Pauper Press | Print books | $10.24 | 1,965 | 170 | 96 | 2019-07 |  |
 
 ## Sub-niches
 
-Log book, adults has the highest listed sub-niche score at 71, with 4,834 books and a median of 8 reviews. Log book for parents scores 64, with 632 books and 8 median reviews. Log book for students scores 59, with 329 books and a median of just 4 reviews. Log book for nurses has the same 4-review median, with 246 books and a score of 58. The student and nursing segments have relatively low review barriers and offer defined audiences for targeted products. New Year log book has 31 books, a score of 61 and a median price of $13.34. Its median review count is higher at 14.
+Log book, adults leads the subniches with a score of 72, 4,680 books and a median of 8 reviews. New Year log book scores 68, with 50 books, 8 median reviews and a $14.97 median price. It is a smaller seasonal segment with a relatively limited review history. Log book for parents scores 64 across 602 books, with 8 median reviews. Log book for men scores 62 across 287 books, also with 8 median reviews. Log book for students scores 58 across 300 books, with only 4 median reviews. Log book for couples scores 58 across 52 books, also with 4 median reviews. These narrower audiences have low review barriers, although their scores remain below the broad adult niche.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Log book, adults | 4,834 | 8 | $9.99 | 1,085 | 71 |
-| Log book for seniors | 462 | 17 | $9.99 | 131 | 65 |
-| Log book for parents | 632 | 8 | $9.99 | 119 | 64 |
-| New Year log book | 31 | 14 | $13.34 | 6 | 61 |
-| Log book for men | 291 | 8 | $9.99 | 78 | 60 |
-| Log book for students | 329 | 4 | $9.99 | 50 | 59 |
-| Log book for nurses | 246 | 4 | $9.99 | 36 | 58 |
-| Log book for women | 243 | 8 | $9.99 | 55 | 58 |
-| Log book for people with dementia | 21 | 14 | $9.99 | 4 | 58 |
-| Log book for grandparents | 85 | 22 | $9.99 | 32 | 57 |
+| Log book, adults | 4,680 | 8 | $9.99 | 1,032 | 72 |
+| New Year log book | 50 | 8 | $14.97 | 8 | 68 |
+| Log book for seniors | 475 | 17 | $9.99 | 144 | 64 |
+| Log book for parents | 602 | 8 | $9.99 | 98 | 64 |
+| Log book for men | 287 | 8 | $9.99 | 84 | 62 |
+| Log book for grandparents | 84 | 12 | $9.99 | 30 | 62 |
+| Log book for women | 252 | 9 | $9.99 | 60 | 59 |
+| Log book for couples | 52 | 4 | $11.23 | 11 | 58 |
+| Log book for students | 300 | 4 | $9.99 | 39 | 58 |
+| Log book Christian | 35 | 12 | $9.99 | 4 | 57 |
 
 ## Where these books rank
 
-The listed categories include Autographs, with 81 books and an opportunity score of 22; Bookkeeping, with 75 books and a score of 32; Bed & Breakfasts, with 67 books and a score of 26; and Card Games, with 63 books and a score of 27. Privacy & Online Safety has 58 books and an opportunity score of 31. Nursing Home Care has 55 books and the highest listed opportunity score at 33. Based on the supplied data, Nursing Home Care and Bookkeeping have the strongest category opportunity scores, while Autographs has the lowest.
+The sampled books appeared across 1,711 categories. Bookkeeping had 89 books and an opportunity score of 35, the highest score among the listed categories. Nursing Home Care followed with 63 books and a score of 33. Catalogs & Directories had 53 books and a score of 32. Bed & Breakfasts recorded 58 books and a score of 28, while Card Games had 71 books and a score of 23. Autographs had 76 books and a score of 22. Bookkeeping and Nursing Home Care lead the supplied category selection on opportunity score, with relatively small book counts.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Autographs](https://kdptop.com/kdp/categories/autographs-5069/) | Print books | 81 | 22 |
-| [Bookkeeping](https://kdptop.com/kdp/categories/bookkeeping-2742/) | Print books | 75 | 32 |
-| [Bed & Breakfasts](https://kdptop.com/kdp/categories/bed-breakfasts-17033/) | Print books | 67 | 26 |
-| [Card Games](https://kdptop.com/kdp/categories/card-games-10367807011/) | Print books | 63 | 27 |
-| [Privacy & Online Safety](https://kdptop.com/kdp/categories/privacy-online-safety-3641/) | Print books | 58 | 31 |
-| [Nursing Home Care](https://kdptop.com/kdp/categories/nursing-home-care-227657/) | Print books | 55 | 33 |
+| [Bookkeeping](https://kdptop.com/kdp/categories/bookkeeping-2742/) | Print books | 89 | 35 |
+| [Autographs](https://kdptop.com/kdp/categories/autographs-5069/) | Print books | 76 | 22 |
+| [Card Games](https://kdptop.com/kdp/categories/card-games-10367807011/) | Print books | 71 | 23 |
+| [Nursing Home Care](https://kdptop.com/kdp/categories/nursing-home-care-227657/) | Print books | 63 | 33 |
+| [Bed & Breakfasts](https://kdptop.com/kdp/categories/bed-breakfasts-17033/) | Print books | 58 | 28 |
+| [Catalogs & Directories](https://kdptop.com/kdp/categories/catalogs-directories-11626/) | Print books | 53 | 32 |
 
 ## Should you publish in this niche?
 
-The Log book niche offers a reasonable entry point for independent publishers with a clearly defined audience and a practical recording product. Its score of 72, indie share of 95.0% and median review count of 8 indicate accessible entry conditions. Log book for students and Log book for nurses are worth examining because both sub-niches have median review counts of 4. Search demand for password book, address book and yahtzee also provides measurable evidence of interest in specific applications.
+The Log book niche offers a viable market for independent publishers who can develop products around specific recording tasks or audiences. Its score of 72, indie share of 94.4% and median of 8 reviews point to accessible review competition. Established uses such as password management and scorekeeping provide the clearest evidence of buyer demand. New Year log book and Log book for students also show that narrower segments can have low review barriers. Bookkeeping and Nursing Home Care are worth examining as category opportunities.
 
-Sales concentration remains the main concern. Only 0.4% of sampled books sell 100+ estimated monthly units, while 4,846 sell fewer than 30 estimated monthly units. Publishers should build around a specific task and audience, with an interior that makes the book useful for that purpose. A generic log book may struggle to give buyers a clear reason to choose it. The $9.99 median price and 112-page median offer useful reference points, but the available data does not establish production costs or profit margins. The data also identifies no seasonal peak or launch window for this broad niche.
+Sales concentration is the main concern. Only 0.7% of sampled books sold 100 or more copies monthly, while 4,830 sold fewer than 30. The median price of $9.99 also leaves limited room to raise prices on standard interiors. Before committing to a title, publishers should assess demand for the specific use case, the number of competing products and the production economics of the planned page count and trim size. The data does not establish a seasonal peak for the overall niche, so it cannot support a general launch window.
 
 ## Common questions
 
-### How many log books sell on Amazon KDP?
+### How competitive is the Amazon KDP log book niche?
 
-The Log book niche contained 5,160 books from November 13 to December 12, 2026. Estimated daily sales across the niche were 1,164 units. However, only 0.4% of sampled titles sell 100+ estimated monthly units.
+The Log book niche scored 72 out of 100 and ranked 181st among 2,142 niches. The sample median was 1 review, and 89.5% of sampled books had fewer than 50 reviews. This points to relatively accessible review competition.
 
-### How competitive is the Amazon log book niche?
+### How much can a log book sell on Amazon KDP?
 
-The niche has a median of 8 reviews, and 89.3% of sampled books have fewer than 50 reviews. Independent publishers account for 94.2% of the sample, showing that self-publishers make up a substantial share of the market.
+The niche had estimated daily sales of 1,098 units across 4,989 books. However, only 0.7% of sampled books sold 100 or more copies monthly, while 4,830 sold fewer than 30. Individual title performance therefore varies substantially.
 
-### What is the best price for a log book on Amazon KDP?
+### What is the best price for an Amazon KDP log book?
 
-The median price is $9.99, with the 25th and 75th percentile prices at $7.99 and $11.99. The median book contains 112 pages. The most common trim sizes are 8.5x10.98 and 5.98x9.02.
+The median price was $9.99, with the 25th and 75th percentiles at $7.99 and $11.99. The median page count was 114, making the $8-$10 price band a useful benchmark for standard log book interiors.
 
 ### Which log book sub-niches have the lowest competition?
 
-Log book for students and Log book for nurses both have a median of 4 reviews. Their scores are 59 and 58, with 329 and 246 books respectively. Log book for parents scores 64, with 632 books and a median of 8 reviews.
+Log book for couples and Log book for students both had median review counts of 4, with scores of 58. New Year log book scored 68 across 50 books, with a median of 8 reviews. It is another segment worth examining.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-12 whose AI classification falls in this niche: 5,160 books. The review, sales and price distributions use the 5,123 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-27 whose AI classification falls in this niche: 4,989 books. The review, sales and price distributions use the 4,993 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -179,6 +179,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v4 · 2026-12-28 · Data refreshed to 2026-12-27
 - v3 · 2026-12-13 · Data refreshed to 2026-12-12
 - v2 · 2026-11-17 · Text revised
 - v1 · 2026-11-17 · First published
@@ -194,7 +195,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Log book on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 3, 2026-12-13. https://kdptop.com/research/niches/log-book-kdp/
+KDPTop Research (2026). Log book on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 4, 2026-12-28. https://kdptop.com/research/niches/log-book-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
