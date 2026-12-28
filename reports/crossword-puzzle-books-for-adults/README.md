@@ -1,197 +1,202 @@
-# "Crossword Puzzle Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (November 2026)
+# "Crossword Puzzle Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (December 2026)
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/keywords/crossword-puzzle-books-for-adults/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-11-28) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-28) · [Methodology](../../methodology.md)
 
-**Data window**: Oct 29, 2026 to Nov 27, 2026  
+**Data window**: Nov 28, 2026 to Dec 27, 2026  
 **Sample**: the 200 best-selling books on Amazon.com with the words "crossword puzzle books for adults" in the title
 
-Crossword puzzle books for adults generated 86,392 Amazon searches in October 2026 and recorded 5,063 purchases. The niche has an established independent publishing market.
+Crossword puzzle books for adults received 99,759 Amazon searches in November 2026, resulting in 6,195 purchases. The median selling price was $11.78.
 
 | Monthly searches | Median reviews | Median price |
 |---|---|---|
-| **86,392** | **22** | **$10.05** |
+| **99,759** | **12** | **$11.78** |
 
 ## Key findings
 
-1. Amazon.com recorded 86,392 searches and 5,063 purchases for crossword puzzle books for adults in October 2026. Monthly search volume fell 1.45% from the previous month.
-2. The 200 selling crossword puzzle books for adults had a median of 22 reviews. A total of 61.5% had fewer than 50 reviews, showing that books can sell without a large review history.
-3. Independently published books made up 81.5% of the 200 selling crossword puzzle books for adults. Of those books, 56.5% were published in the last year.
-4. Selling crossword puzzle books for adults had a median price of $10.05. The middle half were priced between $9.99 and $12.99, and the median book length was 122 pages.
-5. The related keyword easy crossword puzzle books for adults recorded 11,044 searches and 3,162 competing products. Crossword puzzle books for adults spiral bound recorded 2,126 searches and 808 products.
+1. Amazon.com recorded 99,759 searches for crossword puzzle books for adults in November 2026, followed by 6,195 purchases. Search demand increased 15.47% month over month, with September recording the highest volume.
+2. Among 200 selling crossword puzzle books for adults, the median review count was 12, and 65% had fewer than 50 reviews. An estimated 10.5% sold at least 100 copies per month.
+3. Independently published books made up 83.5% of the 200 selling crossword puzzle books for adults. The median price was $11.78, with the middle half of books priced between $9.99 and $13.99.
+4. Large print was the most common title promise among crossword puzzle books for adults, appearing in 42% of titles. A specific puzzle count appeared in 54%, with 100 as the median count among titles that stated a number.
+5. The related term easy crossword puzzle books for adults generated 9,766 searches and faced 3,855 competing products in November 2026. Crossword puzzle books for adults spiral bound received 2,221 searches and had 836 competing products, making it a more narrowly defined search target.
 
 ## How many people search for "crossword puzzle books for adults" on Amazon?
 
-Amazon.com recorded an estimated 86,392 searches for crossword puzzle books for adults in October 2026, resulting in 5,063 purchases. Search volume fell 1.45% month over month, and the purchase rate was 5.9%. The keyword had 9,563 competing products, with 6,388 titles appearing during the 30-day measurement period.
+Amazon.com recorded 99,759 searches for crossword puzzle books for adults in November 2026, followed by 6,195 purchases. Search volume increased 15.47% month over month, with September marking the recorded peak. The estimated purchase rate was 6.2%. This points to considerable search activity, although only a smaller share of searches resulted in purchases.
+
+![Search interest by month](https://kdptop.com/research/img/crossword-puzzle-books-for-adults/20261228203717/season-en.webp)
 
 | Metric | Value |
 |---|---|
-| Monthly searches (estimate) | 86,392 |
-| Month of the data | 2026-10 |
-| Monthly purchases (estimate) | 5,063 |
-| Searches that end in a purchase | 5.9% |
-| Change from the month before | -1.4% |
-| Competing products in search | 9,563 |
-| Books seen in 30 days with these words in the title | 6,388 |
+| Monthly searches (estimate) | 99,759 |
+| Month of the data | 2026-11 |
+| Monthly purchases (estimate) | 6,195 |
+| Searches that end in a purchase | 6.2% |
+| Change from the month before | +15.5% |
+| Competing products in search | 9,690 |
+| Books seen in 30 days with these words in the title | 2,337 |
+| Peak months | Sep |
 
 ## How hard is it to compete for "crossword puzzle books for adults"?
 
-The 200 selling books had a median of 22 reviews, and 61.5% had fewer than 50. The breakdown includes 80 books with fewer than 10 reviews, 43 with 10-50, and 24 with 50-100. This suggests that a high review count is not necessary for every title to make sales.
+The 200 selling books had a median of 12 reviews, and 65% had fewer than 50 reviews. On December 27, 2026, the first search page showed a median of 1,254 reviews for Print books and 68 for Kindle eBooks. Independently published books accounted for 30% of the top organic print books and 80% of the top organic Kindle books. Across the broader selling-book sample, 83.5% were independently published and 61.5% had been published in the last year. An estimated 10.5% of selling books moved at least 100 copies monthly, including books in the 100-300, 300-1,000 and 1,000+ sales bands.
 
-The first Print books search page contained 10 top organic books, with a median of 592 reviews and an indie share of 30.0%. None had been published in the last 90 days. The Kindle eBooks page also contained 10 top organic books, with a median of 66 reviews and an indie share of 60.0%. A total of 10.0% had been published in the last 90 days. Across all 200 selling books, 81.5% were independently published and 56.5% had been published in the last year. An estimated 11.5% sell 100 or more copies monthly, while the median monthly sales estimate is 18 units. First-page revenue estimates were $170,265 for Print books and $1,804 for Kindle eBooks.
+Print books made up nearly all of the selling sample, with 192 of 200 books, compared with 8 Kindle eBooks. The first search page showed estimated monthly revenue of $1,476,868 for its top organic print books and $2,530 for its top organic Kindle books. Review counts across the wider selling sample suggest a relatively accessible entry point for new publishers. However, established print titles on the first page have much stronger review histories.
 
-![How many reviews the books have](https://kdptop.com/research/img/crossword-puzzle-books-for-adults/20261128181040/reviews-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/crossword-puzzle-books-for-adults/20261228203717/reviews-en.webp)
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/crossword-puzzle-books-for-adults/20261128181040/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/crossword-puzzle-books-for-adults/20261228203717/units-en.webp)
 
 | First search page | Print books | Kindle eBooks |
 |---|---|---|
 | Top organic books | 10 | 10 |
-| Median reviews | 592 | 66 |
-| Independently published | 30.0% | 60.0% |
-| Published in the last 90 days | 0.0% | 10.0% |
-| Est. monthly revenue of those books | $170,265 | $1,804 |
+| Median reviews | 1,254 | 68 |
+| Independently published | 30.0% | 80.0% |
+| Published in the last 90 days | 0.0% | 0.0% |
+| Est. monthly revenue of those books | $1,476,868 | $2,530 |
 | Sponsored cards (one reading) | 27.3% | 0.0% |
-| Read on | 2026-11-28 | 2026-11-27 |
+| Read on | 2026-12-27 | 2026-12-27 |
 
 | Metric | Value |
 |---|---|
-| Median reviews | 22 |
-| Books with under 50 reviews | 61.5% |
+| Median reviews | 12 |
+| Books with under 50 reviews | 65.0% |
 | Median est. monthly sales | 18 |
-| Books selling 100+ a month (est.) | 11.5% |
-| Independently published | 81.5% |
-| Published in the last 12 months | 56.5% |
+| Books selling 100+ a month (est.) | 10.5% |
+| Independently published | 83.5% |
+| Published in the last 12 months | 61.5% |
 
 ## What do "crossword puzzle books for adults" books cost, and how long are they?
 
-Selling crossword puzzle books for adults had a median price of $10.05, with the middle half priced between $9.99 and $12.99. The median book length was 122 pages. All 200 selling books had recorded prices and page counts. The largest price group was the $8-$10 band, which contained 73 books.
+The median selling price for crossword puzzle books for adults was $11.78, with the middle half of books priced between $9.99 and $13.99. The median book length was 122 pages. Most books fell within the $10-$13 price band, which contained 63 titles. The next largest group was the $13-$20 band, with 55 books.
 
-![Price distribution](https://kdptop.com/research/img/crossword-puzzle-books-for-adults/20261128181040/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/crossword-puzzle-books-for-adults/20261228203717/prices-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median price | $10.05 |
-| Price range (P25-P75) | $9.99-$12.99 |
+| Median price | $11.78 |
+| Price range (P25-P75) | $9.99-$13.99 |
 | Median page count | 122 |
-| Print books | 198 |
-| Kindle eBooks | 2 |
+| Print books | 192 |
+| Kindle eBooks | 8 |
 
 ## Which "crossword puzzle books for adults" books sell best?
 
-The top sellers often combine crosswords with other puzzle formats or target readers at a specific difficulty level. The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswords, Acrostics, Coloring, and More! sold an estimated 2,730 copies monthly at $8.49. Brain Games - Large Print Merriam-Webster Puzzles: 10 Booklet Set | Word Search, Crosswords, Fill Ins, Word Scrambles & More | Lightweight, Easy to Hold Variety Puzzle Books for Adults & Seniors sold an estimated 1,470 copies. More focused indie titles also recorded sales: Medium Crossword Puzzle Book For Adults and Seniors with 100 Puzzles sold an estimated 600 monthly, while Easy Crossword Puzzle Book for Adults Seniors Large Print Edition: 90 Simple and Relaxing Crosswords with Answers Included sold an estimated 285. These results indicate demand for both multi-format activity books and dedicated crossword collections.
+The strongest-selling titles pair crossword puzzles with other activities or make their intended audience and format clear. Brain Games - Large Print Merriam-Webster Puzzles: 10 Booklet Set | Word Search, Crosswords, Fill Ins, Word Scrambles & More | Lightweight, Easy to Hold Variety Puzzle Books for Adults & Seniors sold an estimated 3,121 copies monthly at $11.78. Brain Games - 3-In-1 Puzzle Book: Word Search, Crosswords & Sudoku | 256 Pages, Spiral Bound | Large Variety Activity Book for Adults, Seniors, Teens sold an estimated 1,960 copies. The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswords, Acrostics, Coloring, and More! sold an estimated 1,570 copies, while Remember That?! Crossword Puzzle Book For Adults & Seniors: Keep Your Mind Tack-Sharp and Relive Nostalgic Memories from the 1950s-1990s (Gifts for Women & Men) sold an estimated 1,554. Dedicated crossword titles also have a place in the market. Medium Crossword Puzzle Book For Adults and Seniors with 100 Puzzles: Entertaining Brain Workouts, Fuel Your Mind with Fun Challenges for Focus and Relaxation (The Perfect Gift for Crossword Lovers) had estimated monthly sales of 517.
 
 | Title | Author | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|
-| [The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswo](https://www.amazon.com/dp/0593886453) | Julie Demyanovich | $8.49 | 537 | 2,730 | 192 | 2024-11 |  |
-| [Brain Games - Large Print Merriam-Webster Puzzles: 10 Booklet Set \| Word Search, Crossword](https://www.amazon.com/dp/1450890598) | Publications International Ltd. | $10.11 | 4,087 | 1,470 | 320 | 2014-08 |  |
-| [Brain Games - 3-In-1 Puzzle Book: Word Search, Crosswords & Sudoku \| 256 Pages, Spiral Bou](https://www.amazon.com/dp/168022588X) | Publications International Ltd. | $15.78 | 2,439 | 1,080 | 256 | 2016-08 |  |
-| [Medium Crossword Puzzle Book For Adults and Seniors with 100 Puzzles: Entertaining Brain W](https://www.amazon.com/dp/B0FJ8C27GQ) | Scint Publishing | $11.78 | 603 | 600 | 122 | 2025-07 | Yes |
-| [Remember That?! Crossword Puzzle Book For Adults & Seniors: Keep Your Mind Tack-Sharp and ](https://www.amazon.com/dp/B0DJWKNBNG) | Beverly Clark | $16.96 | 869 | 450 | 123 | 2024-10 |  |
-| [Easy Crossword Puzzle Books For Adults and Seniors - 100 Big Font, Eye-Friendly Puzzles: E](https://www.amazon.com/dp/B0FRYTWJM1) | Sharpness Ink | $10.99 | 343 | 450 | 117 | 2025-09 | Yes |
-| [Easy - Medium Crossword Puzzle Book For Adults and Seniors - 100 Big Font Puzzles: Engagin](https://www.amazon.com/dp/B0FY2YC986) | Sharpness Ink | $10.99 | 260 | 420 | 117 | 2025-10 | Yes |
-| [The Ultimate Brain Games And Puzzles Book For Adults: Tricky But Fun Brain Teasers, Trivia](https://www.amazon.com/dp/B0B9QM23D3) | Donovan Ellis | $8.99 | 2,206 | 390 | 139 | 2022-08 |  |
-| [The Ultimate Book of Mixed Puzzles: More than 450 Puzzles for Adults Including Word Search](https://www.amazon.com/dp/1646380169) | Parragon Books | $9.89 | 1,332 | 291 | 320 | 2021-08 |  |
-| [Easy Crossword Puzzle Book for Adults Seniors Large Print Edition: 90 Simple and Relaxing ](https://www.amazon.com/dp/B0GXC2Y69D) | Woopia Publishing | $6.99 | 79 | 285 | 107 | 2026-04 | Yes |
-| [The Baby Boomer Crossword Puzzle Book Large Print for Adults & Seniors: 50 Easy to Medium ](https://www.amazon.com/dp/B0HL9LHQTF) | Beverly Clark | $9.99 | 106 | 282 | 126 | 2026-09 |  |
-| [Medium Crossword Puzzle Book For Adults and Seniors with 100 Puzzles: Relaxing Medium Cros](https://www.amazon.com/dp/B0H6MSHKXT) | Resper Publishing | $9.99 | 54 | 243 | 122 | 2026-06 | Yes |
-| [Ultimate Easy Crossword Puzzle Book For Adults and Seniors - 100 Puzzles: Relaxing Large P](https://www.amazon.com/dp/B0H5L13ZF4) | Greg Braeutigan | $9.99 | 83 | 195 | 117 | 2026-06 | Yes |
-| [Large Print Crossword Puzzle Books For Adults and Seniors with 100 Puzzles: Relaxing Large](https://www.amazon.com/dp/B0H7FMGSNY) | Resper Publishing | $9.99 | 39 | 165 | 122 | 2026-07 | Yes |
-| [Memory Quest Sports Puzzles: Word Games, Trivia, Crosswords & Brain Boosters: Large Print ](https://www.amazon.com/dp/B0F3X6DGLF) | Frankie Lane | $14.95 | 145 | 159 | 129 | 2025-04 |  |
+| [Brain Games - Large Print Merriam-Webster Puzzles: 10 Booklet Set \| Word Search, Crossword](https://www.amazon.com/dp/1450890598) | Publications International Ltd. | $11.78 | 4,174 | 3,121 | 320 | 2014-08 |  |
+| [Brain Games - 3-In-1 Puzzle Book: Word Search, Crosswords & Sudoku \| 256 Pages, Spiral Bou](https://www.amazon.com/dp/168022588X) | Publications International Ltd. | $13.93 | 2,475 | 1,960 | 256 | 2016-08 |  |
+| [The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswo](https://www.amazon.com/dp/0593886453) | Julie Demyanovich | $13.99 | 558 | 1,570 | 192 | 2024-11 |  |
+| [Remember That?! Crossword Puzzle Book For Adults & Seniors: Keep Your Mind Tack-Sharp and ](https://www.amazon.com/dp/B0DJWKNBNG) | Beverly Clark | $16.88 | 992 | 1,554 | 123 | 2024-10 |  |
+| [The Ultimate Brain Games And Puzzles Book For Adults: Tricky But Fun Brain Teasers, Trivia](https://www.amazon.com/dp/B0B9QM23D3) | Donovan Ellis | $12.87 | 2,229 | 824 | 139 | 2022-08 |  |
+| [Medium Crossword Puzzle Book For Adults and Seniors with 100 Puzzles: Entertaining Brain W](https://www.amazon.com/dp/B0FJ8C27GQ) | Scint Publishing | $11.99 | 626 | 517 | 122 | 2025-07 | Yes |
+| [The Ultimate Brain Health Puzzle Book for Adults: Crosswords, Sudoku, Cryptograms, Word Se](https://www.amazon.com/dp/1646114086) | Phil Fraas | $9.74 | 5,198 | 431 | 146 | 2020-09 |  |
+| [Easy - Medium Crossword Puzzle Book For Adults and Seniors - 100 Big Font Puzzles: Engagin](https://www.amazon.com/dp/B0FY2YC986) | Sharpness Ink | $12.99 | 279 | 356 | 117 | 2025-10 | Yes |
+| [Easy Crossword Puzzle Books For Adults and Seniors - 100 Big Font, Eye-Friendly Puzzles: E](https://www.amazon.com/dp/B0FRYTWJM1) | Sharpness Ink | $12.77 | 373 | 318 | 117 | 2025-09 | Yes |
+| [The Ultimate Book of Mixed Puzzles: More than 450 Puzzles for Adults Including Word Search](https://www.amazon.com/dp/1646380169) | Parragon Books | $10.99 | 1,345 | 318 | 320 | 2021-08 |  |
+| [Memory Quest Sports Puzzles: Word Games, Trivia, Crosswords & Brain Boosters: Large Print ](https://www.amazon.com/dp/B0F3X6DGLF) | Frankie Lane | $14.95 | 151 | 300 | 129 | 2025-04 |  |
+| [The Baby Boomer Crossword Puzzle Book Large Print for Adults & Seniors: 50 Easy to Medium ](https://www.amazon.com/dp/B0HL9LHQTF) | Beverly Clark | $19.99 | 150 | 274 | 126 | 2026-09 |  |
+| [Easy Crossword Puzzle Book for Adults Seniors Large Print Edition: 90 Simple and Relaxing ](https://www.amazon.com/dp/B0GXC2Y69D) | Woopia Publishing | $6.99 | 119 | 233 | 107 | 2026-04 | Yes |
+| [Medium Crossword Puzzle Book For Adults and Seniors with 100 Puzzles: Relaxing Medium Cros](https://www.amazon.com/dp/B0H6MSHKXT) | Resper Publishing | $9.99 | 76 | 195 | 122 | 2026-06 | Yes |
+| [Large Print Crossword Puzzle Books For Adults and Seniors with 100 Puzzles: Relaxing Large](https://www.amazon.com/dp/B0H7FMGSNY) | Resper Publishing | $9.99 | 57 | 168 | 122 | 2026-07 | Yes |
 
 ## How do the best sellers word their titles?
 
-The most common title structure is subject + format, which appeared in 59.4% of the 175 listings read. Titles had a median length of 7 words. Subtitles appeared on 99% of the 200 books, with a median length of 18 words. A stated puzzle count appeared in 59.0% of titles. Among the 110 books that specified a count, the median was 100 puzzles. Large print appeared in 43.5% of titles, easy or for beginners in 38.0%, relaxing in 24.5%, and answers included in 23.5%. These figures reflect title wording and do not verify the actual contents of the books.
+Subject plus format was the most common title construction, appearing in 53.5% of books. The median main title contained 7 words, compared with 17 words for subtitles. A subtitle appeared in 99% of titles. A stated puzzle count appeared in 54%, with 100 as the median number among the 98 books that gave a count. Large print appeared in 42% of titles, easy or for beginners in 33%, relaxing in 23.5%, and answers included in 23%. These figures reflect title wording and do not verify the actual contents of the books.
 
 | What the titles say | Share or value |
 |---|---|
 | Median title length (words) | 7 |
 | Books with a subtitle | 99.0% |
-| Median subtitle length (words) | 18 |
-| Books that state a count in the title | 59.0% |
-| Median number of puzzles stated | 100 (110 books) |
-| Title says: large print | 43.5% |
-| Title says: easy / for beginners | 38.0% |
-| Title says: relaxing | 24.5% |
-| Title says: answers included | 23.5% |
-| Title says: challenging | 16.5% |
-| Title says: complete / all-in-one | 13.0% |
-| Title names a use: gift | 21.5% |
+| Median subtitle length (words) | 17 |
+| Books that state a count in the title | 54.0% |
+| Median number of puzzles stated | 100 (98 books) |
+| Title says: large print | 42.0% |
+| Title says: easy / for beginners | 33.0% |
+| Title says: relaxing | 23.5% |
+| Title says: answers included | 23.0% |
+| Title says: challenging | 14.5% |
+| Title says: complete / all-in-one | 12.0% |
+| Title names a use: gift | 18.5% |
 
-| A language model's reading of 175 of the listings | Share |
+| A language model's reading of 200 of the listings | Share |
 |---|---|
-| Title built as: subject + format | 59.4% |
-| Title built as: names the reader | 13.7% |
-| Title built as: leads with a number | 12.6% |
-| Title built as: leads with a benefit | 6.3% |
-| Listing promises: large print | 61.1% |
-| Listing promises: relaxing | 42.3% |
-| Listing promises: easy / for beginners | 39.4% |
-| Listing promises: answers included | 37.1% |
-| Listing promises: challenging | 28.6% |
-| Listing promises: complete / all-in-one | 24.6% |
-| Used for: gift | 53.1% |
-| Used for: daily practice | 27.4% |
-| Used for: travel | 14.3% |
-| Used for: family time | 5.1% |
-| Likely buyer (a guess): the reader | 58.3% |
-| Likely buyer (a guess): a gift giver | 39.4% |
+| Title built as: subject + format | 53.5% |
+| Title built as: leads with a number | 17.5% |
+| Title built as: names the reader | 15.5% |
+| Title built as: leads with a benefit | 8.0% |
+| Listing promises: large print | 56.0% |
+| Listing promises: relaxing | 42.5% |
+| Listing promises: easy / for beginners | 41.0% |
+| Listing promises: answers included | 34.5% |
+| Listing promises: challenging | 30.5% |
+| Listing promises: complete / all-in-one | 25.0% |
+| Used for: gift | 52.0% |
+| Used for: daily practice | 26.0% |
+| Used for: travel | 14.0% |
+| Used for: family time | 5.5% |
+| Likely buyer (a guess): the reader | 63.5% |
+| Likely buyer (a guess): a gift giver | 34.0% |
 
 | Who the books are for | Share |
 |---|---|
-| adults | 94.3% |
-| ages 13-17 | 5.1% |
-| for seniors | 75.4% |
-| for stress relief | 33.7% |
-| for men | 8.0% |
-| for women | 7.4% |
+| adults | 94.0% |
+| ages 13-17 | 5.0% |
+| ages 6-8 | 1.0% |
+| for seniors | 68.5% |
+| for stress relief | 30.0% |
+| for men | 9.5% |
+| for women | 6.0% |
 
 ## Which related search terms and categories should you use?
 
-The strongest related keyword by search volume is easy crossword puzzle books for adults, with 11,044 searches, 613 purchases and 3,162 products. Crossword puzzle books for adults spiral bound offers a more differentiated format, with 2,126 searches, 247 purchases and 808 products. Spiral crossword puzzle books for adults recorded 821 searches, 160 purchases and 947 products. Mega crossword puzzle books for adults had 500 searches and 336 products, giving it a relatively low competing-product count. Large print and easy-related terms also attract searches, but face heavier competition. Crossword puzzle books for adults large print had 508 searches and 3,638 products. No category ranking data was supplied, so specific Amazon categories cannot be identified.
+The related term easy crossword puzzle books for adults generated 9,766 searches and had 3,855 competing products. Crossword puzzle books for adults spiral bound received 2,221 searches and had 836 competing products. Spiral crossword puzzle books for adults recorded 984 searches and 970 products, alongside 245 purchases. Mega crossword puzzle books for adults generated 553 searches and had 318 competing products, the lowest product count among the listed terms. Large print attracted 881 searches but faced 4,155 competing products, indicating greater competition for that wording. No category ranking data was supplied, so these results do not support identifying specific Amazon categories.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
-| easy crossword puzzle books for adults | 11,044 | 613 | 3,162 | $10.11 |
-| crossword puzzle books for adults spiral bound | 2,126 | 247 | 808 | $9.99 |
-| hard crossword puzzle books for adults | 1,317 | 107 | 2,193 | $11.71 |
-| medium crossword puzzle books for adults | 1,104 | 4 | 1,474 | $10.99 |
-| spiral crossword puzzle books for adults | 821 | 160 | 947 | $9.99 |
-| spiral bound crossword puzzle books for adults | 743 | 6 | 773 | $11.90 |
+| [easy crossword puzzle books for adults](https://kdptop.com/research/keywords/easy-crossword-puzzle-books-for-adults/) | 9,766 | 531 | 3,855 | $8.50 |
+| crossword puzzle books for adults spiral bound | 2,221 | 306 | 836 | $12.98 |
+| hard crossword puzzle books for adults | 1,525 | 119 | 1,617 | $11.99 |
+| medium crossword puzzle books for adults | 1,345 | 12 | 1,052 | $10.99 |
+| spiral crossword puzzle books for adults | 984 | 245 | 970 | $9.99 |
+| spiral bound crossword puzzle books for adults | 937 | 10 | 813 | $9.99 |
+| new york times crossword puzzle books for adults | 882 | 6 | 798 | $9.99 |
+| crossword puzzle books for adults large print | 881 | 50 | 4,155 | $12.99 |
 | crossword puzzle books for adults easy | 571 | 32 | 3,135 | $9.99 |
-| crossword puzzle books for adults large print | 508 | 28 | 3,638 | $9.42 |
-| mega crossword puzzle books for adults | 500 | 27 | 336 | $14.07 |
+| mega crossword puzzle books for adults | 553 | 29 | 318 | $14.99 |
 
 ## Should you publish a "crossword puzzle books for adults" book?
 
-The figures support entering the crossword puzzle books for adults market with a print book that has a clear point of differentiation. A defined difficulty level or spiral-bound format offers a reasonable starting position. Independent publishers account for 81.5% of the 200 selling books, and 56.5% were published in the last year. In addition, 61.5% had fewer than 50 reviews, so a substantial review history is not a requirement shared by all selling titles.
+The figures support entering crossword puzzle books for adults with a differentiated print product, particularly one with a clearly defined difficulty level or binding format. Independently published books accounted for 83.5% of the selling sample, and the median review count was 12. These figures suggest independent publishers can compete across the wider market. However, the first-page print results show that established titles have a considerable advantage in reviews.
 
-Competition remains the main obstacle. The exact keyword has 9,563 products, while established first-page print titles have a median of 592 reviews. A generic crossword collection would compete against both multi-format puzzle books and established large-print brands. Spiral binding has a lower competing-product count among the related terms, while large print and easy positioning face heavier competition. The median monthly sales estimate of 18 units also supports keeping sales forecasts conservative.
+This niche is a reasonable fit for publishers who can produce a reliable collection of original puzzles and clearly define the intended solving experience. Competition from established multi-activity books is a key concern. Generic large-print positioning also faces a crowded field, with 4,155 competing products for that related term. Publishers should also avoid treating high search volume as a reliable indicator of unit sales. Median monthly sales were 18, so the estimated 10.5% of books selling at least 100 copies monthly represents a smaller segment of the market, not the typical result.
 
 ## Common questions
 
 ### How many people search for crossword puzzle books for adults on Amazon?
 
-Amazon.com recorded an estimated 86,392 searches in October 2026, resulting in 5,063 purchases. The purchase rate was 5.9%, and search volume fell 1.45% month over month.
+Amazon.com recorded an estimated 99,759 searches for crossword puzzle books for adults in November 2026, followed by 6,195 purchases. The estimated purchase rate was 6.2%. Search volume increased 15.47% month over month.
 
-### How competitive is the crossword puzzle books for adults niche on KDP?
+### How much do crossword puzzle books for adults sell for?
 
-The keyword had 9,563 competing products. However, 81.5% of the 200 selling books were independently published. Their median review count was 22, and 61.5% had fewer than 50 reviews.
+The median selling price was $11.78, and the middle half of books were priced between $9.99 and $13.99. The median book length was 122 pages. The $10-$13 price band contained 63 books.
 
-### What price should I expect for a crossword puzzle book for adults?
+### Is the crossword puzzle book market competitive for independent publishers?
 
-The median selling price was $10.05. The middle half of books were priced between $9.99 and $12.99, and the median page count was 122 pages.
+Independently published books accounted for 83.5% of the 200 selling books. The median review count was 12, and 65% had fewer than 50 reviews. An estimated 10.5% sold at least 100 copies monthly. By comparison, first-page print books had a median of 1,254 reviews.
 
-### Which related keywords offer opportunities for crossword puzzle books?
+### What keywords should publishers target for adult crossword puzzle books?
 
-Easy crossword puzzle books for adults recorded 11,044 searches and 3,162 products. Crossword puzzle books for adults spiral bound had 2,126 searches and 808 products, while mega crossword puzzle books for adults recorded 500 searches and 336 products.
+Easy crossword puzzle books for adults generated 9,766 searches and had 3,855 competing products. Crossword puzzle books for adults spiral bound received 2,221 searches and had 836 products, while mega crossword puzzle books for adults generated 553 searches and had 318 products. Spiral-bound and mega-puzzle wording provide more specific targets than the broad large-print term, which faced 4,155 competing products.
 
 ## Method and limits
 
-Search volume, purchases and the monthly change are estimates for 2026-10. The selling books are those KDPTop saw in the last 30 days whose title has every word of "crossword puzzle books for adults" (any order, singular or plural): 6,388 books. Reviews, sales, prices and title wording are counted on the 200 best sellers among those with a sales estimate, so the figures describe the top a new book stands next to, not every book of the kind. Sales are estimated from sales rank.
+Search volume, purchases and the monthly change are estimates for 2026-11. The selling books are those KDPTop saw in the last 30 days whose title has every word of "crossword puzzle books for adults" (any order, singular or plural): 2,337 books. Reviews, sales, prices and title wording are counted on the 200 best sellers among those with a sales estimate, so the figures describe the top a new book stands next to, not every book of the kind. Sales are estimated from sales rank.
 
-Title length, the counts a title states ("100 puzzles") and promise words are read off the titles by rule: they say what the title says, and nobody checked the book holds that many. "Title built as", "listing promises", "used for" and "likely buyer" are a language model's choices from fixed lists after reading 175 of the listings; the last is a guess.
+Title length, the counts a title states ("100 puzzles") and promise words are read off the titles by rule: they say what the title says, and nobody checked the book holds that many. "Title built as", "listing promises", "used for" and "likely buyer" are a language model's choices from fixed lists after reading 200 of the listings; the last is a guess.
 
 The first search page is one reading of the page by KDPTop. Sponsored cards change with the time, the shopper and the delivery location, so their share is a sample of that one reading.
 
@@ -203,6 +208,7 @@ Definitions used in this report: [Monthly searches](../../methodology.md#search-
 
 ## Version history
 
+- v2 · 2026-12-28 · Data refreshed to 2026-12-27
 - v1 · 2026-11-28 · First published
 
 ## Download the data
@@ -215,11 +221,11 @@ Definitions used in this report: [Monthly searches](../../methodology.md#search-
 ## Cite this report
 
 ```
-KDPTop Research (2026). "Crossword Puzzle Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (November 2026). Version 1, 2026-11-28. https://kdptop.com/research/keywords/crossword-puzzle-books-for-adults/
+KDPTop Research (2026). "Crossword Puzzle Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (December 2026). Version 2, 2026-12-28. https://kdptop.com/research/keywords/crossword-puzzle-books-for-adults/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
 
 ---
 
-> Source: "Crossword Puzzle Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (November 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/keywords/crossword-puzzle-books-for-adults/
+> Source: "Crossword Puzzle Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (December 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/keywords/crossword-puzzle-books-for-adults/
