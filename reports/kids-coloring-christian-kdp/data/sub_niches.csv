@@ -1,8 +1,8 @@
 product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
-coloring,,christians,6-8,239,51,2,9.99,35,76
-coloring,,christians,3-5,146,42,2,9.99,33,75
-coloring,,christians,9-12,48,10,4,9.99,119,69
-coloring,christmas,christians,,91,19,1,9.99,9,64
-coloring,easter,christians,,43,7,2,9.99,8,63
-coloring,,christians,adult,14,6,1,9.99,1,61
-coloring,ramadan,christians,,12,4,23,9.99,0,56
+coloring,,christians,6-8,245,55,2,9.99,34,76
+coloring,,christians,3-5,149,30,3,9.99,23,75
+coloring,,christians,9-12,48,11,8,9.99,119,72
+coloring,easter,christians,,45,5,15,9.99,7,66
+coloring,,christians,adult,12,4,2,9.99,1,63
+coloring,christmas,christians,,61,9,2,9.99,2,59
+coloring,ramadan,christians,,15,3,2,9.99,0,58

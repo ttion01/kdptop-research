@@ -2,174 +2,174 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/journal-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 3 (2026-12-14) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 4 (2026-12-29) · [Methodology](../../methodology.md)
 
-**Data window**: Nov 14, 2026 to Dec 13, 2026  
-**Sample**: 4,379 books in this niche on Amazon.com lists
+**Data window**: Nov 29, 2026 to Dec 28, 2026  
+**Sample**: 4,170 books in this niche on Amazon.com lists
 
-Amazon journal listings include 4,379 books, with estimated daily sales of 3,247 units. Search demand is strong, although most titles sell fewer than 30 units per month.
+The Journal niche contains 4,170 books across Amazon Best Sellers and New Releases, with estimated daily sales of 3,174 and a niche score of 78 out of 100.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **4,379** | **16** | **45/2237** |
+| **4,170** | **16** | **31/2139** |
 
 ## Key findings
 
-1. The Amazon journal niche contained 4,379 books across the Best Sellers and New Releases lists from November 14 to December 13, 2026. It scored 76 and ranked 45 among 2,237 niches.
-2. Amazon recorded 442,662 searches for journal and 9,118 purchases for the keyword during the data period. Journal for women generated 152,257 searches, while pregnancy journal generated 53,808.
-3. The Amazon journal niche had a median of 16 reviews, and 81.1% of sampled books had fewer than 50 reviews. A total of 3,018 books fell into the under-10-review group.
-4. Estimated Amazon journal sales reached 3,247 units per day across the niche. The monthly sales distribution included 86 books selling 100-300 units, 26 selling 300-1,000, and 2 selling 1,000+.
-5. Independently published books accounted for 71.9% of the Amazon journal niche, and 54.0% of sampled books were published in the last year. The niche recorded 350 newcomers and 219 breakouts.
+1. The Amazon.com Journal niche contained 4,170 books across Best Sellers and New Releases from November 29 to December 28, 2026, with estimated daily sales of 3,174 units.
+2. The Journal niche scored 78 out of 100, placing it 31st among 2,139 niches in the December 2026 data.
+3. Amazon searches for journal reached 442,662, generating 9,118 purchases. The term journal for women recorded 152,257 searches.
+4. The Journal niche had a median of 16 reviews, and 81.0% of sampled books had fewer than 50 reviews. Independently published books made up 72.3% of the niche.
+5. New Year journal scored 75 with a median of 4 reviews across 156 books. Journal for students scored 74 with a median of 8 reviews across 453 books.
 
 ## How big is the niche
 
-The Amazon journal niche contained 4,379 books across the Best Sellers and New Releases lists from November 14 to December 13, 2026. The lists included 2,586 Best Sellers entries and 2,012 New Releases entries, comprising 4,000 print books and 379 Kindle eBooks. Estimated daily sales reached 3,247 units, showing that the broader journal market already generates substantial demand.
+The Journal niche contained 4,170 books in the Amazon.com market from November 29 to December 28, 2026. Amazon Best Sellers accounted for 2,420 books, while New Releases accounted for 1,978. Print books made up 3,750 listings, compared with 420 Kindle eBooks. Estimated daily sales across the niche reached 3,174 units.
 
-The niche scored 76 out of 100 and ranked 45 among 2,237 niches. Its demand component scored 1.0, while the review barrier scored 0.94 and price scored 0.466. This ranking places journals among the stronger opportunities in the measured KDP market.
+The niche scored 78 out of 100, ranking 31st among 2,139 niches. Demand received a full score in the component breakdown, and the review barrier also scored strongly. These results point to an established market with consistent buyer activity and opportunities for publishers targeting more specific journal formats.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/journal-kdp/20261214093236/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/journal-kdp/20261229093711/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 4,379 |
-| of which on Best Sellers | 2,586 |
-| of which on New Releases | 2,012 |
-| Categories they rank in | 2,144 |
-| Est. daily sales of the Best Sellers books | 3,247 |
-| Published in the last 180 days and on Best Sellers | 350 |
-| Niche score (0-100) | 76 |
-| Score rank | 45 of 2237 |
+| Books on lists | 4,170 |
+| of which on Best Sellers | 2,420 |
+| of which on New Releases | 1,978 |
+| Categories they rank in | 2,135 |
+| Est. daily sales of the Best Sellers books | 3,174 |
+| Published in the last 180 days and on Best Sellers | 363 |
+| Niche score (0-100) | 78 |
+| Score rank | 31 of 2139 |
 
 ## Search demand
 
-Amazon recorded 442,662 searches for journal, alongside 9,118 purchases and 160,711 competing products. Journal for women generated 152,257 searches, journal for men 64,003, and pregnancy journal 53,808. More specific terms also attracted considerable search activity. Prayer journal for women recorded 38,951 searches and 4,697 purchases, while vow books generated 81,971 searches and 2,778 purchases. These figures point to opportunities for publishers targeting a defined audience or purpose. Such terms can provide more focused keyword targets than the broad journal search, which faces a large pool of competing products.
+The keyword journal recorded 442,662 Amazon searches and 9,118 purchases. Other relevant terms included gifts for teen girls, with 220,874 searches; journal for women, with 152,257; and gratitude journal, with 61,912. Vow books recorded 81,971 searches, while pregnancy journal had 53,808 searches and 2,318 competing products. Demand covers general journals, gift purchases, and journals designed for specific purposes. Broad terms such as journal also face considerable product competition.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
 | journal | 442,662 | 9,118 | 160,711 | - |
+| gifts for teen girls | 220,874 | 3,357 | 173,549 | $16 |
 | journal for women | 152,257 | 2,451 | 73,971 | - |
 | vow books | 81,971 | 2,778 | 6,820 | - |
 | leather journal | 71,690 | 1,333 | 16,318 | - |
-| atomic habits book | 66,749 | 1,588 | 878 | - |
 | journal for men | 64,003 | 2,662 | 30,972 | - |
+| gratitude journal | 61,912 | 1,981 | 14,094 | $10.99 |
 | pink bible | 57,543 | 8,280 | 8,889 | - |
 | pregnancy journal | 53,808 | 1,651 | 2,318 | - |
-| prayer journal for women | 38,951 | 4,697 | 12,162 | $12.16 |
-| the artists way | 35,686 | 959 | 3,230 | - |
+| baby book keepsake | 50,282 | 1,488 | 9,280 | - |
 
 ## Competition and the review barrier
 
-The niche statistics reported a median review count of 16, while the sampled books had a median of 1 review. The review distribution included 3,018 books with fewer than 10 reviews, 532 with 10-50, 203 with 50-100, 330 with 100-500, and 295 with 500+ reviews. Overall, 81.1% of sampled books had fewer than 50 reviews, so many listings compete without an extensive review history. Sales figures, however, show that a low review count does not guarantee meaningful monthly volume. A total of 3,943 sampled books sold fewer than 30 units per month, and only 2 reached the 1,000+ band. The 100-300 band contained 86 books, while 26 fell into the 300-1,000 band.
+The overall statistics showed a median of 16 reviews across the niche. Among sampled books, 2,898 had fewer than 10 reviews, 480 had 10-50, 191 had 50-100, 308 had 100-500, and 293 had 500 or more. In total, 81.0% of sampled books had fewer than 50 reviews. Based on estimated sales, only 3.9% sold 100 or more copies monthly. The review barrier is relatively low for much of the market, but substantial monthly sales are concentrated among a small share of books.
 
-Independently published books made up 71.2% of the sample, compared with 71.9% in the niche statistics. Books published in the last year accounted for 54.0% of the sample. Independent publishers already have a substantial presence in this market, but new titles must compete with a large number of existing listings.
+Independently published books accounted for 72.3% of the niche in the overall statistics. The sampled listings showed a similar indie share of 71.1%. Books published within the last year made up 55.8% of the sample. The 228 breakouts and 363 newcomers show that new titles continue to enter the market, while established books retain a presence among the leading sellers.
 
-![How many reviews the books have](https://kdptop.com/research/img/journal-kdp/20261214093236/reviews-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/journal-kdp/20261229093711/reviews-en.webp)
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/journal-kdp/20261214093236/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/journal-kdp/20261229093711/units-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median reviews | 1 |
-| Books with under 50 reviews | 81.1% |
-| Median est. monthly sales | 5 |
-| Books selling 100+ a month (est.) | 2.6% |
-| Independently published | 71.2% |
-| Published in the last 12 months | 54.0% |
+| Books with under 50 reviews | 81.0% |
+| Median est. monthly sales | 4 |
+| Books selling 100+ a month (est.) | 3.9% |
+| Independently published | 71.1% |
+| Published in the last 12 months | 55.8% |
 
 ## Price, page count and trim size
 
-The median journal price was $11.99, with P25 at $9.99 and P75 at $15.99. The largest price band was $13-$20, with 1,217 books, followed by $8-$10 with 986. The median page count was 120. The most common trim size was 5.98x9.02, used by 1,604 books. The next most common sizes were 8.5x10.98, with 550 books, and 7.01x10.0, with 265. These figures provide a useful benchmark for standard journal formats and pricing. The distribution also shows that some publishers price their books above the median.
+The median price was $12.34, and the middle half of books were priced between $9.99 and $16.04. The median book length was 120 pages. The most frequently recorded trim size was 5.98x9.02, used by 1,462 books. Next were 8.5x10.98, with 516 books, and 7.01x10.0, with 248 books. The largest price band was $13-$20, containing 1,182 books, followed by $10-$13, with 877. These figures offer a useful starting point for setting prices and choosing a physical format.
 
-![Price distribution](https://kdptop.com/research/img/journal-kdp/20261214093236/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/journal-kdp/20261229093711/prices-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median price | $11.99 |
-| Price range (P25-P75) | $9.99-$15.99 |
+| Median price | $12.34 |
+| Price range (P25-P75) | $9.99-$16.04 |
 | Median page count | 120 |
-| Common trim size 1 | 5.98x9.02 in (1,604) |
-| Common trim size 2 | 8.5x10.98 in (550) |
-| Common trim size 3 | 7.01x10.0 in (265) |
+| Common trim size 1 | 5.98x9.02 in (1,462) |
+| Common trim size 2 | 8.5x10.98 in (516) |
+| Common trim size 3 | 7.01x10.0 in (248) |
 
 ## Best-selling books in the niche
 
-The leading books generally target a specific activity or audience and give readers a clear reason to use the journal. Wreck This Journal: Now in Color recorded 6,840 estimated monthly units at $16.0, with 224 pages and 24,265 reviews. Mom's Story: A Memory and Keepsake Journal for My Family (Heirloom Story Books and Guided Journals) recorded 1,260 estimated monthly units at $13.4, with 112 pages and 2,804 reviews. Art Journal for Girls: Creative Drawing Sketchbook with 90+ Art Prompts and Activities - Ages 7-12 recorded 960 estimated monthly units at $9.99, with 100 pages and 463 reviews. Family memory books, creative activity journals, and guided journals for defined audiences recur among the top-selling titles. Most of the listed leaders are not independently published. Art Journal for Girls shows that an indie title can also reach this group.
+The leading titles pair a defined audience or activity with a specific journal purpose. Wreck This Journal: Now in Color had estimated monthly sales of 7,774 at $13.58, with 224 pages and 24,297 reviews. Mom's Story: A Memory and Keepsake Journal for My Family (Heirloom Story Books and Guided Journals) recorded estimated monthly sales of 5,347 at $13.40, with 112 pages and 2,856 reviews. Grandma's Story: A Memory and Keepsake Journal for My Family (Heirloom Story Books and Guided Journals) reached estimated monthly sales of 4,471. Guided family-memory books and interactive journals appear frequently among the leading titles. Prayer Journal for Teen Girls: 52-week Scripture, Devotional, & Guided Prayer Journal also recorded estimated monthly sales of 1,826 at $14.36.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [Wreck This Journal: Now in Color](https://www.amazon.com/dp/0143131664) | Keri Smith | Print books | $16 | 24,265 | 6,840 | 224 | 2017-06 |  |
-| [Mom's Story: A Memory and Keepsake Journal for My Family (Heirloom Story Books and Guided ](https://www.amazon.com/dp/1950968871) | Korie Herold | Print books | $13.40 | 2,804 | 1,260 | 112 | 2022-09 |  |
-| [The Wimpy Kid Do-It-Yourself Book: Revised and Expanded](https://www.amazon.com/dp/B01F9Q5SW4) | Jeff Kinney | Print books | $9.48 | 3,673 | 990 | 224 | 2011-05 |  |
-| [Art Journal for Girls: Creative Drawing Sketchbook with 90+ Art Prompts and Activities - A](https://www.amazon.com/dp/B09SFDGFKD) | Savvy Stationery | Print books | $9.99 | 463 | 960 | 100 | 2022-02 | Yes |
-| [My First Mom and Daughter Journal: An activity book for girls and moms together](https://www.amazon.com/dp/1728253136) | Katie Clemons | Print books | $8.28 | 1,113 | 960 | 144 | 2023-02 |  |
-| [Grandma's Story: A Memory and Keepsake Journal for My Family (Heirloom Story Books and Gui](https://www.amazon.com/dp/1950968553) | Korie Herold | Print books | $13.12 | 2,595 | 960 | 112 | 2021-12 |  |
-| [Prayer Journal for Teen Girls: 52-week Scripture, Devotional, & Guided Prayer Journal](https://www.amazon.com/dp/1950968766) | Shannon Roberts | Print books | $14.36 | 1,425 | 930 | 232 | 2022-09 |  |
-| [Dad, I Want to Hear Your Story (Expanded Edition): A Father's Guided Journal to Share His ](https://www.amazon.com/dp/1464251428) | Jeffrey Mason | Print books | $7.14 | 991 | 930 | 160 | 2025-04 |  |
-| [Wreck This Journal (Black) Expanded Edition](https://www.amazon.com/dp/0399161945) | Keri Smith | Print books | $15 | 18,973 | 900 | 224 | 2012-08 |  |
-| [Just Between Us: Mother & Daughter: A No-Stress, No-Rules Journal (Activity Journal for Te](https://www.amazon.com/dp/0811868958) | Meredith Jacobs | Print books | $9.85 | 9,425 | 900 | 144 | 2010-03 |  |
-| [Mom, I Want to Hear Your Story: A Mother's Guided Journal To Share Her Life & Her Love (He](https://www.amazon.com/dp/1464251339) | Jeffrey Mason | Print books | $8.75 | 2,410 | 810 | 160 | 2025-11 |  |
-| [Just A Few Things I Love About You (Okay, A Lot)](https://www.amazon.com/dp/2614424706) | LARKINROAD | Print books | $17.99 | 205 | 810 | 46 | 2025-07 |  |
-| [Mom, I Want to Hear Your Story (Expanded Edition): A Mother's Guided Journal to Share Her ](https://www.amazon.com/dp/146425141X) | Jeffrey Mason | Print books | $7.48 | 1,558 | 750 | 160 | 2025-03 |  |
-| [What I Love About You: 30 Things I Love About You and the Reasons Why I Love You Fill-in-t](https://www.amazon.com/dp/1952568404) | Questions About Me | Print books | $10.99 | 1,290 | 690 | 73 | 2022-07 |  |
-| [Scrap a Day: 365-Day Scrap Collage Challenge](https://www.amazon.com/dp/B0GVDQSNRN) | Emily the Junk Collector | Print books | $9.99 | 222 | 630 | 80 | 2026-04 | Yes |
+| [Wreck This Journal: Now in Color](https://www.amazon.com/dp/0143131664) | Keri Smith | Print books | $13.58 | 24,297 | 7,774 | 224 | 2017-06 |  |
+| [Mom's Story: A Memory and Keepsake Journal for My Family (Heirloom Story Books and Guided ](https://www.amazon.com/dp/1950968871) | Korie Herold | Print books | $13.40 | 2,856 | 5,347 | 112 | 2022-09 |  |
+| [Grandma's Story: A Memory and Keepsake Journal for My Family (Heirloom Story Books and Gui](https://www.amazon.com/dp/1950968553) | Korie Herold | Print books | $13.12 | 2,622 | 4,471 | 112 | 2021-12 |  |
+| [Mom, I Want to Hear Your Story (Expanded Edition): A Mother's Guided Journal to Share Her ](https://www.amazon.com/dp/146425141X) | Jeffrey Mason | Print books | $7.48 | 1,621 | 3,435 | 160 | 2025-03 |  |
+| [Dad, I Want to Hear Your Story (Expanded Edition): A Father's Guided Journal to Share His ](https://www.amazon.com/dp/1464251428) | Jeffrey Mason | Print books | $7.14 | 1,047 | 3,412 | 160 | 2025-04 |  |
+| [Wreck This Journal for Kids: Rip it, Write it, Draw it or Destroy it](https://www.amazon.com/dp/B0C9SDMWJ3) | Ciel Publishing | Print books | $12.04 | 411 | 2,562 | 190 | 2023-06 | Yes |
+| [Mom, I Want to Hear Your Story: A Mother's Guided Journal To Share Her Life & Her Love (He](https://www.amazon.com/dp/1464251339) | Jeffrey Mason | Print books | $8.75 | 2,459 | 2,557 | 160 | 2025-11 |  |
+| [My First Mom and Daughter Journal: An activity book for girls and moms together](https://www.amazon.com/dp/1728253136) | Katie Clemons | Print books | $8.28 | 1,126 | 1,960 | 144 | 2023-02 |  |
+| [Wreck This Journal (Black) Expanded Edition](https://www.amazon.com/dp/0399161945) | Keri Smith | Print books | $7.91 | 18,991 | 1,954 | 224 | 2012-08 |  |
+| [Prayer Journal for Teen Girls: 52-week Scripture, Devotional, & Guided Prayer Journal](https://www.amazon.com/dp/1950968766) | Shannon Roberts | Print books | $14.36 | 1,448 | 1,826 | 232 | 2022-09 |  |
+| [Dad's Story Journal (Linen Hardcover): A Memory and Keepsake Journal for My Family (Heirlo](https://www.amazon.com/dp/195096888X) | Korie Herold | Print books | $13.11 | 1,902 | 1,709 | 112 | 2022-09 |  |
+| [Art Journal for Girls: Creative Drawing Sketchbook with 90+ Art Prompts and Activities - A](https://www.amazon.com/dp/B09SFDGFKD) | Savvy Stationery | Print books | $9.99 | 481 | 1,487 | 100 | 2022-02 | Yes |
+| [The Wimpy Kid Do-It-Yourself Book: Revised and Expanded](https://www.amazon.com/dp/B01F9Q5SW4) | Jeff Kinney | Print books | $9.48 | 3,698 | 1,423 | 224 | 2011-05 |  |
+| [Canvas One Line a Day: A Five-Year Memory Book (Yearly Memory Journal and Diary, Natural C](https://www.amazon.com/dp/1452174792) | Chronicle Books | Print books | $11.64 | 5,359 | 1,062 | 372 | 2019-01 |  |
+| [The Examined Year: A Self-Discovery Tool](https://www.amazon.com/dp/0063582589) | Jennette McCurdy | Print books | $16.24 | 26 | 919 | 208 | 2026-12 |  |
 
 ## Sub-niches
 
-New Year journal scored 75 with 117 books and a median of 9 reviews. This combination gives it one of the strongest scores among the sub-niches with relatively low review barriers. Journal for students also had a median of 9 reviews, with 489 books and a score of 70. Journal, adults scored 77 with 3,343 books and a median of 15 reviews, while Journal for grandparents scored 75 with 282 books and a median of 16 reviews. These segments have lower median review counts than Journal for moms, at 45 reviews, and Journal Christian, at 20. New Year journal merits attention because it maintains a high score despite having a smaller book count and a low median review count.
+New Year journal has the strongest combination of a high score and a low review barrier, with a score of 75 and a median of 4 reviews across 156 books. Journal for students scored 74, with a median of 8 reviews across 453 books. Journal for grandparents also scored 74, covering 238 books with a median of 14 reviews. Journal, adults scored 78 across 3,208 books, with a median review count of 15. Journal Christian scored 74 across 515 books, with a median of 20 reviews. Among these higher-scoring segments, New Year journal and Journal for students have the lowest median review counts and offer the clearest starting points for publishers considering a narrower market.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Journal, adults | 3,343 | 15 | $12.54 | 2,267 | 77 |
-| Journal for grandparents | 282 | 16 | $13.99 | 336 | 75 |
-| New Year journal | 117 | 9 | $13.95 | 63 | 75 |
-| Journal Christian | 498 | 20 | $12.99 | 264 | 72 |
-| Journal for parents | 494 | 20 | $12.99 | 295 | 72 |
-| Journal for moms | 313 | 45 | $13.05 | 550 | 71 |
-| Journal for students | 489 | 9 | $11.99 | 259 | 70 |
-| Journal for women | 715 | 16 | $12.29 | 465 | 69 |
-| Journal, ages 13-17 | 404 | 14 | $11.95 | 244 | 69 |
-| Christmas journal | 169 | 15 | $10.61 | 102 | 67 |
+| Journal, adults | 3,208 | 15 | $12.99 | 2,213 | 78 |
+| New Year journal | 156 | 4 | $12.99 | 66 | 75 |
+| Journal for grandparents | 238 | 14 | $14.24 | 322 | 74 |
+| Journal Christian | 515 | 20 | $12.99 | 273 | 74 |
+| Journal for students | 453 | 8 | $12.99 | 241 | 74 |
+| Journal for parents | 393 | 17 | $12.99 | 269 | 72 |
+| Journal, ages 13-17 | 380 | 22 | $11.99 | 238 | 72 |
+| Journal for moms | 256 | 70 | $13.32 | 536 | 70 |
+| Journal for women | 694 | 25 | $12.99 | 456 | 70 |
+| Journal for girls | 317 | 29 | $10.99 | 426 | 66 |
 
 ## Where these books rank
 
-The sampled journal books appeared across 2,144 categories. Guided Journals contained 150 books and had an opportunity score of 31. Journal Writing appeared in two entries: one contained 140 books and scored 28, while the other contained 117 books and scored 32. Diaries contained 125 books and scored 30. Grandparenting contained 88 books and scored 29, while Extended Families contained 72 books and scored 26. Among the supplied category entries, the Journal Writing entry with an opportunity score of 32 had the highest score. Guided Journals had the largest listed category count, with 150 books and a score of 31.
+The books appeared across several relevant Amazon categories, with opportunity scores varying between category entries. Guided Journals recorded scores of 33 across 144 books and 20 across 70 books. Journal Writing recorded scores of 26 across 140 books and 34 across 103 books. Diaries scored 30 across 115 books, while Grandparenting scored 29 across 68 books. Journal Writing had the highest listed opportunity score at 34, followed by Guided Journals at 33. Publishers have several category options to consider when planning visibility, although entries with the same category name can have different scores.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Guided Journals](https://kdptop.com/kdp/categories/guided-journals-16926923011/) | Print books | 150 | 31 |
-| [Journal Writing](https://kdptop.com/kdp/categories/journal-writing-10166936011/) | Print books | 140 | 28 |
-| [Diaries](https://kdptop.com/kdp/categories/diaries-3376/) | Print books | 125 | 30 |
-| [Journal Writing](https://kdptop.com/kdp/categories/journal-writing-4742/) | Print books | 117 | 32 |
-| [Grandparenting](https://kdptop.com/kdp/categories/grandparenting-11385/) | Print books | 88 | 29 |
-| [Extended Families](https://kdptop.com/kdp/categories/extended-families-10166927011/) | Print books | 72 | 26 |
+| [Guided Journals](https://kdptop.com/kdp/categories/guided-journals-16926923011/) | Print books | 144 | 33 |
+| [Journal Writing](https://kdptop.com/kdp/categories/journal-writing-10166936011/) | Print books | 140 | 26 |
+| [Diaries](https://kdptop.com/kdp/categories/diaries-3376/) | Print books | 115 | 30 |
+| [Journal Writing](https://kdptop.com/kdp/categories/journal-writing-4742/) | Print books | 103 | 34 |
+| [Guided Journals](https://kdptop.com/kdp/categories/guided-journals-16232455011/) | Kindle eBooks | 70 | 20 |
+| [Grandparenting](https://kdptop.com/kdp/categories/grandparenting-11385/) | Print books | 68 | 29 |
 
 ## Should you publish in this niche?
 
-The journal niche offers a credible market for independent publishers. Its score of 76, rank of 45 among 2,237 niches, estimated daily sales of 3,247, and indie share of 71.9% point to established demand and substantial participation by self-publishers. The sample also shows that new titles continue to enter the market: 54.0% of sampled books were published in the last year, and the median review count was low. Guided journals, family memory books, student journals, and focused seasonal products are among the segments publishers can investigate.
+The Journal niche is a viable option for independent publishers with a clearly defined audience or use case. Its score of 78, estimated daily sales of 3,174, and indie share of 72.3% point to an active market where independent books already account for a substantial portion of listings. New Year journal, Journal for students, and Journal for grandparents are narrower segments worth examining. Each scored 74 or higher and had a median review count of 14 or fewer.
 
-The main challenge is the difference between overall market demand and the sales individual books achieve. A total of 3,943 sampled books sold fewer than 30 units per month, while leading titles often had established review histories and clearly defined concepts. Before developing a broad journal concept, publishers should assess keyword competition, audience specificity, interior content, and how the product will differ from existing listings. New Year journal and Journal for students have relatively low review barriers in the supplied sub-niche data. These figures make market entry worth considering, but they do not show that a new title will match the sales of established leaders.
+Sales concentration remains the main constraint. Only 3.9% of sampled books sold 100 or more copies monthly, even though 55.8% of the sample had been published within the last year. Broad journal concepts also face considerable competition: the keyword journal had 160,711 products in the search data. Publishers should assess the intended reader, the journal's actual content and purpose, and the competition within the chosen subcategory. The data supports the case for entering the market, but it does not show that a new listing will match the sales of leading titles.
 
 ## Common questions
 
-### How big is the Amazon journal market for KDP publishers?
+### How many journal books are sold on Amazon?
 
-The journal niche contained 4,379 books across the Best Sellers and New Releases lists from November 14 to December 13, 2026. Estimated daily sales reached 3,247 units. The niche scored 76 and ranked 45 among 2,237 niches.
+The Journal niche contained 4,170 books from November 29 to December 28, 2026. This comprised 2,420 Amazon Best Sellers listings and 1,978 New Releases listings. Estimated daily sales were 3,174 units.
 
-### How many reviews do you need to compete in the journal niche?
+### How much should I charge for a journal on Amazon KDP?
 
-The sampled books had a median of 1 review, and 81.1% had fewer than 50 reviews. The under-10-review group contained 3,018 books. This suggests that many listings compete without an extensive review history.
+The median journal price was $12.34, with P25 at $9.99 and P75 at $16.04. The median book length was 120 pages. The most common trim size was 5.98x9.02, which appeared on 1,462 books.
 
-### What is the best price for a KDP journal?
+### Is the Amazon journal niche too competitive for new KDP publishers?
 
-The median journal price was $11.99, with P25 at $9.99 and P75 at $15.99. The largest price band was $13-$20, containing 1,217 books. The median page count was 120.
+The overall median review count was 16, and 81.0% of sampled books had fewer than 50 reviews. However, estimated sales show that only 3.9% of sampled books sold 100 or more copies monthly. A relatively low review barrier does not necessarily translate into strong sales.
 
-### Which journal sub-niches have the lowest review barriers?
+### What journal niches have the best opportunities for KDP publishers?
 
-New Year journal scored 75 with 117 books and a median of 9 reviews. Journal for students scored 70 with 489 books and the same median review count. Both have relatively low review barriers compared with Journal for moms, which had a median of 45 reviews.
+New Year journal scored 75, with a median of 4 reviews across 156 books. Journal for students scored 74, with a median of 8 reviews across 453 books. Journal for grandparents also scored 74, with a median of 14 reviews across 238 books.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-13 whose AI classification falls in this niche: 4,379 books. The review, sales and price distributions use the 4,378 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-28 whose AI classification falls in this niche: 4,170 books. The review, sales and price distributions use the 4,170 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -179,6 +179,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v4 · 2026-12-29 · Data refreshed to 2026-12-28
 - v3 · 2026-12-14 · Data refreshed to 2026-12-13
 - v2 · 2026-11-17 · Text revised
 - v1 · 2026-11-17 · First published
@@ -194,7 +195,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Journal on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 3, 2026-12-14. https://kdptop.com/research/niches/journal-kdp/
+KDPTop Research (2026). Journal on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 4, 2026-12-29. https://kdptop.com/research/niches/journal-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
