@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+game_book,,parents,9-12,149,75,25,9.99,500,72
+game_book,,parents,6-8,110,53,16,10.99,109,70
+game_book,,parents,adult,137,57,16,9.62,90,69
+game_book,christmas,parents,,118,42,21,9.99,88,68
+game_book,birthday,parents,,21,9,21,11.95,18,62
+game_book,winter,parents,,12,3,32,8.99,13,58
+game_book,new_year,parents,,10,3,18,9.99,1,56
+game_book,summer,parents,,27,17,6,9.99,4,56
+game_book,,parents,13-17,21,11,10,8.99,11,54
+game_book,thanksgiving,parents,,12,2,4,5.99,1,52
