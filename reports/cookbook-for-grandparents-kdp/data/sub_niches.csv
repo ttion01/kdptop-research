@@ -1,0 +1,4 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+cookbook,,grandparents,adult,287,127,24,16.99,85,77
+cookbook,christmas,grandparents,,52,22,48,17.99,17,65
+cookbook,thanksgiving,grandparents,,29,13,52,16.93,13,61
