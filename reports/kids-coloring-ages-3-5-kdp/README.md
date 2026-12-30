@@ -2,174 +2,174 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/kids-coloring-ages-3-5-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 3 (2026-12-14) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 4 (2026-12-30) · [Methodology](../../methodology.md)
 
-**Data window**: Nov 14, 2026 to Dec 13, 2026  
-**Sample**: 1,579 books in this niche on Amazon.com lists
+**Data window**: Nov 30, 2026 to Dec 29, 2026  
+**Sample**: 1,543 books in this niche on Amazon.com lists
 
-Kids coloring books for ages 3-5 scored 83 out of 100, placing 3rd among 2,237 niches, with estimated daily sales of 1,255 books.
+Kids coloring books for ages 3-5 ranked 3rd among 2,140 niches, with estimated daily sales of 1,200, a 92.0% indie share and 540,364 searches.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **1,579** | **3** | **3/2237** |
+| **1,543** | **3** | **3/2140** |
 
 ## Key findings
 
-1. The Kids coloring, ages 3-5 niche scored 83 out of 100 for November 14 to December 13, 2026, placing 3rd among 2,237 niches.
-2. Amazon Best Sellers and New Releases lists included 1,579 books in the Kids coloring, ages 3-5 niche, with estimated daily sales of 1,255 units.
-3. The Kids coloring, ages 3-5 niche had a median of 3 reviews, and 93.8% of sampled books had fewer than 50 reviews.
-4. Independently published books made up 90.2% of the Kids coloring, ages 3-5 sample. A further 79.2% of sampled books were published in the last year.
-5. The Amazon search term "coloring book" recorded 540,364 searches and 80,676 purchases. The term "toddler coloring book" recorded 51,319 searches and 5,183 purchases.
+1. Kids coloring books for ages 3-5 ranked 3rd among 2,140 niches from November 30 to December 29, 2026, with a niche score of 85 and estimated daily sales of 1,200 units.
+2. Amazon.com Best Sellers and New Releases lists included 1,543 books in the kids coloring, ages 3-5 niche during the data period. Of these, 415 appeared in Best Sellers and 1,216 in New Releases.
+3. The review barrier in kids coloring, ages 3-5 was low. The median review count was 3, and 94.2% of sampled books had fewer than 50 reviews.
+4. Independently published books made up 92.0% of the kids coloring, ages 3-5 sample. Another 82.7% of sampled books had been published within the last year.
+5. Christmas kids coloring, ages 3-5 scored 76 across 147 books, with a median of 2 reviews. It ranks among the strongest narrower opportunities within the niche.
 
 ## How big is the niche
 
-The Kids coloring, ages 3-5 niche had 1,579 books on the lists during November 14 to December 13, 2026. The dataset included 471 Best Sellers and 1,184 New Releases, with some books appearing on both lists. Print books accounted for 1,557 listings, while Kindle eBooks accounted for 22.
+The kids coloring, ages 3-5 niche contained 1,543 books across the current Amazon lists from November 30 to December 29, 2026. This included 415 Best Sellers and 1,216 New Releases. The sample consisted of 1,521 print books and 22 Kindle eBooks. Estimated daily sales across the niche reached 1,200 units.
 
-Estimated daily sales across the niche reached 1,255 units. Its score of 83 placed it 3rd among 2,237 niches, putting it near the top of the overall opportunity rankings. The score reflects strong demand, relatively low review barriers and a steady flow of new releases.
+The niche scored 85 out of 100, placing it 3rd among 2,140 niches. Strong estimated demand, a steady flow of new releases, low review counts and a large independent-publisher share contributed to its position. The 98.2% KDP feasibility figure indicates that most books in the sample are suitable for print-on-demand publishing.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/kids-coloring-ages-3-5-kdp/20261214094152/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/kids-coloring-ages-3-5-kdp/20261230093907/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 1,579 |
-| of which on Best Sellers | 471 |
-| of which on New Releases | 1,184 |
-| Categories they rank in | 704 |
-| Est. daily sales of the Best Sellers books | 1,255 |
-| Published in the last 180 days and on Best Sellers | 109 |
-| Niche score (0-100) | 83 |
-| Score rank | 3 of 2237 |
+| Books on lists | 1,543 |
+| of which on Best Sellers | 415 |
+| of which on New Releases | 1,216 |
+| Categories they rank in | 636 |
+| Est. daily sales of the Best Sellers books | 1,200 |
+| Published in the last 180 days and on Best Sellers | 108 |
+| Niche score (0-100) | 85 |
+| Score rank | 3 of 2140 |
 
 ## Search demand
 
-Amazon search data points to substantial interest in coloring books. The term "coloring book" generated 540,364 searches and 80,676 purchases. "toddler coloring book" generated 51,319 searches and 5,183 purchases, while "christmas coloring book" recorded 133,086 searches and 16,596 purchases. These figures indicate demand for the broader product type. However, the dataset does not include a dedicated search-volume figure for ages 3-5.
+Amazon search data recorded 540,364 searches for coloring book and 80,676 purchases. The broader term coloring books for kids ages 4-8 generated 153,476 searches and 4,359 purchases. The term christmas coloring book recorded 133,086 searches and 16,596 purchases. These figures indicate established demand for children's coloring products, but the supplied keyword data does not isolate searches for ages 3-5. The main_search_term field is empty, so the data does not identify a single primary keyword.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
+| squishy | 4,475,578 | 86,826 | 29,460 | - |
 | coloring book | 540,364 | 80,676 | 90,944 | $5.35 |
+| coloring books | 204,594 | 14,976 | 83,516 | - |
+| coloring books for kids ages 4-8 | 153,476 | 4,359 | 23,433 | $7.99 |
+| dino | 144,081 | 23,773 | 53,662 | - |
 | christmas coloring book | 133,086 | 16,596 | 31,050 | $8.99 |
-| thanksgiving books for kids | 65,968 | 9,842 | 5,777 | $4.49 |
-| toddler coloring book | 51,319 | 5,183 | 26,669 | $5.99 |
-| pokemon coloring book | 46,164 | 1,214 | 422 | $5.89 |
-| water coloring book | 45,462 | 1,532 | 8,255 | $25.99 |
-| fall books | 44,290 | 4,743 | 110,123 | - |
-| disney coloring book | 41,821 | 878 | 2,874 | $8.79 |
-| gifts for young men | 39,101 | 2,538 | 92,648 | $16.99 |
-| coloring | 31,769 | 206 | 146,737 | - |
+| capybara | 116,575 | 2,366 | 12,417 | - |
+| halloween mask | 116,479 | 628 | 38,300 | - |
+| axolotl | 96,580 | 2,221 | 13,374 | - |
+| dinosaur | 86,652 | 346 | 91,859 | - |
 
 ## Competition and the review barrier
 
-Review counts suggest that publishers can enter this niche without competing against a large number of heavily reviewed books. Of the sampled titles, 1,383 had fewer than 10 reviews, 100 had 10-50, 29 had 50-100, 40 had 100-500 and 29 had 500 or more. Overall, 93.8% had fewer than 50 reviews. The sample median was 0 reviews, compared with 3 reviews in the niche-level statistics.
+The median review count is 3, with most sampled books having relatively few reviews. A total of 1,372 books had fewer than 10 reviews, while 86 had 10-50, 29 had 50-100, 37 had 100-500 and 23 had more than 500. Overall, 94.2% had fewer than 50 reviews. This suggests that publishers can enter the market without an established review history, although low review counts do not guarantee sales.
 
-Estimated monthly sales were much more concentrated. Only 2.2% of sampled books sold 100 or more units per month. The sales bands included 1,477 books under 30 units, 66 at 30-100, 23 at 100-300, 7 at 300-1,000 and 5 at 1,000+. Independently published books accounted for 90.2% of the sample, and 79.2% were published in the last year. The review data points to an accessible entry point, but substantial monthly sales remain limited to a small share of titles.
+Sales are concentrated among a relatively small number of listings. Only 1.9% of sampled books sold 100 or more copies per month, while 1,458 books fell below 30 monthly units. Independently published books accounted for 92.0% of the sample, and 82.7% had been published within the last year. That recent-release share points to an active market with a steady supply of competing titles.
 
-![How many reviews the books have](https://kdptop.com/research/img/kids-coloring-ages-3-5-kdp/20261214094152/reviews-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/kids-coloring-ages-3-5-kdp/20261230093907/reviews-en.webp)
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/kids-coloring-ages-3-5-kdp/20261214094152/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/kids-coloring-ages-3-5-kdp/20261230093907/units-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median reviews | 0 |
-| Books with under 50 reviews | 93.8% |
+| Books with under 50 reviews | 94.2% |
 | Median est. monthly sales | 4 |
-| Books selling 100+ a month (est.) | 2.2% |
-| Independently published | 90.2% |
-| Published in the last 12 months | 79.2% |
+| Books selling 100+ a month (est.) | 1.9% |
+| Independently published | 92.0% |
+| Published in the last 12 months | 82.7% |
 
 ## Price, page count and trim size
 
-The median price was $9.99, with the 25th percentile at $8.99 and the 75th percentile at $9.99. The $8-$10 range was the largest price band, containing 970 books. The median book had 66 pages. The most common trim size was 8.5x10.98, used by 1,114 books, followed by 8.5x8.5 with 227 books. The figures show that most publishers price within roughly $9-$10 and use standard large-format coloring interiors.
+The median price is $9.99, with P25 at $8.99 and P75 at $9.99. The largest price band is $8-$10, containing 967 titles. Another 289 fall in the $5-$8 band, while 193 are priced in the $10-$13 band. The median book has 66 pages. The most common trim size is 8.5x10.98, used by 1,110 books, followed by 8.5x8.5 with 201 books. The pricing and format data show a market centered on standard printed coloring books priced around $9.99.
 
-![Price distribution](https://kdptop.com/research/img/kids-coloring-ages-3-5-kdp/20261214094152/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/kids-coloring-ages-3-5-kdp/20261230093907/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $9.99 |
 | Price range (P25-P75) | $8.99-$9.99 |
 | Median page count | 66 |
-| Common trim size 1 | 8.5x10.98 in (1,114) |
-| Common trim size 2 | 8.5x8.5 in (227) |
-| Common trim size 3 | 5.98x9.02 in (20) |
+| Common trim size 1 | 8.5x10.98 in (1,110) |
+| Common trim size 2 | 8.5x8.5 in (201) |
+| Common trim size 3 | 5.98x9.02 in (23) |
 
 ## Best-selling books in the niche
 
-The leading titles draw on familiar subjects, established intellectual property or themes with broad age appeal. Cozy Cuties: Coloring Book for Adults and Kids (Cozy Spaces Coloring) recorded 8,160 estimated monthly units at 96 pages and $6.23. Cozy Days: Coloring Book for Adults and Kids (Cozy Spaces Coloring) recorded 3,240 at 96 pages and $6.93. Bluey: Big Backyard: A Coloring Book had 8,012 reviews and 1,680 estimated monthly units. The indie ABC Coloring Book: Color 100+ Animals, Birds, Vehicles, Fruits, Toys & Alphabets For Boys & Girls | Coloring Book for Toddlers and Preschool Kids | ... Book and Coloring Pages (Kids Ages 3-5) recorded 1,650 estimated monthly units, with 120 pages and a $3.99 price. These results suggest that recognizable themes and broad appeal can support sales. However, the leading titles include both established brands and non-indie publications.
+The leading books feature recognizable subjects and appeal to a broad age range. Several also have substantial page counts. Cozy Cuties: Coloring Book for Adults and Kids (Cozy Spaces Coloring) leads the table with 12,589 estimated monthly units, 6,327 reviews and 96 pages. Cozy Days: Coloring Book for Adults and Kids (Cozy Spaces Coloring) ranks next, with 4,366 estimated monthly units and 96 pages. Among titles aimed specifically at younger children, ABC Coloring Book: Color 100+ Animals, Birds, Vehicles, Fruits, Toys & Alphabets For Boys & Girls | Coloring Book for Toddlers and Preschool Kids | ... Book and Coloring Pages (Kids Ages 3-5) records 2,486 estimated monthly units and 120 pages. Licensed properties also have a strong presence. Bluey: Big Backyard: A Coloring Book has 2,368 estimated monthly units, while Super Mario: The Big Coloring Book (Nintendo®) has 993. The sales figures suggest that recognizable themes and broad audience appeal can support strong performance. Several of these leading titles, however, also have established review histories.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [Cozy Cuties: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0DQSHRG96) | Coco Wyo | Print books | $6.23 | 6,142 | 8,160 | 96 | 2025-02 |  |
-| [Cozy Days: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0FLNTV2NG) | Coco Wyo | Print books | $6.93 | 1,756 | 3,240 | 96 | 2025-11 |  |
-| [Bluey: Big Backyard: A Coloring Book](https://www.amazon.com/dp/0593224582) | Penguin Young Readers Licenses | Print books | $4.33 | 8,012 | 1,680 | 64 | 2021-02 |  |
-| [ABC Coloring Book: Color 100+ Animals, Birds, Vehicles, Fruits, Toys & Alphabets For Boys ](https://www.amazon.com/dp/B0BCZLDJN4) | Lucas & Friends by RV AppStudios | Print books | $3.99 | 4,812 | 1,650 | 120 | 2022-09 | Yes |
-| [Ocean Scene: Coloring Book for Adults and Kids, Bold and Easy Designs for Relaxation with ](https://www.amazon.com/dp/B0DBZ7986Z) | Coco Wyo | Print books | $9.99 | 2,577 | 1,110 | 110 | 2024-07 | Yes |
-| [Truck Coloring Book: Kids Coloring Book with Monster Trucks, Fire Trucks, Dump Trucks, Gar](https://www.amazon.com/dp/1947243128) | Dylanna Press | Print books | $6.95 | 2,339 | 960 | 74 | 2017-06 |  |
-| [Dot Markers Activity Book Fun Creative Coloring: Toddler Craft Fill the Dots, Cut Pages. F](https://www.amazon.com/dp/B0BRDJRDLW) | Coloring Book Kim | Print books | $7.99 | 1,536 | 750 | 102 | 2022-12 | Yes |
-| [Super Mario: The Big Coloring Book (Nintendo®)](https://www.amazon.com/dp/0593307771) | Random House | Print books | $6.50 | 4,990 | 600 | 48 | 2020-09 |  |
-| [Fisher-Price: Giant Coloring Book](https://www.amazon.com/dp/1683432061) | Mattel | Print books | $6.49 | 214 | 593 | 192 | 2024-05 |  |
-| [Bluey: Merry Christmas: A Coloring Book](https://www.amazon.com/dp/0593661435) | Penguin Young Readers Licenses | Print books | $4.56 | 820 | 570 | 64 | 2023-10 |  |
-| [John Deere Kids Coloring Book for Little Farm and Tractor Lovers; Includes Perforated Page](https://www.amazon.com/dp/1646389069) | Cottage Door Press | Print books | $6.51 | 264 | 510 | 128 | 2024-04 |  |
-| [John Deere Kids Dot Marker Activity Coloring Book for Kids and Toddlers - Easy to Color Do](https://www.amazon.com/dp/B0CVRZSLLJ) | Cottage Door Press | Print books | $6.99 | 183 | 330 | 96 | 2024-10 |  |
-| [My Big Fun Coloring Book for Toddlers to Learn the Animals, Shapes, Colors, Numbers and Le](https://www.amazon.com/dp/8412468317) | Edu Play Club | Print books | $9.99 | 2,932 | 294 | 114 | 2021-11 |  |
-| [Coloring Book of Animals: Creative Crayons Series - Crayon Copy Color Books](https://www.amazon.com/dp/9387779718) | Wonder House Books | Print books | $2.99 | 1,287 | 285 | 16 | 2018-06 |  |
-| [Things That Go Coloring Book: Toddler Fun with Cars, Trucks, Tractors, Trains, Planes & Mo](https://www.amazon.com/dp/B08JB1XCNY) | Jennifer Little | Print books | $9.99 | 687 | 261 | 50 | 2020-09 | Yes |
+| [Cozy Cuties: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0DQSHRG96) | Coco Wyo | Print books | $6.23 | 6,327 | 12,589 | 96 | 2025-02 |  |
+| [Cozy Days: Coloring Book for Adults and Kids (Cozy Spaces Coloring)](https://www.amazon.com/dp/B0FLNTV2NG) | Coco Wyo | Print books | $6.93 | 1,837 | 4,366 | 96 | 2025-11 |  |
+| [ABC Coloring Book: Color 100+ Animals, Birds, Vehicles, Fruits, Toys & Alphabets For Boys ](https://www.amazon.com/dp/B0BCZLDJN4) | Lucas & Friends by RV AppStudios | Print books | $3.99 | 4,869 | 2,486 | 120 | 2022-09 | Yes |
+| [Bluey: Big Backyard: A Coloring Book](https://www.amazon.com/dp/0593224582) | Penguin Young Readers Licenses | Print books | $4.33 | 8,052 | 2,368 | 64 | 2021-02 |  |
+| [Ocean Scene: Coloring Book for Adults and Kids, Bold and Easy Designs for Relaxation with ](https://www.amazon.com/dp/B0DBZ7986Z) | Coco Wyo | Print books | $9.99 | 2,632 | 2,138 | 110 | 2024-07 | Yes |
+| [Truck Coloring Book: Kids Coloring Book with Monster Trucks, Fire Trucks, Dump Trucks, Gar](https://www.amazon.com/dp/1947243128) | Dylanna Press | Print books | $6.95 | 2,358 | 1,229 | 74 | 2017-06 |  |
+| [Bluey: Merry Christmas: A Coloring Book](https://www.amazon.com/dp/0593661435) | Penguin Young Readers Licenses | Print books | $4.56 | 842 | 1,094 | 64 | 2023-10 |  |
+| [Super Mario: The Big Coloring Book (Nintendo®)](https://www.amazon.com/dp/0593307771) | Random House | Print books | $6.50 | 5,027 | 993 | 48 | 2020-09 |  |
+| [Dot Markers Activity Book Fun Creative Coloring: Toddler Craft Fill the Dots, Cut Pages. F](https://www.amazon.com/dp/B0BRDJRDLW) | Coloring Book Kim | Print books | $7.99 | 1,547 | 801 | 102 | 2022-12 | Yes |
+| [Fisher-Price: Giant Coloring Book](https://www.amazon.com/dp/1683432061) | Mattel | Print books | $6.49 | 226 | 673 | 192 | 2024-05 |  |
+| [John Deere Kids Coloring Book for Little Farm and Tractor Lovers; Includes Perforated Page](https://www.amazon.com/dp/1646389069) | Cottage Door Press | Print books | $6.51 | 281 | 545 | 128 | 2024-04 |  |
+| [Animals Coloring Book for Kids: For Girls and Boys Ages 4-8 and Toddlers 1-3, 2-4](https://www.amazon.com/dp/B0FC45KPS1) | BJB Publishing | Print books | $9.99 | 587 | 416 | 108 | 2025-06 | Yes |
+| [My Big Fun Coloring Book for Toddlers to Learn the Animals, Shapes, Colors, Numbers and Le](https://www.amazon.com/dp/8412468317) | Edu Play Club | Print books | $9.99 | 2,949 | 381 | 114 | 2021-11 |  |
+| [John Deere Kids Dot Marker Activity Coloring Book for Kids and Toddlers - Easy to Color Do](https://www.amazon.com/dp/B0CVRZSLLJ) | Cottage Door Press | Print books | $6.99 | 186 | 352 | 96 | 2024-10 |  |
+| [Simple & Big Coloring Book for Toddler: 100 Easy And Fun Coloring Pages For Kids, Preschoo](https://www.amazon.com/dp/B0915M5XXT) | Coloring Book Kim | Print books | $9.88 | 7,954 | 260 | 102 | 2021-03 | Yes |
 
 ## Sub-niches
 
-Christmas kids coloring, ages 3-5 scored 76 across 182 books, with a median of 2 reviews. Kids coloring Christian, ages 3-5 scored 74 across 152 books, also with 2 median reviews. Winter kids coloring, ages 3-5 scored 73 across 98 books, with 2 median reviews. Kids coloring for parents, ages 3-5 scored 68 across 178 books, with 2 median reviews. Kids coloring for teachers, ages 3-5 scored 66 across 91 books, with a median of just 1 review. These segments have competitive scores and relatively low review counts. They are worth examining when developing a more focused title.
+Christmas kids coloring, ages 3-5 has the highest listed sub-niche score, at 76, with 147 books and a median of 2 reviews. Kids coloring Christian, ages 3-5 also scores 76, with 159 books and a median of 3 reviews. Winter kids coloring, ages 3-5 scores 71 across 80 books, with a median of 2 reviews. Kids coloring for parents, ages 3-5 scores 68, with 167 books and a median of 2 reviews. Kids coloring for homeschoolers, ages 3-5 scores 66, with 106 books and a median of 2 reviews. These segments have relatively low review barriers and established opportunity scores. Christmas and winter titles also involve seasonal demand, although the supplied data does not specify a peak month or recommended launch window.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Christmas kids coloring, ages 3-5 | 182 | 2 | $9.99 | 65 | 76 |
-| Kids coloring Christian, ages 3-5 | 152 | 2 | $9.99 | 27 | 74 |
-| Winter kids coloring, ages 3-5 | 98 | 2 | $9.99 | 10 | 73 |
-| Kids coloring for boys, ages 3-5 | 164 | 7 | $9.99 | 145 | 70 |
-| Kids coloring for parents, ages 3-5 | 178 | 2 | $9.99 | 17 | 68 |
-| Kids coloring for girls, ages 3-5 | 146 | 13 | $9.99 | 115 | 68 |
-| Kids coloring for homeschoolers, ages 3-5 | 109 | 3 | $9.99 | 10 | 67 |
-| Kids coloring for teachers, ages 3-5 | 91 | 1 | $9.99 | 9 | 66 |
-| Kids coloring for stress relief, ages 3-5 | 55 | 8 | $9.99 | 165 | 64 |
-| Thanksgiving kids coloring, ages 3-5 | 11 | 3 | $9.99 | 1 | 61 |
+| Christmas kids coloring, ages 3-5 | 147 | 2 | $9.99 | 55 | 76 |
+| Kids coloring Christian, ages 3-5 | 159 | 3 | $9.99 | 26 | 76 |
+| Kids coloring for boys, ages 3-5 | 146 | 10 | $9.99 | 152 | 73 |
+| Winter kids coloring, ages 3-5 | 80 | 2 | $9.99 | 3 | 71 |
+| Kids coloring for girls, ages 3-5 | 128 | 12 | $9.99 | 118 | 70 |
+| Kids coloring for parents, ages 3-5 | 167 | 2 | $9.99 | 11 | 68 |
+| Kids coloring for stress relief, ages 3-5 | 51 | 8 | $9.99 | 160 | 68 |
+| Kids coloring for homeschoolers, ages 3-5 | 106 | 2 | $9.99 | 8 | 66 |
+| Easter kids coloring, ages 3-5 | 39 | 36 | $9.99 | 13 | 64 |
+| Thanksgiving kids coloring, ages 3-5 | 17 | 1 | $9.99 | 1 | 63 |
 
 ## Where these books rank
 
-Construction Vehicles had 48 books and an opportunity score of 32, the highest among the listed categories. Painting had 35 books and scored 31, while Heavy Machinery had 24 books and scored 26. Buses contained 35 books and scored 25. Coloring Books had 27 books and scored 22, while Colors had 27 books and scored 20. Construction Vehicles and Painting lead this selection by opportunity score, and both have relatively modest book counts.
+Construction Vehicles has the strongest listed category opportunity, with 45 books and an opportunity score of 34. Painting follows with 26 books and a score of 27. Noah's Ark has 32 books and a score of 25, while Buses contains 37 books and scores 23. Coloring Books has 31 books and a score of 21, and Baby Animals has 25 books and a score of 20. Construction Vehicles leads the supplied category data, with Noah's Ark and Painting offering additional options for more focused positioning.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Construction Vehicles](https://kdptop.com/kdp/categories/construction-vehicles-7009088011/) | Print books | 48 | 32 |
-| [Buses](https://kdptop.com/kdp/categories/buses-7009089011/) | Print books | 35 | 25 |
-| [Painting](https://kdptop.com/kdp/categories/painting-2879/) | Print books | 35 | 31 |
-| [Coloring Books](https://kdptop.com/kdp/categories/coloring-books-3374/) | Print books | 27 | 22 |
-| [Colors](https://kdptop.com/kdp/categories/colors-2758/) | Print books | 27 | 20 |
-| [Heavy Machinery](https://kdptop.com/kdp/categories/heavy-machinery-3249/) | Print books | 24 | 26 |
+| [Construction Vehicles](https://kdptop.com/kdp/categories/construction-vehicles-7009088011/) | Print books | 45 | 34 |
+| [Buses](https://kdptop.com/kdp/categories/buses-7009089011/) | Print books | 37 | 23 |
+| [Noah's Ark](https://kdptop.com/kdp/categories/noah-s-ark-266236/) | Print books | 32 | 25 |
+| [Coloring Books](https://kdptop.com/kdp/categories/coloring-books-3374/) | Print books | 31 | 21 |
+| [Painting](https://kdptop.com/kdp/categories/painting-2879/) | Print books | 26 | 27 |
+| [Baby Animals](https://kdptop.com/kdp/categories/baby-animals-3564971011/) | Print books | 25 | 20 |
 
 ## Should you publish in this niche?
 
-The Kids coloring, ages 3-5 niche looks promising for independent publishers based on the available data. Its score of 83, ranking of 3rd among 2,237 niches, 90.2% indie share and low median review count suggest that independent titles can compete. Publishers considering focused concepts could examine Construction Vehicles, Christmas, Christian themes or winter coloring as narrower market segments.
+Kids coloring, ages 3-5 is a strong niche for independent publishers, with a score of 85, estimated daily sales of 1,200 and a 92.0% indie share. The median review count of 3 and the fact that 94.2% of books have fewer than 50 reviews suggest that publishers can enter without relying on an established review history. Christmas kids coloring, ages 3-5 and Kids coloring Christian, ages 3-5 are the strongest narrower segments in the supplied data, with both scoring 76.
 
-Sales concentration is the main limitation. Estimated daily sales reach 1,255 across the niche, but only 2.2% of sampled books sell 100 or more units monthly. The largest search figures also come from broad terms rather than an exact age-specific keyword. Publishers should factor in established branded titles, price competition and the gap between general coloring-book demand and demand specifically for ages 3-5. The data does not identify a seasonal peak month or a specific launch window.
+The main concern is the concentration of sales among a small number of books. Only 1.9% of sampled titles sell 100 or more copies monthly, and 82.7% of the sample consists of books published within the last year. New titles therefore enter a market with relatively low review barriers but substantial release volume. Publishers also need to distinguish broad keyword demand from searches specifically targeting ages 3-5. The figures support entering with a defined subject and audience. They do not establish that a generic coloring book will generate meaningful sales.
 
 ## Common questions
 
-### How competitive is the kids coloring book market for ages 3-5 on Amazon?
+### How competitive is the kids coloring book market for ages 3-5 on Amazon KDP?
 
-The niche contained 1,579 books and scored 83, ranking 3rd among 2,237 niches. The sample median was 0 reviews, and 93.8% of sampled books had fewer than 50 reviews. This points to a relatively low review barrier for new titles.
+The niche contains 1,543 books, with a median of 3 reviews. A reported 94.2% of sampled books have fewer than 50 reviews. However, 82.7% of the sample was published within the last year, so publishers face active competition from recent releases.
 
-### How many kids coloring books for ages 3-5 sell 100 copies a month?
+### How much do kids coloring books for ages 3-5 sell on Amazon?
 
-The monthly sales bands include 23 books at 100-300 estimated units, 7 at 300-1,000 and 5 at 1,000+. In total, 2.2% of sampled books sold 100 or more estimated units per month.
+Estimated sales across the niche reach 1,200 units per day. Only 1.9% of sampled titles sell 100 or more copies per month, while 1,458 books have estimated monthly sales below 30 units.
 
-### What price should I charge for a toddler coloring book?
+### What is the best price for a kids coloring book on Amazon KDP?
 
-The median price was $9.99, with a 25th percentile of $8.99 and a 75th percentile of $9.99. The $8-$10 band contained 970 books, making it the most common observed price range.
+The median price is $9.99, with P25 at $8.99 and P75 at $9.99. The largest price band is $8-$10, containing 967 books. The median book has 66 pages.
 
 ### Which kids coloring book sub-niches have the best opportunities for ages 3-5?
 
-Christmas kids coloring, ages 3-5 scored 76 across 182 books, with 2 median reviews. Kids coloring Christian, ages 3-5 scored 74 across 152 books, also with 2 median reviews. Winter kids coloring, ages 3-5 scored 73 across 98 books, with 2 median reviews.
+Christmas kids coloring, ages 3-5 and Kids coloring Christian, ages 3-5 both score 76. They contain 147 and 159 books, respectively, with median review counts of 2 and 3. Winter kids coloring, ages 3-5 also performs well, scoring 71 across 80 books with a median of 2 reviews.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-13 whose AI classification falls in this niche: 1,579 books. The review, sales and price distributions use the 1,581 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-29 whose AI classification falls in this niche: 1,543 books. The review, sales and price distributions use the 1,547 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -179,6 +179,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v4 · 2026-12-30 · Data refreshed to 2026-12-29
 - v3 · 2026-12-14 · Data refreshed to 2026-12-13
 - v2 · 2026-11-17 · Data refreshed to 2026-11-16
 - v1 · 2026-11-09 · First published
@@ -194,7 +195,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Kids coloring, ages 3-5 on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 3, 2026-12-14. https://kdptop.com/research/niches/kids-coloring-ages-3-5-kdp/
+KDPTop Research (2026). Kids coloring, ages 3-5 on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 4, 2026-12-30. https://kdptop.com/research/niches/kids-coloring-ages-3-5-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
