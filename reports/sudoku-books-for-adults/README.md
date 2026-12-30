@@ -1,164 +1,171 @@
-# "Sudoku Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (November 2026)
+# "Sudoku Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (December 2026)
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/keywords/sudoku-books-for-adults/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-11-29) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-30) · [Methodology](../../methodology.md)
 
-**Data window**: Oct 30, 2026 to Nov 28, 2026  
+**Data window**: Nov 30, 2026 to Dec 29, 2026  
 **Sample**: the 200 best-selling books on Amazon.com with the words "sudoku books for adults" in the title
 
-Amazon searches for sudoku books for adults reached 79,061 in October 2026. The data covers sales, competition, pricing, title patterns and keyword opportunities for KDP publishers.
+Sudoku books for adults generated 92,068 Amazon searches in November 2026, resulting in 19,343 purchases. Independently published books accounted for 86% of selling titles.
 
 | Monthly searches | Median reviews | Median price |
 |---|---|---|
-| **79,061** | **10** | **$9.99** |
+| **92,068** | **10** | **$10.99** |
 
 ## Key findings
 
-1. Amazon.com recorded an estimated 79,061 searches for sudoku books for adults in October 2026, followed by 12,413 purchases. The keyword grew 0.68% month over month.
-2. Among 200 selling sudoku books for adults as of November 28, 2026, the median review count was 10, and 71.5% had fewer than 50 reviews. Independently published books made up 84.5% of the sample.
-3. Selling sudoku books for adults had a median price of $9.99, with the middle half priced between $9.99 and $13.95. The median book length was 142 pages.
-4. Of the 200 selling sudoku books for adults, 55.0% were published within the last year, and 8.5% had estimated monthly sales of at least 100 copies.
-5. The related keyword sudoku books for adults spiral bound had 471 estimated monthly searches and 336 competing products. The main keyword had 79,061 searches and 6,647 competing products.
+1. Amazon.com searches for sudoku books for adults reached 92,068 in November 2026, a 16.45% increase from the previous month. Those searches were followed by 19,343 purchases.
+2. Among the 200 selling books for sudoku books for adults, the median review count was 10, and 73.5% had fewer than 50 reviews. Independently published books made up 86.0% of the list.
+3. The median selling price for sudoku books for adults was $10.99, with the middle half of titles priced between $9.99 and $13.85. The median book length was 140 pages.
+4. The 10 organic print books on Amazon.com's first search page had a median of 1,574 reviews, compared with 18 reviews for the 10 organic Kindle eBooks. Independently published titles accounted for 40.0% of print books and 70.0% of Kindle eBooks.
+5. The related keyword sudoku books for adults spiral bound recorded 680 searches and 525 competing products in November 2026. The term sudoku books for adults large print recorded 5,980 searches and 3,191 products.
 
 ## How many people search for "sudoku books for adults" on Amazon?
 
-Amazon.com recorded an estimated 79,061 searches for sudoku books for adults in October 2026, followed by 12,413 purchases. The purchase rate was 15.7%, while searches grew 0.68% month over month. During the measurement period, the keyword had 6,647 competing products and 18,119 titles seen. Search volume indicates substantial demand, but the product count points to an established market with considerable competition.
+Amazon estimated 92,068 searches for sudoku books for adults in November 2026, followed by 19,343 purchases. Search volume increased 16.45% month over month, with peaks in Feb and Jun. The purchase rate was 21.0%, showing that the keyword attracts buyers. Related terms also indicate that shoppers search for specific formats and difficulty levels.
+
+![Search interest by month](https://kdptop.com/research/img/sudoku-books-for-adults/20261230203749/season-en.webp)
 
 | Metric | Value |
 |---|---|
-| Monthly searches (estimate) | 79,061 |
-| Month of the data | 2026-10 |
-| Monthly purchases (estimate) | 12,413 |
-| Searches that end in a purchase | 15.7% |
-| Change from the month before | +0.7% |
-| Competing products in search | 6,647 |
-| Books seen in 30 days with these words in the title | 18,119 |
+| Monthly searches (estimate) | 92,068 |
+| Month of the data | 2026-11 |
+| Monthly purchases (estimate) | 19,343 |
+| Searches that end in a purchase | 21.0% |
+| Change from the month before | +16.4% |
+| Competing products in search | 7,677 |
+| Books seen in 30 days with these words in the title | 6,998 |
+| Peak months | Feb, Jun |
 
 ## How hard is it to compete for "sudoku books for adults"?
 
-The 200 selling books had a median of 10 reviews, and 71.5% had fewer than 50 reviews. On November 28, the first organic print search page showed 10 books with a median of 821 reviews and a 40.0% indie share. The Kindle eBook page on November 29 showed 10 books with a median of 14 reviews and a 70.0% indie share. Across the selling-book sample, independently published titles accounted for 84.5%. In addition, 55.0% were published in the last year, while 8.5% had estimated monthly sales of 100 or more. Established print titles have substantial review histories, whereas the Kindle page has a lower review barrier. Newer titles also appear among the 200 selling books, although most sell fewer than 30 copies monthly.
+The 200 selling books had a median of 10 reviews, and 98 had fewer than 10 reviews. Review counts on the first Amazon search page varied considerably by format: the 10 organic print books had a median of 1,574 reviews, compared with 18 for the 10 Kindle eBooks. Independently published books accounted for 86.0% of the selling-book list, and 62.0% were published in the last year. An estimated 11.5% sell 100 or more copies monthly, so relatively few titles reach that sales level.
 
-![How many reviews the books have](https://kdptop.com/research/img/sudoku-books-for-adults/20261129181115/reviews-en.webp)
+Print books made up 196 of the 200 selling titles, while Kindle eBooks accounted for 4. The first-page print books generated an estimated $93,888 in monthly revenue, compared with an estimated $1,098 for the first-page Kindle eBooks. These figures are estimates based on sales rank. First-page observations reflect individual readings and may change rather than represent a permanent ranking.
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/sudoku-books-for-adults/20261129181115/units-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/sudoku-books-for-adults/20261230203749/reviews-en.webp)
+
+![Estimated monthly sales per book](https://kdptop.com/research/img/sudoku-books-for-adults/20261230203749/units-en.webp)
 
 | First search page | Print books | Kindle eBooks |
 |---|---|---|
 | Top organic books | 10 | 10 |
-| Median reviews | 821 | 14 |
+| Median reviews | 1,574 | 18 |
 | Independently published | 40.0% | 70.0% |
-| Published in the last 90 days | 0.0% | 20.0% |
-| Est. monthly revenue of those books | $513,804 | $805 |
-| Sponsored cards (one reading) | 0.0% | 5.9% |
-| Read on | 2026-11-28 | 2026-11-29 |
+| Published in the last 90 days | 0.0% | 10.0% |
+| Est. monthly revenue of those books | $93,888 | $1,098 |
+| Sponsored cards (one reading) | 27.3% | 23.8% |
+| Read on | 2026-12-29 | 2026-12-30 |
 
 | Metric | Value |
 |---|---|
 | Median reviews | 10 |
-| Books with under 50 reviews | 71.5% |
-| Median est. monthly sales | 18 |
-| Books selling 100+ a month (est.) | 8.5% |
-| Independently published | 84.5% |
-| Published in the last 12 months | 55.0% |
+| Books with under 50 reviews | 73.5% |
+| Median est. monthly sales | 21 |
+| Books selling 100+ a month (est.) | 11.5% |
+| Independently published | 86.0% |
+| Published in the last 12 months | 62.0% |
 
 ## What do "sudoku books for adults" books cost, and how long are they?
 
-Selling sudoku books for adults had a median price of $9.99. The middle half of the sample was priced between $9.99 and $13.95. Median book length was 142 pages, based on 199 books with page data. The sample consisted primarily of print books, with 197 print books and 3 Kindle eBooks.
+The median selling price for sudoku books for adults was $10.99, with the middle half of titles priced between $9.99 and $13.85. Median book length was 140 pages. Most titles fell into the $8-$10 and $10-$13 price bands, which contained 71 and 56 books respectively. Publishers entering this market would therefore compete mainly with paperbacks priced around $10.
 
-![Price distribution](https://kdptop.com/research/img/sudoku-books-for-adults/20261129181115/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/sudoku-books-for-adults/20261230203749/prices-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median price | $9.99 |
-| Price range (P25-P75) | $9.99-$13.95 |
-| Median page count | 142 |
-| Print books | 197 |
-| Kindle eBooks | 3 |
+| Median price | $10.99 |
+| Price range (P25-P75) | $9.99-$13.85 |
+| Median page count | 140 |
+| Print books | 196 |
+| Kindle eBooks | 4 |
 
 ## Which "sudoku books for adults" books sell best?
 
-The leading titles pair Sudoku with broader puzzle collections or focus on a particular puzzle format and difficulty level. The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswords, Acrostics, Coloring, and More! (White Elephant Gifts; Stocking Stuffer for Adults) led the sample with estimated monthly sales of 2,730 at $8.49. The Big Book of Sudoku: Over 500 Puzzles & Solutions, Easy to Hard Puzzles for Adults (Brain Busters) had estimated monthly sales of 1,890, along with 8,726 reviews and 384 pages. Among independently published books, 1000+ Sudoku Puzzles for Adults: A Book With More Than 1000 Sudoku Puzzles from Easy to Hard for adults. recorded estimated monthly sales of 870 at $7.99. Several leading titles also feature large print, included solutions or multiple difficulty levels.
+The leading books either combine Sudoku with other puzzle formats or offer a high puzzle count. Brain Games - 3-In-1 Puzzle Book: Word Search, Crosswords & Sudoku | 256 Pages, Spiral Bound | Large Variety Activity Book for Adults, Seniors, Teens sold an estimated 2,179 copies monthly. The Big Book of Sudoku: Over 500 Puzzles & Solutions, Easy to Hard Puzzles for Adults (Brain Busters) sold an estimated 2,010 copies. Among independently published titles, 1000+ Sudoku Puzzles for Adults: A Book With More Than 1000 Sudoku Puzzles from Easy to Hard for adults. sold an estimated 1,036 copies monthly, while Sudoku Book for Adults - Large Print: Sudoku Puzzle Book with Solutions - The Perfect Challenge for All Skill Levels sold an estimated 896. These results point to established approaches built around puzzle volume, mixed formats, and clearly stated difficulty levels.
 
 | Title | Author | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|
-| [The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswo](https://www.amazon.com/dp/0593886453) | Julie Demyanovich | $8.49 | 537 | 2,730 | 192 | 2024-11 |  |
-| [The Big Book of Sudoku: Over 500 Puzzles & Solutions, Easy to Hard Puzzles for Adults (Bra](https://www.amazon.com/dp/1680524755) | Parragon Books | $9.31 | 8,726 | 1,890 | 384 | 2018-09 |  |
-| [Brain Games - 3-In-1 Puzzle Book: Word Search, Crosswords & Sudoku \| 256 Pages, Spiral Bou](https://www.amazon.com/dp/168022588X) | Publications International Ltd. | $15.78 | 2,440 | 1,080 | 256 | 2016-08 |  |
-| [1000+ Sudoku Puzzles for Adults: A Book With More Than 1000 Sudoku Puzzles from Easy to Ha](https://www.amazon.com/dp/B098WHPB3D) | Nova Publishing XR | $7.99 | 5,915 | 870 | 117 | 2021-07 | Yes |
-| [Sudoku Book for Adults - Large Print: Sudoku Puzzle Book with Solutions - The Perfect Chal](https://www.amazon.com/dp/B0DKTMJ1KC) | Kimokotoo Publishing | $6.99 | 1,105 | 600 | 109 | 2024-10 | Yes |
-| [Sudoku Puzzle Book for Adults: Easy, Medium & Hard Levels – Verified by Hand Sudoku Book w](https://www.amazon.com/dp/B0FFZ9K9CG) | Mind & Logic Books | $9.99 | 151 | 420 | 127 | 2025-06 | Yes |
-| [The Ultimate Book of Mixed Puzzles: More than 450 Puzzles for Adults Including Word Search](https://www.amazon.com/dp/1646380169) | Parragon Books | $9.89 | 1,333 | 291 | 320 | 2021-08 |  |
-| [Large Print Sudoku Puzzles: Over 300 Puzzles for Adults - Include Spiral Bound / Lay Flat ](https://www.amazon.com/dp/B0CL6C74L5) | Parragon Books | $9.29 | 376 | 285 | 240 | 2024-07 |  |
-| [Variety Puzzle Book For Adults: 90+ Large-Print Puzzles Word Search, Sudoku, Word Scramble](https://www.amazon.com/dp/B096TW9C82) | FUNAFTER BOOKS | $9.99 | 2,691 | 261 | 120 | 2021-06 | Yes |
-| [Easy Sudoku Book for Adults: 500+ Puzzles with Solutions - Vol. 1](https://www.amazon.com/dp/1956816275) | Travis Davis | $6.95 | 101 | 171 | 117 | 2023-12 |  |
-| [Sudoku Book for Adults and Seniors: Large Print Sudoku Puzzles with Solutions, Easy, Mediu](https://www.amazon.com/dp/1972964267) | Dazzle Mind | $9.99 | 30 | 147 | 110 | 2026-06 |  |
-| [Sudoku Puzzles for Adults: Two Puzzles per Page in Big Print – From Easy to Very Hard for ](https://www.amazon.com/dp/B0F9VPRSKB) | Sarina Zulauf | $3.83 | 22 | 138 | 108 | 2025-05 | Yes |
-| [Aesthetic Pocket Sudoku: Medium to Hard Logic Puzzles for Focus and Calm: 100 Pocket-Size ](https://www.amazon.com/dp/B0H6JTQBBP) | Ana Shrimp | $11.99 | 21 | 126 | 119 | 2026-06 | Yes |
-| [The Ultimate Brain Health Puzzle Book for Adults: Crosswords, Sudoku, Cryptograms, Word Se](https://www.amazon.com/dp/1646114086) | Phil Fraas | $9.74 | 5,193 | 114 | 146 | 2020-09 |  |
-| [Easy Breezy Adult Activity Book: Includes Easy Puzzles, Word Searches, Coloring Pages, Spo](https://www.amazon.com/dp/1646387473) | Lodi Publishing | $9.99 | 283 | 111 | 128 | 2023-09 |  |
+| [Brain Games - 3-In-1 Puzzle Book: Word Search, Crosswords & Sudoku \| 256 Pages, Spiral Bou](https://www.amazon.com/dp/168022588X) | Publications International Ltd. | $13.85 | 2,478 | 2,179 | 256 | 2016-08 |  |
+| [The Big Book of Sudoku: Over 500 Puzzles & Solutions, Easy to Hard Puzzles for Adults (Bra](https://www.amazon.com/dp/1680524755) | Parragon Books | $9.31 | 8,545 | 2,010 | 384 | 2018-09 |  |
+| [The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswo](https://www.amazon.com/dp/0593886453) | Julie Demyanovich | $13.99 | 559 | 1,301 | 192 | 2024-11 |  |
+| [1000+ Sudoku Puzzles for Adults: A Book With More Than 1000 Sudoku Puzzles from Easy to Ha](https://www.amazon.com/dp/B098WHPB3D) | Nova Publishing XR | $7.99 | 5,979 | 1,036 | 117 | 2021-07 | Yes |
+| [Sudoku Book for Adults - Large Print: Sudoku Puzzle Book with Solutions - The Perfect Chal](https://www.amazon.com/dp/B0DKTMJ1KC) | Kimokotoo Publishing | $9.99 | 1,161 | 896 | 109 | 2024-10 | Yes |
+| [The Ultimate Brain Health Puzzle Book for Adults: Crosswords, Sudoku, Cryptograms, Word Se](https://www.amazon.com/dp/1646114086) | Phil Fraas | $9.74 | 5,198 | 462 | 146 | 2020-09 |  |
+| [Variety Puzzle Book For Adults: 90+ Large-Print Puzzles Word Search, Sudoku, Word Scramble](https://www.amazon.com/dp/B096TW9C82) | FUNAFTER BOOKS | $9.99 | 2,701 | 339 | 120 | 2021-06 | Yes |
+| [The Ultimate Book of Mixed Puzzles: More than 450 Puzzles for Adults Including Word Search](https://www.amazon.com/dp/1646380169) | Parragon Books | $10.99 | 1,348 | 322 | 320 | 2021-08 |  |
+| [Sudoku Puzzle Book for Adults: Easy, Medium & Hard Levels – Verified by Hand Sudoku Book w](https://www.amazon.com/dp/B0FFZ9K9CG) | Mind & Logic Books | $9.99 | 185 | 304 | 127 | 2025-06 | Yes |
+| [Sudoku: Over 200 Puzzles & Solutions, Easy to Hard Puzzles for Adults, Spiral-Bound (Brain](https://www.amazon.com/dp/1646385012) | Parragon Books | $9.99 | 313 | 237 | 240 | 2023-05 |  |
+| [Sudoku Book for Adults and Seniors: Large Print Sudoku Puzzles with Solutions, Easy, Mediu](https://www.amazon.com/dp/1972964267) | Dazzle Mind | $10.99 | 41 | 226 | 110 | 2026-06 |  |
+| [Large Print Sudoku Puzzles: Over 300 Puzzles for Adults - Include Spiral Bound / Lay Flat ](https://www.amazon.com/dp/B0CL6C74L5) | Parragon Books | $9.31 | 402 | 205 | 240 | 2024-07 |  |
+| [Aesthetic Pocket Sudoku: Medium to Hard Logic Puzzles for Focus and Calm: 100 Pocket-Size ](https://www.amazon.com/dp/B0H6JTQBBP) | Ana Shrimp | $11.99 | 33 | 179 | 119 | 2026-06 | Yes |
+| [Brain Games - Sudoku - Large Print (Classic) - Fun & Relaxing Puzzles, Easy to Expert \| Sp](https://www.amazon.com/dp/B0GZT4S8NC) | Publications International Ltd. | $8.82 | 10 | 177 | 192 | 2026-08 |  |
+| [Easy Sudoku Book for Adults: 500+ Puzzles with Solutions - Vol. 1](https://www.amazon.com/dp/1956816275) | Travis Davis | $6.95 | 115 | 156 | 117 | 2023-12 |  |
 
 ## How do the best sellers word their titles?
 
-Subject plus format was the most common title structure, appearing in 50.0% of the 194 listings analyzed. Titles had a median length of 5 words, while subtitles had a median of 17 words. Among the 200 titles counted, 71.5% stated a quantity. Of these, 124 gave a puzzle count, with a median stated count of 300 puzzles. Another 10 titles gave an activity count, with a median of 100 activities. The most frequent title claims were easy or for beginners at 46.0%, challenging at 43.0%, answers included at 39.0%, graded levels at 25.5% and large print at 23.5%. These figures reflect the wording used in titles and do not verify the contents of the books.
+Subject + format is the most common title structure, appearing in 48.5% of the 200 books analyzed. The median title length is 5 words, and the median subtitle length is 17 words. All 200 titles have subtitles. A stated puzzle or activity count appears in 63.5% of titles. Among those titles, the median stated count is 200 puzzles across 111 books and 100 activities across 10 books. The most common title promises are challenging, appearing in 50.5%, and easy / for beginners, appearing in 46.5%. A further 37.0% mention answers included, while 20.0% mention large print. These figures reflect title wording and do not verify the contents of the books.
 
 | What the titles say | Share or value |
 |---|---|
 | Median title length (words) | 5 |
 | Books with a subtitle | 100.0% |
 | Median subtitle length (words) | 17 |
-| Books that state a count in the title | 71.5% |
-| Median number of puzzles stated | 300 (124 books) |
+| Books that state a count in the title | 63.5% |
+| Median number of puzzles stated | 200 (111 books) |
 | Median number of activities stated | 100 (10 books) |
-| Title says: easy / for beginners | 46.0% |
-| Title says: challenging | 43.0% |
-| Title says: answers included | 39.0% |
-| Title says: graded levels | 25.5% |
-| Title says: large print | 23.5% |
-| Title says: relaxing | 18.5% |
+| Title says: challenging | 50.5% |
+| Title says: easy / for beginners | 46.5% |
+| Title says: answers included | 37.0% |
+| Title says: graded levels | 28.0% |
+| Title says: relaxing | 21.5% |
+| Title says: large print | 20.0% |
+| Title names a use: travel | 9.5% |
 | Title names a use: gift | 9.0% |
-| Title names a use: daily practice | 6.5% |
-| Title names a use: travel | 6.0% |
+| Title names a use: daily practice | 5.5% |
 
-| A language model's reading of 194 of the listings | Share |
+| A language model's reading of 200 of the listings | Share |
 |---|---|
-| Title built as: subject + format | 50.0% |
-| Title built as: leads with a number | 26.3% |
-| Title built as: names the reader | 11.9% |
-| Listing promises: answers included | 52.1% |
-| Listing promises: challenging | 42.8% |
-| Listing promises: graded levels | 36.6% |
-| Listing promises: easy / for beginners | 36.6% |
-| Listing promises: relaxing | 35.1% |
-| Listing promises: large print | 29.9% |
-| Used for: daily practice | 37.6% |
-| Used for: gift | 29.4% |
-| Used for: travel | 22.7% |
-| Used for: self-improvement | 5.7% |
-| Likely buyer (a guess): the reader | 75.3% |
-| Likely buyer (a guess): a gift giver | 23.2% |
+| Title built as: subject + format | 48.5% |
+| Title built as: leads with a number | 33.0% |
+| Title built as: names the reader | 11.5% |
+| Listing promises: answers included | 51.5% |
+| Listing promises: challenging | 50.5% |
+| Listing promises: graded levels | 41.0% |
+| Listing promises: easy / for beginners | 41.0% |
+| Listing promises: relaxing | 37.5% |
+| Listing promises: large print | 27.5% |
+| Used for: daily practice | 40.5% |
+| Used for: gift | 31.0% |
+| Used for: travel | 30.0% |
+| Used for: self-improvement | 5.5% |
+| Likely buyer (a guess): the reader | 81.5% |
+| Likely buyer (a guess): a gift giver | 17.5% |
 
 | Who the books are for | Share |
 |---|---|
-| adults | 93.3% |
-| ages 13-17 | 6.7% |
-| for stress relief | 55.7% |
-| for seniors | 41.2% |
-| for women | 2.6% |
-| for men | 2.1% |
+| adults | 92.5% |
+| ages 13-17 | 6.5% |
+| ages 6-8 | 1.0% |
+| for stress relief | 49.5% |
+| for seniors | 37.5% |
+| for women | 3.5% |
+| for men | 2.5% |
 
 ## Which related search terms and categories should you use?
 
-sudoku books for adults spiral bound offers the clearest related keyword opportunity based on product competition, with 471 estimated searches and 336 competing products. sudoku books for adults large print had 4,480 searches and 4,038 products. large print sudoku books for adults had 1,228 searches and 2,764 products. The easy sudoku books for adults term had 3,874 searches against 5,820 products, indicating heavier competition relative to search volume. Hard-focused terms also attract searches. hard sudoku books for adults had 1,178 searches and 4,428 products. The sampled books ranked in Combinatorics (4 books), Number Systems (2 books) and Matrices (1 book). These categories are relevant placement targets, but the sample does not establish how difficult it is to rank across each category.
+sudoku books for adults large print is the largest related search term by volume in the supplied data, with 5,980 searches and 3,191 products. sudoku books for adults spiral bound recorded 680 searches and 525 products, while spiral sudoku books for adults recorded 547 searches and 602 products. These format-specific terms have fewer competing products than the broader keyword. Easy and hard variations also attract measurable demand. easy sudoku books for adults had 3,273 searches and 3,583 products, while hard sudoku books for adults had 1,994 searches and 3,097 products. The ranked categories represented in the selling books are Combinatorics with 4 books, Number Systems with 2, and Matrices with 1.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
-| sudoku books for adults large print | 4,480 | 46 | 4,038 | $9.29 |
-| easy sudoku books for adults | 3,874 | 38 | 5,820 | $7.99 |
-| large print sudoku books for adults | 1,228 | 11 | 2,764 | $9.29 |
-| hard sudoku books for adults | 1,178 | 6 | 4,428 | $18.99 |
-| sudoku books for adults hard | 869 | 5 | 2,709 | $9.31 |
-| sudoku books for adults spiral bound | 471 | 5 | 336 | $9.74 |
+| [sudoku books for adults large print](https://kdptop.com/research/keywords/sudoku-books-for-adults-large-print/) | 5,980 | 68 | 3,191 | $9.29 |
+| easy sudoku books for adults | 3,273 | 32 | 3,583 | $8 |
+| hard sudoku books for adults | 1,994 | 24 | 3,097 | $12.07 |
+| large print sudoku books for adults | 1,820 | 18 | 3,198 | $9.29 |
+| sudoku books for adults hard | 1,111 | 9 | 3,056 | $12.07 |
+| sudoku books for adults spiral bound | 680 | 8 | 525 | $9.31 |
+| spiral sudoku books for adults | 547 | 6 | 602 | $9.31 |
 
 | Category | Charting books that use the term |
 |---|---|
@@ -168,31 +175,33 @@ sudoku books for adults spiral bound offers the clearest related keyword opportu
 
 ## Should you publish a "sudoku books for adults" book?
 
-The data supports entering the sudoku books for adults market, with a differentiated print format such as spiral binding or large print offering a reasonable starting point. Estimated monthly searches reached 79,061, independently published books accounted for 84.5% of the selling-book sample, and the median review count was 10. Together, these figures indicate meaningful demand and room for independent publishers. The 99.5% KDP-feasible share also supports the practical fit of this product type. Initial sales are likely to be modest: median estimated monthly sales were 18 units, and only 8.5% of sampled books sold at least 100 monthly units. The first organic print search page had a median of 821 reviews, making direct competition with established titles difficult without a distinct product proposition. Spiral-bound formatting has the lowest competing-product count among the supplied related terms, but its 471 searches point to a smaller audience. The available data does not show that this keyword variation will convert better or generate higher sales.
+The data supports entering the sudoku books for adults market, particularly with a print format or difficulty level that gives buyers a clear reason to choose the book. Monthly searches reached 92,068 in November 2026, independently published books accounted for 86.0% of selling titles, and the median review count was 10. Independent publishers already have a substantial presence, and many selling titles have relatively modest review histories.
+
+Competition is more difficult on the first search page, where print books had a median of 1,574 reviews. Large-print, spiral-bound, and difficulty-specific books have measurable related search demand, although the supplied data does not show whether these terms convert at higher rates. Publishers should also consider the 140-page median length and $10.99 median selling price when calculating production costs and setting a price.
 
 ## Common questions
 
 ### How many people search for sudoku books for adults on Amazon?
 
-Amazon.com recorded an estimated 79,061 searches for sudoku books for adults in October 2026. These searches were followed by 12,413 purchases, giving the keyword a 15.7% purchase rate.
+Amazon estimated 92,068 searches for sudoku books for adults in November 2026, followed by 19,343 purchases. Search volume rose 16.45% month over month, with seasonal peaks in Feb and Jun.
 
-### How competitive are sudoku books for adults on Amazon KDP?
+### How competitive is the sudoku books for adults niche on Amazon KDP?
 
-The keyword had 6,647 competing products, and the analysis included 200 sampled selling books. Independently published titles accounted for 84.5% of the sample, while 71.5% had fewer than 50 reviews. The first organic print search page had a much higher median of 821 reviews.
+The 200 selling books had a median of 10 reviews, and 73.5% had fewer than 50 reviews. Independently published books accounted for 86.0% of the list. The first organic print search page had a higher median of 1,574 reviews.
 
-### What price should I charge for a sudoku book for adults?
+### What price should I expect for a sudoku book for adults?
 
-The median selling price was $9.99. The middle 50% of sampled books were priced between $9.99 and $13.95. Median book length was 142 pages, which provides a useful reference when comparing product specifications and prices.
+The median selling price was $10.99, with the middle half of books priced between $9.99 and $13.85. Median book length was 140 pages, and print titles accounted for 196 of the 200 selling books.
 
-### What are the best related keywords for sudoku books for adults?
+### Are large-print or spiral-bound sudoku books for adults good keyword targets?
 
-sudoku books for adults spiral bound had 471 estimated searches and 336 competing products. sudoku books for adults large print had 4,480 searches and 4,038 products. large print sudoku books for adults had 1,228 searches and 2,764 products, making it another relevant keyword target.
+sudoku books for adults large print recorded 5,980 searches and 3,191 competing products. sudoku books for adults spiral bound had 680 searches and 525 products, while spiral sudoku books for adults had 547 searches and 602 products. These terms give publishers additional format-specific keywords to consider.
 
 ## Method and limits
 
-Search volume, purchases and the monthly change are estimates for 2026-10. The selling books are those KDPTop saw in the last 30 days whose title has every word of "sudoku books for adults" (any order, singular or plural): 18,119 books. Reviews, sales, prices and title wording are counted on the 200 best sellers among those with a sales estimate, so the figures describe the top a new book stands next to, not every book of the kind. Sales are estimated from sales rank.
+Search volume, purchases and the monthly change are estimates for 2026-11. The selling books are those KDPTop saw in the last 30 days whose title has every word of "sudoku books for adults" (any order, singular or plural): 6,998 books. Reviews, sales, prices and title wording are counted on the 200 best sellers among those with a sales estimate, so the figures describe the top a new book stands next to, not every book of the kind. Sales are estimated from sales rank.
 
-Title length, the counts a title states ("100 puzzles") and promise words are read off the titles by rule: they say what the title says, and nobody checked the book holds that many. "Title built as", "listing promises", "used for" and "likely buyer" are a language model's choices from fixed lists after reading 194 of the listings; the last is a guess.
+Title length, the counts a title states ("100 puzzles") and promise words are read off the titles by rule: they say what the title says, and nobody checked the book holds that many. "Title built as", "listing promises", "used for" and "likely buyer" are a language model's choices from fixed lists after reading 200 of the listings; the last is a guess.
 
 The first search page is one reading of the page by KDPTop. Sponsored cards change with the time, the shopper and the delivery location, so their share is a sample of that one reading.
 
@@ -204,6 +213,7 @@ Definitions used in this report: [Monthly searches](../../methodology.md#search-
 
 ## Version history
 
+- v2 · 2026-12-30 · Data refreshed to 2026-12-29
 - v1 · 2026-11-29 · First published
 
 ## Download the data
@@ -216,11 +226,11 @@ Definitions used in this report: [Monthly searches](../../methodology.md#search-
 ## Cite this report
 
 ```
-KDPTop Research (2026). "Sudoku Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (November 2026). Version 1, 2026-11-29. https://kdptop.com/research/keywords/sudoku-books-for-adults/
+KDPTop Research (2026). "Sudoku Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (December 2026). Version 2, 2026-12-30. https://kdptop.com/research/keywords/sudoku-books-for-adults/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
 
 ---
 
-> Source: "Sudoku Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (November 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/keywords/sudoku-books-for-adults/
+> Source: "Sudoku Books For Adults" on Amazon KDP: Search Volume, Competition and Best Sellers (December 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/keywords/sudoku-books-for-adults/

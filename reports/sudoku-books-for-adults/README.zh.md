@@ -1,202 +1,213 @@
-# 「sudoku books for adults」KDP 关键词报告：搜索量、竞争和在卖的书（2026 年 11 月）
+# 「sudoku books for adults」KDP 关键词报告：搜索量、竞争和在卖的书（2026 年 12 月）
 
 > 来源：KDPTop 研究报告，KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/keywords/sudoku-books-for-adults/
 
-English: [README.md](README.md) · 版本 1 (2026-11-29) · [方法说明](../../methodology.md)
+English: [README.md](README.md) · 版本 2 (2026-12-30) · [方法说明](../../methodology.md)
 
-**数据区间**: 2026年10月30日 至 2026年11月28日  
+**数据区间**: 2026年11月30日 至 2026年12月29日  
 **样本**: 亚马逊美国站标题里有「sudoku books for adults」这几个词、卖得最好的 200 本书
 
-sudoku books for adults 在亚马逊美国站月搜索量为 79,061 次，搜索后购买量为 12,413 次。当前有 200 本在售书，评论数中位数为 10 条，84.5% 为独立出版。低评论商品占比较高，新书仍有切入空间，但畅销书已经积累了较明显的评论优势。
+sudoku books for adults 在亚马逊美国站月搜索量为 92,068 次，购买量为 19,343。市场以纸质书为主，独立出版占 86%，评论数中位数为 10 条。整体评论门槛较低，但头部商品的月销量估算较高。
 
 | 月搜索量 | 评论数中位数 | 价格中位数 |
 |---|---|---|
-| **79,061** | **10** | **$9.99** |
+| **92,068** | **10** | **$10.99** |
 
 ## 核心结论
 
-1. 2026 年 10 月，亚马逊美国站 sudoku books for adults 月搜索量为 79,061 次，搜索后购买量为 12,413 次，购买率为 15.7%。
-2. 截至 2026 年 11 月 28 日，该细分共有 200 本在售书，评论数中位数为 10 条，评论少于 50 条的书占 71.5%，独立出版占 84.5%。
-3. 截至 2026 年 11 月 28 日，在售书月销量估算中位数为 18 本，月销量估算达到 100 本以上的书占 8.5%，过去一年出版的书占 55.0%。
-4. 截至 2026 年 11 月 28 日，在售书价格中位数为 $9.99，常见价格区间为 $9.99 至 $13.95，页数中位数为 142 页。
-5. 2026 年 11 月的相关词数据中，sudoku books for adults spiral bound 有 471 次搜索、336 个竞争产品；Combinatorics 类目有 4 本相关书上榜。
+1. 2026 年 11 月，亚马逊美国站 sudoku books for adults 的月搜索量为 92,068 次，购买量为 19,343 次，月环比增长 16.45%，搜索需求较上月上升。
+2. 截至 2026 年 12 月 29 日，200 本在售书的评论数中位数为 10 条，低于 50 条评论的书占 73.5%，其中 98 本的评论数少于 10 条。
+3. 截至 2026 年 12 月 29 日，该细分市场在售书中独立出版占 86%，过去一年出版的书占 62%，月销估算达到 100 本以上的书占 11.5%。
+4. 亚马逊美国站该细分市场在售书的价格中位数为 $10.99，P25 为 $9.99，P75 为 $13.85。样本中有 196 本纸质书，只有 4 本 Kindle 电子书。
+5. 截至 2026 年 12 月 29 日，sudoku books for adults spiral bound 的搜索结果有 525 本商品，月搜索量为 680 次。相关类目中，组合数学有 4 本书上榜。
 
 ## 「sudoku books for adults」在亚马逊上有多少人搜
 
-2026 年 10 月，sudoku books for adults 在亚马逊美国站月搜索量为 79,061 次，搜索后购买量为 12,413 次，购买率为 15.7%。环比增长 0.68%，需求整体平稳。搜索数据覆盖 30 天，相关产品数为 6,647，标题曝光数为 18,119。该词下已有较多商品参与竞争，出版人需要在题量、难度或装订形式上明确产品定位。
+2026 年 11 月，sudoku books for adults 在亚马逊美国站的月搜索量估算为 92,068 次，搜索后购买量为 19,343 次，购买率为 21.0%。月搜索量环比增长 16.45%，需求较上月有所增加。全年搜索高峰出现在 2 月和 6 月，出版人可以据此安排选题和上架时间。
+
+![一年里哪个月搜得最多](https://kdptop.com/research/img/sudoku-books-for-adults/20261230203749/season-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 月搜索量（估算） | 79,061 |
-| 数据月份 | 2026-10 |
-| 月购买量（估算） | 12,413 |
-| 搜索后购买的比例 | 15.7% |
-| 环比 | +0.7% |
-| 搜索结果数 | 6,647 |
-| 近 30 天见到的、标题里有这几个词的书 | 18,119 |
+| 月搜索量（估算） | 92,068 |
+| 数据月份 | 2026-11 |
+| 月购买量（估算） | 19,343 |
+| 搜索后购买的比例 | 21.0% |
+| 环比 | +16.4% |
+| 搜索结果数 | 7,677 |
+| 近 30 天见到的、标题里有这几个词的书 | 6,998 |
+| 搜索高峰月份 | 2 月、6 月 |
 
 ## 做「sudoku books for adults」的书，竞争有多强
 
-截至 2026 年 11 月 28 日，在售书评论数中位数为 10 条，评论少于 50 条的书占 71.5%。现有 200 本在售书中，84.5% 为独立出版，55.0% 在过去一年出版。自出版作者已占据较大比例，但仍有不少商品评论积累有限。月销量估算达到 100 本以上的书占 8.5%，能达到这一销量水平的商品占比较低。
+截至 2026 年 12 月 29 日，亚马逊美国站 200 本在售书的评论数中位数为 10 条，低于 50 条评论的书占 73.5%，其中 98 本少于 10 条评论。
 
-搜索第一页的纸书有 10 本自然排名商品，评论数中位数为 821 条，独立出版占 40.0%，过去 90 天出版的书占 0.0%；Kindle 电子书有 10 本自然排名商品，评论数中位数为 14 条，独立出版占 70.0%，过去 90 天出版的书占 20.0%。这次读取中，纸书第一页商品月销售额估算为 $513804，Kindle 电子书为 $805。纸书头部商品的评论积累明显更高，Kindle 电子书第一页的评论门槛相对低一些。整个在售书池中仍有不少低评论商品。
+搜索第一页的纸质书前 10 本自然排名商品，评论数中位数为 1,574 条，独立出版占 40.0%，过去 90 天出版的书占 0%；Kindle 电子书前 10 本自然排名商品，评论数中位数为 18 条，独立出版占 70.0%，过去 90 天出版的书占 10.0%。纸质书第一页的头部商品积累了较多评论，竞争相对成熟；Kindle 页面的评论门槛则低一些。
 
-![评论数分布](https://kdptop.com/research/img/sudoku-books-for-adults/20261129181115/reviews-zh.webp)
+整个在售样本中，独立出版占 86.0%，过去一年出版的书占 62.0%，月销量估算达到 100 本以上的书占 11.5%。月销估算低于 30 本的有 133 本，30 至 100 本的有 44 本。纸质书搜索第一页前 10 本自然排名商品的月销售额估算为 $93,888，Kindle 电子书对应数字为 $1,098，均为排名模型估算。独立出版作者在整个细分市场中占比较高，但进入纸质书搜索第一页仍要面对评论数较多的成熟商品。
 
-![估算月销量分布](https://kdptop.com/research/img/sudoku-books-for-adults/20261129181115/units-zh.webp)
+![评论数分布](https://kdptop.com/research/img/sudoku-books-for-adults/20261230203749/reviews-zh.webp)
+
+![估算月销量分布](https://kdptop.com/research/img/sudoku-books-for-adults/20261230203749/units-zh.webp)
 
 | 搜索第一页 | 纸书 | Kindle 电子书 |
 |---|---|---|
 | 前排的自然结果（本） | 10 | 10 |
-| 评论数中位数 | 821 | 14 |
+| 评论数中位数 | 1,574 | 18 |
 | 独立出版 | 40.0% | 70.0% |
-| 近 90 天出版 | 0.0% | 20.0% |
-| 这些书的估算月销售额合计 | $513,804 | $805 |
-| 广告位占比（单次读取） | 0.0% | 5.9% |
-| 读取日期 | 2026-11-28 | 2026-11-29 |
+| 近 90 天出版 | 0.0% | 10.0% |
+| 这些书的估算月销售额合计 | $93,888 | $1,098 |
+| 广告位占比（单次读取） | 27.3% | 23.8% |
+| 读取日期 | 2026-12-29 | 2026-12-30 |
 
 | 指标 | 数值 |
 |---|---|
 | 评论数中位数 | 10 |
-| 少于 50 条评论的书 | 71.5% |
-| 估算月销中位数 | 18 |
-| 估算月销 100 本以上的书 | 8.5% |
-| 独立出版占比 | 84.5% |
-| 近 12 个月出版的书 | 55.0% |
+| 少于 50 条评论的书 | 73.5% |
+| 估算月销中位数 | 21 |
+| 估算月销 100 本以上的书 | 11.5% |
+| 独立出版占比 | 86.0% |
+| 近 12 个月出版的书 | 62.0% |
 
 ## 「sudoku books for adults」的书卖多少钱、做多少页
 
-在售书价格中位数为 $9.99，常见价格区间为 $9.99 至 $13.95。200 本有价格记录的书中，$8-$10 区间有 72 本，$10-$13 区间有 47 本，$13-$20 区间有 45 本。199 本有页数记录的书，页数中位数为 142 页。从价格和页数分布看，这个细分以中等篇幅的纸质谜题书为主。
+亚马逊美国站该细分市场在售书的价格中位数为 $10.99，P25 至 P75 为 $9.99 至 $13.85。200 本样本均有价格和页数，页数中位数为 140 页。按价格区间划分，$8-$10 有 71 本，$10-$13 有 56 本，$13-$20 有 48 本。当前商品主要集中在中低价纸质书区间。
 
-![价格分布](https://kdptop.com/research/img/sudoku-books-for-adults/20261129181115/prices-zh.webp)
+![价格分布](https://kdptop.com/research/img/sudoku-books-for-adults/20261230203749/prices-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 价格中位数 | $9.99 |
-| 价格区间（P25-P75） | $9.99-$13.95 |
-| 页数中位数 | 142 |
-| 纸书 | 197 |
-| Kindle 电子书 | 3 |
+| 价格中位数 | $10.99 |
+| 价格区间（P25-P75） | $9.99-$13.85 |
+| 页数中位数 | 140 |
+| 纸书 | 196 |
+| Kindle 电子书 | 4 |
 
 ## 哪些「sudoku books for adults」的书卖得最好
 
-头部商品既有综合活动书，也有专门的数独书。The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswords, Acrostics, Coloring, and More! (White Elephant Gifts; Stocking Stuffer for Adults) 有 537 条评论、月销量估算 2,730 本、192 页；The Big Book of Sudoku: Over 500 Puzzles & Solutions, Easy to Hard Puzzles for Adults (Brain Busters) 有 8,726 条评论、月销量估算 1,890 本、384 页。1000+ Sudoku Puzzles for Adults: A Book With More Than 1000 Sudoku Puzzles from Easy to Hard for adults. 有 5,915 条评论、月销量估算 870 本、117 页。这些畅销书通常在标题中交代题量、难度或是否附答案。综合谜题书也能在该搜索词下获得较好的畅销排名。
+头部商品通常会在标题中明确题量、难度或内容组合。《Brain Games - 3-In-1 Puzzle Book: Word Search, Crosswords & Sudoku | 256 Pages, Spiral Bound | Large Variety Activity Book for Adults, Seniors, Teens》有 256 页、2,478 条评论，月销估算 2,179 本；《The Big Book of Sudoku: Over 500 Puzzles & Solutions, Easy to Hard Puzzles for Adults (Brain Busters)》有 384 页、8,545 条评论，月销估算 2,010 本；《1000+ Sudoku Puzzles for Adults: A Book With More Than 1000 Sudoku Puzzles from Easy to Hard for adults.》有 117 页、5,979 条评论，月销估算 1,036 本。三本书的月销估算均达到 1,000 本以上，产品形式则有所不同，既有综合谜题，也有纯数独题册。
 
 | 书名 | 作者 | 价格 | 评论 | 估算月销 | 页数 | 出版 | 独立出版 |
 |---|---|---|---|---|---|---|---|
-| [The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswo](https://www.amazon.com/dp/0593886453) | Julie Demyanovich | $8.49 | 537 | 2,730 | 192 | 2024-11 |  |
-| [The Big Book of Sudoku: Over 500 Puzzles & Solutions, Easy to Hard Puzzles for Adults (Bra](https://www.amazon.com/dp/1680524755) | Parragon Books | $9.31 | 8,726 | 1,890 | 384 | 2018-09 |  |
-| [Brain Games - 3-In-1 Puzzle Book: Word Search, Crosswords & Sudoku \| 256 Pages, Spiral Bou](https://www.amazon.com/dp/168022588X) | Publications International Ltd. | $15.78 | 2,440 | 1,080 | 256 | 2016-08 |  |
-| [1000+ Sudoku Puzzles for Adults: A Book With More Than 1000 Sudoku Puzzles from Easy to Ha](https://www.amazon.com/dp/B098WHPB3D) | Nova Publishing XR | $7.99 | 5,915 | 870 | 117 | 2021-07 | 是 |
-| [Sudoku Book for Adults - Large Print: Sudoku Puzzle Book with Solutions - The Perfect Chal](https://www.amazon.com/dp/B0DKTMJ1KC) | Kimokotoo Publishing | $6.99 | 1,105 | 600 | 109 | 2024-10 | 是 |
-| [Sudoku Puzzle Book for Adults: Easy, Medium & Hard Levels – Verified by Hand Sudoku Book w](https://www.amazon.com/dp/B0FFZ9K9CG) | Mind & Logic Books | $9.99 | 151 | 420 | 127 | 2025-06 | 是 |
-| [The Ultimate Book of Mixed Puzzles: More than 450 Puzzles for Adults Including Word Search](https://www.amazon.com/dp/1646380169) | Parragon Books | $9.89 | 1,333 | 291 | 320 | 2021-08 |  |
-| [Large Print Sudoku Puzzles: Over 300 Puzzles for Adults - Include Spiral Bound / Lay Flat ](https://www.amazon.com/dp/B0CL6C74L5) | Parragon Books | $9.29 | 376 | 285 | 240 | 2024-07 |  |
-| [Variety Puzzle Book For Adults: 90+ Large-Print Puzzles Word Search, Sudoku, Word Scramble](https://www.amazon.com/dp/B096TW9C82) | FUNAFTER BOOKS | $9.99 | 2,691 | 261 | 120 | 2021-06 | 是 |
-| [Easy Sudoku Book for Adults: 500+ Puzzles with Solutions - Vol. 1](https://www.amazon.com/dp/1956816275) | Travis Davis | $6.95 | 101 | 171 | 117 | 2023-12 |  |
-| [Sudoku Book for Adults and Seniors: Large Print Sudoku Puzzles with Solutions, Easy, Mediu](https://www.amazon.com/dp/1972964267) | Dazzle Mind | $9.99 | 30 | 147 | 110 | 2026-06 |  |
-| [Sudoku Puzzles for Adults: Two Puzzles per Page in Big Print – From Easy to Very Hard for ](https://www.amazon.com/dp/B0F9VPRSKB) | Sarina Zulauf | $3.83 | 22 | 138 | 108 | 2025-05 | 是 |
-| [Aesthetic Pocket Sudoku: Medium to Hard Logic Puzzles for Focus and Calm: 100 Pocket-Size ](https://www.amazon.com/dp/B0H6JTQBBP) | Ana Shrimp | $11.99 | 21 | 126 | 119 | 2026-06 | 是 |
-| [The Ultimate Brain Health Puzzle Book for Adults: Crosswords, Sudoku, Cryptograms, Word Se](https://www.amazon.com/dp/1646114086) | Phil Fraas | $9.74 | 5,193 | 114 | 146 | 2020-09 |  |
-| [Easy Breezy Adult Activity Book: Includes Easy Puzzles, Word Searches, Coloring Pages, Spo](https://www.amazon.com/dp/1646387473) | Lodi Publishing | $9.99 | 283 | 111 | 128 | 2023-09 |  |
+| [Brain Games - 3-In-1 Puzzle Book: Word Search, Crosswords & Sudoku \| 256 Pages, Spiral Bou](https://www.amazon.com/dp/168022588X) | Publications International Ltd. | $13.85 | 2,478 | 2,179 | 256 | 2016-08 |  |
+| [The Big Book of Sudoku: Over 500 Puzzles & Solutions, Easy to Hard Puzzles for Adults (Bra](https://www.amazon.com/dp/1680524755) | Parragon Books | $9.31 | 8,545 | 2,010 | 384 | 2018-09 |  |
+| [The Ultimate Fun Adult Activity Book: Logic Puzzles, Sudoku, Mazes, Word Searches, Crosswo](https://www.amazon.com/dp/0593886453) | Julie Demyanovich | $13.99 | 559 | 1,301 | 192 | 2024-11 |  |
+| [1000+ Sudoku Puzzles for Adults: A Book With More Than 1000 Sudoku Puzzles from Easy to Ha](https://www.amazon.com/dp/B098WHPB3D) | Nova Publishing XR | $7.99 | 5,979 | 1,036 | 117 | 2021-07 | 是 |
+| [Sudoku Book for Adults - Large Print: Sudoku Puzzle Book with Solutions - The Perfect Chal](https://www.amazon.com/dp/B0DKTMJ1KC) | Kimokotoo Publishing | $9.99 | 1,161 | 896 | 109 | 2024-10 | 是 |
+| [The Ultimate Brain Health Puzzle Book for Adults: Crosswords, Sudoku, Cryptograms, Word Se](https://www.amazon.com/dp/1646114086) | Phil Fraas | $9.74 | 5,198 | 462 | 146 | 2020-09 |  |
+| [Variety Puzzle Book For Adults: 90+ Large-Print Puzzles Word Search, Sudoku, Word Scramble](https://www.amazon.com/dp/B096TW9C82) | FUNAFTER BOOKS | $9.99 | 2,701 | 339 | 120 | 2021-06 | 是 |
+| [The Ultimate Book of Mixed Puzzles: More than 450 Puzzles for Adults Including Word Search](https://www.amazon.com/dp/1646380169) | Parragon Books | $10.99 | 1,348 | 322 | 320 | 2021-08 |  |
+| [Sudoku Puzzle Book for Adults: Easy, Medium & Hard Levels – Verified by Hand Sudoku Book w](https://www.amazon.com/dp/B0FFZ9K9CG) | Mind & Logic Books | $9.99 | 185 | 304 | 127 | 2025-06 | 是 |
+| [Sudoku: Over 200 Puzzles & Solutions, Easy to Hard Puzzles for Adults, Spiral-Bound (Brain](https://www.amazon.com/dp/1646385012) | Parragon Books | $9.99 | 313 | 237 | 240 | 2023-05 |  |
+| [Sudoku Book for Adults and Seniors: Large Print Sudoku Puzzles with Solutions, Easy, Mediu](https://www.amazon.com/dp/1972964267) | Dazzle Mind | $10.99 | 41 | 226 | 110 | 2026-06 |  |
+| [Large Print Sudoku Puzzles: Over 300 Puzzles for Adults - Include Spiral Bound / Lay Flat ](https://www.amazon.com/dp/B0CL6C74L5) | Parragon Books | $9.31 | 402 | 205 | 240 | 2024-07 |  |
+| [Aesthetic Pocket Sudoku: Medium to Hard Logic Puzzles for Focus and Calm: 100 Pocket-Size ](https://www.amazon.com/dp/B0H6JTQBBP) | Ana Shrimp | $11.99 | 33 | 179 | 119 | 2026-06 | 是 |
+| [Brain Games - Sudoku - Large Print (Classic) - Fun & Relaxing Puzzles, Easy to Expert \| Sp](https://www.amazon.com/dp/B0GZT4S8NC) | Publications International Ltd. | $8.82 | 10 | 177 | 192 | 2026-08 |  |
+| [Easy Sudoku Book for Adults: 500+ Puzzles with Solutions - Vol. 1](https://www.amazon.com/dp/1956816275) | Travis Davis | $6.95 | 115 | 156 | 117 | 2023-12 |  |
 
 ## 卖得好的书，标题怎么写
 
-标题通常采用题材加书型的结构，并突出题量、难度和答案信息。统计的 200 本书标题中，标题词数中位数为 5 个，副标题覆盖率为 100.0%，副标题词数中位数为 17 个。71.5% 的标题写明数量，其中 124 本写了题数，数量中位数为 300 题；另有 10 本写明活动数量，数量中位数为 100 个活动。标题承诺中，92 本写简单易上手，86 本写有难度，78 本写带答案，51 本写难度分级，47 本写大字，37 本写放松解压。上述数字和承诺均根据书名及副标题文本统计，不能据此确认书籍实际内容。
+常见标题采用题材加书型的结构，例如 Sudoku Puzzle Book for Adults，副标题通常补充题量、难度或答案信息。200 本样本的标题词数中位数为 5 个，副标题词数中位数为 17 个，100% 带副标题，63.5% 的标题写明数量。其中 111 本在标题中标注题目数量，数量中位数为 200 题；10 本标注活动数量，数量中位数为 100 个。标题中包含难度承诺的占 50.5%，写明简单易上手的占 46.5%，写明带答案的占 37.0%，写明难度分级的占 28.0%，写明放松解压的占 21.5%，写明大字的占 20.0%。这些数据统计的是标题中的文字承诺，无法据此确认书内实际内容。
 
 | 标题上写了什么 | 占比或数值 |
 |---|---|
 | 主标题长度中位数（词） | 5 |
 | 带副标题的书 | 100.0% |
 | 副标题长度中位数（词） | 17 |
-| 标题里写了数量的书 | 71.5% |
-| 写了多少题的书，数量中位数 | 300（124 本） |
+| 标题里写了数量的书 | 63.5% |
+| 写了多少题的书，数量中位数 | 200（111 本） |
 | 写了多少个活动的书，数量中位数 | 100（10 本） |
-| 标题里写了：简单易上手 | 46.0% |
-| 标题里写了：有难度 | 43.0% |
-| 标题里写了：带答案 | 39.0% |
-| 标题里写了：难度分级 | 25.5% |
-| 标题里写了：大字 | 23.5% |
-| 标题里写了：放松解压 | 18.5% |
+| 标题里写了：有难度 | 50.5% |
+| 标题里写了：简单易上手 | 46.5% |
+| 标题里写了：带答案 | 37.0% |
+| 标题里写了：难度分级 | 28.0% |
+| 标题里写了：放松解压 | 21.5% |
+| 标题里写了：大字 | 20.0% |
+| 标题里写了用途：旅途 | 9.5% |
 | 标题里写了用途：送礼 | 9.0% |
-| 标题里写了用途：每日练习 | 6.5% |
-| 标题里写了用途：旅途 | 6.0% |
+| 标题里写了用途：每日练习 | 5.5% |
 
-| 语言模型读 194 本书的商品页得出的判断 | 占比 |
+| 语言模型读 200 本书的商品页得出的判断 | 占比 |
 |---|---|
-| 标题写法：题材加书型 | 50.0% |
-| 标题写法：数字开头 | 26.3% |
-| 标题写法：写明给谁 | 11.9% |
-| 商品页承诺：带答案 | 52.1% |
-| 商品页承诺：有难度 | 42.8% |
-| 商品页承诺：难度分级 | 36.6% |
-| 商品页承诺：简单易上手 | 36.6% |
-| 商品页承诺：放松解压 | 35.1% |
-| 商品页承诺：大字 | 29.9% |
-| 用在：每日练习 | 37.6% |
-| 用在：送礼 | 29.4% |
-| 用在：旅途 | 22.7% |
-| 用在：自我提升 | 5.7% |
-| 多半谁在买（推测）：自己用 | 75.3% |
-| 多半谁在买（推测）：送礼的人 | 23.2% |
+| 标题写法：题材加书型 | 48.5% |
+| 标题写法：数字开头 | 33.0% |
+| 标题写法：写明给谁 | 11.5% |
+| 商品页承诺：带答案 | 51.5% |
+| 商品页承诺：有难度 | 50.5% |
+| 商品页承诺：难度分级 | 41.0% |
+| 商品页承诺：简单易上手 | 41.0% |
+| 商品页承诺：放松解压 | 37.5% |
+| 商品页承诺：大字 | 27.5% |
+| 用在：每日练习 | 40.5% |
+| 用在：送礼 | 31.0% |
+| 用在：旅途 | 30.0% |
+| 用在：自我提升 | 5.5% |
+| 多半谁在买（推测）：自己用 | 81.5% |
+| 多半谁在买（推测）：送礼的人 | 17.5% |
 
 | 写给谁 | 占比 |
 |---|---|
-| 成人 | 93.3% |
-| 13-17 岁 青少年 | 6.7% |
-| 解压 / 焦虑 | 55.7% |
-| 老年人 | 41.2% |
-| 女性 | 2.6% |
-| 男性 | 2.1% |
+| 成人 | 92.5% |
+| 13-17 岁 青少年 | 6.5% |
+| 6-8 岁 | 1.0% |
+| 解压 / 焦虑 | 49.5% |
+| 老年人 | 37.5% |
+| 女性 | 3.5% |
+| 男性 | 2.5% |
 
 ## 还可以用哪些搜索词和类目
 
-相关词中，sudoku books for adults large print 月搜索量为 4,480 次，竞争产品有 4,038 个；easy sudoku books for adults 有 3,874 次搜索、5,820 个竞争产品；sudoku books for adults spiral bound 有 471 次搜索、336 个竞争产品，在这组数据中的竞争产品数量最少。large print sudoku books for adults 有 1,228 次搜索、2,764 个竞争产品，hard sudoku books for adults 有 1,178 次搜索、4,428 个竞争产品。相关书上榜的类目包括 Combinatorics（4 本）、数系（2 本）和矩阵（1 本）。
+相关关键词中，sudoku books for adults large print 月搜索量为 5,980 次，商品数为 3,191 本；easy sudoku books for adults 月搜索量为 3,273 次，商品数为 3,583 本；hard sudoku books for adults 月搜索量为 1,994 次，商品数为 3,097 本。
+
+螺旋装订相关词中，sudoku books for adults spiral bound 月搜索量为 680 次，商品数为 525 本；spiral sudoku books for adults 月搜索量为 547 次，商品数为 602 本。与大字和难度关键词相比，螺旋装订相关词的商品数量更少，可以作为具体的细分定位方向。类目数据中，组合数学有 4 本书上榜，数系有 2 本，矩阵有 1 本，相关书籍已进入这些榜单。
 
 | 搜索词 | 月搜索量 | 月购买量 | 搜索结果数 | 平均价格 |
 |---|---|---|---|---|
-| sudoku books for adults large print | 4,480 | 46 | 4,038 | $9.29 |
-| easy sudoku books for adults | 3,874 | 38 | 5,820 | $7.99 |
-| large print sudoku books for adults | 1,228 | 11 | 2,764 | $9.29 |
-| hard sudoku books for adults | 1,178 | 6 | 4,428 | $18.99 |
-| sudoku books for adults hard | 869 | 5 | 2,709 | $9.31 |
-| sudoku books for adults spiral bound | 471 | 5 | 336 | $9.74 |
+| [sudoku books for adults large print](https://kdptop.com/research/zh/keywords/sudoku-books-for-adults-large-print/) | 5,980 | 68 | 3,191 | $9.29 |
+| easy sudoku books for adults | 3,273 | 32 | 3,583 | $8 |
+| hard sudoku books for adults | 1,994 | 24 | 3,097 | $12.07 |
+| large print sudoku books for adults | 1,820 | 18 | 3,198 | $9.29 |
+| sudoku books for adults hard | 1,111 | 9 | 3,056 | $12.07 |
+| sudoku books for adults spiral bound | 680 | 8 | 525 | $9.31 |
+| spiral sudoku books for adults | 547 | 6 | 602 | $9.31 |
 
 | 类目 | 标题含这个词的上榜书 |
 |---|---|
-| [Combinatorics](https://kdptop.com/zh/kdp/categories/combinatorics-13907/) | 4 |
+| [组合数学](https://kdptop.com/zh/kdp/categories/combinatorics-13907/) | 4 |
 | [数系](https://kdptop.com/zh/kdp/categories/number-systems-13961/) | 2 |
 | [矩阵](https://kdptop.com/zh/kdp/categories/matrices-13957/) | 1 |
 
 ## 值不值得做一本「sudoku books for adults」的书
 
-sudoku books for adults 有稳定的搜索需求，市场中已有较多竞争商品，但低评论商品仍占较大比例。月搜索量为 79,061 次，在售书评论数中位数为 10 条，84.5% 为独立出版。月销量估算达到 100 本以上的书仅占 8.5%，因此不能直接根据搜索量推算单本新书的销量。对能做好难度分级、答案、大字排版或 spiral bound 装订的独立出版作者来说，这个细分仍有切入空间。
+现有数据支持独立出版作者考虑 sudoku books for adults 市场，但产品需要有明确差异，单纯推出普通数独题册较难与成熟头部商品竞争。该词月搜索量为 92,068 次，购买量为 19,343 次，在售书评论数中位数为 10 条，独立出版占 86.0%，月销估算达到 100 本以上的书占 11.5%。市场有实际购买需求，也有一定数量的新书和低评论商品参与竞争。
 
-出版人需要有能力控制谜题质量、排版和答案准确性。纸书搜索第一页评论数中位数达到 821 条，头部商品已经形成明显的评论优势，新书需要考虑如何与这些商品竞争。相关词中的 spiral bound 有 336 个竞争产品，可以结合装订成本评估是否值得采用。销量和销售额均根据销售排名估算，搜索量及购买量也不能保证新书取得相同表现。
+更适合能够明确控制题目难度、答案质量、字体大小或装订体验的出版人。大字版、分级难度和螺旋装订都有对应的搜索需求，其中螺旋装订关键词的商品数相对较少。
+
+纸质书搜索第一页前 10 本自然排名商品的评论数中位数达到 1,574 条，头部商品积累了明显优势。相关关键词的搜索量和购买量不能直接换算成新书销量。月销数据来自销售排名估算，类目上榜数量也不能说明新书进入类目后就能获得稳定曝光。
 
 ## 常见问题
 
-### sudoku books for adults 在亚马逊美国站每月有多少搜索量？
+### sudoku books for adults 每个月有多少人搜索？
 
-2026 年 10 月月搜索量为 79,061 次，搜索后购买量为 12,413 次，购买率为 15.7%。环比增长为 0.68%。
+2026 年 11 月，亚马逊美国站该词月搜索量估算为 92,068 次，搜索后购买量为 19,343 次，购买率为 21.0%。搜索量环比增长 16.45%，全年搜索高峰出现在 2 月和 6 月。
 
-### 成人数独书的竞争激烈吗？新书还有机会吗？
+### 独立出版作者进入成人数独书市场容易吗？
 
-在售书有 200 本，评论数中位数为 10 条，71.5% 的书评论少于 50 条，84.5% 为独立出版。纸书搜索第一页评论数中位数为 821 条，头部商品的竞争优势较明显，但整个市场仍有不少评论积累较少的商品。
+截至 2026 年 12 月 29 日，在售样本中独立出版书占 86.0%，评论数中位数为 10 条，低于 50 条评论的书占 73.5%。纸质书搜索第一页前 10 本自然排名商品的评论数中位数为 1,574 条，说明头部竞争仍然较强。
 
-### 成人数独书在亚马逊通常卖多少钱？
+### 成人数独书通常卖多少钱，有多少页？
 
-在售书价格中位数为 $9.99，P25 为 $9.99，P75 为 $13.95。页数中位数为 142 页，$8-$10 是书籍数量最多的价格区间，共有 72 本。
+亚马逊美国站在售书的价格中位数为 $10.99，P25 至 P75 为 $9.99 至 $13.85。页数中位数为 140 页，样本中有 196 本纸质书和 4 本 Kindle 电子书。
 
-### 成人数独书有哪些值得研究的相关关键词？
+### 成人数独书有哪些值得研究的细分关键词？
 
-sudoku books for adults large print 月搜索量为 4,480 次，large print sudoku books for adults 为 1,228 次。sudoku books for adults spiral bound 有 471 次搜索和 336 个竞争产品，是这组相关词中竞争产品数量最少的词。
+sudoku books for adults large print 月搜索量为 5,980 次，商品数为 3,191 本；easy sudoku books for adults 月搜索量为 3,273 次，商品数为 3,583 本。sudoku books for adults spiral bound 月搜索量为 680 次，商品数为 525 本，相关商品数量相对较少。
 
 ## 方法与局限
 
-搜索量、购买量和环比是 2026-10 的估算值。在卖的书是近 30 天 KDPTop 见到的、标题里有「sudoku books for adults」每个单词（不分先后、单复数）的书，共 18,119 本；评论、销量、价格和标题的统计用其中有销量估算、卖得最好的 200 本，所以这些数字说的是一本新书要面对的头部，不是全部同类书。销量是根据销售排名估算的。
+搜索量、购买量和环比是 2026-11 的估算值。在卖的书是近 30 天 KDPTop 见到的、标题里有「sudoku books for adults」每个单词（不分先后、单复数）的书，共 6,998 本；评论、销量、价格和标题的统计用其中有销量估算、卖得最好的 200 本，所以这些数字说的是一本新书要面对的头部，不是全部同类书。销量是根据销售排名估算的。
 
-标题长度、标题里写的数量（比如“100 puzzles”）和承诺用词是按规则从标题里读出来的，说的是标题上写了什么，没有核对书里是不是真有这么多。“标题写法”“商品页承诺”“用在”和“多半谁在买”是语言模型读其中 194 本书的商品页后从固定选项里选的，最后一项是推测。
+标题长度、标题里写的数量（比如“100 puzzles”）和承诺用词是按规则从标题里读出来的，说的是标题上写了什么，没有核对书里是不是真有这么多。“标题写法”“商品页承诺”“用在”和“多半谁在买”是语言模型读其中 200 本书的商品页后从固定选项里选的，最后一项是推测。
 
 搜索第一页的数据来自 KDPTop 对这个词的一次页面读取。广告位随时间、买家和收货地变化，占比只是这一次读到的样本。
 
@@ -208,6 +219,7 @@ sudoku books for adults large print 月搜索量为 4,480 次，large print sudo
 
 ## 版本记录
 
+- v2 · 2026-12-30 · 数据更新到 2026-12-29
 - v1 · 2026-11-29 · 首次发布
 
 ## 数据下载
@@ -220,11 +232,11 @@ sudoku books for adults large print 月搜索量为 4,480 次，large print sudo
 ## 引用本报告
 
 ```
-KDPTop Research (2026). 「sudoku books for adults」KDP 关键词报告：搜索量、竞争和在卖的书（2026 年 11 月）. 版本 1, 2026-11-29. https://kdptop.com/research/zh/keywords/sudoku-books-for-adults/
+KDPTop Research (2026). 「sudoku books for adults」KDP 关键词报告：搜索量、竞争和在卖的书（2026 年 12 月）. 版本 2, 2026-12-30. https://kdptop.com/research/zh/keywords/sudoku-books-for-adults/
 ```
 
 正文和数据以 CC BY 4.0 许可发布，引用请注明「来源：KDPTop（kdptop.com）」并附链接。
 
 ---
 
-> 来源：「sudoku books for adults」KDP 关键词报告：搜索量、竞争和在卖的书（2026 年 11 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/keywords/sudoku-books-for-adults/
+> 来源：「sudoku books for adults」KDP 关键词报告：搜索量、竞争和在卖的书（2026 年 12 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/keywords/sudoku-books-for-adults/

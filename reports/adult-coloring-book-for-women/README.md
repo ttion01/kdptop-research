@@ -1,194 +1,204 @@
-# "Adult Coloring Book For Women" on Amazon KDP: Search Volume, Competition and Best Sellers (November 2026)
+# "Adult Coloring Book For Women" on Amazon KDP: Search Volume, Competition and Best Sellers (December 2026)
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/keywords/adult-coloring-book-for-women/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-11-28) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-30) · [Methodology](../../methodology.md)
 
-**Data window**: Oct 29, 2026 to Nov 27, 2026  
+**Data window**: Nov 30, 2026 to Dec 29, 2026  
 **Sample**: the 200 best-selling books on Amazon.com with the words "adult coloring book for women" in the title
 
-Adult coloring book for women generated 117,948 Amazon searches in October 2026. Review sales, competition, pricing, title patterns and related keywords.
+The keyword adult coloring book for women generated 137,314 Amazon searches in November 2026. The data covers sales, prices, competition and related keywords.
 
 | Monthly searches | Median reviews | Median price |
 |---|---|---|
-| **117,948** | **10** | **$9.99** |
+| **137,314** | **10** | **$9.99** |
 
 ## Key findings
 
-1. The Amazon.com search term adult coloring book for women generated 117,948 estimated searches and 12,998 purchases in October 2026. Searches increased 2.68% from the previous month.
-2. Among the 200 selling print books for adult coloring book for women, the median review count is 10. A total of 68.0% have fewer than 50 reviews, suggesting that a large review base is not a requirement for many titles to compete as of November 27, 2026.
-3. Independently published books make up 88.0% of the 200 selling books for adult coloring book for women. A further 37.5% were published within the last year as of November 27, 2026.
-4. Selling adult coloring books for women have a median price of $9.99. The middle half are priced between $9.42 and $9.99, and the median book length is 100 pages as of November 27, 2026.
-5. Relaxation appears in 58.0% of titles for adult coloring books for women. Subject-plus-format wording accounts for 73.0% of analyzed listings, making it the most common title structure as of November 27, 2026.
+1. Amazon.com recorded 137,314 searches for adult coloring book for women in November 2026, followed by 20,460 purchases. Search volume increased 16.42% month over month, with demand reaching its peak in October.
+2. The Amazon.com sample of 200 selling books had a median of 10 reviews as of December 29, 2026. A total of 75.0% had fewer than 50 reviews, and independently published books accounted for 91.0% of the sample.
+3. The median price of Amazon.com adult coloring books for women was $9.99 as of December 29, 2026. The middle half of books cost between $8.99 and $10.13. Median book length was 102 pages.
+4. Relaxation was the most common promise in Amazon.com titles, appearing in 54.5% of the 200 books examined as of December 29, 2026. The subject plus format structure was the most common title construction, accounting for 76.0%.
+5. The related keyword adult coloring book for women spiral bound recorded 866 searches and 1,129 competing products in November 2026. It had fewer competing products than the other listed related terms with comparable search demand.
 
 ## How many people search for "adult coloring book for women" on Amazon?
 
-Amazon.com recorded 117,948 estimated searches for adult coloring book for women in October 2026, resulting in 12,998 purchases and an 11.0% purchase rate. Search volume rose 2.68% month over month, with October identified as the peak month. The keyword attracts substantial buyer activity, but publishers should use purchase figures alongside search volume when estimating the potential audience for a new title.
+Amazon searches for adult coloring book for women reached 137,314 in November 2026, followed by 20,460 purchases. Search volume increased 16.42% month over month, with demand peaking in October. The purchase rate was 14.9%, showing that a meaningful share of search activity translated into purchases.
 
-![Search interest by month](https://kdptop.com/research/img/adult-coloring-book-for-women/20261128173541/season-en.webp)
+![Search interest by month](https://kdptop.com/research/img/adult-coloring-book-for-women/20261230203507/season-en.webp)
 
 | Metric | Value |
 |---|---|
-| Monthly searches (estimate) | 117,948 |
-| Month of the data | 2026-10 |
-| Monthly purchases (estimate) | 12,998 |
-| Searches that end in a purchase | 11.0% |
-| Change from the month before | +2.7% |
-| Competing products in search | 28,463 |
-| Books seen in 30 days with these words in the title | 9,683 |
+| Monthly searches (estimate) | 137,314 |
+| Month of the data | 2026-11 |
+| Monthly purchases (estimate) | 20,460 |
+| Searches that end in a purchase | 14.9% |
+| Change from the month before | +16.4% |
+| Competing products in search | 26,924 |
+| Books seen in 30 days with these words in the title | 2,195 |
 | Peak months | Oct |
 
 ## How hard is it to compete for "adult coloring book for women"?
 
-The 200 selling books have a median of 10 reviews, and 97 have fewer than 10. Review counts vary considerably by format: the first organic print-book search page has a median of 4,079 reviews, compared with 6 for the Kindle eBook page. Independently published books account for 88.0% of the selling-book sample. On the first print search page, 60.0% are independently published, compared with 80.0% of Kindle eBooks. A total of 37.5% of selling books were published in the last year, while 5.5% sell an estimated 100 or more copies monthly. The sample contains 200 print books and no Kindle eBooks.
+The 200 selling books had a median of 10 reviews, and 75.0% had fewer than 50 reviews. This suggests that publishers can enter the market without matching the review counts of established titles. First-page results show a substantial difference between formats, however. The top 10 organic print books had a median of 4,960 reviews, compared with 6 reviews for the top 10 Kindle eBooks. Independently published books accounted for 90.0% of print results and 70.0% of Kindle results. Neither format included books published in the last 90 days among the observed first-page results. Across the 200 selling books, 91.0% were independently published, 42.5% were published in the last year, and 7.5% sell an estimated 100 or more copies per month. Median estimated monthly sales across the sample were 12 units.
 
-![How many reviews the books have](https://kdptop.com/research/img/adult-coloring-book-for-women/20261128173541/reviews-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/adult-coloring-book-for-women/20261230203507/reviews-en.webp)
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/adult-coloring-book-for-women/20261128173541/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/adult-coloring-book-for-women/20261230203507/units-en.webp)
 
 | First search page | Print books | Kindle eBooks |
 |---|---|---|
 | Top organic books | 10 | 10 |
-| Median reviews | 4,079 | 6 |
-| Independently published | 60.0% | 80.0% |
-| Published in the last 90 days | 0.0% | 30.0% |
-| Est. monthly revenue of those books | $145,012 | $734 |
+| Median reviews | 4,960 | 6 |
+| Independently published | 90.0% | 70.0% |
+| Published in the last 90 days | 0.0% | 0.0% |
+| Est. monthly revenue of those books | $226,608 | $954 |
 | Sponsored cards (one reading) | 27.3% | 0.0% |
-| Read on | 2026-11-27 | 2026-11-27 |
+| Read on | 2026-12-29 | 2026-12-30 |
 
 | Metric | Value |
 |---|---|
 | Median reviews | 10 |
-| Books with under 50 reviews | 68.0% |
-| Median est. monthly sales | 10 |
-| Books selling 100+ a month (est.) | 5.5% |
-| Independently published | 88.0% |
-| Published in the last 12 months | 37.5% |
+| Books with under 50 reviews | 75.0% |
+| Median est. monthly sales | 12 |
+| Books selling 100+ a month (est.) | 7.5% |
+| Independently published | 91.0% |
+| Published in the last 12 months | 42.5% |
 
 ## What do "adult coloring book for women" books cost, and how long are they?
 
-The median selling price is $9.99, with the middle half of books priced between $9.42 and $9.99. Most listings fall within the $8-$10 band, which contains 126 books. The median length is 100 pages, providing a reference point for publishers assessing production costs and price positioning.
+The median price is $9.99, and the middle half of books fall between $8.99 and $10.13. Prices cluster in the $8-$10 band, which contains 104 books. Median book length is 102 pages, providing a useful benchmark for publishers planning a print edition.
 
-![Price distribution](https://kdptop.com/research/img/adult-coloring-book-for-women/20261128173541/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/adult-coloring-book-for-women/20261230203507/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $9.99 |
-| Price range (P25-P75) | $9.42-$9.99 |
-| Median page count | 100 |
+| Price range (P25-P75) | $8.99-$10.13 |
+| Median page count | 102 |
 | Print books | 200 |
 | Kindle eBooks | 0 |
 
 ## Which "adult coloring book for women" books sell best?
 
-The leading books pair coloring with a specific theme or an additional activity. Color & Frame - Bible Coloring: Psalms: 63 Coloring Pages with Bible Verses | Christian Devotional Book Gift for Women, Adults, Teens & Faith-Based Relaxation | Perforated, Spiral Bound leads the sample with 1,920 estimated monthly sales at $6.97 and 128 pages. You're Awesome: Coloring Book Of Inspirational Quotes To Boost Your Mood and Confidence For Women, Teens & Adults sells an estimated 480 copies monthly. Minimalist Art: Adult Coloring Book for Women and Teens with Easy Boho Designs for Stress Relief and Relaxation (Easy Coloring Books) follows with an estimated 300 monthly sales. Devotional coloring books also feature among the leading titles, including Finding Peace in God's Embrace and Be Still and Know, both at 160 pages.
+Leading titles often pair coloring activities with a specific emotional or lifestyle benefit. Be Still and Know: Devotional Adult Coloring Book (75 Daily Devotions and Coloring Pages to Pause Your Busy Life) – The Perfect Gift for Christian Women (Faith Inspired Creativity) tops the list with 1,109 estimated monthly units, 160 pages and 895 reviews. Color & Frame - Bible Coloring: Psalms: 63 Coloring Pages with Bible Verses | Christian Devotional Book Gift for Women, Adults, Teens & Faith-Based Relaxation | Perforated, Spiral Bound follows with 1,011 estimated monthly units. Other approaches include inspirational quotes, as seen in You're Awesome: Coloring Book Of Inspirational Quotes To Boost Your Mood and Confidence For Women, Teens & Adults, and simpler designs, as seen in Minimalist Art: Adult Coloring Book for Women and Teens with Easy Boho Designs for Stress Relief and Relaxation (Easy Coloring Books). Mixed-format activity books also appear in the list, indicating that adjacent puzzle content can feature among leading results.
 
 | Title | Author | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|
-| [Color & Frame - Bible Coloring: Psalms: 63 Coloring Pages with Bible Verses \| Christian De](https://www.amazon.com/dp/1645585662) | New Seasons | $6.97 | 2,597 | 1,920 | 128 | 2021-03 |  |
-| [You're Awesome: Coloring Book Of Inspirational Quotes To Boost Your Mood and Confidence Fo](https://www.amazon.com/dp/B0BXN1TLYB) | Coco Wyo | $9.42 | 1,540 | 480 | 88 | 2023-03 | Yes |
-| [Minimalist Art: Adult Coloring Book for Women and Teens with Easy Boho Designs for Stress ](https://www.amazon.com/dp/1961737051) | Jade Summer | $9.82 | 787 | 300 | 108 | 2023-08 |  |
-| [Bad*ss Mother Puzzler Mixed Puzzles Book for Women: For Classy Sassy Smart*ssy People - Mo](https://www.amazon.com/dp/1646389131) | Parragon Books | $9.11 | 571 | 300 | 240 | 2024-05 |  |
-| [Finding Peace in God's Embrace: Devotional Adult Coloring Book (75 Daily Devotions and Col](https://www.amazon.com/dp/B0DT3CHG6K) | DaySpring | $9.64 | 120 | 198 | 160 | 2025-06 |  |
-| [Be Still and Know: Devotional Adult Coloring Book (75 Daily Devotions and Coloring Pages t](https://www.amazon.com/dp/1648709176) | DaySpring | $7.89 | 858 | 177 | 160 | 2023-07 |  |
-| [Cozy Moments to Calm Your Heart: Devotional Adult Coloring Book (77 Daily Devotions and Co](https://www.amazon.com/dp/B0CZSG5R55) | DaySpring | $11.49 | 191 | 153 | 160 | 2024-10 |  |
-| [Set Your Mind on Things Above: Devotional Adult Coloring Book (75 Daily Devotions and Colo](https://www.amazon.com/dp/B092K5HFY6) | DaySpring | $9.12 | 1,635 | 150 | 160 | 2021-11 |  |
-| [COZY GIRL CHRISTMAS Coloring Book: Coloring Book for Women, Adults, and Teens Featuring Co](https://www.amazon.com/dp/B0FQPD3D8H) | Night Moons Press | $9.99 | 2 | 141 | 92 | 2025-09 | Yes |
-| [Bold and Easy Coloring Book for Adults: Comfy Girl Cute, Simple and Cozy Designs for Women](https://www.amazon.com/dp/B0DX2278TZ) | BJB Publishing | $6.99 | 858 | 132 | 108 | 2025-02 | Yes |
-| [Brain Games - Color by Number: Butterflies - Stress-Free Adult Coloring Book with Tear-Out](https://www.amazon.com/dp/1645584356) | Publications International Ltd. | $9.30 | 3,729 | 105 | 64 | 2020-11 |  |
-| ["DOGS-IN-CARS" A Mandala Coloring Book for Boys, Girls, Teens, Men, Women, Adults and Seni](https://www.amazon.com/dp/B0CTC1ZWTY) | Carefree Coloring | $9.99 | 256 | 96 | 108 | 2024-01 | Yes |
-| [Black Girl Life: Coloring Book for Adults and Teens Featuring African American Women in Co](https://www.amazon.com/dp/B0GHZ679SL) | Maison Nook | $9.99 | 62 | 93 | 88 | 2026-01 | Yes |
-| [Bold and Easy Coloring Book: Cozy Me Time Cute and Comfy Self-Love Designs for Adults, Wom](https://www.amazon.com/dp/1997873052) | BJB Publishing | $5.99 | 198 | 81 | 108 | 2025-10 |  |
-| [Bold and Easy Coloring Book: Simple Large Print Bows, Blossoms & Flowers for Adults, Women](https://www.amazon.com/dp/B0DCGQFCXG) | BJB Publishing | $6.99 | 433 | 75 | 108 | 2024-08 | Yes |
+| [Be Still and Know: Devotional Adult Coloring Book (75 Daily Devotions and Coloring Pages t](https://www.amazon.com/dp/1648709176) | DaySpring | $9.77 | 895 | 1,109 | 160 | 2023-07 |  |
+| [Color & Frame - Bible Coloring: Psalms: 63 Coloring Pages with Bible Verses \| Christian De](https://www.amazon.com/dp/1645585662) | New Seasons | $11.17 | 2,658 | 1,011 | 128 | 2021-03 |  |
+| [You're Awesome: Coloring Book Of Inspirational Quotes To Boost Your Mood and Confidence Fo](https://www.amazon.com/dp/B0BXN1TLYB) | Coco Wyo | $9.95 | 1,557 | 680 | 88 | 2023-03 | Yes |
+| [Minimalist Art: Adult Coloring Book for Women and Teens with Easy Boho Designs for Stress ](https://www.amazon.com/dp/1961737051) | Jade Summer | $9.99 | 808 | 566 | 108 | 2023-08 |  |
+| [Bad*ss Mother Puzzler Mixed Puzzles Book for Women: For Classy Sassy Smart*ssy People - Mo](https://www.amazon.com/dp/1646389131) | Parragon Books | $9.99 | 598 | 413 | 240 | 2024-05 |  |
+| [Bold and Easy Coloring Book for Adults: Comfy Girl Cute, Simple and Cozy Designs for Women](https://www.amazon.com/dp/B0DX2278TZ) | BJB Publishing | $7.99 | 882 | 321 | 108 | 2025-02 | Yes |
+| [Cozy Moments to Calm Your Heart: Devotional Adult Coloring Book (77 Daily Devotions and Co](https://www.amazon.com/dp/B0CZSG5R55) | DaySpring | $11.49 | 217 | 262 | 160 | 2024-10 |  |
+| [Finding Peace in God's Embrace: Devotional Adult Coloring Book (75 Daily Devotions and Col](https://www.amazon.com/dp/B0DT3CHG6K) | DaySpring | $9.64 | 143 | 257 | 160 | 2025-06 |  |
+| [Set Your Mind on Things Above: Devotional Adult Coloring Book (75 Daily Devotions and Colo](https://www.amazon.com/dp/B092K5HFY6) | DaySpring | $9.12 | 1,648 | 228 | 160 | 2021-11 |  |
+| [The Ultimate Stress Relief Adult Activity Book: Cozy Coloring, Word Searches, Sudoku, Cros](https://www.amazon.com/dp/B0HF3PGGWK) | Julie Demyanovich | $13.99 | 18 | 156 | 192 | 2026-10 |  |
+| ["DOGS-IN-CARS" A Mandala Coloring Book for Boys, Girls, Teens, Men, Women, Adults and Seni](https://www.amazon.com/dp/B0CTC1ZWTY) | Carefree Coloring | $9.99 | 264 | 144 | 108 | 2024-01 | Yes |
+| [Brain Games - Color by Number: Butterflies - Stress-Free Adult Coloring Book with Tear-Out](https://www.amazon.com/dp/1645584356) | Publications International Ltd. | $9.30 | 3,748 | 129 | 64 | 2020-11 |  |
+| [Bold and Easy Coloring Book: Simple Large Print Bows, Blossoms & Flowers for Adults, Women](https://www.amazon.com/dp/B0DCGQFCXG) | BJB Publishing | $6.99 | 446 | 127 | 108 | 2024-08 | Yes |
+| [Swear Word Coloring Book for Women: Cuss and Color: Funny Offensive Cursing, Easy Mandalas](https://www.amazon.com/dp/B09DN194PJ) | Sassy Quotes Press | $9.99 | 588 | 124 | 71 | 2021-08 | Yes |
+| [Black Women Coloring Book: 50 Coloring Pages of Beautiful Black Women for Adults: African ](https://www.amazon.com/dp/B0DH4KKF38) | Artrust | $9.99 | 415 | 112 | 104 | 2024-09 | Yes |
 
 ## How do the best sellers word their titles?
 
-Relaxation is the most frequent title promise, appearing in 58.0% of titles. Subject-plus-format wording accounts for 73.0% of analyzed listings, making it the leading construction. The median title length is 5 words, compared with 18 words for subtitles; 99.0% of books have subtitles. A stated count appears in 14.5% of titles. Among the 15 books that state a number of designs, the median is 50. Among the 13 books that state a number of pages, the median is also 50. Other title claims include easy or for beginners in 18.5%, funny in 15.5%, bold lines in 15.0%, and large print in 5.5%. These figures reflect the wording used in titles and do not verify the actual contents of the books.
+Relaxation is the most common title promise, and subject plus format is the leading construction, appearing in 76.0% of the books examined. Titles have a median length of 5 words, while subtitles have a median length of 18 words. A subtitle appears in 98.5% of books. Counts appear in 15.0% of titles that state a quantity. Among titles specifying designs, the median stated count is 50 across 15 books. For titles specifying pages, the median stated count is also 50 across 14 books. Other claims include easy or beginner-friendly content in 16.0% of titles, funny content in 13.5%, bold lines in 11.0%, and large print in 5.5%. These figures reflect title wording and do not verify the contents of the books.
 
 | What the titles say | Share or value |
 |---|---|
 | Median title length (words) | 5 |
-| Books with a subtitle | 99.0% |
+| Books with a subtitle | 98.5% |
 | Median subtitle length (words) | 18 |
-| Books that state a count in the title | 14.5% |
+| Books that state a count in the title | 15.0% |
 | Median number of designs stated | 50 (15 books) |
-| Median number of pages stated | 50 (13 books) |
-| Title says: relaxing | 58.0% |
-| Title says: easy / for beginners | 18.5% |
-| Title says: funny | 15.5% |
-| Title says: bold lines | 15.0% |
+| Median number of pages stated | 50 (14 books) |
+| Title says: relaxing | 54.5% |
+| Title says: easy / for beginners | 16.0% |
+| Title says: funny | 13.5% |
+| Title says: bold lines | 11.0% |
 | Title says: large print | 5.5% |
 | Title names a use: gift | 23.5% |
-| Title names a use: self-improvement | 8.0% |
-| Title names a use: daily practice | 5.0% |
+| Title names a use: self-improvement | 6.5% |
 
-| A language model's reading of 178 of the listings | Share |
+| A language model's reading of 200 of the listings | Share |
 |---|---|
-| Title built as: subject + format | 73.0% |
-| Title built as: leads with a benefit | 11.2% |
-| Title built as: names the reader | 6.7% |
-| Title built as: leads with a number | 5.6% |
-| Listing promises: relaxing | 90.4% |
-| Listing promises: illustrated / full color | 35.4% |
-| Listing promises: easy / for beginners | 29.2% |
-| Listing promises: single-sided pages | 21.3% |
-| Listing promises: funny | 14.6% |
-| Listing promises: bold lines | 13.5% |
-| Used for: gift | 64.0% |
-| Used for: daily practice | 14.6% |
-| Used for: self-improvement | 13.5% |
-| Used for: therapy and care | 5.1% |
-| Likely buyer (a guess): the reader | 59.0% |
-| Likely buyer (a guess): a gift giver | 37.6% |
+| Title built as: subject + format | 76.0% |
+| Title built as: names the reader | 8.5% |
+| Title built as: leads with a benefit | 7.5% |
+| Title built as: leads with a number | 5.0% |
+| Listing promises: relaxing | 94.0% |
+| Listing promises: illustrated / full color | 41.0% |
+| Listing promises: easy / for beginners | 28.5% |
+| Listing promises: single-sided pages | 25.0% |
+| Listing promises: funny | 15.5% |
+| Listing promises: bold lines | 12.0% |
+| Used for: gift | 73.5% |
+| Used for: self-improvement | 19.5% |
+| Used for: daily practice | 12.0% |
+| Likely buyer (a guess): the reader | 65.0% |
+| Likely buyer (a guess): a gift giver | 34.5% |
 
 | Who the books are for | Share |
 |---|---|
-| adults | 69.7% |
-| ages 13-17 | 24.7% |
-| ages 6-8 | 3.4% |
-| ages 9-12 | 1.7% |
-| for women | 94.4% |
-| for stress relief | 68.0% |
-| with diverse characters | 19.1% |
-| for girls | 18.5% |
+| adults | 70.0% |
+| ages 13-17 | 25.5% |
+| ages 6-8 | 2.5% |
+| ages 9-12 | 1.5% |
+| for women | 95.5% |
+| for stress relief | 69.5% |
+| with diverse characters | 21.5% |
+| for girls | 20.5% |
 
 ## Which related search terms and categories should you use?
 
-Three related terms combine measurable search volume with fewer competing products than the main keyword. Fall adult coloring book for women has 757 searches and 1,692 products. Adult coloring book for women with markers has 660 searches and 2,994 products. Adult coloring book for women spiral bound has 512 searches and 1,209 products. Of these three terms, the spiral-bound keyword has the fewest competing products, while the markers keyword records the most purchases at 22. Each offers a different positioning option, although search and purchase volumes are considerably lower than those for the main keyword. The dataset does not include category ranking data, so it does not support recommendations for specific Amazon categories.
+Two related terms have relatively low competition: adult coloring book for women spiral bound, with 866 searches and 1,129 products, and spiral adult coloring book for women, with 378 searches and 1,246 products. Fall adult coloring book for women recorded 757 searches and 1,692 products. Stress relief anxiety adult coloring book for women had 900 searches and 3,116 products. The markers-related term recorded 978 searches and 3,790 products, with an average price of $19.95. Each term points to a different product-positioning angle, although purchase figures vary. The listed competing books rank in Painting, with 5 books, Still Life, with 3 books, and Annuals, with 3 books.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
+| funny adult coloring book for women | 1,079 | 11 | 5,552 | $9.80 |
+| adult coloring book for women with markers | 978 | 29 | 3,790 | $19.95 |
+| stress relief anxiety adult coloring book for women | 900 | 6 | 3,116 | $9.90 |
+| adult coloring book for women spiral bound | 866 | 28 | 1,129 | $7.99 |
 | fall adult coloring book for women | 757 | 7 | 1,692 | $9.99 |
-| adult coloring book for women with markers | 660 | 22 | 2,994 | $19.95 |
-| adult coloring book for women spiral bound | 512 | 14 | 1,209 | $9.99 |
+| large print adult coloring book for women | 509 | 4 | 4,974 | $9.30 |
+| spiral adult coloring book for women | 378 | 4 | 1,246 | $9.98 |
+
+| Category | Charting books that use the term |
+|---|---|
+| [Painting](https://kdptop.com/kdp/categories/painting-8298111011/) | 5 |
+| [Still Life](https://kdptop.com/kdp/categories/still-life-15762871/) | 3 |
+| [Annuals](https://kdptop.com/kdp/categories/annuals-5249/) | 3 |
 
 ## Should you publish a "adult coloring book for women" book?
 
-The data supports entering the adult coloring book for women market when a publisher can offer a distinct subject or format. Search volume reached 117,948 in October 2026, and independently published titles account for 88.0% of the 200 selling books. This shows that indie publishers already have a substantial presence in the market. The median review count of 10 also indicates that many selling titles compete without a large established review base.
+Adult coloring book for women is a viable niche for further research. It generated 137,314 searches and 20,460 purchases in November 2026, and independently published books accounted for 91.0% of the selling-book sample. The median review count of 10 and the 42.5% share of books published in the last year show that relatively new titles have a place alongside established products. However, only 7.5% of the sample sell an estimated 100 or more copies per month, so stronger sales are concentrated among a smaller group of books.
+
+The supplied keyword data points to spiral-bound editions and seasonal fall coloring books as potential positioning opportunities. Both have fewer competing products than several other related terms. Publishers should also consider the established competition among print books on the first search page, where the median review count is 4,960. Leading titles frequently focus on Christian devotionals, relaxation and inspirational content. A new book will need a clearly defined subject and format, with title promises that match the actual interior. The October demand peak is also worth considering when planning seasonal publication dates.
 
 ## Common questions
 
 ### How many people search for adult coloring book for women on Amazon?
 
-Amazon.com recorded 117,948 estimated searches for adult coloring book for women in October 2026. These searches resulted in 12,998 purchases, an 11.0% purchase rate.
+Amazon recorded an estimated 137,314 searches for adult coloring book for women in November 2026. These searches were followed by 20,460 purchases, representing a purchase rate of 14.9%.
 
-### How much competition is there for adult coloring books for women?
+### How competitive is the adult coloring book for women niche on Amazon KDP?
 
-The dataset includes 28,463 competing products and 200 selling books. The selling books have a median of 10 reviews, and 68.0% have fewer than 50 reviews. An estimated 5.5% sell 100 or more copies monthly.
+The selling-book sample contained 200 titles, with a median of 10 reviews. A total of 75.0% had fewer than 50 reviews. Independently published books accounted for 91.0% of the sample, and 42.5% were published in the last year.
 
-### What price should I use for an adult coloring book for women?
+### What is the average price of an adult coloring book for women?
 
-The median selling-book price is $9.99, and the middle-half price range is $9.42 to $9.99. The median book has 100 pages, while 126 of the 200 selling books are priced in the $8-$10 band.
+The median Amazon price was $9.99, with the middle half of books priced between $8.99 and $10.13. Median book length was 102 pages, and 104 of the 200 books were priced between $8 and $10.
 
-### What keywords should I target for an adult coloring book for women?
+### What are the best related keywords for adult coloring books for women?
 
-Consider fall adult coloring book for women, which has 757 searches and 1,692 products; adult coloring book for women with markers, with 660 searches and 2,994 products; and adult coloring book for women spiral bound, with 512 searches and 1,209 products. The spiral-bound term has the fewest competing products among these three, while the markers term records 22 purchases.
+Adult coloring book for women spiral bound recorded 866 searches and 1,129 competing products in November 2026. Fall adult coloring book for women had 757 searches and 1,692 products, while stress relief anxiety adult coloring book for women recorded 900 searches and 3,116 products. These terms offer more specific product-positioning options than the main keyword.
 
 ## Method and limits
 
-Search volume, purchases and the monthly change are estimates for 2026-10. The selling books are those KDPTop saw in the last 30 days whose title has every word of "adult coloring book for women" (any order, singular or plural): 9,683 books. Reviews, sales, prices and title wording are counted on the 200 best sellers among those with a sales estimate, so the figures describe the top a new book stands next to, not every book of the kind. Sales are estimated from sales rank.
+Search volume, purchases and the monthly change are estimates for 2026-11. The selling books are those KDPTop saw in the last 30 days whose title has every word of "adult coloring book for women" (any order, singular or plural): 2,195 books. Reviews, sales, prices and title wording are counted on the 200 best sellers among those with a sales estimate, so the figures describe the top a new book stands next to, not every book of the kind. Sales are estimated from sales rank.
 
-Title length, the counts a title states ("100 puzzles") and promise words are read off the titles by rule: they say what the title says, and nobody checked the book holds that many. "Title built as", "listing promises", "used for" and "likely buyer" are a language model's choices from fixed lists after reading 178 of the listings; the last is a guess.
+Title length, the counts a title states ("100 puzzles") and promise words are read off the titles by rule: they say what the title says, and nobody checked the book holds that many. "Title built as", "listing promises", "used for" and "likely buyer" are a language model's choices from fixed lists after reading 200 of the listings; the last is a guess.
 
 The first search page is one reading of the page by KDPTop. Sponsored cards change with the time, the shopper and the delivery location, so their share is a sample of that one reading.
 
@@ -200,6 +210,7 @@ Definitions used in this report: [Monthly searches](../../methodology.md#search-
 
 ## Version history
 
+- v2 · 2026-12-30 · Data refreshed to 2026-12-29
 - v1 · 2026-11-28 · First published
 
 ## Download the data
@@ -212,11 +223,11 @@ Definitions used in this report: [Monthly searches](../../methodology.md#search-
 ## Cite this report
 
 ```
-KDPTop Research (2026). "Adult Coloring Book For Women" on Amazon KDP: Search Volume, Competition and Best Sellers (November 2026). Version 1, 2026-11-28. https://kdptop.com/research/keywords/adult-coloring-book-for-women/
+KDPTop Research (2026). "Adult Coloring Book For Women" on Amazon KDP: Search Volume, Competition and Best Sellers (December 2026). Version 2, 2026-12-30. https://kdptop.com/research/keywords/adult-coloring-book-for-women/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
 
 ---
 
-> Source: "Adult Coloring Book For Women" on Amazon KDP: Search Volume, Competition and Best Sellers (November 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/keywords/adult-coloring-book-for-women/
+> Source: "Adult Coloring Book For Women" on Amazon KDP: Search Volume, Competition and Best Sellers (December 2026), KDPTop (kdptop.com). Original: https://kdptop.com/research/keywords/adult-coloring-book-for-women/
