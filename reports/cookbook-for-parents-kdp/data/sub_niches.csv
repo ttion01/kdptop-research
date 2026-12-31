@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+cookbook,,parents,adult,1858,1173,46,12.99,1128,77
+cookbook,christmas,parents,,206,88,14,12.99,69,69
+cookbook,new_year,parents,,16,4,2,15.57,6,65
+cookbook,thanksgiving,parents,,99,45,10,14.0,28,62
+cookbook,,parents,9-12,108,73,56,13.04,85,60
+cookbook,,parents,6-8,59,28,30,9.99,71,58
+cookbook,winter,parents,,12,4,8,9.99,2,58
+cookbook,summer,parents,,23,11,86,14.99,49,58
+cookbook,,parents,13-17,12,8,10,12.99,2,56
+cookbook,hanukkah,parents,,11,7,8,16.44,1,55

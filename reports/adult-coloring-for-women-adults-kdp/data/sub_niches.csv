@@ -1,0 +1,8 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+coloring_adult,christmas,women,adult,92,26,5,9.99,280,71
+coloring_adult,winter,women,adult,60,14,4,9.99,15,66
+coloring_adult,valentines,women,adult,22,10,50,9.99,32,57
+coloring_adult,new_year,women,adult,13,3,4,9.99,0,55
+coloring_adult,wedding,women,adult,12,10,5,9.99,1,52
+coloring_adult,birthday,women,adult,12,9,52,9.99,45,50
+coloring_adult,halloween,women,adult,17,14,16,9.99,7,46
