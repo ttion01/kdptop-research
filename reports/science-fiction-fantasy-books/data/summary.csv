@@ -1,0 +1,20 @@
+metric,value
+search_term,science fiction fantasy books
+data_month,2026-09
+monthly_searches,2786
+monthly_purchases,14
+purchase_rate_pct,0.5
+growth_mom_pct,1.0
+competing_products,143315
+titles_seen_30d,885
+sample_books,200
+median_reviews,10
+under_50_reviews_pct,65.5
+median_monthly_units,6
+sell_100_plus_pct,1.0
+indie_share_pct,16.0
+published_last_year_pct,27.5
+median_price,12.99
+price_p25,7.87
+price_p75,19.99
+median_pages,274

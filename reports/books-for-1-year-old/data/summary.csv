@@ -1,0 +1,20 @@
+metric,value
+search_term,books for 1 year old
+data_month,
+monthly_searches,76261
+monthly_purchases,579
+purchase_rate_pct,0.8
+growth_mom_pct,
+competing_products,4801
+titles_seen_30d,827
+sample_books,200
+median_reviews,4
+under_50_reviews_pct,73.5
+median_monthly_units,3
+sell_100_plus_pct,2.0
+indie_share_pct,68.5
+published_last_year_pct,27.6
+median_price,7.99
+price_p25,4.99
+price_p75,11.99
+median_pages,74
