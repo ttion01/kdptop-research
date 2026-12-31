@@ -2,174 +2,174 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/picture-book-christian-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 1 (2026-12-15) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-31) · [Methodology](../../methodology.md)
 
-**Data window**: Nov 15, 2026 to Dec 14, 2026  
-**Sample**: 2,554 books in this niche on Amazon.com lists
+**Data window**: Dec 1, 2026 to Dec 30, 2026  
+**Sample**: 2,496 books in this niche on Amazon.com lists
 
-Christian picture books have a niche score of 79, with 2,554 books tracked and estimated daily sales of 2,052 units on Amazon.
+Christian picture books score 80 across 2,496 listed titles. Estimated daily sales total 1,966 units, the median review count is 12, and the median price is $11.99.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **2,554** | **15** | **10/2248** |
+| **2,496** | **12** | **5/2128** |
 
 ## Key findings
 
-1. Amazon.com Christian picture books scored 79 in November-December 2026, placing 10th among 2,248 niches.
-2. Christian picture books included 2,554 books across Best Sellers and New Releases lists, with estimated daily sales of 2,052 units as of December 14, 2026.
-3. New publishers face a relatively low review barrier: 1,716 books had fewer than 10 reviews, and 77.4% had fewer than 50 reviews in the November 15-December 14, 2026 sample.
-4. Independent publishers accounted for 48.7% of sampled Christian picture books. As of December 14, 2026, 67.3% of the books had been published within the last year.
-5. Picture book Christian, ages 3-5 scored 78 across 1,432 books, with a median of 14 reviews. It was the highest-scoring age-specific sub-niche in the December 2026 data.
+1. Picture book Christian ranks 5th among 2,128 Amazon KDP niches in December 2026, scoring 80 across 2,496 books listed in Best Sellers and New Releases.
+2. Amazon.com picture book Christian listings generate an estimated 1,966 sales per day as of December 30, 2026, showing that buyers are already purchasing books in this niche.
+3. The picture book Christian niche has a median of 12 reviews, and 79.2% of sampled books have fewer than 50 reviews. This leaves some room for newer publishers to enter the market.
+4. Independently published books account for 52.8% of the picture book Christian niche. In addition, 69.2% of sampled books were published in the last year.
+5. Christmas picture book Christian scores 75 with a median of 8 reviews. Picture book Christian, ages 3-5 scores 79 with a median of 10 reviews.
 
 ## How big is the niche
 
-The Christian picture book niche contained 2,554 books across Amazon Best Sellers and New Releases lists during November 15-December 14, 2026. The data included 1,186 Best Sellers entries and 1,558 New Releases entries, comprising 1,854 print books and 700 Kindle eBooks. Estimated daily sales across the niche reached 2,052 units.
+Picture book Christian contains 2,496 books across Amazon Best Sellers and New Releases lists, comprising 1,122 Best Sellers and 1,546 New Releases. Estimated daily sales reach 1,966 units. Print books account for 1,830 listings, compared with 666 Kindle eBooks. These list counts overlap because a book can appear in more than one location.
 
-The niche scored 79 out of 100 and ranked 10th among 2,248 niches. Demand received a full score of 1.0, the review barrier scored 0.943, and new-release inflow scored 0.852. These results place Christian picture books among the better-performing opportunities in the tracked KDP market.
+The niche scores 80 out of 100 and ranks 5th among 2,128 niches. Its demand component scores 0.998, the review barrier scores 0.954, and new-release inflow scores 0.869. Strong estimated sales, relatively low review counts and a steady flow of new releases contribute to its high ranking.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/picture-book-christian-kdp/20261215073219/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/picture-book-christian-kdp/20261231093242/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 2,554 |
-| of which on Best Sellers | 1,186 |
-| of which on New Releases | 1,558 |
-| Categories they rank in | 697 |
-| Est. daily sales of the Best Sellers books | 2,052 |
-| Published in the last 180 days and on Best Sellers | 248 |
-| Niche score (0-100) | 79 |
-| Score rank | 10 of 2248 |
+| Books on lists | 2,496 |
+| of which on Best Sellers | 1,122 |
+| of which on New Releases | 1,546 |
+| Categories they rank in | 674 |
+| Est. daily sales of the Best Sellers books | 1,966 |
+| Published in the last 180 days and on Best Sellers | 231 |
+| Niche score (0-100) | 80 |
+| Score rank | 5 of 2128 |
 
 ## Search demand
 
-Amazon search data recorded 215,233 searches and 19,436 purchases for "baby books", 132,689 searches and 12,168 purchases for "kids books", and 130,766 searches and 18,464 purchases for "christmas books for kids". The main search term, "picture book christian", has no search-volume figure in the supplied data. The broader children's book terms indicate substantial category demand, but they do not show how many shoppers specifically search for Christian picture books.
+The main search term is picture book christian. However, the supplied Amazon search-volume data does not provide an individual search count for this term. Related broader terms include baby books at 215,233 searches, kids books at 132,689, and christmas books for kids at 130,766. These figures show activity in related children's-book searches, but they cannot establish how many shoppers specifically search for Christian picture books.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
+| backpack | 627,482 | 6,776 | 138,468 | - |
 | baby books | 215,233 | 19,436 | 106,782 | $9.36 |
 | kids books | 132,689 | 12,168 | 237,928 | $9.99 |
 | christmas books for kids | 130,766 | 18,464 | 44,708 | $6.99 |
-| baby book | 130,172 | 2,395 | 60,044 | - |
-| miffy | 122,445 | 771 | 725 | - |
+| jumanji | 117,054 | 6,496 | 314 | - |
 | a christmas story | 113,632 | 4,454 | 122,590 | $9.02 |
+| elmo | 106,023 | 3,254 | 4,945 | - |
 | childrens books | 92,720 | 8,465 | 233,986 | - |
+| bear | 91,583 | 274 | 204,850 | - |
 | toddler books | 84,987 | 7,716 | 98,974 | - |
-| milo | 71,215 | 3,574 | 1,187 | - |
-| rapunzel | 53,451 | 641 | 6,045 | - |
 
 ## Competition and the review barrier
 
-Review counts suggest that publishers can enter this niche without competing exclusively against established titles. Of 2,551 sampled books, 1,716 had fewer than 10 reviews, 258 had 10-50, 113 had 50-100, 263 had 100-500, and 201 had more than 500. The median was 1 review, and 77.4% had fewer than 50 reviews. Only 3.1% sold 100 or more units per month. Meanwhile, 2,237 books sold fewer than 30 monthly units and 194 sold 30-100. Most estimated sales therefore go to a relatively small group of titles.
+The niche has a median of 12 reviews. The review distribution includes 1,732 books with fewer than 10 reviews, 251 with 10-50, 112 with 50-100, 231 with 100-500, and 177 with 500 or more. Across the broader sample, 79.2% of books have fewer than 50 reviews, and the sample median is just 1 review. New publishers can find titles with relatively modest review counts, although established books still hold a considerable advantage.
 
-Independent publishers accounted for 48.7% of the sample, with a niche-level indie share of 50.5%. New publishing activity was also high: 67.3% of sampled books had been published in the last year. The data recorded 248 newcomers and 190 breakouts. New titles enter the market regularly, but achieving sustained monthly sales above 100 units remains difficult.
+Only 3.1% of sampled books sell 100 or more copies per month, while most sell fewer than 30 monthly units. Independently published titles account for 52.8% of the niche, and 69.2% of sampled books were published in the last year. Independent publishers are already active in this market, but the small proportion of books reaching 100 monthly sales shows that commercial results vary considerably.
 
-![How many reviews the books have](https://kdptop.com/research/img/picture-book-christian-kdp/20261215073219/reviews-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/picture-book-christian-kdp/20261231093242/reviews-en.webp)
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/picture-book-christian-kdp/20261215073219/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/picture-book-christian-kdp/20261231093242/units-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median reviews | 1 |
-| Books with under 50 reviews | 77.4% |
+| Books with under 50 reviews | 79.2% |
 | Median est. monthly sales | 6 |
 | Books selling 100+ a month (est.) | 3.1% |
-| Independently published | 48.7% |
-| Published in the last 12 months | 67.3% |
+| Independently published | 51.0% |
+| Published in the last 12 months | 69.2% |
 
 ## Price, page count and trim size
 
-The niche median price was $11.54, with the 25th percentile at $6.99 and the 75th percentile at $14.58. Within the sample, the median price was $11.95. The largest price bands were $10-$13, with 693 books, and $13-$20, with 666 books. The median page count was 32. The most common trim size was 8.5x8.5, used by 731 books, followed by 8.5x10.98 with 155 and 7.99x10.0 with 110. The pricing and format data point to a market built around conventional illustrated picture books, with most titles priced in the $10-$15 range.
+The median price is $11.99, with P25 at $7.4 and P75 at $14.95. The two largest price bands are $10-$13, containing 670 books, and $13-$20, containing 678 books. The median book length is 32 pages. The most common trim size is 8.5x8.5, used by 700 books, followed by 8.5x10.98 in 151 books and 7.99x10.0 in 121 books. Most titles follow a conventional illustrated picture-book format, with prices concentrated between $10 and $20.
 
-![Price distribution](https://kdptop.com/research/img/picture-book-christian-kdp/20261215073219/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/picture-book-christian-kdp/20261231093242/prices-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median price | $11.54 |
-| Price range (P25-P75) | $6.99-$14.58 |
+| Median price | $11.99 |
+| Price range (P25-P75) | $7.40-$14.95 |
 | Median page count | 32 |
-| Common trim size 1 | 8.5x8.5 in (731) |
-| Common trim size 2 | 8.5x10.98 in (155) |
-| Common trim size 3 | 7.99x10.0 in (110) |
+| Common trim size 1 | 8.5x8.5 in (700) |
+| Common trim size 2 | 8.5x10.98 in (151) |
+| Common trim size 3 | 7.99x10.0 in (121) |
 
 ## Best-selling books in the niche
 
-The leading titles draw on familiar Christian themes, often through Christmas stories or straightforward lessons about faith, family and God's love. The Christmas Story recorded 1,980 estimated monthly units at $6.99 and had 4,720 reviews. The Berenstain Bears and the Joy of Giving: The True Meaning of Christmas recorded 1,800 estimated monthly units at $5.58, with 7,333 reviews. Recent releases also feature in the rankings. The Good Shepherd and the Stubborn Sheep: A Story of God’s Redemptive Love had 960 estimated monthly units, 753 reviews and 40 pages. Is God Bigger Than a Dragon? recorded 780 estimated monthly units and 66 reviews despite its November 10, 2026 publication date. All 10 listed top books were non-indie.
+Leading sellers frequently draw on Christmas, nativity and Bible-centered stories. The Christmas Blessing: A Spiritual Nativity Story for Kids about the Love That Brings Us Together (The Blessing Series) has estimated monthly sales of 5,567 at $12.11. It has 40 pages and 1,544 reviews. The Christmas Story has estimated monthly sales of 3,526 at $3.99, while The Berenstain Bears and the Joy of Giving: The True Meaning of Christmas has estimated monthly sales of 2,651 at $5.58. Several leading titles fall between 32 and 40 pages. One exception is Women of the Bible: Anna: A Story of Prayer, Waiting, and Hope Fulfilled in God’s Promises, a 228-page independently published book with estimated monthly sales of 1,050. Familiar Christian themes and established series account for a substantial share of the leading sellers.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [The Christmas Story](https://www.amazon.com/dp/0307989135) | Jane Werner Watson | Print books | $6.99 | 4,720 | 1,980 | 24 | 1999-01 |  |
-| [The Berenstain Bears and the Joy of Giving: The True Meaning of Christmas](https://www.amazon.com/dp/0310712556) | Jan Berenstain | Print books | $5.58 | 7,333 | 1,800 | 32 | 2010-06 |  |
-| [Mortimer's Christmas Manger](https://www.amazon.com/dp/1416950494) | Karma Wilson | Print books | $9.99 | 1,149 | 1,170 | 40 | 2007-10 |  |
-| [The Good Shepherd and the Stubborn Sheep: A Story of God’s Redemptive Love](https://www.amazon.com/dp/0310161495) | Hannah E. Harrison | Print books | $10.28 | 753 | 960 | 40 | 2025-02 |  |
-| [The Legend of the Candy Cane, Newly Illustrated Edition: The Inspirational Story of Our Fa](https://www.amazon.com/dp/0310730120) | Lori Walburg | Print books | $10.88 | 1,210 | 930 | 32 | 2012-09 |  |
-| [God Gave Us You (God Gave Us Series)](https://www.amazon.com/dp/1578563232) | Lisa Tawn Bergren | Print books | $5.80 | 22,595 | 810 | 40 | 2000-09 |  |
-| [You Are Special (Max Lucado's Wemmicks)](https://www.amazon.com/dp/0891079319) | Max Lucado | Print books | $10.41 | 7,173 | 810 | 32 | 1997-06 |  |
-| [Is God Bigger Than a Dragon?](https://www.amazon.com/dp/B0H8B97QXZ) | David and Maria Henrie | Print books | $18.99 | 66 | 780 | 32 | 2026-11 |  |
-| [The Christmas Blessing: A Spiritual Nativity Story for Kids about the Love That Brings Us ](https://www.amazon.com/dp/1728240492) | Erin Guendelsberger | Print books | $7.38 | 1,504 | 780 | 40 | 2021-10 |  |
-| [This I Know: Seeing God in the World He Made (Based on Jesus Loves Me)](https://www.amazon.com/dp/1732241848) | Clay Anderson | Print books | $9.28 | 4,175 | 690 | 32 | 2020-10 |  |
-| [God Gave Us Christmas (God Gave Us Series)](https://www.amazon.com/dp/1400071755) | Lisa Tawn Bergren | Print books | $11.99 | 3,429 | 630 | 40 | 2006-10 |  |
-| [The Tale of Three Trees: A Traditional Folktale](https://www.amazon.com/dp/0745917437) | Angela Elwell Hunt | Print books | $12.99 | 2,990 | 570 | 32 | 1989-09 |  |
-| [Twirl: Inspiring Girls to Celebrate How Wonderfully God Made Them \| Christian Picture Book](https://www.amazon.com/dp/0736980393) | Emily Lex | Print books | $10.78 | 1,417 | 570 | 32 | 2021-10 |  |
-| [Princesses of Heaven: The Jewels](https://www.amazon.com/dp/1685783430) | Fabiola Garza | Print books | $24.95 | 45 | 510 | 72 | 2026-10 |  |
-| [The Christmas Promise: A True Story from the Bible about God's Forever King (Illustrated C](https://www.amazon.com/dp/1910307114) | Alison Mitchell | Print books | $13.70 | 1,402 | 420 | 32 | 2014-11 |  |
+| [The Christmas Blessing: A Spiritual Nativity Story for Kids about the Love That Brings Us ](https://www.amazon.com/dp/1728240492) | Erin Guendelsberger | Print books | $12.11 | 1,544 | 5,567 | 40 | 2021-10 |  |
+| [The Christmas Story](https://www.amazon.com/dp/0307989135) | Jane Werner Watson | Print books | $3.99 | 4,740 | 3,526 | 24 | 1999-01 |  |
+| [The Berenstain Bears and the Joy of Giving: The True Meaning of Christmas](https://www.amazon.com/dp/0310712556) | Jan Berenstain | Print books | $5.58 | 7,411 | 2,651 | 32 | 2010-06 |  |
+| [The Legend of the Candy Cane, Newly Illustrated Edition: The Inspirational Story of Our Fa](https://www.amazon.com/dp/0310730120) | Lori Walburg | Print books | $10.88 | 1,247 | 1,506 | 32 | 2012-09 |  |
+| [Women of the Bible: Anna: A Story of Prayer, Waiting, and Hope Fulfilled in God’s Promises](https://www.amazon.com/dp/B0HWPZ5727) | Clara Jordan | Kindle eBooks | $8.99 | - | 1,050 | 228 | 2026-12 | Yes |
+| [God Gave Us Christmas (God Gave Us Series)](https://www.amazon.com/dp/1400071755) | Lisa Tawn Bergren | Print books | $11.99 | 3,451 | 1,031 | 40 | 2006-10 |  |
+| [Saint Nicholas: The Real Story of the Christmas Legend](https://www.amazon.com/dp/0758613415) | Julie Stiegemeyer | Print books | $7.99 | 663 | 843 | 32 | 2007-01 |  |
+| [The Good Shepherd and the Stubborn Sheep: A Story of God’s Redemptive Love](https://www.amazon.com/dp/0310161495) | Hannah E. Harrison | Print books | $10.28 | 795 | 763 | 40 | 2025-02 |  |
+| [Mortimer's Christmas Manger](https://www.amazon.com/dp/1416950494) | Karma Wilson | Print books | $9.99 | 1,155 | 753 | 40 | 2007-10 |  |
+| [The Christmas Promise: A True Story from the Bible about God's Forever King (Illustrated C](https://www.amazon.com/dp/1910307114) | Alison Mitchell | Print books | $16.99 | 1,408 | 726 | 32 | 2014-11 |  |
+| [This I Know: Seeing God in the World He Made (Based on Jesus Loves Me)](https://www.amazon.com/dp/1732241848) | Clay Anderson | Print books | $16.73 | 4,193 | 700 | 32 | 2020-10 |  |
+| [You Are Special (Max Lucado's Wemmicks)](https://www.amazon.com/dp/0891079319) | Max Lucado | Print books | $10.41 | 7,197 | 687 | 32 | 1997-06 |  |
+| [The Crippled Lamb: A Christmas Story about Finding Your Purpose](https://www.amazon.com/dp/1400318076) | Max Lucado | Print books | $9.43 | 1,946 | 678 | 32 | 2011-08 |  |
+| [The Tale of Three Trees: A Traditional Folktale](https://www.amazon.com/dp/0745917437) | Angela Elwell Hunt | Print books | $13.32 | 3,002 | 623 | 32 | 1989-09 |  |
+| [Twirl: Inspiring Girls to Celebrate How Wonderfully God Made Them \| Christian Picture Book](https://www.amazon.com/dp/0736980393) | Emily Lex | Print books | $10.78 | 1,426 | 578 | 32 | 2021-10 |  |
 
 ## Sub-niches
 
-Picture book Christian, ages 3-5 scored 78 across 1,432 books, with a median of 14 reviews and a median price of $11.39. Picture book Christian, ages 6-8 scored 74 across 1,013 books and had a median of 17 reviews. Christmas picture book Christian also scored 74, covering 600 books with a median of 15 reviews. Publishers willing to target smaller segments can find lower review counts in Birthday picture book Christian, which had a median of just 3 reviews across 28 books and scored 60. Picture book Christian, ages 9-12 had a median of 6 reviews across 45 books and also scored 60. The ages 3-5 segment offers the strongest balance of niche score and established market size.
+Picture book Christian, ages 3-5 offers the strongest combination of score and review accessibility, with a score of 79 across 1,381 books, a median of 10 reviews and a median price of $11.78. Christmas picture book Christian scores 75 across 494 books, with a median of 8 reviews and a median price of $10.46. Picture book Christian, ages 6-8 scores 74 and has a median of 14 reviews. These three segments represent the strongest narrower opportunities in the supplied data. Picture book Christian, ages 9-12 has a lower median of 4 reviews, but its score is 67 and it contains only 49 books. It is a smaller segment with a weaker overall score.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Picture book Christian, ages 3-5 | 1,432 | 14 | $11.39 | 1,325 | 78 |
-| Picture book Christian, ages 6-8 | 1,013 | 17 | $11.87 | 692 | 74 |
-| Christmas picture book Christian | 600 | 15 | $11 | 1,293 | 74 |
-| Picture book Christian, ages 0-2 | 46 | 8 | $10.99 | 10 | 62 |
-| Winter picture book Christian | 21 | 21 | $12.99 | 8 | 61 |
-| Birthday picture book Christian | 28 | 3 | $11.74 | 21 | 60 |
-| Picture book Christian, ages 9-12 | 45 | 6 | $13.49 | 11 | 60 |
-| Hanukkah picture book Christian | 28 | 8 | $10.95 | 3 | 57 |
-| Ramadan picture book Christian | 36 | 4 | $10.95 | 4 | 53 |
-| Baby Shower picture book Christian | 16 | 159 | $9.99 | 11 | 52 |
+| Picture book Christian, ages 3-5 | 1,381 | 10 | $11.78 | 1,278 | 79 |
+| Christmas picture book Christian | 494 | 8 | $10.46 | 1,228 | 75 |
+| Picture book Christian, ages 6-8 | 1,011 | 14 | $11.99 | 661 | 74 |
+| Picture book Christian, ages 9-12 | 49 | 4 | $14.72 | 8 | 67 |
+| Hanukkah picture book Christian | 23 | 4 | $11.99 | 4 | 59 |
+| Picture book Christian, ages 0-2 | 38 | 3 | $9.99 | 8 | 58 |
+| Baby Shower picture book Christian | 15 | 23 | $10.99 | 11 | 56 |
+| Winter picture book Christian | 14 | 26 | $11.49 | 6 | 56 |
+| Easter picture book Christian | 78 | 68 | $9.99 | 56 | 55 |
+| Birthday picture book Christian | 24 | 32 | $11.77 | 21 | 54 |
 
 ## Where these books rank
 
-The supplied category data identifies six prominent placements. Values & Virtues had 106 books and the highest opportunity score at 31. Jesus followed with 107 books and a score of 29, while Emotions & Feelings had 108 books and scored 28. Bedtime & Dreams and Family each had 109 books and scored 25. Animals had 111 books and scored 22. Values & Virtues and Jesus have the highest opportunity scores among the listed categories. All six scores remain relatively modest compared with the overall niche score of 79.
+Emotions & Feelings has the highest category opportunity score at 26 across 119 books, followed by Values & Virtues at 25 across 108 books. Bedtime & Dreams scores 24 with 105 books, Family scores 23 with 110 books, Holidays & Celebrations scores 21 with 108 books, and Animals scores 20 with 111 books. Emotions & Feelings and Values & Virtues lead the supplied category opportunities. Bedtime & Dreams also has a competitive score. These categories give publishers potential ways to position Christian stories around emotional development, family relationships and bedtime reading.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Animals](https://kdptop.com/kdp/categories/animals-8944270011/) | Print books | 111 | 22 |
-| [Bedtime & Dreams](https://kdptop.com/kdp/categories/bedtime-dreams-8944271011/) | Print books | 109 | 25 |
-| [Family](https://kdptop.com/kdp/categories/family-8944275011/) | Print books | 109 | 25 |
-| [Emotions & Feelings](https://kdptop.com/kdp/categories/emotions-feelings-8944274011/) | Print books | 108 | 28 |
-| [Jesus](https://kdptop.com/kdp/categories/jesus-7090597011/) | Kindle eBooks | 107 | 29 |
-| [Values & Virtues](https://kdptop.com/kdp/categories/values-virtues-8944289011/) | Print books | 106 | 31 |
+| [Emotions & Feelings](https://kdptop.com/kdp/categories/emotions-feelings-8944274011/) | Print books | 119 | 26 |
+| [Animals](https://kdptop.com/kdp/categories/animals-8944270011/) | Print books | 111 | 20 |
+| [Family](https://kdptop.com/kdp/categories/family-8944275011/) | Print books | 110 | 23 |
+| [Holidays & Celebrations](https://kdptop.com/kdp/categories/holidays-celebrations-8944280011/) | Print books | 108 | 21 |
+| [Values & Virtues](https://kdptop.com/kdp/categories/values-virtues-8944289011/) | Print books | 108 | 25 |
+| [Bedtime & Dreams](https://kdptop.com/kdp/categories/bedtime-dreams-8944271011/) | Print books | 105 | 24 |
 
 ## Should you publish in this niche?
 
-Christian picture books are worth considering for independent publishers with the capacity to produce illustrated children's stories. The ages 3-5 segment has the strongest data among the age-specific sub-niches. The overall score of 79, ranking of 10th among 2,248 niches, 50.5% niche-level indie share and low median review count all suggest room for new independent titles. Values & Virtues and Jesus have the strongest supplied category scores, while Christmas picture book Christian offers a score of 74 and an established market.
+Picture book Christian is worth considering for independent publishers who can produce illustrated books around a clear Christian theme and a specific age group. The niche scores 80 and ranks 5th among 2,128 niches. Independent publishers account for 52.8% of the market, while the median review count is 12. These figures show that independent titles already have a meaningful presence and that new books can enter without facing uniformly high review counts. The ages 3-5 and Christmas segments offer the strongest narrower opportunities in the supplied data.
 
-Sales concentration is the main concern. Only 3.1% of sampled books sold 100 or more units monthly, and all titles in the top 10 were traditionally published rather than indie. The fact that 67.3% of sampled books were published within the last year also points to active competition for visibility. Publishers should give each book a clearly defined age group and Christian theme. Broad children's book search volumes should not be treated as evidence of equivalent demand for the exact Christian picture book search term. The supplied seasonal data identifies no peak month or launch window, so it does not provide a basis for choosing a specific seasonal publication date.
+The main concern is the difference between overall market activity and the sales potential of an individual book. Estimated daily sales reach 1,966 across the niche, but only 3.1% of sampled books sell 100 or more copies per month. Established Christmas titles have thousands of reviews and substantial estimated sales, making familiar subjects difficult to compete in. Publishers should also avoid treating broad children's-book search volume as evidence of demand for the exact Christian picture-book term. The supplied data gives no individual search-volume figure for that term. It also identifies no specific seasonal peak month, so there is insufficient evidence to recommend a precise launch window.
 
 ## Common questions
 
-### How many Christian picture books are on Amazon?
+### Is picture book Christian a profitable Amazon KDP niche?
 
-The Christian picture book niche contained 2,554 books during November 15-December 14, 2026. The total included 1,186 Best Sellers entries and 1,558 New Releases entries across print and Kindle formats.
+The niche scores 80 and generates estimated daily sales of 1,966 across 2,496 books. However, only 3.1% of sampled titles sell 100 or more copies per month. Strong overall demand therefore does not guarantee strong sales for an individual book.
 
-### How much do Christian picture books sell on Amazon?
+### How competitive is the Christian picture book market on Amazon?
 
-Estimated daily sales across the niche were 2,052 units. Among the sampled books, 3.1% sold 100 or more units per month, while 2,237 books sold fewer than 30 monthly units.
+The median review count is 12, and 79.2% of sampled books have fewer than 50 reviews. A total of 1,732 books have fewer than 10 reviews. Established titles still have an advantage, as illustrated by The Christmas Story, which has 4,740 reviews.
 
-### What is the best Christian picture book sub-niche for KDP?
+### What is the best price for a Christian picture book on Amazon KDP?
 
-Picture book Christian, ages 3-5 scored 78 across 1,432 books, with a median of 14 reviews and a median price of $11.39. Christmas picture book Christian scored 74 across 600 books, and Picture book Christian, ages 6-8 also scored 74 across 1,013 books.
+The median price is $11.99, with P25 at $7.4 and P75 at $14.95. The largest price bands are $10-$13, with 670 books, and $13-$20, with 678 books. The median book has 32 pages.
 
-### How much should I charge for a Christian picture book?
+### Which Christian picture book sub-niche has the best opportunity?
 
-The niche median price was $11.54, with the 25th percentile at $6.99 and the 75th percentile at $14.58. The median book had 32 pages, and 8.5x8.5 was the most common trim size, appearing in 731 books.
+Picture book Christian, ages 3-5 leads with a score of 79 across 1,381 books and a median of 10 reviews. Christmas picture book Christian scores 75 across 494 books, with a lower median of 8 reviews and a median price of $10.46.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-14 whose AI classification falls in this niche: 2,554 books. The review, sales and price distributions use the 2,551 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-30 whose AI classification falls in this niche: 2,496 books. The review, sales and price distributions use the 2,503 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -179,6 +179,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v2 · 2026-12-31 · Data refreshed to 2026-12-30
 - v1 · 2026-12-15 · First published
 
 ## Download the data
@@ -192,7 +193,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Picture book Christian on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 1, 2026-12-15. https://kdptop.com/research/niches/picture-book-christian-kdp/
+KDPTop Research (2026). Picture book Christian on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 2, 2026-12-31. https://kdptop.com/research/niches/picture-book-christian-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.

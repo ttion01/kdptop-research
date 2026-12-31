@@ -2,174 +2,174 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/cookbook-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 2 (2026-12-15) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 3 (2026-12-31) · [Methodology](../../methodology.md)
 
-**Data window**: Nov 15, 2026 to Dec 14, 2026  
-**Sample**: 24,763 books in this niche on Amazon.com lists
+**Data window**: Dec 1, 2026 to Dec 30, 2026  
+**Sample**: 23,850 books in this niche on Amazon.com lists
 
-The Cookbook niche contains 24763 books, with estimated daily sales of 20473 and a niche score of 70. Amazon search demand is concentrated around bread and cookies.
+The Amazon Cookbook niche contained 23,850 books in December 2026, with estimated daily sales of 20,064 and a niche score of 71 out of 100.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **24,763** | **55** | **241/2248** |
+| **23,850** | **54** | **225/2128** |
 
 ## Key findings
 
-1. The Amazon.com Cookbook niche recorded 18457 books on Best Sellers lists and 8338 on New Releases lists between November 15 and December 14, 2026. Estimated daily sales were 20473 units. The niche scored 70, placing it 241 of 2248 niches.
-2. Bread leads Amazon search demand for cookbooks, with 2099914 searches during the measured period. Cookies followed with 908094 searches and rice with 862913. Sourdough recorded 160891 searches, while kimchi received 139160.
-3. The median review count in the Amazon.com Cookbook niche statistics is 55, while 61.0% of sampled books have fewer than 50 reviews. Just 2.7% of sampled books sell 100+ copies monthly, indicating that reaching consistent high sales remains difficult.
-4. Independently published books make up 58.1% of the Cookbook niche statistics and 53.3% of the sampled books. Titles published in the last year account for 45.0% of the sample, adding considerable recent competition.
-5. Smaller Cookbook sub-niches have higher scores and lower review barriers. Cookbook for grandparents and Cookbook for parents both score 76. Winter cookbook scores 71, with a median of just 7 reviews.
+1. In December 2026, the Amazon.com Cookbook niche included 23,850 books across the Best Sellers and New Releases lists. Estimated daily sales reached 20,064, and the niche scored 71.
+2. Bread generated the highest Amazon Cookbook search volume in December 2026, with 2,099,914 searches and 237,920 purchases. Cookies ranked second with 908,094 searches.
+3. The sampled Amazon Cookbook books had a median of 18 reviews, and 61.7% had fewer than 50 reviews. Just 3.8% of sampled books sold 100 or more copies per month.
+4. Independently published books made up 54.3% of the sampled Amazon Cookbook market. A further 46.3% of sampled books had been published within the last year.
+5. Cookbook for grandparents scored 76, with a median of 29 reviews across 273 books. Winter cookbook scored 71 across 152 books, with a median of just 7 reviews.
 
 ## How big is the niche
 
-The Cookbook niche includes 18457 books on Amazon Best Sellers lists and 8338 on New Releases lists between November 15 and December 14, 2026. It covers 2420 categories, with 13774 Print books and 10989 Kindle eBooks. Estimated daily sales reach 20473 units, giving publishers access to a large market across multiple formats and cooking subjects.
+The Amazon Cookbook niche contained 23,850 books across the Best Sellers and New Releases lists from December 1-30, 2026. The lists included 17,612 Best Sellers books and 8,175 New Releases books across 2,373 categories. Print books accounted for 12,510 titles, while Kindle eBooks accounted for 11,340. Estimated daily sales reached 20,064 units, showing substantial purchasing activity across the market.
 
-The niche scores 70 out of 100, ranking 241 of 2248 niches. Its demand component scores 1.0, the review barrier scores 0.82 and the price component scores 0.466. The figures indicate strong existing demand, although competition across the niche remains substantial.
+The niche scored 71 out of 100 and ranked 225 of 2,128 niches. Its KDP feasibility score of 98.0% indicates that most books in the market can be produced through KDP. The ranking points to an active market with established competition and opportunities for publishers targeting narrower subjects or audiences.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/cookbook-kdp/20261215093914/history-en.webp)
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/cookbook-kdp/20261231093743/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 24,763 |
-| of which on Best Sellers | 18,457 |
-| of which on New Releases | 8,338 |
-| Categories they rank in | 2,420 |
-| Est. daily sales of the Best Sellers books | 20,473 |
-| Published in the last 180 days and on Best Sellers | 2,944 |
-| Niche score (0-100) | 70 |
-| Score rank | 241 of 2248 |
+| Books on lists | 23,850 |
+| of which on Best Sellers | 17,612 |
+| of which on New Releases | 8,175 |
+| Categories they rank in | 2,373 |
+| Est. daily sales of the Best Sellers books | 20,064 |
+| Published in the last 180 days and on Best Sellers | 2,946 |
+| Niche score (0-100) | 71 |
+| Score rank | 225 of 2128 |
 
 ## Search demand
 
-Bread leads Amazon search volume with 2099914 searches and 237920 purchases. Cookies follows with 908094 searches, while rice records 862913. Other frequently searched terms include steak at 483035 searches, bread maker at 328507, protein at 317745, pickles at 304711 and sourdough at 160891. Kimchi receives 139160 searches against 1754 competing products. Blackstone griddle records 136568 searches and 4658 products. These figures help identify food subjects with measurable search interest. However, search volume alone does not show how many customers will buy a specific cookbook.
+Amazon search data shows that buyers are looking for specific foods and cooking topics. Bread led with 2,099,914 searches and 237,920 purchases. Cookies followed with 908,094 searches and 72,102 purchases. Steak recorded 483,035 searches and 45,163 purchases, while pizza received 380,050 searches and 50,014 purchases. Bread maker generated 328,507 searches against 6,552 products, and ninja slushie machine received 275,288 searches against 832 products. These more specific terms give publishers a way to target narrower search demand than the broad Cookbook market. Search volume alone, however, does not confirm demand for any particular book.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
 | bread | 2,099,914 | 237,920 | 83,031 | - |
 | cookies | 908,094 | 72,102 | 101,304 | - |
-| rice | 862,913 | 113,559 | 69,346 | - |
+| kitchen | 490,300 | 1,274 | 162,823 | - |
 | steak | 483,035 | 45,163 | 30,853 | - |
+| ninja | 388,029 | 1,202 | 72,297 | - |
+| pizza | 380,050 | 50,014 | 40,404 | - |
 | bread maker | 328,507 | 5,387 | 6,552 | - |
 | protein | 317,745 | 3,812 | 87,459 | - |
 | pickles | 304,711 | 38,210 | 19,018 | - |
-| sourdough | 160,891 | 9,637 | 15,567 | - |
-| kimchi | 139,160 | 7,013 | 1,754 | - |
-| blackstone griddle | 136,568 | 1,010 | 4,658 | - |
+| ninja slushie machine | 275,288 | 2,037 | 832 | - |
 
 ## Competition and the review barrier
 
-The sample contains 24769 books, with a median of 19 reviews. Of these, 10789 have fewer than 10 reviews, 4327 have 10-50, 2311 have 50-100, 4313 have 100-500 and 3029 have 500+ reviews. Overall, 61.0% have fewer than 50 reviews, so many titles compete with relatively low review counts. The broader niche statistics report a median of 55 reviews, a difference that reflects the separate datasets.
+The sampled market had a median of 18 reviews per book. A total of 10,540 books had fewer than 10 reviews, and 61.7% had fewer than 50. Many titles therefore have relatively modest review counts, although established books remain difficult to challenge in popular subjects. Only 3.8% of sampled books sold 100 or more copies monthly, while 20,175 books recorded fewer than 30 monthly sales. Publishers should plan for the possibility of low sales, even in a market with substantial overall demand.
 
-Only 2.7% of sampled books sell 100+ copies monthly. The monthly sales distribution includes 21548 books under 30 units, 2076 at 30-100, 483 at 100-300, 154 at 300-1000 and 29 at 1000+. Independently published books account for 53.3% of the sample, compared with 58.1% in the niche statistics. Recent titles also make up a considerable share of the competition, with 45.0% of sampled books published in the last year. Independent publishers already have a substantial presence, but a low review count does not necessarily translate into meaningful sales.
+Independently published books accounted for 54.3% of the sample, and 46.3% had been published in the last year. Among the 23,322 books with sales data, the median was 7.0 estimated monthly units. Independent publishers make up a large share of the market, and new titles continue to enter it. However, the small proportion reaching 100 monthly sales shows how difficult it can be to build consistent visibility and sales.
 
-![How many reviews the books have](https://kdptop.com/research/img/cookbook-kdp/20261215093914/reviews-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/cookbook-kdp/20261231093743/reviews-en.webp)
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/cookbook-kdp/20261215093914/units-en.webp)
+![Estimated monthly sales per book](https://kdptop.com/research/img/cookbook-kdp/20261231093743/units-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median reviews | 19 |
-| Books with under 50 reviews | 61.0% |
+| Median reviews | 18 |
+| Books with under 50 reviews | 61.7% |
 | Median est. monthly sales | 7 |
-| Books selling 100+ a month (est.) | 2.7% |
-| Independently published | 53.3% |
-| Published in the last 12 months | 45.0% |
+| Books selling 100+ a month (est.) | 3.8% |
+| Independently published | 54.3% |
+| Published in the last 12 months | 46.3% |
 
 ## Price, page count and trim size
 
-The median Cookbook price is $11.99, with P25 at $4.99 and P75 at $18.19. The largest price band is $13-$20, with 6527 books, followed by under $5 with 6169. Another 4441 books fall into the $20+ band. Median book length is 160 pages. The most common recorded trim size is 8.5x10.98, used by 3317 books, followed by 5.98x9.02 with 1454 and 7.99x10.0 with 563. Publishers can find titles across a wide range of price points, including an established market for higher-priced print cookbooks.
+The sampled Cookbook market had a median price of $11.99. The 25th percentile was $4.99, and the 75th percentile was $18.12. A total of 6,124 titles were priced under $5, while 6,005 fell within the $13-$20 band and 4,333 were priced at $20+. The median book had 161 pages. Among recorded trim sizes, 8.5x10.98 was the most common, with 3,165 books. It was followed by 5.98x9.02 with 1,240 and 7.99x10.0 with 507. Publishers can compete at several price points, from shorter budget editions to more substantial print cookbooks.
 
-![Price distribution](https://kdptop.com/research/img/cookbook-kdp/20261215093914/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/cookbook-kdp/20261231093743/prices-en.webp)
 
 | Metric | Value |
 |---|---|
 | Median price | $11.99 |
-| Price range (P25-P75) | $4.99-$18.19 |
-| Median page count | 160 |
-| Common trim size 1 | 8.5x10.98 in (3,317) |
-| Common trim size 2 | 5.98x9.02 in (1,454) |
-| Common trim size 3 | 7.99x10.0 in (563) |
+| Price range (P25-P75) | $4.99-$18.12 |
+| Median page count | 161 |
+| Common trim size 1 | 8.5x10.98 in (3,165) |
+| Common trim size 2 | 5.98x9.02 in (1,240) |
+| Common trim size 3 | 7.99x10.0 in (507) |
 
 ## Best-selling books in the niche
 
-The leading Cookbook titles include Today We Are Cooking . . .: Recipes That Teach You to Think Like a Chef, with 36030 estimated monthly units, 481 reviews, 272 pages and a $23.4 price. Simply Ina: A Barefoot Contessa Cookbook records 14160 estimated monthly units, 735 reviews and 256 pages at $20.00. The Complete Cookbook for Young Chefs: 100+ Recipes that You'll Love to Cook and Eat has 4050 estimated monthly units and 25687 reviews. All 10 listed top books are traditionally published. The selection includes recent releases alongside established titles, with publication dates ranging from 2018-10-16 to 2026-11-19. Both focused cookbooks and broad recipe collections appear in the list. Page counts range from 192 to 448 among the established titles and newer releases.
+The leading books pair recognizable authors or subjects with a specific cooking focus. From Crook to Cook: Platinum Recipes from Tha Boss Dogg's Kitchen (Snoop Dogg Cookbook, Celebrity Cookbook with Soul Food Recipes) led the group with 36,843 estimated monthly units, 41,022 reviews and a $14.4 price. Simply Ina: A Barefoot Contessa Cookbook recorded 15,507 estimated monthly units at $20.0, with 847 reviews. Today We Are Cooking . . .: Recipes That Teach You to Think Like a Chef recorded 11,870 estimated monthly units at $30.24, with 571 reviews. Other leading titles cover youth-focused cooking, baking and specialized cooking guides. The results suggest that established author recognition, a defined readership and a clear subject can all contribute to strong estimated sales.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [Today We Are Cooking . . .: Recipes That Teach You to Think Like a Chef](https://www.amazon.com/dp/B0GK74W9YM) | Tini Younger | Print books | $23.40 | 481 | 36,030 | 272 | 2026-11 |  |
-| [Simply Ina: A Barefoot Contessa Cookbook](https://www.amazon.com/dp/0593234170) | Ina Garten | Print books | $20 | 735 | 14,160 | 256 | 2026-10 |  |
-| [The Complete Cookbook for Young Chefs: 100+ Recipes that You'll Love to Cook and Eat](https://www.amazon.com/dp/1492670022) | America’s Test Kitchen Kids | Print books | $18.49 | 25,687 | 4,050 | 208 | 2018-10 |  |
-| [From Crook to Cook: Platinum Recipes from Tha Boss Dogg's Kitchen (Snoop Dogg Cookbook, Ce](https://www.amazon.com/dp/1452179611) | Snoop Dogg | Print books | $15.17 | 40,938 | 3,450 | 192 | 2018-10 |  |
-| [Season to Taste: Comforting Recipes You Won't Find in a Restaurant](https://www.amazon.com/dp/0316600903) | Corre Larkin | Print books | $34.95 | 185 | 2,880 | 288 | 2026-11 |  |
-| [PlantYou Quickies: 140+ Nourishing Plant-Based Recipes for Busy People](https://www.amazon.com/dp/030683751X) | Carleigh Bodrug | Print books | $23.60 | 683 | 2,550 | 368 | 2026-09 |  |
-| [The No-Fail Ninja Crispi Pro Air Fryer Cookbook for Beginners: 92 Quick Recipes for Takeou](https://www.amazon.com/dp/B0HS9F5LWS) | Virago Publishing | Kindle eBooks | $2.99 | 48 | 1,935 | 389 | 2026-11 |  |
-| [The Complete Baking Book for Young Chefs: 100+ Sweet and Savory Recipes that You'll Love t](https://www.amazon.com/dp/1492677698) | America’s Test Kitchen Kids | Print books | $18.63 | 12,608 | 1,890 | 224 | 2019-10 |  |
-| [Taste of Home Ultimate Baking Cookbook: 575+ Recipes, Tips, Secrets and Hints for Baking S](https://www.amazon.com/dp/1621457311) | Taste of Home | Print books | $23.29 | 1,585 | 1,772 | 448 | 2021-10 |  |
-| [What to Cook When You Don't Feel Like Cooking: Make It Fast](https://www.amazon.com/dp/B0G4LWJ9X9) | Caroline Chambers | Kindle eBooks | $16.99 | 232 | 1,677 | 272 | 2026-08 |  |
-| [Tasting History: Explore the Past through 4,000 Years of Recipes (A Cookbook)](https://www.amazon.com/dp/1982186186) | Max Miller | Print books | $32.50 | 5,327 | 1,620 | 256 | 2023-04 |  |
-| [The Make-Ahead Dry Mix Pantry Cookbook: 150 Make-Ahead Dry Mixes for Everyday Meals, Bakin](https://www.amazon.com/dp/B0H6VHP3Y2) | Biz Grow | Kindle eBooks | $2.99 | - | 1,620 | 118 | 2026-11 | Yes |
-| [Salt, Fat, Acid, Heat: Mastering the Elements of Good Cooking](https://www.amazon.com/dp/1476753830) | Samin Nosrat | Print books | $24.04 | 24,378 | 1,560 | 480 | 2017-04 |  |
-| [The Ultimate Dry Mix Pantry Cookbook: Easy Mason Jar Meal Mixes for Quick Dinners, Hearty ](https://www.amazon.com/dp/B0H3J63617) | Martha Lawrence | Kindle eBooks | $4.99 | 5 | 1,440 | 138 | 2026-12 | Yes |
-| [The Homestead Canning Cookbook: 150+ Recipes for Home Food Preservation \| Water Bath and P](https://www.amazon.com/dp/0736978941) | Georgia Varozza | Print books | $57.79 | 2,078 | 1,440 | 208 | 2020-01 |  |
+| [From Crook to Cook: Platinum Recipes from Tha Boss Dogg's Kitchen (Snoop Dogg Cookbook, Ce](https://www.amazon.com/dp/1452179611) | Snoop Dogg | Print books | $14.40 | 41,022 | 36,843 | 192 | 2018-10 |  |
+| [Simply Ina: A Barefoot Contessa Cookbook](https://www.amazon.com/dp/0593234170) | Ina Garten | Print books | $20 | 847 | 15,507 | 256 | 2026-10 |  |
+| [Today We Are Cooking . . .: Recipes That Teach You to Think Like a Chef](https://www.amazon.com/dp/B0GK74W9YM) | Tini Younger | Print books | $30.24 | 571 | 11,870 | 272 | 2026-11 |  |
+| [The Complete Cookbook for Young Chefs: 100+ Recipes that You'll Love to Cook and Eat](https://www.amazon.com/dp/1492670022) | America’s Test Kitchen Kids | Print books | $17.45 | 25,753 | 9,944 | 208 | 2018-10 |  |
+| [50 Ways to Eat Cock: Healthy Chicken Recipes with Balls!](https://www.amazon.com/dp/148259143X) | Adrienne N Hew CN | Print books | $10.84 | 8,381 | 8,848 | 166 | 2013-03 | Yes |
+| [The Perfect Loaf: The Craft and Science of Sourdough Breads, Sweets, and More: A Baking Bo](https://www.amazon.com/dp/0593138414) | Maurizio Leo | Print books | $14.36 | 3,737 | 4,584 | 432 | 2022-11 |  |
+| [101 Recipes Every Teen Needs To Cook: Quick & Easy Favorite Meals Everyone Will Adore (wit](https://www.amazon.com/dp/B0CPFTDBCC) | Isabella Miller | Print books | $10.90 | 1,036 | 3,804 | 109 | 2023-12 | Yes |
+| [The Complete Baking Book for Young Chefs: 100+ Sweet and Savory Recipes that You'll Love t](https://www.amazon.com/dp/1492677698) | America’s Test Kitchen Kids | Print books | $14.89 | 12,634 | 3,184 | 224 | 2019-10 |  |
+| [Salt, Fat, Acid, Heat: Mastering the Elements of Good Cooking](https://www.amazon.com/dp/1476753830) | Samin Nosrat | Print books | $30.18 | 24,398 | 3,069 | 480 | 2017-04 |  |
+| [Sally's Baking 101: Foolproof Recipes from Easy to Advanced](https://www.amazon.com/dp/0593581962) | Sally McKenney | Print books | $18.28 | 1,693 | 2,960 | 288 | 2025-09 |  |
+| [What to Cook When You Don't Feel Like Cooking - A Cookbook](https://www.amazon.com/dp/1454952717) | Caroline Chambers | Print books | $17.72 | 1,638 | 2,326 | 272 | 2024-08 |  |
+| [100 Cookies: The Baking Book for Every Kitchen, with Classic Cookies, Novel Treats, Browni](https://www.amazon.com/dp/1452180733) | Sarah Kieffer | Print books | $16.59 | 5,724 | 2,313 | 304 | 2020-08 |  |
+| [Low Carb Love: 100+ Authentic Mexican Favorites with a Low-Carb, High-Protein Twist](https://www.amazon.com/dp/0593980581) | Mayra Arias | Print books | $32.62 | 4 | 2,230 | 288 | 2026-12 |  |
+| [Knife Drop: Creative Recipes Anyone Can Cook](https://www.amazon.com/dp/0744076773) | Nick DiGiovanni | Print books | $21.99 | 3,209 | 1,988 | 256 | 2023-06 |  |
+| [Appetites: A Cookbook](https://www.amazon.com/dp/0062409956) | Anthony Bourdain | Print books | $24 | 5,147 | 1,984 | 304 | 2016-10 |  |
 
 ## Sub-niches
 
-Cookbook for grandparents and Cookbook for parents lead the narrower opportunities, with both scoring 76. Cookbook for grandparents contains 270 books, has a median of 29 reviews and a median price of $16.73. Cookbook for parents contains 2273 books, with 47 median reviews and a $12.99 median price. Christmas cookbook scores 74, with 1220 books and 17 median reviews. Cookbook for homeschoolers scores 72, with 164 books and 36 median reviews. Cookbook for seniors scores 71, with 792 books and 22 median reviews. Winter cookbook also scores 71, with 155 books and a median of just 7 reviews. Winter cookbook and Christmas cookbook have relatively low review barriers, though publishers need to plan around their seasonal demand.
+Cookbook for grandparents scored 76 across 273 books, with a median of 29 reviews and a median price of $16.99. Cookbook for parents scored 77 across 2,162 books, with 50 median reviews and a median price of $12.99. Winter cookbook scored 71 across 152 books, with just 7 median reviews and a median price of $11.84. Christmas cookbook scored 73 across 1,150 books, with 14 median reviews and a median price of $9.99. Cookbook for homeschoolers scored 72 across 160 books, with 41 median reviews. Winter cookbook and Christmas cookbook have the lowest review barriers among these higher-scoring options. Cookbook for grandparents also merits attention, combining a score of 76 with a relatively manageable median review count.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Cookbook for grandparents | 270 | 29 | $16.73 | 113 | 76 |
-| Cookbook for parents | 2,273 | 47 | $12.99 | 1,300 | 76 |
-| Christmas cookbook | 1,220 | 17 | $10.95 | 810 | 74 |
-| Cookbook for homeschoolers | 164 | 36 | $12.99 | 127 | 72 |
-| Cookbook for seniors | 792 | 22 | $9.99 | 199 | 71 |
-| Winter cookbook | 155 | 7 | $12.99 | 95 | 71 |
-| Cookbook, adults | 24,036 | 55 | $11.99 | 19,343 | 71 |
-| Thanksgiving cookbook | 436 | 18 | $12.96 | 263 | 70 |
-| Cookbook for men | 195 | 56 | $15.45 | 1,829 | 68 |
-| Cookbook Christian | 390 | 64 | $14.99 | 260 | 68 |
+| Cookbook for parents | 2,162 | 50 | $12.99 | 1,348 | 77 |
+| Cookbook for grandparents | 273 | 29 | $16.99 | 83 | 76 |
+| Cookbook for men | 184 | 55 | $14.69 | 1,812 | 74 |
+| Christmas cookbook | 1,150 | 14 | $9.99 | 729 | 73 |
+| Cookbook for homeschoolers | 160 | 41 | $12.48 | 119 | 72 |
+| Cookbook, adults | 23,226 | 53 | $11.99 | 18,971 | 71 |
+| Winter cookbook | 152 | 7 | $11.84 | 107 | 71 |
+| Cookbook for seniors | 795 | 23 | $9.99 | 181 | 70 |
+| Thanksgiving cookbook | 420 | 16 | $12.99 | 259 | 69 |
+| Cookbook, ages 13-17 | 173 | 33 | $11.43 | 234 | 68 |
 
 ## Where these books rank
 
-The listed Amazon Cookbook categories include Pasta & Noodles, Courses & Dishes, Gluten Free, Cooking for One or Two, Burgers & Sandwiches and Fryers. Gluten Free contains 191 books and has an opportunity score of 27. Cooking for One or Two has 190 books and the highest listed opportunity score of 35. Burgers & Sandwiches follows with 190 books and a score of 32, while Fryers has 189 books and a score of 29. Pasta & Noodles and Courses & Dishes each contain 192 books, with opportunity scores of 26 and 25 respectively. Cooking for One or Two has the strongest opportunity score among these categories, with Gluten Free also performing relatively well.
+The listed Cookbook categories have opportunity scores ranging from 25 to 38. Burgers & Sandwiches ranked highest, with a score of 38 across 188 books. Pasta & Noodles scored 31 across 188 books, Vegetarian & Vegan scored 30 across 188 books, Vegan scored 27 across 188 books and European scored 26 across 188 books. Courses & Dishes had the lowest score at 25 across 192 books. Based on the supplied scores, Burgers & Sandwiches offers the strongest category opportunity. The other categories have lower scores despite having similar numbers of books.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Pasta & Noodles](https://kdptop.com/kdp/categories/pasta-noodles-4217/) | Print books | 192 | 26 |
 | [Courses & Dishes](https://kdptop.com/kdp/categories/courses-dishes-6361582011/) | Kindle eBooks | 192 | 25 |
-| [Gluten Free](https://kdptop.com/kdp/categories/gluten-free-7661758011/) | Print books | 191 | 27 |
-| [Cooking for One or Two](https://kdptop.com/kdp/categories/cooking-for-one-or-two-4258/) | Print books | 190 | 35 |
-| [Burgers & Sandwiches](https://kdptop.com/kdp/categories/burgers-sandwiches-7661762011/) | Print books | 190 | 32 |
-| [Fryers](https://kdptop.com/kdp/categories/fryers-7661745011/) | Print books | 189 | 29 |
+| [Burgers & Sandwiches](https://kdptop.com/kdp/categories/burgers-sandwiches-7661762011/) | Print books | 188 | 38 |
+| [Vegetarian & Vegan](https://kdptop.com/kdp/categories/vegetarian-vegan-4336/) | Print books | 188 | 30 |
+| [Pasta & Noodles](https://kdptop.com/kdp/categories/pasta-noodles-4217/) | Print books | 188 | 31 |
+| [Vegan](https://kdptop.com/kdp/categories/vegan-7661761011/) | Print books | 188 | 27 |
+| [European](https://kdptop.com/kdp/categories/european-156220011/) | Kindle eBooks | 188 | 26 |
 
 ## Should you publish in this niche?
 
-The Cookbook niche offers a workable market for independent publishers with a clearly defined audience or food subject. Its score of 70, estimated daily sales of 20473 and indie share of 58.1% show an established market with a substantial independent publishing presence. Cookbook for grandparents, Cookbook for parents and Cookbook for homeschoolers provide narrower entry points, scoring 76, 76 and 72 respectively. Winter cookbook also merits attention for seasonal publishing, with a median review count of just 7.
+The Cookbook niche offers opportunities for independent publishers who focus on a defined audience or food subject. Competing across the entire category is likely to be harder. The niche score of 71, an indie share of 54.3% and a 61.7% share of books with fewer than 50 reviews all point to room for new independent titles. Cookbook for grandparents, Winter cookbook and Christmas cookbook combine relatively strong niche scores with lower review barriers. Search data for bread, cookies, steak and pizza also confirms substantial interest in specific cooking subjects.
 
-Sales concentration remains the main challenge. Only 2.7% of sampled books sell 100+ copies monthly, and 45.0% of the sample consists of books published in the last year. Broad cookbook subjects compete with a large existing catalog, while the top-selling titles include established authors and traditionally published books. Publishers should assess how specifically a subject targets its audience, how many reviews competing titles have and whether search volume translates into competition from relevant products. Seasonal titles also require careful launch planning. The overall Cookbook niche has no single peak month recorded in this dataset.
+The main concern is the difference between overall market demand and the sales of individual books. Only 3.8% of sampled titles sold 100 or more copies monthly, and the median was 7.0 estimated monthly units. The leading books include recognizable authors and established titles with large review counts, which makes direct competition challenging. Seasonal subjects also require careful scheduling. The supplied data does not identify a peak month or publishing window, so it cannot establish a specific seasonal launch date. Publishers should use niche and category scores to screen opportunities rather than treat them as sales forecasts.
 
 ## Common questions
 
-### How many cookbooks are on Amazon?
+### How many cookbooks are on Amazon in December 2026?
 
-The Cookbook niche has 24763 books in its niche statistics, including 18457 books on Best Sellers lists and 8338 on New Releases lists. It covers 2420 categories across Print books and Kindle eBooks.
+The Amazon Cookbook niche contains 23,850 books across the Best Sellers and New Releases lists. This includes 12,510 print books and 11,340 Kindle eBooks across 2,373 categories.
 
-### How much do cookbooks sell on Amazon per day?
+### How much can a cookbook sell on Amazon each month?
 
-Estimated daily sales for the Cookbook niche are 20473 units. Among the sampled books, 2.7% sell 100+ copies monthly, while 21548 books fall into the under-30 monthly sales band.
+The sampled Cookbook market has a median of 7.0 estimated monthly units per book. Only 3.8% of sampled books sell 100 or more copies monthly. The leading title, From Crook to Cook: Platinum Recipes from Tha Boss Dogg's Kitchen (Snoop Dogg Cookbook, Celebrity Cookbook with Soul Food Recipes), has 36,843 estimated monthly units.
 
-### How many reviews do you need to compete in the cookbook niche?
+### What is the best cookbook sub-niche for independent publishers?
 
-Sampled Cookbook books have a median of 19 reviews, and 61.0% have fewer than 50. Winter cookbook has a median of just 7 reviews, while Christmas cookbook has a median of 17.
+Cookbook for parents has the highest supplied sub-niche score at 77, across 2,162 books, with 50 median reviews. Cookbook for grandparents scores 76 across 273 books, with 29 median reviews. Winter cookbook scores 71 across 152 books, with only 7 median reviews, making it another option for publishers seeking a lower review barrier.
 
-### What are the best cookbook sub-niches for independent publishers?
+### What price should I charge for an Amazon cookbook?
 
-Cookbook for grandparents and Cookbook for parents both score 76, with median review counts of 29 and 47 respectively. Christmas cookbook scores 74 with 17 median reviews, while Winter cookbook scores 71 with just 7 median reviews.
+The sampled market has a median price of $11.99, with a 25th percentile of $4.99 and a 75th percentile of $18.12. The median book has 161 pages. The most common recorded trim size is 8.5x10.98, represented by 3,165 books.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-14 whose AI classification falls in this niche: 24,763 books. The review, sales and price distributions use the 24,769 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-30 whose AI classification falls in this niche: 23,850 books. The review, sales and price distributions use the 23,849 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -179,6 +179,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v3 · 2026-12-31 · Data refreshed to 2026-12-30
 - v2 · 2026-12-15 · Data refreshed to 2026-12-14
 - v1 · 2026-11-23 · First published
 
@@ -193,7 +194,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Cookbook on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 2, 2026-12-15. https://kdptop.com/research/niches/cookbook-kdp/
+KDPTop Research (2026). Cookbook on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 3, 2026-12-31. https://kdptop.com/research/niches/cookbook-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.
