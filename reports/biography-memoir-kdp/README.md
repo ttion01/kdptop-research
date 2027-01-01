@@ -2,168 +2,174 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/niches/biography-memoir-kdp/
 
-中文版: [README.zh.md](README.zh.md) · Version 3 (2026-12-16) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 4 (2027-01-01) · [Methodology](../../methodology.md)
 
-**Data window**: Nov 16, 2026 to Dec 15, 2026  
-**Sample**: 45,218 books in this niche on Amazon.com lists
+**Data window**: Dec 2, 2026 to Dec 31, 2026  
+**Sample**: 44,328 books in this niche on Amazon.com lists
 
-Biography & memoir contains 45,218 books and generates estimated daily sales of 19,696 on Amazon. The niche scores 64, with opportunities among readers with specific interests and backgrounds.
+Biography & memoir contains 44,328 books and generates an estimated 18,409 daily sales. It has a niche score of 64, with several lower-review sub-niches.
 
 | Books on the lists | Median reviews | Niche score rank |
 |---|---|---|
-| **45,218** | **88** | **668/2238** |
+| **44,328** | **92** | **631/2128** |
 
 ## Key findings
 
-1. Amazon.com Biography & memoir lists contained 45,218 books from November 16 to December 15, 2026. This included 34,610 Best Sellers and 13,117 New Releases.
-2. Biography & memoir generated estimated daily sales of 19,696 units and scored 64, ranking 668th among 2,238 niches as of December 15, 2026.
-3. Review competition is relatively accessible at the lower end of the market. A total of 16,663 books had fewer than 10 reviews, and 52.8% of the sample had fewer than 50 reviews during the period.
-4. Amazon search demand was concentrated around specific subjects and people. The term oppenheimer recorded 94,235 searches, biography recorded 8,342, and biography books best sellers generated 8,866 searches during the measured period.
-5. Biography & memoir for grandparents scored 68, with a median of 11 reviews across 277 books. Biography & memoir for moms scored 67 across 824 books, with a median of 27 reviews.
+1. Amazon.com Biography & memoir lists contained 44,328 books from December 2 to December 31, 2026, generating an estimated 18,409 daily sales. The niche scored 64.
+2. Amazon search demand included 347,275 searches for "survivor" and 94,235 for "oppenheimer" during the measured period. These searches resulted in 12,849 and 9,922 purchases respectively.
+3. The Biography & memoir sample had a median of 39 reviews. A total of 52.4% of books had fewer than 50 reviews, while 1.7% sold 100 or more copies monthly.
+4. Biography & memoir for grandparents scored 69 across 285 books, with a median of 12 reviews. Biography & memoir Christian also scored 69, covering 3,551 books.
+5. The leading Biography & memoir title, The Steps: A Memoir, had 6,089 estimated monthly sales, 3,897 reviews and a price of $16.25.
 
 ## How big is the niche
 
-Biography & memoir covered 45,218 books across the Amazon lists from November 16 to December 15, 2026. The dataset included 34,610 Best Sellers and 13,117 New Releases, comprising 25,597 print books and 19,621 Kindle eBooks. Estimated daily sales reached 19,696 units, reflecting substantial demand across the category.
+The Biography & memoir niche contained 44,328 books across the current Best Sellers and New Releases lists from December 2 to December 31, 2026. The sample included 24,602 print books and 19,726 Kindle eBooks, with estimated daily sales of 18,409 across the niche.
 
-![Books on Best Sellers, day by day](https://kdptop.com/research/img/biography-memoir-kdp/20261216093704/history-en.webp)
+The niche scored 64, placing it 631st among 2,128 niches. This puts it in the upper portion of the scored market. Demand is established, but publishers must contend with a large existing catalogue.
+
+![Books on Best Sellers, day by day](https://kdptop.com/research/img/biography-memoir-kdp/20270101093847/history-en.webp)
 
 | Metric | Value |
 |---|---|
-| Books on lists | 45,218 |
-| of which on Best Sellers | 34,610 |
-| of which on New Releases | 13,117 |
-| Categories they rank in | 7,100 |
-| Est. daily sales of the Best Sellers books | 19,696 |
-| Published in the last 180 days and on Best Sellers | 3,222 |
+| Books on lists | 44,328 |
+| of which on Best Sellers | 33,866 |
+| of which on New Releases | 12,735 |
+| Categories they rank in | 7,069 |
+| Est. daily sales of the Best Sellers books | 18,409 |
+| Published in the last 180 days and on Best Sellers | 3,086 |
 | Niche score (0-100) | 64 |
-| Score rank | 668 of 2238 |
+| Score rank | 631 of 2128 |
 
 ## Search demand
 
-Search activity differs considerably by subject. The keyword oppenheimer recorded 94,235 searches and 9,922 purchases. Messi generated 54,101 searches, while patton recorded 43,161. The broader term biography received 8,342 searches and 1,311 purchases. Biography books best sellers generated 8,866 searches and 1,761 purchases. Readers appear more likely to search for a particular person or subject than to use the broad category term.
+Amazon search data points to broad interest in biography-related subjects, with demand spread across individual people and specific life stories rather than concentrated in one main search term. "survivor" recorded 347,275 searches and 12,849 purchases, while "oppenheimer" generated 94,235 searches and 9,922 purchases. The term "tenzing" also showed strong activity, with 47,225 searches and 7,792 purchases against 171 products. These figures indicate that recognizable people and focused life stories can attract substantial search interest. Broader terms are likely to bring more competing products into the results.
 
 | Search term | Monthly searches | Monthly purchases | Competing products | Average price |
 |---|---|---|---|---|
+| survivor | 347,275 | 12,849 | 101,377 | - |
+| nike shoes | 122,729 | 61 | 17,664 | - |
 | oppenheimer | 94,235 | 9,922 | 553 | - |
 | messi | 54,101 | 589 | 3,374 | - |
+| napoleon | 48,704 | 6,277 | 23,378 | - |
+| tenzing | 47,225 | 7,792 | 171 | - |
+| momofuku | 46,460 | 2,690 | 138 | - |
 | patton | 43,161 | 1,087 | 2,971 | - |
 | ronaldo | 27,788 | 272 | 2,062 | - |
 | plutarch lives | 27,148 | 4,886 | 303 | - |
-| martyr | 15,090 | 1,815 | 1,331 | - |
-| bts book | 12,118 | 1,072 | 566 | - |
-| greenlights | 11,507 | 1,263 | 117 | - |
-| biography books best sellers | 8,866 | 1,761 | 7,665 | $14.99 |
-| biography | 8,342 | 1,311 | 159,402 | $14.99 |
 
 ## Competition and the review barrier
 
-A large share of the sample has relatively few reviews. Of the books analyzed, 16,663 had fewer than 10 reviews, 7,218 had 10-50, 3,491 had 50-100, 8,536 had 100-500, and 9,331 had more than 500. The sample median was 38 reviews, and 52.8% of books had fewer than 50. Publishers entering the category will find a substantial group of competing titles with limited review histories.
+The sample had a median of 39 reviews. A total of 16,314 books had fewer than 10 reviews, and 52.4% had fewer than 50. At the upper end, 9,319 books had 500 or more reviews. Newer and lower-review titles therefore make up a substantial part of the sample, but established books have a considerable advantage in accumulated reviews. Only 1.7% of sampled books sold 100 or more copies monthly, and the median monthly sales estimate was 6 units.
 
-![How many reviews the books have](https://kdptop.com/research/img/biography-memoir-kdp/20261216093704/reviews-en.webp)
+Independently published books accounted for 20.8% of the sample, while 36.3% had been published in the last year. The niche statistics put the indie share at 28.6%, which reflects a different aggregate measure. Recent releases represent a meaningful share of the visible market. However, the small proportion of books reaching 100 monthly sales shows that most titles operate at considerably lower sales levels.
 
-![Estimated monthly sales per book](https://kdptop.com/research/img/biography-memoir-kdp/20261216093704/units-en.webp)
+![How many reviews the books have](https://kdptop.com/research/img/biography-memoir-kdp/20270101093847/reviews-en.webp)
+
+![Estimated monthly sales per book](https://kdptop.com/research/img/biography-memoir-kdp/20270101093847/units-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median reviews | 38 |
-| Books with under 50 reviews | 52.8% |
+| Median reviews | 39 |
+| Books with under 50 reviews | 52.4% |
 | Median est. monthly sales | 6 |
-| Books selling 100+ a month (est.) | 1.4% |
-| Independently published | 21.2% |
-| Published in the last 12 months | 36.1% |
+| Books selling 100+ a month (est.) | 1.7% |
+| Independently published | 20.8% |
+| Published in the last 12 months | 36.3% |
 
 ## Price, page count and trim size
 
-The median book price was $12.29. The 25th and 75th percentiles were $7.99 and $17.05, respectively. The median book contained 256 pages. The most common listed trim size was 5.98x9.02, used by 6,509 books, followed by 5.51x8.5 with 1,559 and 6.22x9.25 with 556. Most listings fell within the $13-$20 price band, which contained 12,569 books.
+The niche median price was $12.45, with a P25 of $7.99 and a P75 of $17.29. The largest price band was $13-$20, containing 12,250 books. The under $5 band followed with 7,722 books. The median page count was 256. The most frequently recorded trim size was 5.98x9.02, with 5,931 books, followed by 5.51x8.5 with 1,389 and 5.0x7.99 with 497. Pricing spans a wide range, although the largest concentration sits around conventional trade paperback prices.
 
-![Price distribution](https://kdptop.com/research/img/biography-memoir-kdp/20261216093704/prices-en.webp)
+![Price distribution](https://kdptop.com/research/img/biography-memoir-kdp/20270101093847/prices-en.webp)
 
 | Metric | Value |
 |---|---|
-| Median price | $12.29 |
-| Price range (P25-P75) | $7.99-$17.05 |
+| Median price | $12.45 |
+| Price range (P25-P75) | $7.99-$17.29 |
 | Median page count | 256 |
-| Common trim size 1 | 5.98x9.02 in (6,509) |
-| Common trim size 2 | 5.51x8.5 in (1,559) |
-| Common trim size 3 | 6.22x9.25 in (556) |
+| Common trim size 1 | 5.98x9.02 in (5,931) |
+| Common trim size 2 | 5.51x8.5 in (1,389) |
+| Common trim size 3 | 5.0x7.99 in (497) |
 
 ## Best-selling books in the niche
 
-The leading titles were In the Shadow of Eight: Surviving the Reality of My Childhood and The Steps: A Memoir, each with 6,150 estimated monthly units. Promise Me, America recorded 3,963 estimated monthly units and 206 reviews. David and Solomon: The History and Legacy of the Ancient Israel’s Legendary Kings reached 3,060 units with only 2 reviews. The leading titles include established books with substantial review histories alongside recent releases with relatively few reviews. All the leading titles are traditionally published rather than indie.
+The leading titles have substantial readership across different formats, lengths and publication histories. The Steps: A Memoir recorded 6,089 estimated monthly units at $16.25 across 304 pages. Secrets: A Reporter's Memoir recorded 4,766 units at $20.99 across 592 pages. Maybe You Should Talk to Someone: A Therapist, HER Therapist, and Our Lives Revealed had 3,934 estimated monthly units, 52,233 reviews and 433 pages. Across the top 10 titles, page counts ranged from 184 to 592 and prices ranged from $1.99 to $20.99. These results show that successful books in the niche do not follow one standard price or length.
 
 | Title | Author | Store | Price | Reviews | Est. sales/mo | Pages | Published | Indie |
 |---|---|---|---|---|---|---|---|---|
-| [In the Shadow of Eight: Surviving the Reality of My Childhood](https://www.amazon.com/dp/1538784726) | Collin Gosselin | Print books | $19.50 | 10,903 | 6,150 | 304 | 2026-10 |  |
-| [The Steps: A Memoir](https://www.amazon.com/dp/0063443910) | Sylvester Stallone | Print books | $16.25 | 3,364 | 6,150 | 304 | 2026-09 |  |
-| [In the Shadow of Eight: Surviving the Reality of My Childhood](https://www.amazon.com/dp/B0H4W3KCKG) | Collin Gosselin | Kindle eBooks | $14.99 | 10,972 | 5,190 | 283 | 2026-10 |  |
-| [Promise Me, America](https://www.amazon.com/dp/0316598488) | Joe Biden | Print books | $23.97 | 206 | 3,963 | 480 | 2026-11 |  |
-| [Daddy Issues: A Memoir](https://www.amazon.com/dp/B0GP1QRYC9) | Sofia Franklyn | Kindle eBooks | $14.99 | 7,163 | 3,930 | 256 | 2026-11 |  |
-| [The Code Breaker: Jennifer Doudna, Gene Editing, and the Future of the Human Race](https://www.amazon.com/dp/B08G1XNG7J) | Walter Isaacson | Kindle eBooks | $16.99 | 14,001 | 3,271 | 560 | 2021-03 |  |
-| [David and Solomon: The History and Legacy of the Ancient Israel’s Legendary Kings](https://www.amazon.com/dp/B0HTXB7ZFD) | Charles River Editors | Kindle eBooks | $4.99 | 2 | 3,060 | 123 | 2026-12 |  |
-| [Man's Search for Meaning](https://www.amazon.com/dp/0807014273) | Viktor E. Frankl | Print books | $11.57 | 101,644 | 3,030 | 184 | 2006-06 |  |
-| [Secrets: A Reporter's Memoir](https://www.amazon.com/dp/1668008238) | Bob Woodward | Print books | $20.99 | 270 | 2,776 | 592 | 2026-11 |  |
-| [Crying on the Kitchen Floor: A Memoir](https://www.amazon.com/dp/1538781174) | Trisha Paytas | Print books | $20.98 | 864 | 2,550 | 368 | 2026-11 |  |
-| [Friends, Lovers, and the Big Terrible Thing: A Memoir](https://www.amazon.com/dp/B09M1RPWWL) | Matthew  Perry | Kindle eBooks | $11.99 | 65,067 | 2,525 | 260 | 2022-11 |  |
-| [Tuesdays with Morrie: An Old Man, a Young Man, and Life's Greatest Lesson, 25th Anniversar](https://www.amazon.com/dp/076790592X) | Mitch Albom | Print books | $8.95 | 51,228 | 2,520 | 192 | 2002-10 |  |
-| [Secrets: A Reporter's Memoir](https://www.amazon.com/dp/B0GTMRC5Q7) | Bob Woodward | Kindle eBooks | $16.99 | 270 | 2,193 | 592 | 2026-11 |  |
-| [Friends, Lovers, and the Big Terrible Thing](https://www.amazon.com/dp/1250866456) | Matthew Perry | Print books | $9.75 | 65,067 | 2,190 | 288 | 2024-06 |  |
-| [KATE GOSSELIN: HOW SHE FOOLED THE WORLD – UNEDITED](https://www.amazon.com/dp/B018V1AW2A) | Robert Hoffman | Print books | $8.88 | 1,180 | 2,010 | 1,323 | 2015-12 | Yes |
+| [The Steps: A Memoir](https://www.amazon.com/dp/0063443910) | Sylvester Stallone | Print books | $16.25 | 3,897 | 6,089 | 304 | 2026-09 |  |
+| [Secrets: A Reporter's Memoir](https://www.amazon.com/dp/1668008238) | Bob Woodward | Print books | $20.99 | 591 | 4,766 | 592 | 2026-11 |  |
+| [Maybe You Should Talk to Someone: A Therapist, HER Therapist, and Our Lives Revealed](https://www.amazon.com/dp/B07BZ4F75T) | Lori Gottlieb | Kindle eBooks | $17.49 | 52,233 | 3,934 | 433 | 2019-04 |  |
+| [In the Shadow of Eight: Surviving the Reality of My Childhood](https://www.amazon.com/dp/1538784726) | Collin Gosselin | Print books | $19.50 | 12,028 | 3,748 | 304 | 2026-10 |  |
+| [This Cursed Beautiful Land: A Russian-American Story](https://www.amazon.com/dp/B0GJJL1CQ1) | Evan Gershkovich | Kindle eBooks | $1.99 | 887 | 2,730 | 396 | 2026-09 |  |
+| [Tuesdays with Morrie: An Old Man, a Young Man, and Life's Greatest Lesson, 25th Anniversar](https://www.amazon.com/dp/076790592X) | Mitch Albom | Print books | $8.50 | 51,615 | 2,726 | 192 | 2002-10 |  |
+| [Man's Search for Meaning](https://www.amazon.com/dp/0807014273) | Viktor E. Frankl | Print books | $14.89 | 101,876 | 2,578 | 184 | 2006-06 |  |
+| [The Code Breaker: Jennifer Doudna, Gene Editing, and the Future of the Human Race](https://www.amazon.com/dp/B08G1XNG7J) | Walter Isaacson | Kindle eBooks | $16.99 | 14,028 | 2,435 | 560 | 2021-03 |  |
+| [I'm Glad My Mom Died](https://www.amazon.com/dp/B09JPJ833S) | Jennette  Mccurdy | Print books | $3.99 | 98,565 | 2,006 | 290 | 2022-08 |  |
+| [John & Paul: A Love Story in Songs](https://www.amazon.com/dp/B0D1P7X5RF) | Ian Leslie | Kindle eBooks | $12.99 | 2,525 | 2,002 | 415 | 2025-04 |  |
+| [In the Shadow of Eight: Surviving the Reality of My Childhood](https://www.amazon.com/dp/B0H4W3KCKG) | Collin Gosselin | Kindle eBooks | $14.99 | 12,028 | 1,972 | 283 | 2026-10 |  |
+| [Promise Me, America](https://www.amazon.com/dp/0316598488) | Joe Biden | Print books | $21 | 345 | 1,811 | 480 | 2026-11 |  |
+| [Strangers: A Memoir of Marriage](https://www.amazon.com/dp/B0F3WTJ9V2) | Belle Burden | Kindle eBooks | $13.99 | 73,446 | 1,712 | 239 | 2026-01 |  |
+| [Secrets: A Reporter's Memoir](https://www.amazon.com/dp/B0GTMRC5Q7) | Bob Woodward | Kindle eBooks | $16.99 | 629 | 1,656 | 592 | 2026-11 |  |
+| [Out of the Woods: A Girl, a Killer, and a Lifelong Struggle to Find the Way Home](https://www.amazon.com/dp/B0DK3Y849Y) | Gregg Olsen | Kindle eBooks | $4.99 | 20,028 | 1,477 | 368 | 2025-08 |  |
 
 ## Sub-niches
 
-Biography & memoir for grandparents offers the strongest combination of a high score and a low review barrier. It scored 68 across 277 books, with a median of 11 reviews and a median price of $13.99. Biography & memoir for moms scored 67 across 824 books, with 27 median reviews and a $12.99 median price. Biography & memoir Christian scored 69 across 3,693 books, although its median review count was higher at 49. These focused audiences have more accessible review conditions than the broad adult category, where the median is 94 reviews.
+Biography & memoir for grandparents presents the strongest combination of a high score and a relatively low review barrier. It scored 69 across 285 books, with a median of 12 reviews and a median price of $13.99. Biography & memoir Christian also scored 69, covering 3,551 books with a median of 44 reviews. Biography & memoir for moms scored 67 across 795 books, with a median of 30 reviews and a median price of $12.99. All three segments have more favorable review conditions than the overall niche. The grandparents segment has the lowest median review count, although its smaller catalogue makes the result less conclusive.
 
 | Sub-niche | Books | Median reviews | Median price | Est. daily sales | Score |
 |---|---|---|---|---|---|
-| Biography & memoir Christian | 3,693 | 49 | $11.74 | 1,236 | 69 |
-| Biography & memoir for grandparents | 277 | 11 | $13.99 | 53 | 68 |
-| Biography & memoir for moms | 824 | 27 | $12.99 | 219 | 67 |
-| Biography & memoir, adults | 41,074 | 94 | $12.99 | 18,224 | 65 |
-| Biography & memoir for parents | 1,228 | 37 | $12.39 | 292 | 65 |
-| Biography & memoir for women | 3,705 | 97 | $12.99 | 1,535 | 64 |
-| Biography & memoir for dads | 280 | 53 | $12.90 | 143 | 63 |
-| Biography & memoir for men | 1,222 | 116 | $13.19 | 387 | 61 |
-| Biography & memoir with diverse characters | 2,392 | 61 | $12.99 | 750 | 61 |
-| Biography & memoir for seniors | 247 | 36 | $12.99 | 110 | 61 |
+| Biography & memoir Christian | 3,551 | 44 | $11.77 | 1,123 | 69 |
+| Biography & memoir for grandparents | 285 | 12 | $13.99 | 53 | 69 |
+| Biography & memoir for moms | 795 | 30 | $12.99 | 207 | 67 |
+| Biography & memoir, adults | 40,360 | 98 | $12.99 | 17,028 | 65 |
+| Biography & memoir for parents | 1,120 | 44 | $12 | 248 | 64 |
+| Biography & memoir for women | 3,583 | 100 | $12.99 | 1,395 | 64 |
+| Biography & memoir for men | 1,158 | 104 | $13.09 | 351 | 62 |
+| Biography & memoir for dads | 262 | 75 | $11.99 | 133 | 61 |
+| Biography & memoir with diverse characters | 2,357 | 68 | $12.99 | 722 | 61 |
+| Biography & memoir for seniors | 239 | 39 | $11.99 | 104 | 59 |
 
 ## Where these books rank
 
-The category data includes Composers & Musicians, with 171 books and an opportunity score of 15; Survival, with 170 books and a score of 21; Actors & Actresses, with 168 books and a score of 24; Vietnam War, with 167 books and a score of 15; and Jewish, with 163 books and a score of 23. A second Survival entry contains 163 books and has an opportunity score of 26. Survival therefore appears twice in the supplied category data, with different book counts and opportunity scores. The scores show that competition and publishing opportunities vary considerably across categories within the broader niche.
+The listed books appeared across several categories. Vietnam War contained 167 books and had an opportunity score of 16. Biographies & Memoirs contained 164 books and scored 30. Asian & Asian American had 163 books and scored 27, while Cultural & Regional also had 163 books and scored 22. Women contained 163 books and scored 23, and Composers & Musicians had 162 books and scored 25. Among these categories, Biographies & Memoirs had the highest opportunity score, followed by Asian & Asian American. Vietnam War had the lowest score despite its category presence.
 
 | Category | Store | Niche books | Opportunity score |
 |---|---|---|---|
-| [Composers & Musicians](https://kdptop.com/kdp/categories/composers-musicians-154759011/) | Kindle eBooks | 171 | 15 |
-| [Survival](https://kdptop.com/kdp/categories/survival-17745785011/) | Print books | 170 | 21 |
-| [Actors & Actresses](https://kdptop.com/kdp/categories/actors-actresses-10332403011/) | Kindle eBooks | 168 | 24 |
-| [Vietnam War](https://kdptop.com/kdp/categories/vietnam-war-9681300011/) | Print books | 167 | 15 |
-| [Jewish](https://kdptop.com/kdp/categories/jewish-916612/) | Print books | 163 | 23 |
-| [Survival](https://kdptop.com/kdp/categories/survival-17744489011/) | Kindle eBooks | 163 | 26 |
+| [Vietnam War](https://kdptop.com/kdp/categories/vietnam-war-9681300011/) | Print books | 167 | 16 |
+| [Biographies & Memoirs](https://kdptop.com/kdp/categories/biographies-memoirs-2439/) | Print books | 164 | 30 |
+| [Asian & Asian American](https://kdptop.com/kdp/categories/asian-asian-american-17744484011/) | Kindle eBooks | 163 | 27 |
+| [Cultural & Regional](https://kdptop.com/kdp/categories/cultural-regional-154777011/) | Kindle eBooks | 163 | 22 |
+| [Women](https://kdptop.com/kdp/categories/women-154819011/) | Kindle eBooks | 163 | 23 |
+| [Composers & Musicians](https://kdptop.com/kdp/categories/composers-musicians-154759011/) | Kindle eBooks | 162 | 25 |
 
 ## Should you publish in this niche?
 
-Biography & memoir is a large market, with estimated daily sales of 19,696 and a niche score of 64. However, the overall market size does not make entry straightforward. The sample median is 38 reviews, 52.8% of books have fewer than 50 reviews, and only 1.4% sell 100 or more units monthly. Publishers have a stronger entry case when they can identify a specific readership or subject. Grandparents and moms are two audiences worth considering based on the available review data.
+Biography & memoir is a viable market for publishers who can identify a specific subject, define their readership and give readers a clear reason to choose their book. The niche score of 64, estimated daily sales of 18,409 and recent-release share of 36.3% point to continued activity. Biography & memoir for grandparents and Biography & memoir Christian merit further research because both scored 69. The grandparents segment is particularly worth examining, given its median of just 12 reviews.
+
+The main challenge is the concentration of sales among a small proportion of titles. Only 1.7% of sampled books reached 100 monthly sales, while established titles can have review counts well above 10,000. Independent publishers also represent a minority of the sample. Before committing to a project, publishers should examine search demand for the intended subject, the number of competing products and the review barrier within the chosen sub-niche. The figures cover a 30-day period and use estimated sales, so they cannot establish long-term demand or predict the results of a new launch.
 
 ## Common questions
 
-### How many biography and memoir books are on Amazon?
+### How big is the Amazon KDP biography and memoir market?
 
-The Biography & memoir niche contained 45,218 books from November 16 to December 15, 2026. This comprised 34,610 Best Sellers and 13,117 New Releases across print and Kindle formats.
+The Biography & memoir niche contained 44,328 books across Best Sellers and New Releases from December 2 to December 31, 2026. Estimated daily sales reached 18,409. The niche scored 64, ranking 631st out of 2,128 niches.
 
-### How much do biography and memoir books sell on Amazon?
+### How competitive is the biography and memoir book market?
 
-Estimated daily sales across the niche reached 19,696 units. Within the sample, 1.4% of books sold 100 or more units monthly, while median monthly sales were 6 units.
+The sample had a median of 39 reviews, and 52.4% of books had fewer than 50 reviews. Only 1.7% sold 100 or more copies monthly, showing that high-volume sales are concentrated among a small proportion of titles.
 
-### What is the best price for a biography or memoir on KDP?
+### What is a good price for a biography or memoir on Amazon KDP?
 
-The median price was $12.29. The 25th percentile was $7.99, and the 75th percentile was $17.05. The median page count was 256. The most common trim size was 5.98x9.02, appearing on 6,509 books.
+The niche median price was $12.45, with a P25 of $7.99 and a P75 of $17.29. The median book had 256 pages, and the most common trim size was 5.98x9.02.
 
-### Which biography and memoir sub-niches have the lowest review competition?
+### Which biography and memoir sub-niches have the best opportunity?
 
-Biography & memoir for grandparents had a median of 11 reviews across 277 books and scored 68. Biography & memoir for moms had 27 median reviews across 824 books and scored 67. Biography & memoir Christian scored 69, with 49 median reviews across 3,693 books.
+Biography & memoir for grandparents and Biography & memoir Christian both scored 69. The grandparents segment contained 285 books and had a median of 12 reviews. The Christian segment contained 3,551 books and had a median of 44 reviews.
 
 ## Method and limits
 
-The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-15 whose AI classification falls in this niche: 45,218 books. The review, sales and price distributions use the 45,239 of them KDPTop has full details for; sales are estimated from sales rank.
+The niche's books are those on an Amazon.com Best Sellers or New Releases list in the three days to 2026-12-31 whose AI classification falls in this niche: 44,328 books. The review, sales and price distributions use the 44,342 of them KDPTop has full details for; sales are estimated from sales rank.
 
 List data comes from KDPTop's daily crawl of every Amazon.com Books and Kindle Best Sellers and New Releases list; book details come from the list cards, book pages and sales-rank history; search volumes are estimates. Adult content categories are excluded.
 
@@ -173,6 +179,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 
 ## Version history
 
+- v4 · 2027-01-01 · Data refreshed to 2026-12-31
 - v3 · 2026-12-16 · Data refreshed to 2026-12-15
 - v2 · 2026-12-02 · Data refreshed to 2026-12-01
 - v1 · 2026-11-30 · First published
@@ -188,7 +195,7 @@ Definitions used in this report: [Niche](../../methodology.md#niche), [Niche sco
 ## Cite this report
 
 ```
-KDPTop Research (2026). Biography & memoir on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 3, 2026-12-16. https://kdptop.com/research/niches/biography-memoir-kdp/
+KDPTop Research (2026). Biography & memoir on Amazon KDP: Market Size, Competition and Prices (December 2026). Version 4, 2027-01-01. https://kdptop.com/research/niches/biography-memoir-kdp/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.

@@ -2,186 +2,192 @@
 
 > 来源：KDPTop 研究报告，KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/kids-nonfiction-kdp/
 
-English: [README.md](README.md) · 版本 3 (2026-12-16) · [方法说明](../../methodology.md)
+English: [README.md](README.md) · 版本 4 (2027-01-01) · [方法说明](../../methodology.md)
 
-**数据区间**: 2026年11月16日 至 2026年12月15日  
-**样本**: 亚马逊美国站榜单上这个细分的 18,860 本书
+**数据区间**: 2026年12月2日 至 2026年12月31日  
+**样本**: 亚马逊美国站榜单上这个细分的 18,465 本书
 
-2026年11月16日至12月15日，少儿非虚构/科普细分市场收录18860本书，估算日销11903本，细分评分66分，在2238个细分中排名535。市场搜索需求清晰，但头部品牌占据明显优势。家长和在家教育方向的评论门槛相对较低，值得重点考察。
+2026年12月，亚马逊美国站少儿非虚构与科普细分收录18,465本书，估算日销量11,536本，细分评分66分，在2,128个细分市场中排名第488位。家长和在家教育方向的评分最高。
 
 | 榜单上的书 | 评论数中位数 | 细分评分排名 |
 |---|---|---|
-| **18,860** | **26** | **535/2238** |
+| **18,465** | **25** | **488/2128** |
 
 ## 核心结论
 
-1. 截至2026年12月15日，亚马逊少儿非虚构/科普畅销榜和新品榜收录18860本书，估算日销量11903本，在2238个细分市场中排名535，细分评分66分。
-2. 截至2026年12月15日，亚马逊搜索词100000 whys book月搜索量为192974，100000 whys kids book为81915，儿童百科问答类内容有较明确的搜索需求。
-3. 截至2026年12月15日，少儿非虚构/科普样本中71.0%的书评论少于50条，中位评论数为7条。月销100本以上的书仅占2.0%，说明评论门槛较低的作品并不一定能获得较高销量。
-4. 截至2026年12月15日，少儿非虚构/科普样本的独立出版占比为37.7%，过去一年出版的书占39.2%。新书持续进入市场，但头部畅销书仍以非独立出版作品为主。
-5. 截至2026年12月15日，少儿非虚构/科普家长细分评分73分，在家教育细分72分，分别收录1821本和2578本书，中位评论数分别为17条和14条。
+1. 截至2026年12月31日，亚马逊美国站少儿非虚构/科普细分共有18,465本书，估算日销量11,536本，细分评分66分，在2,128个细分市场中排名第488位。
+2. 2026年12月的亚马逊搜索数据显示，100000 whys book 月搜索量为192,974次，100000 whys kids book 为81,915次，少儿百科问答类关键词有明确的搜索需求。
+3. 少儿非虚构/科普细分的评论中位数为25条，评论少于50条的书占71.5%，月销100本以上的书占2.2%。头部作品与大多数书的销量差距明显。
+4. 家长和在家教育两个子细分的评分均为72分，评论中位数分别为14条和13条，低于整体细分的25条。这两个方向的评论竞争门槛相对较低。
+5. 细分价格中位数为$9.99，独立出版占比为41.6%，过去一年出版的新书占40.0%。市场为自出版提供了空间，同时也持续有新书进入。
 
 ## 市场有多大
 
-2026年11月16日至12月15日，少儿非虚构/科普细分市场收录18860本书，其中纸书11072本、Kindle电子书7788本，分布在3881个类目。畅销榜和新品榜的统计样本为18862本，估算日销量11903本。销量数据根据亚马逊销售排名估算，并非实际成交数据。
+截至2026年12月31日，亚马逊美国站少儿非虚构/科普细分共有18,465本书，其中纸书10,401本、Kindle电子书8,064本，覆盖3,797个类目。当前榜单估算日销量为11,536本，细分评分66分，在全部2,128个细分市场中排名第488位。
 
-该细分评分为66分，在2238个细分市场中排名535。市场已有一定规模，成熟畅销书与新出版作品同时存在。出版人需要明确具体主题和目标读者，单靠少儿科普这一宽泛定位，很难判断实际竞争情况。
+整体需求规模较大，书目数量也达到18,465本，覆盖多个主题和年龄段。这个销量是整个细分市场的估算值，不能直接作为普通新书的销量预期。
 
-![畅销榜上的书（每天）](https://kdptop.com/research/img/kids-nonfiction-kdp/20261216093845/history-zh.webp)
+![畅销榜上的书（每天）](https://kdptop.com/research/img/kids-nonfiction-kdp/20270101094037/history-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 榜单上的书 | 18,860 |
-| 其中在畅销榜 | 15,046 |
-| 其中在新品榜 | 5,038 |
-| 上榜类目数 | 3,881 |
-| 畅销榜上的书估算日销合计 | 11,903 |
-| 近 180 天出版且上畅销榜 | 2,128 |
+| 榜单上的书 | 18,465 |
+| 其中在畅销榜 | 14,540 |
+| 其中在新品榜 | 5,110 |
+| 上榜类目数 | 3,797 |
+| 畅销榜上的书估算日销合计 | 11,536 |
+| 近 180 天出版且上畅销榜 | 2,022 |
 | 细分评分（0-100） | 66 |
-| 评分排名 | 535 / 2238 |
+| 评分排名 | 488 / 2128 |
 
 ## 搜索需求
 
-100000 whys book月搜索量为192974次，100000 whys kids book为81915次，pokemon book为52023次，history books为30283次。其他有代表性的搜索词包括greek mythology books（21228次）、encyclopedia for kids（12473次）、animal books（9550次）和axolotl book（9419次）。搜索需求主要集中在儿童问答、百科、历史、神话和动物主题。
+2026年12月的亚马逊搜索数据显示，100000 whys book 搜索量为192,974次，购买量为945次；100000 whys kids book 搜索量为81,915次，购买量为442次。pokemon book 搜索量为52,023次，购买量为6,211次；encyclopedia for kids 搜索量为12,473次，购买量为2,200次。
 
-100000 whys book的搜索量最高，但对应购买量为945。pokemon book月搜索量为52023次，购买量达到6211。两者的数据差异说明，搜索热度与实际购买表现并不完全一致，选词时需要同时考察购买数据。
+不同关键词的搜索量和购买量差异明显。选题时需要区分通用百科需求与具体品牌、主题需求。现有搜索词数据没有提供统一的细分主关键词，因此不能把这些词的搜索量相加后当作整个市场的总搜索量。
 
 | 搜索词 | 月搜索量 | 月购买量 | 搜索结果数 | 平均价格 |
 |---|---|---|---|---|
 | 100000 whys book | 192,974 | 945 | 898 | - |
 | 100000 whys kids book | 81,915 | 442 | 1,027 | - |
-| pokemon book | 52,023 | 6,211 | 1,824 | - |
-| history books | 30,283 | 2,789 | 143,391 | $14.99 |
-| crunchlabs | 25,475 | 320 | 200 | - |
-| greek mythology books | 21,228 | 768 | 20,023 | $15.99 |
+| pokemon book | 52,023 | 6,211 | 1,693 | - |
+| wonder book | 29,792 | 8,440 | 57,697 | - |
+| advent calendar for teen girls | 17,048 | 1,547 | 1,544 | - |
+| lego book | 15,375 | 1,835 | 2,868 | - |
+| 10000 whys book | 12,669 | 44 | 176 | - |
+| street smart kid survival guide | 12,643 | 76 | 301 | $15.99 |
 | encyclopedia for kids | 12,473 | 2,200 | 5,918 | $11.99 |
 | 1000 whys kids book | 11,976 | 91 | 636 | - |
-| animal books | 9,550 | 566 | 166,164 | $13.99 |
-| axolotl book | 9,419 | 875 | 1,950 | - |
 
 ## 竞争和评论门槛
 
-样本中位评论数为7条，评论少于50条的书占71.0%。其中，评论少于10条的书有9850本，10-50条的有3538本，50-100条的有1505本，100-500条的有2618本，500条及以上的有1351本。低评论作品数量较多，但不能据此推断它们都能获得稳定销量。
+榜单样本的评论中位数为25条。少于10条评论的书有9,871本，10-50条评论的书有3,329本，50-100条有1,441本，100-500条有2,520本，500条及以上有1,309本。评论少于50条的书占71.5%，说明不少在榜作品的评论积累还比较有限。
 
-月销100本以上的书分布在三个销售区间：100-300本有263本，300-1000本有85本，1000本及以上有18本。这部分作品占样本总量的2.0%。独立出版占比为37.7%，过去一年出版的书占39.2%。独立出版者有机会进入市场，但高销量仍集中在少数作品上。
+月销100本以上的书占2.2%，其中月销100-300本的有272本，300-1,000本的有95本，1,000本及以上的有24本。
 
-![评论数分布](https://kdptop.com/research/img/kids-nonfiction-kdp/20261216093845/reviews-zh.webp)
+按出版社字段识别，独立出版占比为37.6%；按过去一年出版时间统计，新书占40.0%。独立出版书在整体细分统计中的占比为41.6%，两项数据的统计口径不同。榜单中既有大量低评论作品，也有少数销量较高的头部作品。出版人需要关注作品能否获得持续曝光并形成稳定销量。
 
-![估算月销量分布](https://kdptop.com/research/img/kids-nonfiction-kdp/20261216093845/units-zh.webp)
+![评论数分布](https://kdptop.com/research/img/kids-nonfiction-kdp/20270101094037/reviews-zh.webp)
+
+![估算月销量分布](https://kdptop.com/research/img/kids-nonfiction-kdp/20270101094037/units-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 评论数中位数 | 7 |
-| 少于 50 条评论的书 | 71.0% |
-| 估算月销中位数 | 5 |
-| 估算月销 100 本以上的书 | 2.0% |
-| 独立出版占比 | 37.7% |
-| 近 12 个月出版的书 | 39.2% |
+| 少于 50 条评论的书 | 71.5% |
+| 估算月销中位数 | 4 |
+| 估算月销 100 本以上的书 | 2.2% |
+| 独立出版占比 | 37.6% |
+| 近 12 个月出版的书 | 40.0% |
 
 ## 定价、页数和开本
 
-样本价格中位数为9.99美元，P25为5.99美元，P75为14.99美元。13-20美元区间有4435本，低于5美元有4320本，8-10美元有2634本，10-13美元有2946本，20美元及以上有1730本。页数中位数为96页。
+样本价格中位数为$9.99，P25为$5.00，P75为$14.99。价格低于$5的书有4,539本，$5-$8有2,724本，$8-$10有2,615本，$10-$13有2,709本，$13-$20有4,056本，$20及以上有1,674本。
 
-常见开本包括5.98x9.02英寸（2030本）、8.5x10.98英寸（1134本）和8.5x8.5英寸（947本）。定价需要结合内容体量和印刷成本。当前市场既有低价短篇作品，也有定价较高的综合百科，出版人需要根据实际内容和制作成本确定价格区间。
+页数中位数为96页。常见开本包括5.98x9.02、8.5x10.98和8.5x8.5，分别有1,717本、1,094本和893本。头部作品的定价可以高于整体中位数，具体价格仍需结合内容体量和制作成本确定。
 
-![价格分布](https://kdptop.com/research/img/kids-nonfiction-kdp/20261216093845/prices-zh.webp)
+![价格分布](https://kdptop.com/research/img/kids-nonfiction-kdp/20270101094037/prices-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 价格中位数 | $9.99 |
-| 价格区间（P25-P75） | $5.99-$14.99 |
+| 价格区间（P25-P75） | $5-$14.99 |
 | 页数中位数 | 96 |
-| 常见开本 1 | 5.98x9.02 in (2,030) |
-| 常见开本 2 | 8.5x10.98 in (1,134) |
-| 常见开本 3 | 8.5x8.5 in (947) |
+| 常见开本 1 | 5.98x9.02 in (1,717) |
+| 常见开本 2 | 8.5x10.98 in (1,094) |
+| 常见开本 3 | 8.5x8.5 in (893) |
 
 ## 卖得最好的书
 
-畅销作品主要涉及综合问答、视觉百科、世界纪录、科学原理、身体知识和太空主题。National Geographic Kids Why?: Over 1,111 Answers to Everything (NGK Why?)有15490条评论，月销估算16350本，224页，售价19.99美元；100,000 Whys for Kids: A Full-Color Visual Encyclopedia of Big Questions, Clear Answers, Science, Space, Animals, Nature, History, Inventions, and How the World Works for Ages 6–13有1299条评论，月销估算12330本，120页，售价19.97美元。
+头部10本书的估算月销量均在3,234本以上，价格从$5.98到$21.18，页数从48页到640页，评论数从642条到27,956条。
 
-Uncommon Knowledge for Smart Kids: Incredible Facts, Unusual Discoveries, and Rare Things That Will Blow Your Mind有23条评论，月销估算3216本，142页，售价13.79美元。头部作品的评论数和页数差异明显，部分新出版作品也取得了较高的估算月销量，说明新书仍有进入畅销区间的案例。
+销量最高的10本书中，100,000 Whys for Kids: A Full-Color Visual Encyclopedia of Big Questions, Clear Answers, Science, Space, Animals, Nature, History, Inventions, and How the World Works for Ages 6–13估算月销14,841本，价格$19.97，120页，评论1,669条；National Geographic Little Kids First Big Book of Why: Questions and Answers About the World for Curious Kids估算月销12,416本，价格$13.43，128页，评论20,785条。
+
+头部作品在价格和篇幅上差异较大。现有数据无法证明某一种页数或定价必然对应更高销量。
 
 | 书名 | 作者 | 店铺 | 价格 | 评论 | 估算月销 | 页数 | 出版 | 独立出版 |
 |---|---|---|---|---|---|---|---|---|
-| [National Geographic Kids Why?: Over 1,111 Answers to Everything (NGK Why?)](https://www.amazon.com/dp/1426320965) | Crispin Boyer | 纸书 | $19.99 | 15,490 | 16,350 | 224 | 2015-10 |  |
-| [National Geographic Little Kids First Big Book of Why: Questions and Answers About the Wor](https://www.amazon.com/dp/1426307934) | Amy Shields | 纸书 | $15.27 | 20,732 | 12,960 | 128 | 2011-05 |  |
-| [100,000 Whys for Kids: A Full-Color Visual Encyclopedia of Big Questions, Clear Answers, S](https://www.amazon.com/dp/B0H2B1DH6L) | Elliott Wonder | 纸书 | $19.97 | 1,299 | 12,330 | 120 | 2026-05 | 是 |
-| [100,000 Whys - The Big Journey for Curious Kids: An Extraordinary Collection of Big Questi](https://www.amazon.com/dp/B0GY862XJM) | Rayan Yale | 纸书 | $19.52 | 1,324 | 9,510 | 149 | 2026-04 | 是 |
-| [Guinness World Records 2027](https://www.amazon.com/dp/1806500256) | Guinness World Records | 纸书 | $14.97 | 390 | 6,150 | 240 | 2026-08 |  |
-| [Super Duper Extra Deluxe Essential Handbook (Pokémon) (Pokémon)](https://www.amazon.com/dp/1339028018) | Scholastic | 纸书 | $12.75 | 2,537 | 4,080 | 640 | 2024-08 |  |
-| [The Way Things Work: Newly Revised Edition: The Ultimate Guide to How Things Work](https://www.amazon.com/dp/0544824385) | David Macaulay | 纸书 | $19.99 | 2,872 | 3,840 | 408 | 2016-10 |  |
-| [Uncommon Knowledge for Smart Kids: Incredible Facts, Unusual Discoveries, and Rare Things ](https://www.amazon.com/dp/1962481255) | Jamie Thorne | 纸书 | $13.79 | 23 | 3,216 | 142 | 2026-10 |  |
-| [The Care and Keeping of You 1: The Body Book for Younger Girls (American Girl® Wellbeing)](https://www.amazon.com/dp/1683372301) | Valorie Schaefer | 纸书 | $8.95 | 2,027 | 2,550 | 104 | 2024-01 |  |
-| [There's No Place Like Space! All About Our Solar System](https://www.amazon.com/dp/0679891153) | Tish Rabe | 纸书 | $5.98 | 27,909 | 2,340 | 48 | 1999-10 |  |
-| [Pokécology An Illustrated Guide to Pokémon Ecology (Pokemon Pikachu Press)](https://www.amazon.com/dp/1604382651) | Pikachu Press | 纸书 | $10.84 | 606 | 2,250 | 208 | 2026-07 |  |
-| [100,000 Whys for Smart Kids: The Visual Encyclopedia for Smart & Curious Kids - Big Questi](https://www.amazon.com/dp/196910306X) | Jennifer L. Trace | 纸书 | $21.97 | 329 | 2,190 | 162 | 2026-06 |  |
-| [100,000 Whys for Kids Ages 6–12: An Extraordinary Illustrated Encyclopedia to the Incredib](https://www.amazon.com/dp/B0HDR59WLT) | Lewis Minard | 纸书 | $19.97 | 280 | 1,890 | 120 | 2026-08 | 是 |
-| [Rare and Unusual Knowledge: Extraordinary Facts About Everyday Things (Facts and Knowledge](https://www.amazon.com/dp/B0DNCTFWLZ) | Daniel Bulmez | 纸书 | $13.30 | 924 | 1,860 | 194 | 2024-11 | 是 |
-| [100,000 Whys: The Ultimate Kids’ Encyclopedia by Bright & Able: Big Questions, Amazing Ans](https://www.amazon.com/dp/B0HLXQPZ2F) | Margaret Ellison | 纸书 | $39.99 | 53 | 1,440 | 188 | 2026-10 | 是 |
+| [100,000 Whys for Kids: A Full-Color Visual Encyclopedia of Big Questions, Clear Answers, S](https://www.amazon.com/dp/B0H2B1DH6L) | Elliott Wonder | 纸书 | $19.97 | 1,669 | 14,841 | 120 | 2026-05 | 是 |
+| [National Geographic Little Kids First Big Book of Why: Questions and Answers About the Wor](https://www.amazon.com/dp/1426307934) | Amy Shields | 纸书 | $13.43 | 20,785 | 12,416 | 128 | 2011-05 |  |
+| [Guinness World Records 2027](https://www.amazon.com/dp/1806500256) | Guinness World Records | 纸书 | $14.97 | 642 | 7,860 | 240 | 2026-08 |  |
+| [National Geographic Kids Why?: Over 1,111 Answers to Everything (NGK Why?)](https://www.amazon.com/dp/1426320965) | Crispin Boyer | 纸书 | $19.99 | 15,563 | 7,252 | 224 | 2015-10 |  |
+| [Uncommon Knowledge for Smart Kids: Incredible Facts, Unusual Discoveries, and Rare Things ](https://www.amazon.com/dp/1962481255) | Jamie Thorne | 纸书 | $13.79 | 90 | 6,037 | 142 | 2026-10 |  |
+| [The Way Things Work: Newly Revised Edition: The Ultimate Guide to How Things Work](https://www.amazon.com/dp/0544824385) | David Macaulay | 纸书 | $19.99 | 2,906 | 5,346 | 408 | 2016-10 |  |
+| [Super Duper Extra Deluxe Essential Handbook (Pokémon) (Pokémon)](https://www.amazon.com/dp/1339028018) | Scholastic | 纸书 | $21.18 | 2,639 | 3,708 | 640 | 2024-08 |  |
+| [100,000 Whys - The Big Journey for Curious Kids: An Extraordinary Collection of Big Questi](https://www.amazon.com/dp/B0GY862XJM) | Rayan Yale | 纸书 | $19.85 | 1,503 | 3,689 | 149 | 2026-04 | 是 |
+| [Pokécology An Illustrated Guide to Pokémon Ecology (Pokemon Pikachu Press)](https://www.amazon.com/dp/1604382651) | Pikachu Press | 纸书 | $10.84 | 669 | 3,494 | 208 | 2026-07 |  |
+| [There's No Place Like Space! All About Our Solar System](https://www.amazon.com/dp/0679891153) | Tish Rabe | 纸书 | $5.98 | 27,956 | 3,234 | 48 | 1999-10 |  |
+| [Rare and Unusual Knowledge: Extraordinary Facts About Everyday Things (Facts and Knowledge](https://www.amazon.com/dp/B0DNCTFWLZ) | Daniel Bulmez | 纸书 | $13.27 | 980 | 3,028 | 194 | 2024-11 | 是 |
+| [The Mysteries of the Universe: Discover the Best-Kept Secrets of Space (DK Children's Anth](https://www.amazon.com/dp/1465499334) | Will Gater | 纸书 | $10.58 | 7,404 | 2,043 | 224 | 2020-09 |  |
+| [The Care and Keeping of You 1: The Body Book for Younger Girls (American Girl® Wellbeing)](https://www.amazon.com/dp/1683372301) | Valorie Schaefer | 纸书 | $8.95 | 2,061 | 1,877 | 104 | 2024-01 |  |
+| [An Anthology of Intriguing Animals: Discover the Fascinating Truths of the Animal Kingdom](https://www.amazon.com/dp/1465477020) | DK | 纸书 | $23.10 | 4,170 | 1,789 | 224 | 2018-10 |  |
+| [What If You Had Animal Teeth? (What If You Had... ?)](https://www.amazon.com/dp/B01MFBPHNH) | Sandra Markle | Kindle 电子书 | $1.99 | 1,455 | 1,747 | 36 | 2017-01 |  |
 
 ## 可以细分的方向
 
-家长方向评分最高，为73分，收录1821本书，中位评论数17条，中位价格11.99美元。在家教育方向评分72分，收录2578本书，中位评论数14条，中位价格11.99美元。学生方向评分69分，收录5167本书，中位评论数16条。3-5岁学前方向评分68分，收录710本书，中位评论数16条。
+家长和在家教育方向评分最高，均为72分，书目分别为1,786本和2,556本，评论中位数分别为14条和13条。3-5岁学前方向评分70分，有676本书，评论中位数14条；学生方向评分68分，有5,104本书，评论中位数15条。9-12岁方向有10,256本书，评分66分，评论中位数32条。
 
-祖父母方向收录53本书，中位评论数5条，评分63分。这个方向的评论门槛较低，但样本规模也小。家长和在家教育方向的评分较高，评论数又相对较少，可以优先纳入选题研究范围。
+如果希望降低评论竞争门槛，可以优先研究家长、在家教育和3-5岁学前方向。这些子细分的实际需求仍取决于具体主题和关键词，不能只根据评分和评论数量判断选题表现。
 
 | 细分 | 榜单上的书 | 评论中位数 | 价格中位数 | 估算日销 | 评分 |
 |---|---|---|---|---|---|
-| 少儿非虚构/科普（家长） | 1,821 | 17 | $11.99 | 687 | 73 |
-| 少儿非虚构/科普（在家教育） | 2,578 | 14 | $11.99 | 933 | 72 |
-| 少儿非虚构/科普（学生） | 5,167 | 16 | $11.99 | 1,905 | 69 |
-| 少儿非虚构/科普（3-5 岁 学前） | 710 | 16 | $8.47 | 1,051 | 68 |
-| 少儿非虚构/科普（9-12 岁） | 10,495 | 33 | $9.99 | 7,844 | 66 |
-| 少儿非虚构/科普（老师） | 2,297 | 17 | $12.07 | 820 | 65 |
-| 少儿非虚构/科普（基督徒） | 652 | 26 | $9.99 | 263 | 65 |
-| 少儿非虚构/科普（6-8 岁） | 4,037 | 26 | $9.34 | 2,033 | 64 |
-| 少儿非虚构/科普（祖父母） | 53 | 5 | $12.50 | 4 | 63 |
-| 少儿非虚构/科普（男孩） | 789 | 34 | $11 | 715 | 63 |
+| 少儿非虚构/科普（家长） | 1,786 | 14 | $11.18 | 630 | 72 |
+| 少儿非虚构/科普（在家教育） | 2,556 | 13 | $11.14 | 861 | 72 |
+| 少儿非虚构/科普（3-5 岁 学前） | 676 | 14 | $8.99 | 1,028 | 70 |
+| 少儿非虚构/科普（学生） | 5,104 | 15 | $10.99 | 1,803 | 68 |
+| 少儿非虚构/科普（9-12 岁） | 10,256 | 32 | $9.99 | 7,537 | 66 |
+| 少儿非虚构/科普（基督徒） | 647 | 22 | $9.99 | 244 | 66 |
+| 少儿非虚构/科普（老师） | 2,281 | 16 | $11.89 | 765 | 65 |
+| 少儿非虚构/科普（6-8 岁） | 4,000 | 23 | $8.99 | 2,045 | 65 |
+| 少儿非虚构/科普（男孩） | 751 | 38 | $9.99 | 671 | 64 |
+| 少儿非虚构/科普（成人） | 901 | 14 | $11.99 | 262 | 62 |
 
 ## 这些书在哪些类目上榜
 
-少儿非虚构/科普作品分布在多个类目。百科全书有179本，机会分25；另一组百科全书有167本，机会分35。儿童类有163本，机会分33；事物原理有150本，机会分28；欧洲有145本，机会分26；奥秘与奇观有143本，机会分32。
+榜单书籍主要分布在百科全书、儿童、事物原理、奥秘与奇观等类目。百科全书类目出现170本和164本书，对应机会分20和28；儿童类目有161本，机会分28；事物原理有152本，机会分32；奥秘与奇观有148本和146本，机会分23和27。
 
-两组百科全书数据反映出该方向已有一定竞争基础，但机会分分别为25和35，差异明显。儿童类和奥秘与奇观的机会分分别为33和32，事物原理为28。选择类目时需要结合机会分和具体内容判断，单看书籍数量不足以确定进入方向。
+事物原理的机会分最高，为32分。不过，类目样本量和机会分都不能单独说明具体选题的销量潜力。相同类目名称对应不同记录，需要按照原始数据分别理解。
 
 | 类目 | 店铺 | 细分里的书 | 机会分 |
 |---|---|---|---|
-| [百科全书](https://kdptop.com/zh/kdp/categories/encyclopedias-155913011/) | Kindle 电子书 | 179 | 25 |
-| [百科全书](https://kdptop.com/zh/kdp/categories/encyclopedias-3180/) | 纸书 | 167 | 35 |
-| [儿童](https://kdptop.com/zh/kdp/categories/children-s-11722/) | 纸书 | 163 | 33 |
-| [事物原理](https://kdptop.com/zh/kdp/categories/how-things-work-155991011/) | Kindle 电子书 | 150 | 28 |
-| [欧洲](https://kdptop.com/zh/kdp/categories/europe-2924/) | 纸书 | 145 | 26 |
-| [奥秘与奇观](https://kdptop.com/zh/kdp/categories/mystery-wonders-15356851/) | 纸书 | 143 | 32 |
+| [百科全书](https://kdptop.com/zh/kdp/categories/encyclopedias-155913011/) | Kindle 电子书 | 170 | 20 |
+| [百科全书](https://kdptop.com/zh/kdp/categories/encyclopedias-3180/) | 纸书 | 164 | 28 |
+| [儿童](https://kdptop.com/zh/kdp/categories/children-s-11722/) | 纸书 | 161 | 28 |
+| [事物原理](https://kdptop.com/zh/kdp/categories/how-things-work-155991011/) | Kindle 电子书 | 152 | 32 |
+| [奥秘与奇观](https://kdptop.com/zh/kdp/categories/mystery-wonders-156000011/) | Kindle 电子书 | 148 | 23 |
+| [奥秘与奇观](https://kdptop.com/zh/kdp/categories/mystery-wonders-15356851/) | 纸书 | 146 | 27 |
 
 ## 值不值得做
 
-少儿非虚构/科普市场有明确的搜索需求，整体规模较大，但销量集中在少数作品。18860本书、估算日销量11903本和66分的细分评分，反映出市场已有持续交易基础。100000 whys book月搜索量达到192974次，儿童问答和百科内容有较强的搜索需求。
+少儿非虚构/科普市场有明确的搜索需求，独立出版参与度较高，但整体竞争规模也较大。细分评分66分、排名第488位，估算日销量11,536本，说明市场有一定交易规模。与此同时，样本中月销100本以上的书仅占2.2%，普通新书的销量预期应与头部作品区分开来。
 
-样本中71.0%的书评论少于50条，独立出版占比37.7%，说明独立出版者仍有进入空间。不过，月销100本以上的书只占2.0%，低评论数不能直接转化为销量优势。更适合围绕明确读者需求制作原创知识内容、控制图书成本，并愿意长期经营关键词和系列作品的出版人。家长和在家教育方向评分分别为73分和72分，可以优先研究。
+独立出版占比为37.6%，过去一年出版的新书占40.0%，说明自出版作品有机会进入这个市场，但也需要面对持续的新书竞争。
 
-头部榜单中National Geographic和Guinness World Records等作品已有明显优势，同时也有新书进入高销量区间的案例。当前数据没有提供季节峰值和上架窗口，无法据此判断具体月份是否适合推出新品。另外，销量是根据BSR估算的结果，不能直接作为实际销售承诺。
+这个方向更适合能够围绕明确年龄段、家庭教育场景或具体科普主题组织内容的出版人。家长、在家教育和3-5岁学前方向评分均为70分以上，评论中位数也较低，可以作为优先研究的子细分。定价可以先参考$9.99的整体中位数，再根据页数、彩色印刷成本和内容形式确定。
+
+头部书中既有独立出版作品，也有National Geographic等品牌作品，市场存在不同的竞争模式。现有数据没有提供具体主题的利润、广告成本和转化率，也没有节日旺季月份的信息。因此，不能仅凭整体销量判断项目回报，也无法据此确定节日上架时间。
 
 ## 常见问题
 
-### 少儿非虚构/科普在亚马逊上有多大的市场？
+### 亚马逊少儿科普书市场有多大？
 
-截至2026年12月15日，该细分收录18860本书，估算日销量11903本，在2238个细分市场中排名535，评分66分。其中纸书11072本，Kindle电子书7788本。
+截至2026年12月31日，亚马逊美国站少儿非虚构/科普细分共有18,465本书，覆盖3,797个类目。榜单估算日销量为11,536本，在2,128个细分市场中排名第488位。
 
-### 儿童科普书哪些关键词的搜索量最高？
+### 少儿科普书在亚马逊上卖多少钱比较常见？
 
-100000 whys book月搜索量192974次，100000 whys kids book为81915次，pokemon book为52023次。encyclopedia for kids有12473次搜索，axolotl book有9419次搜索。
+样本价格中位数为$9.99，P25为$5.00，P75为$14.99。页数中位数为96页，常见开本包括5.98x9.02、8.5x10.98和8.5x8.5。
 
-### 少儿科普书需要多少评论才能与现有作品竞争？
+### 没有很多评论的新书有机会进入少儿科普市场吗？
 
-样本中位评论数为7条，71.0%的书评论少于50条，其中评论少于10条的书有9850本。不过，月销100本以上的书只占2.0%。评论数较少意味着进入门槛相对较低，但不代表销量容易增长。
+有一定空间。榜单样本中评论少于50条的书占71.5%，评论中位数为25条。不过，月销100本以上的书只占2.2%，评论数量较少并不意味着容易获得销量。
 
-### 独立出版者应该优先考虑哪些少儿科普细分？
+### 少儿非虚构/科普哪个细分方向更值得研究？
 
-家长方向评分73分，收录1821本书，中位评论数17条；在家教育方向评分72分，收录2578本书，中位评论数14条。学生方向评分69分，收录5167本书，中位评论数16条。这三个方向的评分均高于或接近整体细分评分66分，可以作为选题研究的重点。
+家长和在家教育方向评分均为72分，评论中位数分别为14条和13条；3-5岁学前方向评分70分，评论中位数14条。这三个方向评分较高，评论竞争门槛相对较低，可以进一步研究具体关键词和选题。
 
 ## 方法与局限
 
-细分里的书是 2026-12-15 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 18,860 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 18,862 本计算；销量是根据销售排名估算的。
+细分里的书是 2026-12-31 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 18,465 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 18,470 本计算；销量是根据销售排名估算的。
 
 榜单数据来自 KDPTop 每天对亚马逊美国站全部图书和 Kindle 类目畅销榜、新品榜的抓取；书籍信息来自榜单卡片、书籍页面和 销售排名历史；搜索量是估算值。成人内容类目不在统计里。
 
@@ -191,6 +197,7 @@ Uncommon Knowledge for Smart Kids: Incredible Facts, Unusual Discoveries, and Ra
 
 ## 版本记录
 
+- v4 · 2027-01-01 · 数据更新到 2026-12-31
 - v3 · 2026-12-16 · 数据更新到 2026-12-15
 - v2 · 2026-12-02 · 数据更新到 2026-12-01
 - v1 · 2026-11-30 · 首次发布
@@ -206,7 +213,7 @@ Uncommon Knowledge for Smart Kids: Incredible Facts, Unusual Discoveries, and Ra
 ## 引用本报告
 
 ```
-KDPTop Research (2026). 少儿非虚构/科普 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）. 版本 3, 2026-12-16. https://kdptop.com/research/zh/niches/kids-nonfiction-kdp/
+KDPTop Research (2026). 少儿非虚构/科普 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）. 版本 4, 2027-01-01. https://kdptop.com/research/zh/niches/kids-nonfiction-kdp/
 ```
 
 正文和数据以 CC BY 4.0 许可发布，引用请注明「来源：KDPTop（kdptop.com）」并附链接。
