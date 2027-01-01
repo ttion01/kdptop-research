@@ -1,0 +1,16 @@
+product_type,books,share_pct,indie_share_pct,median_price,median_reviews
+how_to,100737,18.7,46.0,12.99,26
+nonfiction,86758,16.1,14.5,13.42,50
+reference_study,66385,12.3,22.7,29.95,22
+fiction_novel,50901,9.4,26.3,5.99,539
+biography,32714,6.1,13.1,11.99,139
+self_help,28327,5.2,26.7,10.39,115
+religious,25481,4.7,22.9,9.99,91
+cookbook,17572,3.3,45.7,11.99,73
+picture_book,15110,2.8,27.1,7.99,76
+art_photo,14330,2.7,21.3,19.99,24
+kids_nonfiction,13546,2.5,29.5,9.99,34
+comic_graphic,13433,2.5,7.6,9.59,129
+ya_novel,12083,2.2,15.1,8.79,273
+middle_grade,7135,1.3,5.9,8.49,336
+poetry,5466,1.0,15.3,9.99,52

@@ -1,0 +1,21 @@
+direction,node_id,store,category_path,score_start,score_end,change,median_price,median_reviews
+up,17468,books,Books > Teens > Science Fiction & Fantasy > Fantasy,14,34,20,10.61,7037
+up,1840,books,Books > Arts & Photography > Graphic Design > Clip Art,32,51,19,17.09,27
+up,202437562011,books,Books > Science Fiction & Fantasy > Fantasy > Action & Adventure,17,35,18,19.34,59985
+up,173490,books,Books > Law > Rules & Procedures,28,45,17,20.89,55
+up,10177,books,Books > Literature & Fiction > Genre Fiction > Historical Fiction,16,32,16,12.62,26943
+up,3559311011,books,Books > Science Fiction & Fantasy > Science Fiction > Dystopian,19,35,16,10.65,8812
+up,3559310011,books,Books > Science Fiction & Fantasy > Fantasy > Paranormal & Urban,20,36,16,19.34,45992
+up,10915,books,Books > Law > Legal Education,34,49,15,62.7,26
+up,468222,books,"Books > New, Used & Rental Textbooks > Law",34,49,15,56.42,32
+up,16272,books,Books > Science Fiction & Fantasy > Science Fiction,18,32,14,14.99,60698
+down,10159332011,books,Books > Literature & Fiction > Genre Fiction > Gothic,36,14,-22,5.99,11822
+down,7259439011,books,Books > Romance > Romance > Historical,43,24,-19,4.99,1362
+down,10491,books,"Books > Mystery, Thriller & Suspense > Thrillers & Suspense > Psychological Thrillers",29,11,-18,5.99,66846
+down,7538397011,books,"Books > Mystery, Thriller & Suspense > Mystery > International Mystery & Crime",36,18,-18,11.99,16252
+down,7538392011,books,"Books > Mystery, Thriller & Suspense > Thrillers & Suspense > Crime",33,16,-17,5.99,23171
+down,49,books,Books > Literature & Fiction > Genre Fiction > Horror,31,15,-16,12.99,18520
+down,10493,books,"Books > Mystery, Thriller & Suspense > Thrillers & Suspense > Spies & Politics",35,19,-16,6.49,8796
+down,9059882011,books,Books > Literature & Fiction > Genre Fiction > Holidays,35,19,-16,5.99,4580
+down,12599,books,Books > Literature & Fiction > Mythology & Folk Tales > Mythology,36,20,-16,5.0,1596
+down,18289232011,books,Books > Literature & Fiction > Genre Fiction > Psychological,25,10,-15,6.99,50015
