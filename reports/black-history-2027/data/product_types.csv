@@ -1,0 +1,13 @@
+book_type,books,on_best_sellers,median_price,median_reviews,est_daily_sales,score
+picture_book,133,106,11.95,16,24,53
+coloring,56,24,9.99,2,0,56
+fiction_novel,36,18,9.75,276,103,49
+comic_graphic,30,28,11.99,30,6,42
+poetry,30,24,14.56,28,6,49
+religious,24,13,6.59,11,5,56
+calendar,20,20,16.39,44,3,20
+activity_mixed,19,10,9.99,3,1,56
+middle_grade,18,13,8.99,630,9,37
+early_reader,16,15,5.99,138,3,36
+board_book,11,10,7.45,402,7,22
+coloring_adult,9,5,11.99,1,1,50

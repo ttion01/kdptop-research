@@ -1,0 +1,13 @@
+book_type,books,on_best_sellers,median_price,median_reviews,est_daily_sales,score
+religious,432,282,11.72,104,236,63
+picture_book,223,156,7.99,154,144,47
+coloring,80,15,9.99,3,13,69
+cookbook,70,43,12.99,27,46,63
+board_book,57,46,7.99,560,174,16
+activity_mixed,42,20,9.99,15,12,61
+novelty,37,19,9.95,653,80,18
+fiction_novel,31,18,4.99,42,26,55
+coloring_adult,26,15,9.99,17,49,58
+game_book,21,17,7.99,78,13,46
+early_reader,15,12,5.79,607,10,27
+journal,15,5,12.99,59,4,60
