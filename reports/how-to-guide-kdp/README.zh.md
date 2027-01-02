@@ -1,177 +1,179 @@
-# 实用指南 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）
+# 实用指南 KDP 细分市场报告：规模、竞争和定价（2027 年 1 月）
 
 > 来源：KDPTop 研究报告，KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/how-to-guide-kdp/
 
-English: [README.md](README.md) · 版本 2 (2026-12-16) · [方法说明](../../methodology.md)
+English: [README.md](README.md) · 版本 3 (2027-01-02) · [方法说明](../../methodology.md)
 
-**数据区间**: 2026年11月16日 至 2026年12月15日  
-**样本**: 亚马逊美国站榜单上这个细分的 130,032 本书
+**数据区间**: 2026年12月3日 至 2027年1月1日  
+**样本**: 亚马逊美国站榜单上这个细分的 129,525 本书
 
-亚马逊美国站实用指南细分市场截至2026年12月的竞争与需求数据：覆盖130032本在售及新品榜图书，估算日销34401本，细分评分73分，在2238个细分市场中排名第131位。
+亚马逊美国站实用指南细分市场共有 129525 本在榜及新品书籍，估算日销 32897 本，细分评分 73 分，在 2132 个细分市场中排名第 123。评论门槛相对较低，但销量主要集中在头部书籍。
 
 | 榜单上的书 | 评论数中位数 | 细分评分排名 |
 |---|---|---|
-| **130,032** | **22** | **131/2238** |
+| **129,525** | **22** | **123/2132** |
 
 ## 核心结论
 
-1. 截至2026年12月15日，亚马逊美国站实用指南细分市场共有130032本榜单图书，估算日销量为34401本，细分评分73分，在2238个细分市场中排名第131位。
-2. 截至2026年12月15日，实用指南样本中75.4%的图书评论少于50条，中位评论数为4条。多数在榜图书的评论积累仍然有限。
-3. 截至2026年12月15日，实用指南样本中月销超过100本的图书占0.5%，独立出版占比为51.6%，过去一年出版的新书占43.7%。
-4. 截至2026年12月15日，实用指南的价格中位数为$12.99，P25为$7.95，P75为$19.99，中位页数为182页。
-5. 截至2026年12月15日，实用指南子细分中，老年人方向评分77分，家长方向76分，护士方向72分且中位评论数仅10条。细分人群定位可以作为选题筛选的优先方向。
+1. 2026 年 12 月 3 日至 2027 年 1 月 1 日，亚马逊美国站实用指南细分共有 129525 本书，估算日销量为 32897 本，细分评分 73 分，在 2132 个细分市场中排名第 123。
+2. 截至数据日期，实用指南细分的评论中位数为 22 条，少于 10 条评论的书有 74881 本，少于 50 条评论的书占 75.7%。低评论数量的书占比较高，新作者仍有进入榜单的机会。
+3. 截至数据日期，实用指南细分有 758 本书月销达到 100 本以上，其中 46 本月销达到 1000 本以上。月销达到 100 本的书占比为 0.6%。
+4. 2026 年 12 月 3 日至 2027 年 1 月 1 日，实用指南细分的价格中位数为 $12.99，P25 为 $7.64，P75 为 $19.99，中位页数为 183 页。
+5. 截至数据日期，实用指南细分中老年人和家长方向的评分均为 76 分。护士方向的评论中位数仅为 10 条，祖父母方向只有 285 本书，这几个方向可以进一步结合目标读者需求评估。
 
 ## 市场有多大
 
-2026年11月16日至12月15日，亚马逊美国站实用指南细分市场共有130032本图书，其中纸书77111本，Kindle电子书52921本；当前畅销榜有105241本，新品榜有35641本。根据销售排名估算，日销量为34401本，在全部2238个细分市场中排名第131位，细分评分为73分。
+2026 年 12 月 3 日至 2027 年 1 月 1 日，实用指南细分在亚马逊美国站共有 129525 本书，其中纸书 74606 本、Kindle 电子书 54919 本。当前畅销榜有 104864 本，新品榜有 35303 本，覆盖 7843 个类目。榜单估算日销量为 32897 本，在全部细分市场中排名第 123，本次共比较 2132 个细分市场。
 
-该市场覆盖多个主题，包括 travel、business、technology、programming、artificial intelligence、tourism、crafts 和 gardening。实用指南本身的范围太宽，无法直接作为有效的选题定位。出版人需要进一步确定具体主题和目标读者，否则会直接面对范围过大的竞争市场。
+市场涉及 travel、business、technology、programming、artificial intelligence、tourism、crafts 和 gardening 等主题。书籍数量和整体需求都有一定规模，但市场总量不能直接反映单本新书的销售潜力，选题时仍需结合具体主题的竞争情况判断。
 
-![畅销榜上的书（每天）](https://kdptop.com/research/img/how-to-guide-kdp/20261216093217/history-zh.webp)
+![畅销榜上的书（每天）](https://kdptop.com/research/img/how-to-guide-kdp/20270102093315/history-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
-| 榜单上的书 | 130,032 |
-| 其中在畅销榜 | 105,241 |
-| 其中在新品榜 | 35,641 |
-| 上榜类目数 | 7,859 |
-| 畅销榜上的书估算日销合计 | 34,401 |
-| 近 180 天出版且上畅销榜 | 18,430 |
+| 榜单上的书 | 129,525 |
+| 其中在畅销榜 | 104,864 |
+| 其中在新品榜 | 35,303 |
+| 上榜类目数 | 7,843 |
+| 畅销榜上的书估算日销合计 | 32,897 |
+| 近 180 天出版且上畅销榜 | 18,903 |
 | 细分评分（0-100） | 73 |
-| 评分排名 | 131 / 2238 |
+| 评分排名 | 123 / 2132 |
 
 ## 搜索需求
 
-2026年11月16日至12月15日的数据没有提供实用指南对应的主搜索词或细分专属搜索量，因此无法确认整个细分市场的亚马逊搜索规模。现有搜索词包括 scale，搜索量623265次；ps5 pro，543990次；coasters，317218次；paracord，236843次；greenhouse，173706次；homestead，164393次。这些词对应不同产品或主题，不能直接作为实用指南整体需求的依据。确定选题前，需要核实具体主题与搜索词之间的匹配程度。
+亚马逊搜索词数据没有提供与实用指南细分直接对应的主搜索词，main_search_term 为空。现有搜索词包括 ps5（2169192 次搜索）、laptop（2030310 次）、shampoo（1024976 次）和 keyboard（815100 次），这些词与实用指南细分缺乏明确对应关系，不能据此判断该细分的直接搜索需求。估算日销量 32897 本反映的是榜单销售表现，不能等同于搜索量。
 
 | 搜索词 | 月搜索量 | 月购买量 | 搜索结果数 | 平均价格 |
 |---|---|---|---|---|
+| ps5 | 2,169,192 | 16,486 | 61,197 | $617 |
+| laptop | 2,030,310 | 9,339 | 122,505 | - |
+| shampoo | 1,024,976 | 51,453 | 78,676 | - |
+| keyboard | 815,100 | 11,574 | 138,690 | - |
+| playstation 5 | 803,103 | 6,104 | 50,373 | $617 |
+| oura ring 5 | 651,443 | 4,821 | 2,139 | $4.99 |
 | scale | 623,265 | 60,145 | 96,252 | - |
-| ps5 pro | 543,990 | 11,641 | 17,809 | $1,568 |
+| sewing machine | 536,942 | 5,852 | 68,222 | - |
 | airpods 5 | 511,525 | 5,013 | 7,991 | $1.49 |
-| airpods pro | 428,548 | 16,541 | 12,732 | - |
-| coasters | 317,218 | 11,388 | 43,200 | - |
-| paracord | 236,843 | 6,228 | 12,816 | - |
-| chromebook | 196,365 | 2,042 | 14,122 | - |
-| chair | 176,109 | 1,003 | 115,250 | - |
-| greenhouse | 173,706 | 851 | 42,814 | - |
-| homestead | 164,393 | 3,781 | 18,325 | - |
+| ocarina of time switch 2 | 467,134 | 2,943 | 169 | $69 |
 
 ## 竞争和评论门槛
 
-样本包含130060本图书，其中126273本有销售数据。评论数中位数为4条，少于10条评论的图书有74643本，少于50条评论的占75.4%。按完整榜单统计，月销超过100本的图书包括100-300本区间的508本、300-1000本区间的121本，以及1000本以上的34本。月销超过100本的样本占比为0.5%，高销量图书在整个市场中占比很小。
+截至数据日期，实用指南细分的评论中位数为 22 条。评论少于 10 条的书有 74881 本，10-50 条的有 23113 本，50-100 条的有 9572 本，100-500 条的有 15694 本，500 条及以上的有 6265 本。样本中少于 50 条评论的书占 75.7%，低评论门槛的书数量较多。
 
-样本中独立出版占比为51.6%，过去一年出版的新书占43.7%。按细分市场整体统计，独立出版占比为57.1%，KDP可行图书占98.9%。独立出版作者已经广泛参与这个市场，新书也在持续进入，但较高销量仍集中在少数图书。评论数较少说明部分图书尚未积累足够的评论，不能据此判断它们容易获得销量。
+样本中独立出版占比为 51.4%，过去一年出版的书占 44.3%。月销 100-300 本的有 586 本，300-1000 本的有 126 本，1000 本及以上的有 46 本，月销 100 本以上的书占 0.6%。头部书籍有较强的销售表现，但大多数书月销不足 30 本。评估竞争情况时，需要结合具体主题的评论数量和实际销量，不能只看评论门槛。
 
-![评论数分布](https://kdptop.com/research/img/how-to-guide-kdp/20261216093217/reviews-zh.webp)
+![评论数分布](https://kdptop.com/research/img/how-to-guide-kdp/20270102093315/reviews-zh.webp)
 
-![估算月销量分布](https://kdptop.com/research/img/how-to-guide-kdp/20261216093217/units-zh.webp)
+![估算月销量分布](https://kdptop.com/research/img/how-to-guide-kdp/20270102093315/units-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 评论数中位数 | 4 |
-| 少于 50 条评论的书 | 75.4% |
+| 少于 50 条评论的书 | 75.7% |
 | 估算月销中位数 | 4 |
-| 估算月销 100 本以上的书 | 0.5% |
-| 独立出版占比 | 51.6% |
-| 近 12 个月出版的书 | 43.7% |
+| 估算月销 100 本以上的书 | 0.6% |
+| 独立出版占比 | 51.4% |
+| 近 12 个月出版的书 | 44.3% |
 
 ## 定价、页数和开本
 
-实用指南的价格中位数为$12.99，P25为$7.95，P75为$19.99。价格分布中，$13-$20区间有30662本，$20及以上有30209本，少于$5的有21812本。市场上既有低价简明指南，也有定价较高的专业图书。中位页数为182页。常见开本包括5.98x9.02，共20100本；8.5x10.98有9517本；5.51x8.5有2763本。定价需要结合内容深度、页数和读者购买目的判断，单纯参照市场中位数容易忽略不同产品定位之间的差异。
+实用指南细分的价格中位数为 $12.99，P25 为 $7.64，P75 为 $19.99。价格在 $13-$20 的书有 29604 本，$20 及以上的有 29969 本，低于 $5 的有 22736 本。中位页数为 183 页。常见开本包括 5.98x9.02（19282 本）、8.5x10.98（9498 本）和 5.51x8.5（2596 本）。定价时可以将 $12.99 作为参考，但具体价格还需要结合主题和内容体量确定。
 
-![价格分布](https://kdptop.com/research/img/how-to-guide-kdp/20261216093217/prices-zh.webp)
+![价格分布](https://kdptop.com/research/img/how-to-guide-kdp/20270102093315/prices-zh.webp)
 
 | 指标 | 数值 |
 |---|---|
 | 价格中位数 | $12.99 |
-| 价格区间（P25-P75） | $7.95-$19.99 |
-| 页数中位数 | 182 |
-| 常见开本 1 | 5.98x9.02 in (20,100) |
-| 常见开本 2 | 8.5x10.98 in (9,517) |
-| 常见开本 3 | 5.51x8.5 in (2,763) |
+| 价格区间（P25-P75） | $7.64-$19.99 |
+| 页数中位数 | 183 |
+| 常见开本 1 | 5.98x9.02 in (19,282) |
+| 常见开本 2 | 8.5x10.98 in (9,498) |
+| 常见开本 3 | 5.51x8.5 in (2,596) |
 
 ## 卖得最好的书
 
-头部图书的估算月销量从3030本到28812本不等，价格从$4.99到$39.00，页数从162页到672页。German Men Sit Down To Pee And Other Insights Into German Culture定价$4.99，篇幅162页，拥有1263条评论，估算月销28812本；Back to Basics: A Complete Guide to Traditional Skills (Back to Basics Guides)有528页、5551条评论，估算月销14225本；A Navy Seal's Bug-In Guide: How to Turn Your House Into the Safest Place on Earth定价$37.00，有240页和5344条评论，估算月销8100本。榜单前十中，多本图书超过200页，也有162页的畅销书。头部产品在定价和篇幅上差异较大，无法仅凭这两个指标解释销量差距。
+头部书的月销量估算从 2562 本到 27825 本，价格从 $0.99 到 $39.00，评论数从 21 条到 31378 条，页数从 12 页到 672 页。销量最高的 German Men Sit Down To Pee And Other Insights Into German Culture 售价为 $9.99，有 1305 条评论，162 页，月销估算 27825 本；A Navy Seal's Bug-In Guide: How to Turn Your House Into the Safest Place on Earth 售价为 $36.50，有 5480 条评论，240 页，月销估算 14385 本。The Manly Manual of Man Knowledge: 50 Practical Rules for Life, Defense and Honor 只有 21 条评论，12 页，售价 $0.99，月销估算 3030 本。
+
+这些头部书在售价、篇幅和评论积累方面差异明显。销量表现无法单纯用价格或页数解释，具体主题和读者需求也需要纳入判断。
 
 | 书名 | 作者 | 店铺 | 价格 | 评论 | 估算月销 | 页数 | 出版 | 独立出版 |
 |---|---|---|---|---|---|---|---|---|
-| [German Men Sit Down To Pee And Other Insights Into German Culture](https://www.amazon.com/dp/B018JEOCL6) | James Cave | Kindle 电子书 | $4.99 | 1,263 | 28,812 | 162 | 2015-11 |  |
-| [Back to Basics: A Complete Guide to Traditional Skills (Back to Basics Guides)](https://www.amazon.com/dp/1629143693) | Abigail Gehring | 纸书 | $24.95 | 5,551 | 14,225 | 528 | 2014-10 |  |
-| [A Navy Seal's Bug-In Guide: How to Turn Your House Into the Safest Place on Earth](https://www.amazon.com/dp/B0DBHTZQF1) | Joel Lambert | 纸书 | $37 | 5,344 | 8,100 | 240 | 2024-08 |  |
-| [The Lost Skills of Independence: Be Ready for Anything Life Throws at You - Hardcover-Spir](https://www.amazon.com/dp/1970276983) | Claude Davis | 纸书 | $39 | 872 | 6,996 | 262 | 2026-05 |  |
-| [SAS Survival Handbook, Third Edition: The Ultimate Guide to Surviving Anywhere ― The Class](https://www.amazon.com/dp/0062378074) | John 'Lofty' Wiseman | 纸书 | $22.09 | 8,468 | 5,760 | 672 | 2014-11 |  |
-| [Forgotten Home Apothecary: 250 Powerful Remedies at Your Fingertips: 250 Powerful Remedies](https://www.amazon.com/dp/B0DJQVYV99) | Dr. Nicole Apelian | 纸书 | $37 | 19,278 | 5,250 | 288 | 2024-10 |  |
-| [Prepare Your Home for a Sudden Grid-Down Situation: Take Self-Reliance to the Next Level w](https://www.amazon.com/dp/0645277460) | Ted Riley | 纸书 | $14.99 | 1,521 | 4,620 | 242 | 2022-03 |  |
-| [What to Expect When You're Expecting: (Updated in 2026)](https://www.amazon.com/dp/0761187480) | Heidi Murkoff | 纸书 | $9.43 | 31,317 | 3,150 | 656 | 2016-05 |  |
-| [The Ultimate Survival Medicine Guide: Emergency Preparedness for ANY Disaster](https://www.amazon.com/dp/1629147702) | Amy Alton | 纸书 | $18.63 | 3,460 | 3,030 | 328 | 2015-08 |  |
-| [The Prepper's Water Survival Handbook: Easy to Follow Steps to Find, Filter, Purify and St](https://www.amazon.com/dp/B0D67BDY26) | Rachel Murdock | 纸书 | $16.97 | 211 | 3,025 | 162 | 2024-06 | 是 |
-| [The Complete Amish Survival Manual: Break the Chains of Modern Slavery and Achieve Self-Su](https://www.amazon.com/dp/1787935035) | Isaiah Schwartz | 纸书 | $34.62 | 1,654 | 2,912 | 272 | 2025-02 |  |
-| [The Lost Skills of Independence](https://www.amazon.com/dp/1970276797) | Claude Davis | 纸书 | $39 | 872 | 2,490 | 262 | 2026-07 |  |
-| [The Prepper’s Survival Bible: Your Complete Guide to Surviving Any Crises & Disasters. Bug](https://www.amazon.com/dp/B0DLH2HLKL) | Morgan J. Kepler | 纸书 | $27.07 | 1,577 | 2,222 | 239 | 2024-10 | 是 |
-| [NO GRID Survival Projects](https://www.amazon.com/dp/173548153X) | Claude Davis | 纸书 | $37 | 6,899 | 1,860 | 288 | 2021-12 |  |
-| [Moms on Call Basic Baby Care 0-6 Months - Newborn Routine, Sleep & Feeding Schedule Book f](https://www.amazon.com/dp/0985411422) | Laura Hunter LPN | 纸书 | $26 | 7,580 | 1,770 | 159 | 2006-01 |  |
+| [German Men Sit Down To Pee And Other Insights Into German Culture](https://www.amazon.com/dp/B018JEOCL6) | James Cave | Kindle 电子书 | $9.99 | 1,305 | 27,825 | 162 | 2015-11 |  |
+| [A Navy Seal's Bug-In Guide: How to Turn Your House Into the Safest Place on Earth](https://www.amazon.com/dp/B0DBHTZQF1) | Joel Lambert | 纸书 | $36.50 | 5,480 | 14,385 | 240 | 2024-08 |  |
+| [Back to Basics: A Complete Guide to Traditional Skills (Back to Basics Guides)](https://www.amazon.com/dp/1629143693) | Abigail Gehring | 纸书 | $28.76 | 5,586 | 6,893 | 456 | 2014-10 |  |
+| [What to Expect When You're Expecting: (Updated in 2026)](https://www.amazon.com/dp/0761187480) | Heidi Murkoff | 纸书 | $9.43 | 31,378 | 3,530 | 656 | 2016-05 |  |
+| [The Lost Skills of Independence: Be Ready for Anything Life Throws at You - Hardcover-Spir](https://www.amazon.com/dp/1970276983) | Claude Davis | 纸书 | $39 | 1,112 | 3,499 | 262 | 2026-05 |  |
+| [Forgotten Home Apothecary: 250 Powerful Remedies at Your Fingertips: 250 Powerful Remedies](https://www.amazon.com/dp/B0DJQVYV99) | Dr. Nicole Apelian | 纸书 | $25.88 | 19,783 | 3,409 | 288 | 2024-10 |  |
+| [The Manly Manual of Man Knowledge: 50 Practical Rules for Life, Defense and Honor](https://www.amazon.com/dp/B0HTKDRM5G) | Rex Paul Applegate | Kindle 电子书 | $0.99 | 21 | 3,030 | 12 | 2026-12 | 是 |
+| [SAS Survival Handbook, Third Edition: The Ultimate Guide to Surviving Anywhere ― The Class](https://www.amazon.com/dp/0062378074) | John 'Lofty' Wiseman | 纸书 | $22.09 | 8,520 | 2,604 | 672 | 2014-11 |  |
+| [Ultimate Origami Challenge Kit for Kids 8-12: Fun Projects and Step-by-Step Folding Techni](https://www.amazon.com/dp/0593886445) | Brian Soonho Yoon | 纸书 | $18.99 | 241 | 2,589 | 128 | 2025-09 |  |
+| [Prepare Your Home for a Sudden Grid-Down Situation: Take Self-Reliance to the Next Level w](https://www.amazon.com/dp/0645277460) | Ted Riley | 纸书 | $14.99 | 1,544 | 2,562 | 242 | 2022-03 |  |
+| [How to Win at Chess, Next Level: The Ultimate Guide for Intermediate Play](https://www.amazon.com/dp/0593837819) | Levy Rozman | 纸书 | $28 | 267 | 2,517 | 240 | 2026-10 |  |
+| [Never Split the Difference: Negotiating As If Your Life Depended On It―Unlock Your Persuas](https://www.amazon.com/dp/0062407805) | Chris Voss | 纸书 | $16.51 | 52,340 | 1,884 | 288 | 2016-05 |  |
+| [The Lost Art of Grain Storage: Traditional and Modern Methods for Storing Wheat, Rice, Cor](https://www.amazon.com/dp/B0HWZGNG8V) | V. Rhea | Kindle 电子书 | $6.99 | - | 1,830 | 148 | 2026-12 | 是 |
+| [Crochet Techniques & Tips: For Beginner & Experienced Crocheters with Step-by-Step Instruc](https://www.amazon.com/dp/1450882560) | Publications International Ltd. | 纸书 | $8.98 | 12,156 | 1,816 | 64 | 2014-02 |  |
+| [How To Survive A Freakin’ Bear Attack: And 127 Other Survival Hacks You'll Hopefully Never](https://www.amazon.com/dp/1648450911) | Bill O'Neill | 纸书 | $9.82 | 2,691 | 1,638 | 218 | 2022-10 |  |
 
 ## 可以细分的方向
 
-实用指南（老年人）评分77分，榜单有3497本，中位评论数20条，价格中位数$11.33，是当前评分最高的细分方向。实用指南（家长）评分76分，有6875本，中位评论数24条；实用指南（学生）评分74分，有17308本，中位评论数21条。实用指南（护士）有1207本，中位评论数仅10条，评分72分；实用指南（情侣 / 夫妻）有1009本，中位评论数16条，评分70分。实用指南（在家教育）有1292本，中位评论数38条，评分72分。结合评分和评论数筛选，老年人、护士和情侣 / 夫妻方向值得进一步调查具体需求。其中护士方向的中位评论数最低，但还需要结合搜索量和竞品表现判断实际进入难度。
+老年人和家长方向的细分评分最高，均为 76 分，分别有 3505 本和 6764 本书，评论中位数为 21 条和 23 条。护士方向有 1180 本书，评分 72 分，评论中位数仅 10 条，在这些方向中评论门槛最低。祖父母方向只有 285 本书，评分 70 分，评论中位数为 17 条，样本规模较小。学生方向有 17605 本书，评分 74 分，竞争样本更大。
+
+老年人、家长和护士方向可以优先调查具体读者需求，尤其适合能够明确界定目标人群的选题。祖父母方向的书籍数量较少，评估评分时需要考虑样本规模对结果的影响。
 
 | 细分 | 榜单上的书 | 评论中位数 | 价格中位数 | 估算日销 | 评分 |
 |---|---|---|---|---|---|
-| 实用指南（老年人） | 3,497 | 20 | $11.33 | 790 | 77 |
-| 实用指南（家长） | 6,875 | 24 | $12.99 | 2,012 | 76 |
-| 实用指南（学生） | 17,308 | 21 | $14.90 | 3,729 | 74 |
-| 实用指南（成人） | 126,467 | 22 | $12.99 | 32,366 | 73 |
-| 实用指南（在家教育） | 1,292 | 38 | $13.99 | 904 | 72 |
-| 实用指南（护士） | 1,207 | 10 | $14.99 | 214 | 72 |
-| 实用指南（男性） | 1,536 | 24 | $12.99 | 400 | 71 |
-| 实用指南（老师） | 5,882 | 33 | $17.70 | 1,353 | 71 |
-| 实用指南（基督徒） | 2,418 | 41 | $14.68 | 840 | 71 |
-| 实用指南（情侣 / 夫妻） | 1,009 | 16 | $14.93 | 197 | 70 |
+| 实用指南（老年人） | 3,505 | 21 | $11.29 | 759 | 76 |
+| 实用指南（家长） | 6,764 | 23 | $12.99 | 1,954 | 76 |
+| 实用指南（学生） | 17,605 | 21 | $14.17 | 3,550 | 74 |
+| 实用指南（在家教育） | 1,288 | 37 | $13.99 | 891 | 73 |
+| 实用指南（成人） | 126,090 | 21 | $12.99 | 30,953 | 73 |
+| 实用指南（男性） | 1,492 | 22 | $12.99 | 372 | 72 |
+| 实用指南（护士） | 1,180 | 10 | $15.55 | 200 | 72 |
+| 实用指南（老师） | 5,904 | 32 | $17.70 | 1,250 | 71 |
+| 实用指南（基督徒） | 2,314 | 40 | $13.99 | 799 | 70 |
+| 实用指南（祖父母） | 285 | 17 | $12.99 | 83 | 70 |
 
 ## 这些书在哪些类目上榜
 
-榜单图书分布在多个具体制作和生活技能类目。缝纫有190本，机会分27；钩针编织有184本，机会分35；玩具制作有183本，机会分28；容器园艺有182本，机会分27；毛绒玩具有182本，机会分31；技法有182本，机会分18。钩针编织的机会分最高，其次是毛绒玩具。技法虽然有182本图书，但机会分只有18。选题筛选可以优先关注机会分较高的类目，再核实类目内的搜索需求和畅销图书表现。
+实用指南相关榜单书籍分布在多个类目。现有类目数据中，钩针编织和缝纫各有 187 本书，机会分分别为 33 分和 29 分；毛绒玩具有 184 本，机会分 26 分；纤维艺术与纺织品有 184 本，机会分 29 分；移动设备有 183 本，机会分 34 分；木工手艺与雕刻有 182 本，机会分 34 分。移动设备和木工手艺与雕刻的机会分最高，均为 34 分，可以从这两个方向继续筛选具体主题。机会分反映类目评估结果，不能直接作为销量预测。
 
 | 类目 | 店铺 | 细分里的书 | 机会分 |
 |---|---|---|---|
-| [缝纫](https://kdptop.com/zh/kdp/categories/sewing-156814011/) | Kindle 电子书 | 190 | 27 |
-| [钩针编织](https://kdptop.com/zh/kdp/categories/crocheting-5132/) | 纸书 | 184 | 35 |
-| [玩具制作](https://kdptop.com/zh/kdp/categories/toymaking-156818011/) | Kindle 电子书 | 183 | 28 |
-| [容器园艺](https://kdptop.com/zh/kdp/categories/container-gardening-5244/) | 纸书 | 182 | 27 |
-| [毛绒玩具](https://kdptop.com/zh/kdp/categories/stuffed-animals-5181/) | 纸书 | 182 | 31 |
-| [技法](https://kdptop.com/zh/kdp/categories/techniques-156867011/) | Kindle 电子书 | 182 | 18 |
+| [钩针编织](https://kdptop.com/zh/kdp/categories/crocheting-5132/) | 纸书 | 187 | 33 |
+| [缝纫](https://kdptop.com/zh/kdp/categories/sewing-156814011/) | Kindle 电子书 | 187 | 29 |
+| [毛绒玩具](https://kdptop.com/zh/kdp/categories/stuffed-animals-5181/) | 纸书 | 184 | 26 |
+| [纤维艺术与纺织品](https://kdptop.com/zh/kdp/categories/fiber-arts-textiles-11650858011/) | Kindle 电子书 | 184 | 29 |
+| [移动设备](https://kdptop.com/zh/kdp/categories/mobile-devices-16977216011/) | Kindle 电子书 | 183 | 34 |
+| [木工手艺与雕刻](https://kdptop.com/zh/kdp/categories/wood-crafts-carving-6383013011/) | 纸书 | 182 | 34 |
 
 ## 值不值得做
 
-实用指南市场规模较大，KDP适配度高，但销量明显集中在少数图书。130032本榜单图书、34401本估算日销量和73分的细分评分，反映出市场存在持续的销售活动。细分市场整体独立出版占比为57.1%，KDP可行图书占98.9%，自出版作者可以将其纳入选题范围。不过，样本中75.4%的图书评论少于50条，月销超过100本的占比只有0.5%。评论积累较少并不意味着竞争弱，也不能据此推断盈利难度较低。
+实用指南细分市场规模较大，榜单估算日销量为 32897 本，评分 73 分，在 2132 个细分市场中排名第 123。少于 50 条评论的书占 75.7%，独立出版占比为 51.4%，过去一年出版的书占 44.3%，独立作者仍有进入榜单的空间。老年人和家长方向评分达到 76 分，护士方向评论中位数只有 10 条，可以优先调查这几个方向的具体需求。具备明确受众知识或实际经验的作者，在这些细分方向上更容易找到具体选题切入点。
 
-有明确专业知识、能够解决具体读者问题的作者，更适合考虑这个市场。老年人、家长和护士都是可以进一步研究的目标人群，其中老年人方向评分77分，护士方向中位评论数10条，可以优先核查这两个方向的关键词和竞品。计划进入 travel、technology 或 gardening 等主题时，需要先确认具体搜索词与产品内容是否匹配。
-
-头部图书的价格从$4.99到$39.00，篇幅从162页到672页，市场没有统一的产品规格。定价和篇幅应根据具体主题、内容深度及读者需求确定。现有数据没有提供季节峰值或上架月份信息，无法据此判断最佳出版窗口。所有销量均根据销售排名估算，不代表亚马逊公布的实际销售记录。
+市场整体销量需要谨慎看待。月销 100 本以上的书只占 0.6%，月销不足 30 本的书有 121013 本。头部书的估算销量差距很大，评论数量少也不意味着容易获得销量。更适合围绕具体问题提供实用内容，并能清楚界定目标读者的出版人。搜索词数据没有提供该细分的直接搜索量，当前数据也没有显示季节性高峰或建议上架月份，因此无法据此确定具体的上架窗口。
 
 ## 常见问题
 
-### 亚马逊实用指南市场有多大？
+### 实用指南细分市场有多大？
 
-截至2026年12月15日，亚马逊美国站实用指南细分市场共有130032本榜单图书，估算日销量34401本。在2238个细分市场中排名第131位，评分为73分。
+截至 2027 年 1 月 1 日，亚马逊美国站实用指南细分共有 129525 本书，覆盖 7843 个类目。榜单估算日销量为 32897 本，在 2132 个细分市场中排名第 123。
 
-### 实用指南市场适合独立出版作者吗？
+### 实用指南新书需要多少评论才能竞争？
 
-值得进一步评估。细分市场整体独立出版占比为57.1%，KDP可行图书占98.9%。不过，样本中月销超过100本的图书仅占0.5%，进入市场前仍需评估实际销量竞争。
+截至数据日期，评论中位数为 22 条，少于 10 条评论的书有 74881 本，少于 50 条评论的书占 75.7%。低评论数量的书较多，但月销 100 本以上的书只占 0.6%，评论数量不能直接代表销售能力。
 
-### 实用指南的定价和页数应该参考多少？
+### 实用指南类书籍定价多少比较合适？
 
-截至2026年12月15日，价格中位数为$12.99，P25为$7.95，P75为$19.99，中位页数为182页。常见开本是5.98x9.02，有20100本图书采用。具体定价还需要结合内容深度和目标读者判断。
+实用指南细分的价格中位数为 $12.99，P25 为 $7.64，P75 为 $19.99。中位页数为 183 页，$13-$20 价格区间有 29604 本书。可以将这些数据作为定价参考，再结合主题和内容体量确定具体价格。
 
-### 哪些实用指南细分方向竞争门槛相对较低？
+### 哪些实用指南子细分值得优先研究？
 
-实用指南（老年人）评分77分，中位评论数20条；实用指南（护士）评分72分，中位评论数10条；实用指南（情侣 / 夫妻）中位评论数16条、评分70分。护士方向的评论门槛最低，但仍需核实具体关键词的搜索需求，才能判断实际竞争情况。
+老年人和家长方向评分均为 76 分，评论中位数分别为 21 条和 23 条。护士方向评分为 72 分、评论中位数为 10 条；祖父母方向有 285 本书、评论中位数为 17 条，但样本规模较小。
 
 ## 方法与局限
 
-细分里的书是 2026-12-15 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 130,032 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 130,060 本计算；销量是根据销售排名估算的。
+细分里的书是 2027-01-01 前 3 天出现在亚马逊美国站畅销榜或新品榜上、且 AI 分类落在这个细分的书，共 129,525 本。评论、销量和价格分布用其中 KDPTop 有详细数据的 129,525 本计算；销量是根据销售排名估算的。
 
 榜单数据来自 KDPTop 每天对亚马逊美国站全部图书和 Kindle 类目畅销榜、新品榜的抓取；书籍信息来自榜单卡片、书籍页面和 销售排名历史；搜索量是估算值。成人内容类目不在统计里。
 
@@ -181,6 +183,7 @@ English: [README.md](README.md) · 版本 2 (2026-12-16) · [方法说明](../..
 
 ## 版本记录
 
+- v3 · 2027-01-02 · 数据更新到 2027-01-01
 - v2 · 2026-12-16 · 数据更新到 2026-12-15
 - v1 · 2026-11-23 · 首次发布
 
@@ -195,11 +198,11 @@ English: [README.md](README.md) · 版本 2 (2026-12-16) · [方法说明](../..
 ## 引用本报告
 
 ```
-KDPTop Research (2026). 实用指南 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月）. 版本 2, 2026-12-16. https://kdptop.com/research/zh/niches/how-to-guide-kdp/
+KDPTop Research (2026). 实用指南 KDP 细分市场报告：规模、竞争和定价（2027 年 1 月）. 版本 3, 2027-01-02. https://kdptop.com/research/zh/niches/how-to-guide-kdp/
 ```
 
 正文和数据以 CC BY 4.0 许可发布，引用请注明「来源：KDPTop（kdptop.com）」并附链接。
 
 ---
 
-> 来源：实用指南 KDP 细分市场报告：规模、竞争和定价（2026 年 12 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/how-to-guide-kdp/
+> 来源：实用指南 KDP 细分市场报告：规模、竞争和定价（2027 年 1 月），KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/niches/how-to-guide-kdp/
