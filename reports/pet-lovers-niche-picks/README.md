@@ -2,7 +2,7 @@
 
 > Source: KDPTop Research, KDPTop (kdptop.com). Original: https://kdptop.com/research/picks/pet-lovers-niche-picks/
 
-中文版: [README.zh.md](README.zh.md) · Version 3 (2026-12-28) · [Methodology](../../methodology.md)
+中文版: [README.zh.md](README.zh.md) · Version 4 (2027-01-02) · [Methodology](../../methodology.md)
 
 **Data window**: Dec 17, 2026 to Dec 28, 2026  
 **Sample**: 7,350 niches in KDPTop's niche table (Amazon.com)
@@ -91,6 +91,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 
 ## Version history
 
+- v4 · 2027-01-02 · Text revised
 - v3 · 2026-12-28 · Data refreshed to 2026-12-28
 - v2 · 2026-12-21 · Data refreshed to 2026-12-21
 - v1 · 2026-12-17 · First published
@@ -102,7 +103,7 @@ Limits: lists reflect rank, not actual sales, and every sales figure is estimate
 ## Cite this report
 
 ```
-KDPTop Research (2026). What book for dog or cat lovers should I publish on KDP? The Data-Picked Answer, Week by Week. Version 3, 2026-12-28. https://kdptop.com/research/picks/pet-lovers-niche-picks/
+KDPTop Research (2026). What book for dog or cat lovers should I publish on KDP? The Data-Picked Answer, Week by Week. Version 4, 2027-01-02. https://kdptop.com/research/picks/pet-lovers-niche-picks/
 ```
 
 Text and data are released under CC BY 4.0: quote freely with "Source: KDPTop (kdptop.com)" and a link.

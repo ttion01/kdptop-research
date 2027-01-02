@@ -2,7 +2,7 @@
 
 > 来源：KDPTop 研究报告，KDPTop（kdptop.com）。原文：https://kdptop.com/research/zh/picks/
 
-English: [README.md](README.md) · 版本 3 (2026-12-28) · [方法说明](../../methodology.md)
+English: [README.md](README.md) · 版本 4 (2027-01-02) · [方法说明](../../methodology.md)
 
 **数据区间**: 2026年12月17日 至 2026年12月28日  
 **样本**: KDPTop 利基表里的 7,350 个利基（亚马逊美国站）
@@ -94,6 +94,7 @@ KDPTop 从 2026年12月17日 起每周公开一批按固定规则选出的利基
 
 ## 版本记录
 
+- v4 · 2027-01-02 · 文字修订
 - v3 · 2026-12-28 · 数据更新到 2026-12-28
 - v2 · 2026-12-21 · 数据更新到 2026-12-21
 - v1 · 2026-12-17 · 首次发布
@@ -105,7 +106,7 @@ KDPTop 从 2026年12月17日 起每周公开一批按固定规则选出的利基
 ## 引用本报告
 
 ```
-KDPTop Research (2026). KDP 选题实录：每周公开选一批利基，到期公布结果. 版本 3, 2026-12-28. https://kdptop.com/research/zh/picks/
+KDPTop Research (2026). KDP 选题实录：每周公开选一批利基，到期公布结果. 版本 4, 2027-01-02. https://kdptop.com/research/zh/picks/
 ```
 
 正文和数据以 CC BY 4.0 许可发布，引用请注明「来源：KDPTop（kdptop.com）」并附链接。
