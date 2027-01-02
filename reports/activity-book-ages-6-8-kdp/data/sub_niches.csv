@@ -1,0 +1,11 @@
+product_type,holiday,audience,age_band,books,on_best_sellers,median_reviews,median_price,est_daily_sales,score
+activity_mixed,,parents,6-8,266,108,6,10.99,75,74
+activity_mixed,,homeschool,6-8,221,78,5,10.99,32,72
+activity_mixed,,students,6-8,123,48,5,10.0,64,70
+activity_mixed,,christians,6-8,104,42,28,10.99,37,68
+activity_mixed,christmas,,6-8,98,24,12,9.99,61,67
+activity_mixed,,teachers,6-8,150,69,6,9.99,37,66
+activity_mixed,winter,,6-8,58,12,3,9.99,42,65
+activity_mixed,summer,,6-8,73,36,5,9.99,35,63
+activity_mixed,,girls,6-8,117,63,22,9.99,65,62
+activity_mixed,,diverse,6-8,55,14,1,9.99,2,61
